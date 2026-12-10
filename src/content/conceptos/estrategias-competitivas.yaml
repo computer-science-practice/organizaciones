@@ -1,0 +1,13 @@
+nombre: { es: "Estrategias competitivas", en: "Competitive strategies" }
+tipo: definicion
+definicion:
+  es: 'Las formas básicas de competir en un negocio: liderazgo en costes (producir más barato que nadie para poder vender más barato), diferenciación (ofrecer algo que los clientes valoran y pagan más) y enfoque (concentrarse en un segmento concreto con costes bajos o con diferenciación).'
+  en: 'The basic ways of competing in a business: cost leadership (producing more cheaply than anyone to be able to sell more cheaply), differentiation (offering something customers value and pay more for) and focus (concentrating on a specific segment with low costs or with differentiation).'
+ejemplo:
+  es: 'Una aerolínea de bajo coste sigue un liderazgo en costes; una marca de portátiles de diseño, diferenciación; un software de gestión solo para clínicas dentales, enfoque.'
+  en: 'A low-cost airline follows cost leadership; a designer laptop brand, differentiation; management software only for dental clinics, focus.'
+alias: { es: ["estrategia competitiva", "liderazgo en costes", "diferenciación", "enfoque", "segmentación", "estrategias genéricas", "ventaja competitiva"], en: ["competitive strategy", "cost leadership", "differentiation", "focus", "niche strategy", "generic strategies", "competitive advantage"] }
+relacionados: [estrategia, cinco-fuerzas-de-porter]
+errores:
+  - es: 'Querer ser a la vez el más barato y el más exclusivo: quien no elige suele quedarse "atascado en el medio", sin ventaja clara.'
+    en: 'Trying to be both the cheapest and the most exclusive: whoever does not choose usually ends up "stuck in the middle", with no clear advantage.'

@@ -1,0 +1,13 @@
+nombre: { es: "Objetivos empresariales", en: "Business objectives" }
+tipo: definicion
+definicion:
+  es: 'Los resultados concretos que la organización quiere conseguir en un plazo. Se ordenan en cascada: estratégicos (toda la organización, largo plazo), tácticos (cada área, medio plazo) y operativos (cada equipo, corto plazo). Para ser útiles deben ser específicos, medibles, alcanzables, relevantes y con fecha (SMART).'
+  en: 'The concrete results the organisation wants to achieve within a period. They cascade down: strategic (the whole organisation, long term), tactical (each area, medium term) and operational (each team, short term). To be useful they must be specific, measurable, achievable, relevant and time-bound (SMART).'
+ejemplo:
+  es: '"Crecer" no es un objetivo útil; "Pasar de $2000$ a $3000$ clientes de pago antes del 31 de diciembre" sí lo es.'
+  en: '"To grow" is not a useful objective; "To go from $2000$ to $3000$ paying customers by 31 December" is.'
+alias: { es: ["objetivos", "objetivo", "objetivos estratégicos", "objetivos tácticos", "objetivos operativos", "SMART", "objetivos SMART", "metas"], en: ["objectives", "objective", "strategic objectives", "tactical objectives", "operational objectives", "SMART", "SMART objectives", "goals"] }
+relacionados: [mision-vision-y-valores, estrategia]
+errores:
+  - es: 'Escribir objetivos que no se pueden medir: si no se puede saber si se ha cumplido, no sirve para dirigir.'
+    en: 'Writing objectives that cannot be measured: if you cannot tell whether it has been met, it is no use for managing.'

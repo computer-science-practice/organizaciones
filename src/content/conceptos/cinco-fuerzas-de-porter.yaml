@@ -1,0 +1,13 @@
+nombre: { es: "Cinco fuerzas de Porter", en: "Porter's five forces" }
+tipo: metodo
+definicion:
+  es: 'Modelo para analizar lo atractivo que es un sector a partir de cinco fuerzas: la rivalidad entre los competidores, la amenaza de nuevos competidores, la amenaza de productos sustitutivos, el poder de negociación de los proveedores y el de los clientes. Cuanto más fuertes son, menos beneficio deja el sector.'
+  en: 'A model for analysing how attractive a sector is through five forces: rivalry among competitors, the threat of new entrants, the threat of substitute products, the bargaining power of suppliers and that of customers. The stronger they are, the less profit the sector leaves.'
+ejemplo:
+  es: 'En el sector de las aplicaciones de linterna, entrar es facilísimo, los sustitutos vienen gratis en el móvil y los clientes cambian sin coste: un sector poco atractivo.'
+  en: 'In the torch app sector, entry is very easy, substitutes come free with the phone and customers switch at no cost: an unattractive sector.'
+alias: { es: ["cinco fuerzas", "modelo de Porter", "fuerzas competitivas", "rivalidad", "barreras de entrada", "productos sustitutivos", "poder de negociación"], en: ["five forces", "Porter's model", "competitive forces", "rivalry", "barriers to entry", "substitute products", "bargaining power"] }
+relacionados: [entorno-de-la-organizacion, analisis-dafo, estrategias-competitivas]
+errores:
+  - es: 'Contar solo a los competidores directos: los sustitutos, los posibles nuevos competidores, los proveedores y los clientes también se llevan parte del beneficio.'
+    en: 'Counting only direct competitors: substitutes, potential new entrants, suppliers and customers also take part of the profit.'

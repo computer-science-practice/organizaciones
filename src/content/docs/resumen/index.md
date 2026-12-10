@@ -11,7 +11,7 @@ Versión condensada de cada tema, pensada para repasar.
 ## La organización
 
 1. [La organización y su entorno](tema-1/)
-2. Objetivos y estrategia
+2. [Objetivos y estrategia](tema-2/)
 3. La dirección
 4. Las áreas de la empresa
 5. Estructura organizativa

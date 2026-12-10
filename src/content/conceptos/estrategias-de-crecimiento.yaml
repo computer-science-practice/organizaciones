@@ -1,0 +1,13 @@
+nombre: { es: "Estrategias de crecimiento", en: "Growth strategies" }
+tipo: definicion
+definicion:
+  es: 'Las direcciones en que puede crecer una empresa según combine productos y mercados actuales o nuevos (matriz de Ansoff): penetración (más ventas de lo mismo a los mismos), desarrollo de mercados (lo mismo a clientes nuevos), desarrollo de productos (algo nuevo a los mismos) y diversificación (algo nuevo a clientes nuevos, lo más arriesgado). Puede crecer por sí misma o comprando y aliándose con otras.'
+  en: 'The directions in which a business can grow by combining current or new products and markets (Ansoff matrix): market penetration (more sales of the same to the same customers), market development (the same to new customers), product development (something new to the same customers) and diversification (something new to new customers, the riskiest). It can grow on its own or by buying and partnering with others.'
+ejemplo:
+  es: 'Una aplicación de tareas para estudiantes que lanza una versión para empresas hace desarrollo de mercados; si añade un calendario para sus usuarios de siempre, desarrollo de productos.'
+  en: 'A to-do app for students that launches a business version is doing market development; if it adds a calendar for its existing users, product development.'
+alias: { es: ["matriz de Ansoff", "Ansoff", "penetración de mercado", "desarrollo de mercados", "desarrollo de productos", "diversificación", "crecimiento interno", "crecimiento externo", "fusión", "adquisición", "alianza estratégica"], en: ["Ansoff matrix", "Ansoff", "market penetration", "market development", "product development", "diversification", "organic growth", "external growth", "merger", "acquisition", "strategic alliance"] }
+relacionados: [estrategia, estrategias-competitivas]
+errores:
+  - es: 'Tomar la diversificación como la opción más segura porque "reparte el riesgo": en la matriz es la más arriesgada, porque la empresa no conoce ni el producto ni el mercado.'
+    en: 'Taking diversification as the safest option because it "spreads risk": in the matrix it is the riskiest, because the business knows neither the product nor the market.'

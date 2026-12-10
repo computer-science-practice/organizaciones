@@ -1,0 +1,13 @@
+nombre: { es: "Estrategia", en: "Strategy" }
+tipo: definicion
+definicion:
+  es: 'El plan de fondo con el que una organización decide cómo usar sus recursos para alcanzar sus objetivos a largo plazo, frente a su entorno y sus competidores. Se decide en tres niveles: corporativo (en qué negocios estar), de negocio (cómo competir en cada uno) y funcional (cómo contribuye cada área).'
+  en: 'The overall plan with which an organisation decides how to use its resources to reach its long-term objectives, in the face of its environment and its competitors. It is decided at three levels: corporate (which businesses to be in), business (how to compete in each) and functional (how each area contributes).'
+ejemplo:
+  es: 'Una empresa de mensajería decide entrar en el reparto de comida (nivel corporativo), competir con el precio más bajo (nivel de negocio) y, para eso, optimizar rutas con software propio (nivel funcional).'
+  en: 'A courier company decides to enter food delivery (corporate level), compete on the lowest price (business level) and, for that, optimise routes with its own software (functional level).'
+alias: { es: ["estrategias", "estrategia corporativa", "estrategia de negocio", "estrategia funcional", "niveles de la estrategia", "dirección estratégica", "plan estratégico", "análisis estratégico", "formulación de la estrategia", "implantación de la estrategia"], en: ["strategies", "corporate strategy", "business strategy", "functional strategy", "levels of strategy", "strategic management", "strategic plan", "strategic analysis", "strategy formulation", "strategy implementation"] }
+relacionados: [objetivos-empresariales, analisis-dafo, estrategias-competitivas, estrategias-de-crecimiento]
+errores:
+  - es: 'Confundir estrategia con un objetivo: el objetivo dice qué se quiere conseguir; la estrategia, cómo.'
+    en: 'Confusing strategy with an objective: the objective says what is to be achieved; the strategy, how.'

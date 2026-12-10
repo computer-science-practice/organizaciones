@@ -1,0 +1,13 @@
+nombre: { es: "Análisis DAFO", en: "SWOT analysis" }
+tipo: metodo
+definicion:
+  es: 'Cuadro que resume la situación estratégica: debilidades y fortalezas (internas, dependen de la organización) y amenazas y oportunidades (externas, vienen del entorno). Sirve para decidir cómo aprovechar las fortalezas y oportunidades y cómo corregir las debilidades y afrontar las amenazas.'
+  en: 'A table that summarises the strategic situation: strengths and weaknesses (internal, depending on the organisation) and opportunities and threats (external, coming from the environment). It is used to decide how to exploit the strengths and opportunities and how to correct the weaknesses and face the threats.'
+ejemplo:
+  es: 'Para una tienda de informática de barrio: fortaleza, el trato personal; debilidad, precios altos; oportunidad, el aumento del teletrabajo; amenaza, las grandes tiendas en línea.'
+  en: 'For a neighbourhood computer shop: strength, personal service; weakness, high prices; opportunity, the rise of remote working; threat, the big online stores.'
+alias: { es: ["DAFO", "FODA", "matriz DAFO", "fortalezas", "debilidades", "oportunidades", "amenazas", "CAME", "análisis CAME", "análisis interno", "análisis externo"], en: ["SWOT", "SWOT matrix", "strengths", "weaknesses", "opportunities", "threats", "TOWS", "internal analysis", "external analysis"] }
+relacionados: [estrategia, entorno-de-la-organizacion, cinco-fuerzas-de-porter]
+errores:
+  - es: 'Poner un factor del entorno como fortaleza o debilidad: lo que no depende de la organización es una oportunidad o una amenaza.'
+    en: 'Listing an environmental factor as a strength or weakness: what does not depend on the organisation is an opportunity or a threat.'

@@ -1,0 +1,13 @@
+nombre: { es: "Misión, visión y valores", en: "Mission, vision and values" }
+tipo: definicion
+definicion:
+  es: 'La misión dice para qué existe la organización: qué hace, para quién y de qué forma. La visión dice adónde quiere llegar a largo plazo. Los valores son los principios que guían cómo se comporta mientras tanto.'
+  en: 'The mission states what the organisation exists for: what it does, for whom and how. The vision states where it wants to get to in the long term. The values are the principles that guide how it behaves along the way.'
+ejemplo:
+  es: 'Misión de una academia en línea: "Enseñamos programación a personas que trabajan, con cursos cortos y prácticos". Visión: "Ser la academia de referencia en español para cambiar de profesión". Valores: claridad, cercanía, aprendizaje continuo.'
+  en: 'Mission of an online academy: "We teach programming to working people, with short, practical courses". Vision: "To be the leading Spanish-language academy for changing careers". Values: clarity, approachability, lifelong learning.'
+alias: { es: ["misión", "visión", "valores", "propósito"], en: ["mission", "vision", "values", "purpose", "mission statement"] }
+relacionados: [objetivos-empresariales, estrategia]
+errores:
+  - es: 'Confundir misión y visión: la misión describe el presente (qué hacemos); la visión, el futuro (qué queremos ser).'
+    en: 'Confusing mission and vision: the mission describes the present (what we do); the vision, the future (what we want to be).'
