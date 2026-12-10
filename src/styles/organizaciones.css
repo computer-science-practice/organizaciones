@@ -1,0 +1,15 @@
+/* Estilos propios de Empresas y Organizaciones. */
+
+/* Paleta: el violeta de su logo (tono 265). Más claro en modo oscuro y más oscuro en modo claro,
+   para que el texto de acento tenga contraste. Los grises son los de Starlight. */
+:root {
+	--sl-color-accent-low: hsl(265, 45%, 20%);
+	--sl-color-accent: hsl(265, 85%, 72%);
+	--sl-color-accent-high: hsl(265, 90%, 87%);
+}
+
+:root[data-theme='light'] {
+	--sl-color-accent-low: hsl(265, 80%, 93%);
+	--sl-color-accent: hsl(265, 60%, 45%);
+	--sl-color-accent-high: hsl(265, 60%, 28%);
+}
