@@ -1,0 +1,49 @@
+---
+title: Business and Organisations
+description: Study material on how businesses and other organisations work and are managed, for Computer Science degree students.
+tableOfContents: false
+---
+
+People who study computer science end up working in a company, in a public administration or on a
+project of their own, and they need to understand how these are organised, how decisions are
+made and how the figures are measured. This subject explains it from scratch: what an
+organisation is, how its strategy is set and the work is shared out, how its accounts are read
+and an investment is assessed, what responsibilities it has towards society and how it manages
+its data and its risks.
+
+## What you will find
+
+- **Notes**: the full explanation of each topic, with original examples.
+- **Concepts**: one card per definition or method. Linked terms in the text open a small window
+  with the definition, without leaving the page.
+- **Summary**: each topic on one page, for revision.
+- **[References](referencias/)**: where the material comes from, with the subject's bibliography.
+
+Topics are published one at a time, block by block.
+
+## The topics
+
+### The organisation
+
+1. The organisation and its environment
+2. Objectives and strategy
+3. Management
+4. The areas of a business
+5. Organisational structure
+
+### Finance
+
+6. Assets, liabilities and annual accounts
+7. Financial analysis
+8. Investment appraisal
+9. The economy and the business
+
+### Responsibility and entrepreneurship
+
+10. Ethics and social responsibility
+11. Starting a business
+
+### Data and risk
+
+12. Data in the organisation
+13. Risk and continuity

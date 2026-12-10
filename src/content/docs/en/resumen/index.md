@@ -1,0 +1,34 @@
+---
+title: Summary
+description: Business and Organisations summaries for revision.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+A condensed version of each topic, meant for review.
+
+## The organisation
+
+1. The organisation and its environment
+2. Objectives and strategy
+3. Management
+4. The areas of a business
+5. Organisational structure
+
+## Finance
+
+6. Assets, liabilities and annual accounts
+7. Financial analysis
+8. Investment appraisal
+9. The economy and the business
+
+## Responsibility and entrepreneurship
+
+10. Ethics and social responsibility
+11. Starting a business
+
+## Data and risk
+
+12. Data in the organisation
+13. Risk and continuity

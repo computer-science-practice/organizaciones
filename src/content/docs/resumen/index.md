@@ -1,0 +1,34 @@
+---
+title: Resumen
+description: Resúmenes de Empresas y Organizaciones para repasar.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Versión condensada de cada tema, pensada para repasar.
+
+## La organización
+
+1. La organización y su entorno
+2. Objetivos y estrategia
+3. La dirección
+4. Las áreas de la empresa
+5. Estructura organizativa
+
+## Finanzas
+
+6. Patrimonio y cuentas anuales
+7. Análisis financiero
+8. Análisis de inversiones
+9. La economía y la empresa
+
+## Responsabilidad y emprendimiento
+
+10. Ética y responsabilidad social
+11. Crear una empresa
+
+## Datos y riesgos
+
+12. Los datos en la organización
+13. Riesgos y continuidad
