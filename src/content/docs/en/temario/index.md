@@ -12,7 +12,7 @@ A full explanation of each topic of the course. Topics are published block by bl
 
 1. [The organisation and its environment](tema-1/)
 2. [Objectives and strategy](tema-2/)
-3. Management
+3. [Management](tema-3/)
 4. The areas of a business
 5. Organisational structure
 

@@ -1,0 +1,13 @@
+nombre: { es: "Funciones directivas", en: "Management functions" }
+tipo: definicion
+definicion:
+  es: 'Las cuatro tareas que forman el trabajo de dirigir y que se repiten en ciclo: planificar (fijar objetivos y cómo alcanzarlos), organizar (repartir tareas y recursos), dirigir (guiar y motivar a las personas) y controlar (medir los resultados, compararlos con lo previsto y corregir).'
+  en: 'The four tasks that make up the work of managing and repeat in a cycle: planning (setting objectives and how to reach them), organising (allocating tasks and resources), leading (guiding and motivating people) and controlling (measuring results, comparing them with the plan and correcting).'
+ejemplo:
+  es: 'La jefa de un equipo de soporte fija la meta de responder en menos de un día (planificar), reparte los turnos (organizar), anima al equipo en las semanas difíciles (dirigir) y revisa cada lunes el tiempo de respuesta (controlar).'
+  en: 'The head of a support team sets the goal of answering within a day (planning), assigns the shifts (organising), encourages the team in difficult weeks (leading) and checks the response time every Monday (controlling).'
+alias: { es: ["planificar", "planificación", "organizar", "dirigir", "controlar", "control", "proceso de dirección", "proceso administrativo", "dirección", "gestión"], en: ["planning", "organising", "organizing", "leading", "controlling", "management process", "management", "administration"] }
+relacionados: [niveles-directivos, toma-de-decisiones, liderazgo]
+errores:
+  - es: 'Ver el control como desconfianza: sin medir y comparar, no se sabe si el plan funciona ni qué corregir.'
+    en: 'Seeing control as mistrust: without measuring and comparing, there is no way to know whether the plan works or what to correct.'

@@ -1,0 +1,13 @@
+nombre: { es: "Liderazgo", en: "Leadership" }
+tipo: definicion
+definicion:
+  es: 'La capacidad de influir en un grupo para que trabaje con ganas hacia unos objetivos. Hay estilos distintos: autocrático (decide quien lidera), democrático o participativo (decide con el equipo) y liberal o laissez-faire (deja hacer). Ninguno es siempre el mejor: el liderazgo situacional adapta el estilo a la madurez del equipo y a la situación.'
+  en: 'The ability to influence a group so that it works willingly towards some objectives. There are different styles: autocratic (the leader decides), democratic or participative (decides with the team) and laissez-faire (lets them get on with it). None is always best: situational leadership adapts the style to the team''s maturity and the situation.'
+ejemplo:
+  es: 'Ante un fallo grave en producción, la líder da órdenes claras y rápidas (autocrático); para planificar el trimestre, pide propuestas al equipo (democrático).'
+  en: 'Faced with a serious production failure, the leader gives clear, quick orders (autocratic); to plan the quarter, she asks the team for proposals (democratic).'
+alias: { es: ["líder", "estilos de liderazgo", "liderazgo autocrático", "liderazgo democrático", "liderazgo participativo", "laissez-faire", "liderazgo liberal", "liderazgo situacional", "autoridad", "poder"], en: ["leader", "leadership styles", "autocratic leadership", "democratic leadership", "participative leadership", "laissez-faire", "situational leadership", "authority", "power"] }
+relacionados: [motivacion, funciones-directivas]
+errores:
+  - es: 'Confundir liderazgo con el cargo: se puede ser jefe sin liderar y liderar sin ser jefe.'
+    en: 'Confusing leadership with position: one can be a boss without leading and lead without being a boss.'

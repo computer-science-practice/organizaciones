@@ -1,0 +1,13 @@
+nombre: { es: "Niveles directivos", en: "Levels of management" }
+tipo: definicion
+definicion:
+  es: 'La dirección se reparte en tres niveles: la alta dirección decide la estrategia de toda la organización, los mandos intermedios la convierten en planes para cada área y los mandos operativos supervisan el trabajo diario. Cuanto más arriba, más pesan las habilidades conceptuales; cuanto más abajo, las técnicas; las humanas hacen falta en todos.'
+  en: 'Management is split into three levels: top management decides the strategy for the whole organisation, middle managers turn it into plans for each area and first-line managers supervise the daily work. The higher up, the more conceptual skills matter; the lower down, technical skills; human skills are needed at every level.'
+ejemplo:
+  es: 'En una empresa de software, la consejera delegada es alta dirección, el director de ingeniería es mando intermedio y la líder de un equipo de desarrollo es mando operativo.'
+  en: 'In a software company, the CEO is top management, the head of engineering is middle management and the lead of a development team is first-line management.'
+alias: { es: ["alta dirección", "mandos intermedios", "mandos operativos", "directivos", "habilidades directivas", "habilidades técnicas", "habilidades humanas", "habilidades conceptuales", "roles directivos", "roles de Mintzberg"], en: ["top management", "middle management", "first-line management", "managers", "managerial skills", "technical skills", "human skills", "conceptual skills", "managerial roles", "Mintzberg's roles"] }
+relacionados: [funciones-directivas, toma-de-decisiones]
+errores:
+  - es: 'Pensar que solo la alta dirección dirige: los mandos intermedios y operativos también planifican, organizan, dirigen y controlan, cada uno en su ámbito.'
+    en: 'Thinking only top management manages: middle and first-line managers also plan, organise, lead and control, each in their own area.'

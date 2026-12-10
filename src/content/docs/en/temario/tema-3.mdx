@@ -1,0 +1,180 @@
+---
+title: 'Topic 3. Management'
+description: Management functions, levels of management and their skills, decision-making, leadership, motivation and management information systems.
+sidebar:
+  label: '3. Management'
+  order: 3
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Having a strategy is not enough: someone has to turn it into daily work, coordinate people and
+check that everything moves forward. That is the work of **management**. This topic explains what
+managing consists of, who does it, how decisions are made, how a team is led and motivated, and
+what information a manager needs.
+
+## What managers do
+
+<Explica concepto="funciones-directivas">
+
+Managing comes down to **four functions** that repeat in a cycle:
+
+1. **Planning**: setting objectives and deciding how to reach them, with what resources and by
+   when. It comes first, because it gives meaning to the others.
+2. **Organising**: sharing out tasks, allocating resources and deciding who reports to whom. (The
+   way the whole business is organised is its **structure**, in topic 5.)
+3. **Leading**: guiding, communicating with and motivating people so that they do their part.
+4. **Controlling**: measuring what has been achieved, comparing it with the plan and correcting
+   deviations. What comes out of control feeds the next round of planning.
+
+**Example.** The head of a technical support team:
+
+- Plans: next quarter, every incident will be answered in under $24$ hours.
+- Organises: sets up morning and afternoon shifts and gives each person a type of incident.
+- Leads: explains to the team why the objective matters and recognises those who meet it.
+- Controls: every Monday she reviews the average response time. If in March it rises to $30$
+  hours, she looks for the cause (for example, a flood of incidents after an update) and adjusts
+  the shifts.
+
+</Explica>
+
+## Who manages
+
+<Explica concepto="niveles-directivos">
+
+In a medium-sized or large organisation, management is split into **three levels**:
+
+| Level | Who | What they decide | Horizon |
+|---|---|---|---|
+| Top management | Board, general management | The strategy of the whole organisation | Long term |
+| Middle management | Heads of area or department | How each area applies the strategy | Medium term |
+| First-line management | Team leaders, supervisors | Daily work | Short term |
+
+Managing requires **three types of skills**:
+
+- **Technical**: knowing how to do the area's work (programming, keeping the accounts…). They
+  matter more at the lower levels.
+- **Human**: communicating, working in a team, resolving conflicts. They are needed equally at
+  every level.
+- **Conceptual**: seeing the organisation as a whole, understanding the environment and thinking
+  long term. They matter more in top management.
+
+**A manager's daily life.** **Henry Mintzberg**'s observations showed that managerial work is not
+as tidy as the four functions suggest: it is fragmented, with many interruptions and a lot of
+spoken communication. He grouped its tasks into **roles**: **interpersonal** (representing the
+organisation, leading, building relationships), **informational** (gathering information,
+passing it on, speaking for the organisation) and **decisional** (starting changes, handling
+crises, allocating resources, negotiating).
+
+</Explica>
+
+## How decisions are made
+
+<Explica concepto="toma-de-decisiones">
+
+Managing is, above all, **deciding**. A good decision follows a process:
+
+1. **Identify the problem** (or opportunity) and its causes.
+2. **Look for alternatives**, the more the better.
+3. **Evaluate them**: costs, benefits, risks, consistency with the objectives.
+4. **Choose** the best one.
+5. **Put it into practice**.
+6. **Check the result**, and go back to the start if it does not work.
+
+Decisions are classified in several ways:
+
+- **Programmed**, if they recur and have a rule ("when ten units are left, order more"), or
+  **non-programmed**, if they are new and have to be thought through each time.
+- **Strategic**, **tactical** or **operational**, according to the level that takes them and
+  their scope.
+- By the information available: under **certainty** (what will happen is known), under **risk**
+  (the probabilities are known) or under **uncertainty** (not even that).
+
+The higher up the organisation, the more decisions are non-programmed, strategic and uncertain.
+
+</Explica>
+
+## Leading and motivating
+
+<Explica concepto="liderazgo">
+
+### Leadership
+
+**Leadership** is the ability to **influence** a group so that it works willingly towards some
+objectives. It is not the same as a position: a boss has formal authority, but may not lead; and
+someone without a position may be the team's real leader.
+
+There are three classic styles:
+
+- **Autocratic**: the leader decides alone and gives instructions. It is fast and useful in an
+  emergency, but demotivates if used all the time.
+- **Democratic or participative**: decisions are made with the team. It involves people more,
+  although it is slower.
+- **Laissez-faire**: the leader lets people get on with it and hardly intervenes. It works with
+  very expert, autonomous teams; with new teams, it leads to disorder.
+
+According to **situational leadership**, no style is always best: it must be adapted to the
+situation and to the team's maturity. A newcomer is best given clear instructions; an expert,
+delegated to.
+
+</Explica>
+
+<Explica concepto="motivacion">
+
+### Motivation
+
+**Motivation** is what drives a person to make an effort. Three classic theories help to
+understand it:
+
+- **Maslow** arranges needs in a **pyramid**: physiological, safety, belonging (feeling part of a
+  group), esteem and self-actualisation. The ones at the top only motivate when those below are
+  met.
+- **Herzberg** separates two types of factors. **Hygiene** factors (salary, conditions,
+  relationship with the boss, security) do not motivate on their own, but if they fail they cause
+  dissatisfaction. **Motivators** (achievement, recognition, responsibility, interesting work,
+  the chance to grow) are what really create satisfaction.
+- **McGregor** describes two ways of seeing people. According to **theory X**, they avoid work and
+  must be watched and pushed; according to **theory Y**, work can be a source of satisfaction and
+  people get involved and take on responsibility if they are given the chance. What managers
+  believe about people ends up shaping how they manage them.
+
+**Example.** A company raises the pay of a programmer who complained about his salary: the
+complaint disappears (hygiene), but he is still unenthusiastic. What really motivates him is being
+able to choose the technology for his next project and present it to the others (motivators).
+
+</Explica>
+
+## Information for managing
+
+<Explica concepto="sistemas-de-informacion-para-la-direccion">
+
+To decide, you need timely information suited to each level. **Information systems** collect,
+process and present it:
+
+| System | What it does | Who uses it |
+|---|---|---|
+| Transaction processing | Records daily operations: sales, orders, payroll | Operational staff |
+| Management reporting | Summarises those operations in periodic reports | Middle managers |
+| Decision support | Lets you simulate scenarios ("what if we cut the price by $10\ \%$?") | Managers and directors |
+| Executive | Dashboards with the key indicators, at a glance | Top management |
+
+Many companies integrate everything in an **ERP**, a single system that shares the data of all
+areas. Topic 12 returns to data, business intelligence and big data.
+
+**Example.** A shop's till records each sale (transaction processing); every Monday, the manager
+receives sales by department (report); the chain's management sees on a dashboard how all the
+shops are doing and simulates what would happen if it opened another.
+
+</Explica>
+
+## Practice
+
+- Give an example of each management function in the organisation of a music festival.
+- Which skills matter most for a company's managing director and which for the head of a warehouse
+  shift? Which do both need?
+- Classify as programmed or non-programmed, and as strategic, tactical or operational: approving a
+  customer's refund, opening an office in another country, choosing next year's laptop supplier.
+- Which leadership style would you use with a team of interns in their first week? And with a team
+  of security experts?
+- Classify as a hygiene factor or a motivator: an office with good light, having your work cited
+  in the presentation to clients, a permanent contract, leading a new project.

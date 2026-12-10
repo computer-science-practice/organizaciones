@@ -1,0 +1,13 @@
+nombre: { es: "Toma de decisiones", en: "Decision-making" }
+tipo: metodo
+definicion:
+  es: 'Elegir entre alternativas para resolver un problema o aprovechar una oportunidad. Se sigue un proceso: identificar el problema, buscar alternativas, evaluarlas, elegir, ponerla en práctica y comprobar el resultado. Las decisiones pueden ser programadas (repetitivas, con una regla) o no programadas (nuevas, sin regla), y estratégicas, tácticas u operativas.'
+  en: 'Choosing between alternatives to solve a problem or seize an opportunity. A process is followed: identify the problem, find alternatives, evaluate them, choose, put the choice into practice and check the result. Decisions can be programmed (repetitive, with a rule) or non-programmed (new, without a rule), and strategic, tactical or operational.'
+ejemplo:
+  es: 'Reponer el papel de la impresora cuando quedan dos paquetes es una decisión programada; decidir si se pasa todo el sistema a la nube es no programada y estratégica.'
+  en: 'Restocking printer paper when two packs are left is a programmed decision; deciding whether to move the whole system to the cloud is non-programmed and strategic.'
+alias: { es: ["decisiones", "decisión", "decisiones programadas", "decisiones no programadas", "proceso de decisión", "certeza", "riesgo", "incertidumbre"], en: ["decisions", "decision", "programmed decisions", "non-programmed decisions", "decision process", "certainty", "risk", "uncertainty"] }
+relacionados: [funciones-directivas, niveles-directivos, sistemas-de-informacion-para-la-direccion]
+errores:
+  - es: 'Saltarse la búsqueda de alternativas y decidir con la primera que aparece.'
+    en: 'Skipping the search for alternatives and deciding on the first one that comes up.'

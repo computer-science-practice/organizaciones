@@ -1,0 +1,13 @@
+nombre: { es: "Sistemas de información para la dirección", en: "Management information systems" }
+tipo: definicion
+definicion:
+  es: 'Los sistemas que recogen, procesan y presentan la información que la organización necesita para funcionar y decidir. Van del registro de las operaciones diarias (sistemas transaccionales) a los informes periódicos para los mandos, los sistemas de apoyo a la decisión y los cuadros de mando para la alta dirección.'
+  en: 'The systems that collect, process and present the information the organisation needs to operate and decide. They range from recording daily operations (transaction processing systems) to periodic reports for managers, decision support systems and dashboards for top management.'
+ejemplo:
+  es: 'La caja de una tienda registra cada venta (transaccional); cada lunes, el encargado recibe las ventas por sección (informe); la dirección ve en un cuadro de mando la evolución de todas las tiendas.'
+  en: 'A shop''s till records each sale (transactional); every Monday the manager receives sales by department (report); top management sees how all the shops are doing on a dashboard.'
+alias: { es: ["sistema de información", "sistemas de información", "SI", "sistema transaccional", "sistema de apoyo a la decisión", "cuadro de mando", "cuadro de mando integral", "ERP", "información para la dirección"], en: ["information system", "information systems", "MIS", "transaction processing system", "decision support system", "DSS", "dashboard", "balanced scorecard", "ERP"] }
+relacionados: [toma-de-decisiones, niveles-directivos]
+errores:
+  - es: 'Creer que más datos son siempre mejor información: cada nivel necesita la información resumida a su medida.'
+    en: 'Believing more data is always better information: each level needs information summarised to suit it.'
