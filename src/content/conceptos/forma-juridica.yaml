@@ -1,0 +1,13 @@
+nombre: { es: "Forma jurídica", en: "Legal form" }
+tipo: definicion
+definicion:
+  es: 'La figura legal con la que se constituye una empresa. Decide quién responde de las deudas (solo con lo aportado o también con el patrimonio personal), cuánto capital hace falta, cuántos socios, cómo se toman las decisiones y qué impuesto se paga sobre el beneficio.'
+  en: 'The legal structure under which a business is set up. It decides who is liable for the debts (only up to what was contributed or also with personal assets), how much capital is needed, how many partners, how decisions are made and which tax is paid on profits.'
+ejemplo:
+  es: 'Dos personas que montan una consultoría pueden elegir darse de alta como autónomas o crear una sociedad limitada: con la sociedad, si el negocio va mal, sus casas no responden de las deudas.'
+  en: 'Two people setting up a consultancy can register as self-employed or create a limited company: with the company, if the business fails, their homes are not liable for the debts.'
+alias: { es: ["formas jurídicas", "responsabilidad limitada", "responsabilidad ilimitada", "sociedad mercantil", "personalidad jurídica", "comunidad de bienes", "sociedad laboral", "impuesto de sociedades", "IRPF"], en: ["legal forms", "legal structure", "limited liability", "unlimited liability", "trading company", "legal personality", "joint ownership", "employee-owned company", "corporate income tax", "personal income tax"] }
+relacionados: [autonomo, sociedad-limitada, sociedad-anonima, cooperativa]
+errores:
+  - es: 'Pensar que la forma jurídica solo es un trámite: cambia la responsabilidad, los impuestos y cómo se reparte el poder entre los socios.'
+    en: 'Thinking the legal form is just paperwork: it changes liability, taxes and how power is shared among the partners.'

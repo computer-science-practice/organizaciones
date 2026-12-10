@@ -10,7 +10,7 @@ A full explanation of each topic of the course. Topics are published block by bl
 
 ## The organisation
 
-1. The organisation and its environment
+1. [The organisation and its environment](tema-1/)
 2. Objectives and strategy
 3. Management
 4. The areas of a business

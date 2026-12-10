@@ -1,0 +1,13 @@
+nombre: { es: "Autónomo", en: "Self-employed person" }
+tipo: definicion
+definicion:
+  es: 'Persona física que ejerce una actividad económica por su cuenta, sin crear una sociedad. No necesita capital mínimo y los trámites son sencillos, pero responde de las deudas con todo su patrimonio personal, y el beneficio tributa en el IRPF.'
+  en: 'A natural person who carries out an economic activity on their own account, without creating a company. No minimum capital is needed and the formalities are simple, but they are liable for debts with all their personal assets, and profits are taxed under personal income tax.'
+ejemplo:
+  es: 'Una diseñadora que trabaja para varios clientes desde casa suele empezar como autónoma.'
+  en: 'A designer working for several clients from home usually starts out self-employed.'
+alias: { es: ["autónomos", "empresario individual", "persona física", "trabajador por cuenta propia", "trabajadora autónoma"], en: ["sole trader", "self-employed", "sole proprietor", "natural person", "freelancer"] }
+relacionados: [forma-juridica, sociedad-limitada]
+errores:
+  - es: 'Creer que un autónomo solo arriesga lo que invierte en el negocio: responde también con sus bienes personales.'
+    en: 'Believing a self-employed person only risks what they invest in the business: their personal assets are liable too.'

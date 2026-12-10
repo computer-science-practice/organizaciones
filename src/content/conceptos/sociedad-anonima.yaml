@@ -1,0 +1,13 @@
+nombre: { es: "Sociedad anónima", en: "Public limited company" }
+tipo: definicion
+definicion:
+  es: 'Sociedad mercantil cuyo capital se divide en acciones, que se pueden vender libremente. Los accionistas solo responden con lo aportado. Necesita al menos $60\,000$ € de capital, desembolsado como mínimo en una cuarta parte al constituirla, y tributa por el impuesto de sociedades. Es la forma de las grandes empresas y la única que puede cotizar en bolsa.'
+  en: 'A trading company whose capital is divided into shares that can be freely sold. Shareholders are only liable up to what they contributed. It needs at least $60\,000$ € of capital, at least a quarter of it paid up on incorporation, and pays corporate income tax. It is the form of large companies and the only one that can be listed on the stock exchange.'
+ejemplo:
+  es: 'Una empresa de telecomunicaciones que cotiza en bolsa es una SA: cualquiera puede comprar sus acciones y cada acción da un voto en la junta.'
+  en: 'A listed telecoms company is an SA: anyone can buy its shares and each share gives one vote at the general meeting.'
+alias: { es: ["SA", "S.A.", "acciones", "accionistas", "cotizar en bolsa", "consejo de administración", "junta general de accionistas"], en: ["SA", "PLC", "plc", "shares", "shareholders", "stock exchange listing", "board of directors", "general meeting"] }
+relacionados: [forma-juridica, sociedad-limitada]
+errores:
+  - es: 'Confundir acciones y participaciones: las acciones se venden libremente; las participaciones de una SL, no.'
+    en: 'Confusing the shares of an SA with those of an SL: SA shares are freely sold; SL shares are not.'

@@ -1,0 +1,13 @@
+nombre: { es: "Sociedad limitada", en: "Private limited company" }
+tipo: definicion
+definicion:
+  es: 'Sociedad mercantil cuyo capital se divide en participaciones, que no se pueden vender libremente a terceros. Los socios (desde uno) solo responden con lo aportado. Se puede constituir desde $1$ € de capital, con cautelas hasta llegar a $3000$ €, y tributa por el impuesto de sociedades. Es la forma más habitual en las pymes.'
+  en: 'A trading company whose capital is divided into shares (participaciones) that cannot be freely sold to outsiders. The partners (from one) are only liable up to what they contributed. It can be set up with $1$ € of capital, with safeguards until it reaches $3000$ €, and pays corporate income tax. It is the most common form for SMEs.'
+ejemplo:
+  es: 'Tres amigas crean una SL para su aplicación de reservas, con $3000$ € de capital a partes iguales: cada una tiene un tercio de los votos y, si quiere vender su parte, las otras tienen preferencia.'
+  en: 'Three friends create an SL for their booking app, with $3000$ € of capital in equal parts: each has a third of the votes and, if one wants to sell her share, the others have priority.'
+alias: { es: ["SL", "S.L.", "sociedad de responsabilidad limitada", "SRL", "participaciones", "participaciones sociales", "sociedad limitada unipersonal", "SLU"], en: ["SL", "limited company", "Ltd", "private company", "shares of a limited company"] }
+relacionados: [forma-juridica, sociedad-anonima, autonomo]
+errores:
+  - es: 'Seguir dando $3000$ € como capital mínimo: desde 2022 basta con $1$ €, aunque mientras no se llegue a $3000$ € hay que reservar parte del beneficio.'
+    en: 'Still giving $3000$ € as the minimum capital: since 2022 $1$ € is enough, although part of the profit must be set aside until $3000$ € is reached.'

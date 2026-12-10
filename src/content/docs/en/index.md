@@ -25,7 +25,7 @@ Topics are published one at a time, block by block.
 
 ### The organisation
 
-1. The organisation and its environment
+1. [The organisation and its environment](temario/tema-1/) · [summary](resumen/tema-1/)
 2. Objectives and strategy
 3. Management
 4. The areas of a business

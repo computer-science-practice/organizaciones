@@ -1,0 +1,13 @@
+nombre: { es: "Entorno de la organización", en: "Organisational environment" }
+tipo: definicion
+definicion:
+  es: 'Todo lo que está fuera de la organización y le influye. El entorno general afecta a todas las organizaciones de un territorio (factores políticos, económicos, sociales, tecnológicos, ecológicos y legales); el entorno específico es el de su sector: clientes, proveedores, competidores y reguladores.'
+  en: 'Everything outside the organisation that influences it. The general environment affects all organisations in a territory (political, economic, social, technological, environmental and legal factors); the specific environment is that of its sector: customers, suppliers, competitors and regulators.'
+ejemplo:
+  es: 'Para una tienda en línea, una subida de los tipos de interés es entorno general; la llegada de un competidor con envíos gratis es entorno específico.'
+  en: 'For an online shop, a rise in interest rates is general environment; a competitor arriving with free delivery is specific environment.'
+alias: { es: ["entorno", "entorno general", "entorno específico", "PESTEL", "análisis PESTEL", "macroentorno", "microentorno"], en: ["environment", "general environment", "specific environment", "PESTEL", "PESTEL analysis", "macro-environment", "micro-environment"] }
+relacionados: [organizacion, grupos-de-interes]
+errores:
+  - es: 'Confundir el entorno con los grupos de interés: el entorno incluye factores sin cara, como la inflación o una ley nueva.'
+    en: 'Confusing the environment with stakeholders: the environment includes faceless factors, such as inflation or a new law.'

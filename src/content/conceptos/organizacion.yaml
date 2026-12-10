@@ -1,0 +1,13 @@
+nombre: { es: "Organización", en: "Organisation" }
+tipo: definicion
+definicion:
+  es: 'Un grupo de personas que coordinan su trabajo y sus recursos para conseguir unos objetivos comunes que no lograrían por separado. Funciona como un sistema abierto: recibe recursos del entorno, los transforma y le devuelve bienes o servicios.'
+  en: 'A group of people who coordinate their work and resources to achieve common objectives they could not reach separately. It works as an open system: it takes resources from its environment, transforms them and returns goods or services to it.'
+ejemplo:
+  es: 'Un hospital, una empresa de software, un ayuntamiento o una asociación de vecinos son organizaciones: cambian los objetivos, pero en todas hay personas, recursos y una forma de coordinarse.'
+  en: 'A hospital, a software company, a town council or a residents'' association are all organisations: the objectives change, but in all of them there are people, resources and a way of coordinating.'
+alias: { es: ["organizaciones", "sistema abierto", "subsistemas", "entradas y salidas", "retroalimentación"], en: ["organisations", "organization", "open system", "subsystems", "inputs and outputs", "feedback"] }
+relacionados: [entorno-de-la-organizacion, grupos-de-interes, tipos-de-organizacion]
+errores:
+  - es: 'Pensar que solo las empresas son organizaciones: también lo son las administraciones públicas y las entidades sin ánimo de lucro.'
+    en: 'Thinking that only businesses are organisations: public administrations and non-profit entities are too.'

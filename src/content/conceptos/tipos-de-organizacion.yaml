@@ -1,0 +1,13 @@
+nombre: { es: "Tipos de organización", en: "Types of organisation" }
+tipo: definicion
+definicion:
+  es: 'Según quién es el titular y para qué existen, las organizaciones son empresas (privadas y con ánimo de lucro), administraciones públicas (titularidad pública y servicio al interés general) u organizaciones sin ánimo de lucro (privadas, con un fin social y sin repartir beneficios). Las empresas públicas combinan titularidad pública y actividad empresarial.'
+  en: 'By who owns them and what they exist for, organisations are businesses (private and for profit), public administrations (publicly owned, serving the general interest) or non-profit organisations (private, with a social purpose and no distribution of profits). State-owned enterprises combine public ownership with business activity.'
+ejemplo:
+  es: 'Una cadena de supermercados es una empresa; la Seguridad Social, una administración pública; una ONG de cooperación, una organización sin ánimo de lucro; una empresa pública de trenes, titularidad pública con actividad empresarial.'
+  en: 'A supermarket chain is a business; the social security system, a public administration; an aid NGO, a non-profit organisation; a state-owned railway company, public ownership with business activity.'
+alias: { es: ["empresa", "empresas", "administración pública", "administraciones públicas", "organización sin ánimo de lucro", "sin ánimo de lucro", "tercer sector", "ONG", "fundación", "asociación", "empresa pública", "ánimo de lucro"], en: ["business", "company", "firm", "public administration", "non-profit organisation", "non-profit", "third sector", "NGO", "foundation", "association", "state-owned enterprise", "profit motive"] }
+relacionados: [organizacion, clasificacion-de-empresas, forma-juridica]
+errores:
+  - es: 'Creer que una organización sin ánimo de lucro no puede tener beneficios: puede tenerlos, pero los reinvierte en su fin en lugar de repartirlos.'
+    en: 'Believing that a non-profit organisation cannot make a surplus: it can, but it reinvests it in its purpose instead of distributing it.'

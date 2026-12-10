@@ -1,0 +1,14 @@
+nombre: { es: "Clasificación de empresas", en: "Classification of businesses" }
+tipo: definicion
+definicion:
+  es: 'Las empresas se clasifican por su tamaño (micro, pequeña, mediana o grande, según plantilla y facturación), por su sector (primario, secundario o terciario), por su ámbito (local, nacional, multinacional), por su titularidad (privada, pública o mixta) y por su forma jurídica.'
+  en: 'Businesses are classified by size (micro, small, medium or large, by headcount and turnover), by sector (primary, secondary or tertiary), by scope (local, national, multinational), by ownership (private, public or mixed) and by legal form.'
+formula: 'Pyme (UE): menos de $250$ personas y como mucho $50$ M€ de facturación ($43$ M€ de balance)'
+ejemplo:
+  es: 'Un estudio de videojuegos con $12$ personas y $1{,}5$ M€ de facturación es una pequeña empresa del sector terciario.'
+  en: 'A video game studio with $12$ people and $1{,}5$ M€ turnover is a small business in the tertiary sector.'
+alias: { es: ["pyme", "pymes", "microempresa", "pequeña empresa", "mediana empresa", "gran empresa", "tamaño de la empresa", "sector primario", "sector secundario", "sector terciario", "multinacional"], en: ["SME", "SMEs", "micro-enterprise", "small business", "medium-sized business", "large company", "company size", "primary sector", "secondary sector", "tertiary sector", "multinational"] }
+relacionados: [tipos-de-organizacion, forma-juridica]
+errores:
+  - es: 'Clasificar el tamaño solo por la plantilla: también cuentan la facturación o el balance.'
+    en: 'Classifying size by headcount alone: turnover or the balance sheet also count.'

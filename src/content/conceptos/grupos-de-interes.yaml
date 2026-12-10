@@ -1,0 +1,13 @@
+nombre: { es: "Grupos de interés", en: "Stakeholders" }
+tipo: definicion
+definicion:
+  es: 'Las personas y colectivos que influyen en una organización o se ven afectados por lo que hace: propietarios, personas trabajadoras, clientes, proveedores, financiadores, administraciones y la comunidad en la que actúa. Pueden ser internos o externos.'
+  en: 'The people and groups that influence an organisation or are affected by what it does: owners, employees, customers, suppliers, lenders, public administrations and the community in which it operates. They can be internal or external.'
+ejemplo:
+  es: 'Si una empresa de reparto cambia sus rutas, le importa a su plantilla (horarios), a sus clientes (plazos), al ayuntamiento (tráfico) y a los vecinos (ruido).'
+  en: 'If a delivery company changes its routes, it matters to its staff (schedules), its customers (delivery times), the town council (traffic) and the neighbours (noise).'
+alias: { es: ["stakeholders", "partes interesadas", "grupo de interés", "grupos de interés internos", "grupos de interés externos"], en: ["stakeholder", "interested parties", "internal stakeholders", "external stakeholders"] }
+relacionados: [organizacion, entorno-de-la-organizacion]
+errores:
+  - es: 'Reducir los grupos de interés a los accionistas: la plantilla, los clientes o la comunidad también lo son.'
+    en: 'Reducing stakeholders to shareholders: staff, customers and the community are stakeholders too.'

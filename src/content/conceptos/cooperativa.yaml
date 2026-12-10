@@ -1,0 +1,13 @@
+nombre: { es: "Cooperativa", en: "Cooperative" }
+tipo: definicion
+definicion:
+  es: 'Sociedad de personas que se asocian para atender necesidades comunes y que se gobierna de forma democrática: cada socio tiene un voto, aporte lo que aporte. Los socios responden solo con lo aportado, y tiene un régimen fiscal propio. La ley estatal pide al menos tres socios.'
+  en: 'A company of people who join together to meet common needs and govern it democratically: each member has one vote, whatever they contribute. Members are only liable up to what they contributed, and it has its own tax regime. Spanish state law requires at least three members.'
+ejemplo:
+  es: 'Seis desarrolladores crean una cooperativa de trabajo: son a la vez socios y trabajadores, y las decisiones se votan una persona, un voto.'
+  en: 'Six developers create a worker cooperative: they are both members and workers, and decisions are voted one person, one vote.'
+alias: { es: ["cooperativas", "cooperativa de trabajo", "sociedad cooperativa", "economía social", "un socio, un voto"], en: ["cooperatives", "co-op", "worker cooperative", "social economy", "one member, one vote"] }
+relacionados: [forma-juridica, tipos-de-organizacion]
+errores:
+  - es: 'Pensar que en una cooperativa vota más quien más capital aporta: vota cada persona, no cada euro.'
+    en: 'Thinking that whoever contributes more capital has more votes in a cooperative: each person votes, not each euro.'
