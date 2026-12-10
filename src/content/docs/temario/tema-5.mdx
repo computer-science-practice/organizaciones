@@ -1,0 +1,202 @@
+---
+title: 'Tema 5. Estructura organizativa'
+description: Cómo reparte y coordina el trabajo una organización, el organigrama, la departamentalización, la centralización, los factores de contingencia, las configuraciones estructurales y la organización por proyectos.
+sidebar:
+  label: '5. Estructura organizativa'
+  order: 5
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+El tema 4 presentó las áreas de la empresa. Este tema explica cómo se ordenan: quién depende de
+quién, quién decide y cómo se coordina el trabajo. No hay una estructura perfecta: cada
+organización necesita la que encaja con su tamaño, su tecnología y su entorno.
+
+## Qué es la estructura
+
+<Explica concepto="estructura-organizativa">
+
+Toda organización resuelve dos problemas opuestos:
+
+- **Diferenciación**: repartir el trabajo. Nadie puede hacerlo todo, así que las tareas se dividen
+  entre personas y unidades, que se especializan.
+- **Integración**: coordinar lo repartido para que encaje. Cuanto más se divide el trabajo, más
+  falta hace coordinarlo.
+
+La **estructura organizativa** es la forma concreta en que una organización resuelve los dos
+problemas: quién hace qué, quién depende de quién y quién toma las decisiones.
+
+El trabajo se coordina de varias maneras, de la más sencilla a la más elaborada:
+
+| Mecanismo | Cómo coordina | Ejemplo |
+|---|---|---|
+| Ajuste mutuo | Las personas hablan entre ellas | Dos programadores que comparten un módulo |
+| Supervisión directa | Una persona da órdenes a otras | El encargado que reparte los turnos |
+| Normalizar los procesos | Normas que dicen cómo hacer cada tarea | El manual de montaje de una fábrica |
+| Normalizar los resultados | Se fija qué hay que conseguir, no cómo | Un objetivo de ventas por tienda |
+| Normalizar las habilidades | Se contrata a gente con la formación adecuada | Los médicos de un hospital |
+
+Una organización pequeña se coordina casi solo por ajuste mutuo; al crecer, añade supervisión y
+normas.
+
+</Explica>
+
+## El organigrama
+
+<Explica concepto="organigrama">
+
+El **organigrama** dibuja la estructura formal: cada caja es un puesto o una unidad y cada línea,
+una relación de autoridad. Leído de arriba abajo, muestra la **cadena de mando**: de quién recibe
+órdenes cada persona.
+
+```
+                Dirección general
+        ┌───────────┼───────────┐
+   Tecnología    Marketing   Logística
+```
+
+El organigrama es útil para ver de un vistazo cómo se agrupan las unidades y cuántos niveles hay,
+pero tiene límites: no muestra la **organización informal** (quién habla con quién, quién tiene
+influencia aunque no tenga cargo) ni la coordinación entre áreas del mismo nivel.
+
+</Explica>
+
+## Cómo se agrupan las unidades
+
+<Explica concepto="departamentalizacion">
+
+La **departamentalización** es el criterio con que los puestos se agrupan en unidades:
+
+| Criterio | Unidades | Ventaja | Inconveniente |
+|---|---|---|---|
+| Funciones | Producción, marketing, finanzas… | Especialistas juntos, sin duplicar | Cada área mira lo suyo y cuesta coordinar |
+| Productos | Una unidad por producto o línea | Cada unidad responde de su producto | Se duplican funciones |
+| Zonas geográficas | Europa, América… | Se adapta a cada mercado | Se duplican funciones |
+| Clientes | Particulares, empresas… | Se adapta a cada tipo de cliente | Se duplican funciones |
+| Procesos | Una unidad por fase del proceso | Sigue el flujo de trabajo | Exige coordinar las fases |
+
+Las empresas suelen **combinar** criterios en distintos niveles: una multinacional se organiza por
+zonas en el primer nivel y, dentro de cada zona, por funciones.
+
+</Explica>
+
+## Quién decide
+
+<Explica concepto="centralizacion">
+
+Una organización está **centralizada** cuando las decisiones importantes las toma la cúpula, y
+**descentralizada** cuando las **delega** en los niveles inferiores.
+
+- **Centralizar** da coherencia y control, pero hace lentas las decisiones y sobrecarga a la
+  dirección.
+- **Descentralizar** acerca las decisiones a quien conoce el problema y motiva, pero puede producir
+  decisiones dispares.
+
+Ligado a esto está el **tramo de control**: el número de personas que dependen directamente de un
+directivo. Con tramos amplios hay pocos niveles (estructura **plana**); con tramos estrechos, muchos
+niveles (estructura **alta**).
+
+**Ejemplo.** Una empresa de $120$ personas con tramos de $10$ necesita unos $12$ mandos y un
+director: tres niveles. Con tramos de $4$ necesitaría $30$ mandos, unos $8$ jefes por encima de
+ellos, $2$ más arriba y el director: cinco niveles.
+
+</Explica>
+
+## Los factores de contingencia
+
+<Explica concepto="factores-de-contingencia">
+
+¿Qué estructura conviene? Depende de las circunstancias de cada organización, los **factores de
+contingencia**:
+
+- **Edad y tamaño**: cuanto más vieja y grande, más normas, más especialización y más niveles.
+- **Tecnología**: un sistema de producción rutinario favorece las normas; uno complejo necesita
+  expertos.
+- **Entorno**: si es estable, las normas funcionan; si cambia deprisa, hace falta flexibilidad y
+  descentralizar. Si es complejo, hay que apoyarse en expertos.
+- **Poder**: quién controla la organización (los dueños, el Estado, los expertos) también influye.
+
+La idea central es que **no hay una estructura mejor en general**, sino la que encaja con estos
+factores.
+
+</Explica>
+
+## Las configuraciones estructurales
+
+<Explica concepto="configuraciones-de-mintzberg">
+
+El investigador Henry Mintzberg observó que las estructuras reales tienden a parecerse a unos pocos
+modelos o **configuraciones**:
+
+| Configuración | Cómo se coordina | Dónde aparece |
+|---|---|---|
+| **Estructura simple** | Supervisión directa: todo pasa por quien dirige | Empresas pequeñas y jóvenes |
+| **Burocracia maquinal** | Normas para tareas rutinarias | Grandes empresas en entornos estables: fábricas, aseguradoras |
+| **Burocracia profesional** | Habilidades de expertos con autonomía | Hospitales, universidades, auditoras |
+| **Forma divisional** | Objetivos de resultados para divisiones casi independientes | Grandes grupos con varios negocios o mercados |
+| **Adhocracia** | Ajuste mutuo en equipos flexibles de expertos | Empresas innovadoras en entornos cambiantes |
+
+Las dos burocracias se distinguen por dónde está el saber: en la maquinal, en las normas escritas;
+en la profesional, en la formación de cada experto.
+
+</Explica>
+
+<Explica concepto="estructura-matricial">
+
+### La estructura matricial
+
+La **estructura matricial** combina dos criterios a la vez, normalmente **funciones** y
+**proyectos**. Cada persona tiene **dos jefes**: el de su área, que decide su formación y sus
+métodos, y el del proyecto en que trabaja, que le marca las tareas y los plazos.
+
+|  | Proyecto A | Proyecto B | Proyecto C |
+|---|---|---|---|
+| **Desarrollo** | 3 personas | 2 personas | 4 personas |
+| **Diseño** | 1 persona | 1 persona | 2 personas |
+| **Pruebas** | 1 persona | — | 1 persona |
+
+Aprovecha bien a los especialistas, que se reparten entre proyectos, pero rompe la **unidad de
+mando**: con dos jefes pueden llegar órdenes contradictorias. Funciona si se acuerda bien quién
+decide qué.
+
+</Explica>
+
+## La organización por proyectos
+
+<Explica concepto="organizacion-por-proyectos">
+
+Un **proyecto** es un esfuerzo **temporal** para conseguir un resultado **único**, con un objetivo,
+un plazo y un presupuesto: desarrollar una app, migrar los servidores, abrir una tienda. Se
+distingue de las **operaciones**, que se repiten de forma continua (atender a los clientes cada
+día).
+
+Según el peso que tengan los proyectos, hay tres formas de organizarse:
+
+| Organización | Quién manda | Papel del jefe de proyecto |
+|---|---|---|
+| **Funcional** | Los jefes de área | Coordina, con poca autoridad |
+| **Matricial** | Se reparte entre áreas y proyectos | Comparte la autoridad |
+| **Basada en proyectos** | Los jefes de proyecto | Tiene toda la autoridad y un equipo propio |
+
+Cada proyecto tiene sus **partes interesadas**: las personas y grupos a los que afecta o que pueden
+influir en él (el cliente, el equipo, la dirección, los usuarios, los proveedores). Son los grupos
+de interés del tema 1 aplicados a un proyecto. Identificarlas al principio y saber qué espera cada
+una evita sorpresas al final.
+
+Organizar una empresa por proyectos exige además **equilibrar** las personas entre proyectos, para
+que unas no estén sobrecargadas mientras otras esperan.
+
+</Explica>
+
+## Para practicar
+
+- Pon un ejemplo de diferenciación y otro de integración en un equipo de desarrollo.
+- ¿Qué mecanismo de coordinación usa una cadena de comida rápida para que la hamburguesa sea igual
+  en todas sus tiendas?
+- Dibuja el organigrama de una empresa organizada por zonas en el primer nivel y por funciones en el
+  segundo.
+- ¿Qué ventajas e inconvenientes tiene descentralizar las decisiones en una cadena de tiendas?
+- ¿Qué configuración estructural esperarías en un despacho de abogados? ¿Y en una startup de diez
+  personas?
+- Explica por qué en una estructura matricial puede haber conflictos y cómo evitarlos.
+- Enumera las partes interesadas de un proyecto para crear la web de un ayuntamiento.

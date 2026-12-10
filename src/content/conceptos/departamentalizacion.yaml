@@ -1,0 +1,13 @@
+nombre: { es: "Departamentalización", en: "Departmentalisation" }
+tipo: definicion
+definicion:
+  es: 'El criterio con que se agrupan los puestos en unidades. Los más usados son por funciones (producción, marketing…), por productos, por zonas geográficas, por clientes o por procesos.'
+  en: 'The criterion used to group posts into units. The most common are by function (production, marketing…), by product, by geographical area, by customer or by process.'
+ejemplo:
+  es: 'Un banco agrupa por clientes: particulares, empresas y banca privada. Una multinacional agrupa por zonas: Europa, América y Asia.'
+  en: 'A bank groups by customer: individuals, businesses and private banking. A multinational groups by area: Europe, America and Asia.'
+alias: { es: ["agrupación de unidades", "departamentos", "estructura funcional", "estructura por productos", "estructura geográfica"], en: ["departmentalization", "grouping of units", "functional structure", "product structure", "geographical structure"] }
+relacionados: [organigrama, configuraciones-de-mintzberg]
+errores:
+  - es: 'Pensar que hay que usar un único criterio: las empresas suelen combinarlos en niveles distintos (por zonas arriba y por funciones dentro de cada zona).'
+    en: 'Thinking that only one criterion can be used: businesses usually combine them at different levels (by area at the top and by function within each area).'

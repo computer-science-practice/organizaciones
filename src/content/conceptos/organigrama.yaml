@@ -1,0 +1,13 @@
+nombre: { es: "Organigrama", en: "Organisation chart" }
+tipo: definicion
+definicion:
+  es: 'El dibujo de la estructura formal de una organización: cajas para los puestos o unidades y líneas para las relaciones de autoridad. Muestra cómo se agrupan las unidades y quién depende de quién, pero no las relaciones informales.'
+  en: 'The drawing of an organisation''s formal structure: boxes for posts or units and lines for authority relationships. It shows how units are grouped and who reports to whom, but not informal relationships.'
+ejemplo:
+  es: 'En el organigrama de una tienda online, la dirección general está arriba y de ella cuelgan tres cajas: tecnología, marketing y logística.'
+  en: 'In an online shop''s organisation chart, general management is at the top and three boxes hang from it: technology, marketing and logistics.'
+alias: { es: ["organigramas", "estructura formal", "línea de mando", "cadena de mando"], en: ["organisational chart", "org chart", "formal structure", "chain of command"] }
+relacionados: [estructura-organizativa, departamentalizacion]
+errores:
+  - es: 'Creer que el organigrama refleja cómo se trabaja de verdad: no recoge la organización informal ni la coordinación entre iguales.'
+    en: 'Believing the organisation chart reflects how work really happens: it does not show the informal organisation or coordination between peers.'

@@ -1,0 +1,13 @@
+nombre: { es: "Factores de contingencia", en: "Contingency factors" }
+tipo: definicion
+definicion:
+  es: 'Las circunstancias que hacen que una estructura funcione mejor que otra: la edad y el tamaño de la organización, su tecnología, su entorno (estable o cambiante, sencillo o complejo) y quién tiene el poder. No hay una estructura mejor en general, sino la que encaja con estos factores.'
+  en: 'The circumstances that make one structure work better than another: the age and size of the organisation, its technology, its environment (stable or changing, simple or complex) and who holds power. There is no best structure in general, only the one that fits these factors.'
+ejemplo:
+  es: 'Una empresa joven y pequeña en un mercado cambiante funciona mejor con una estructura simple y flexible; una grande en un entorno estable, con normas y procedimientos.'
+  en: 'A young, small business in a changing market works better with a simple, flexible structure; a large one in a stable environment, with rules and procedures.'
+alias: { es: ["contingencia", "teoría de la contingencia", "enfoque contingente", "variables de contingencia"], en: ["contingency", "contingency theory", "contingency approach"] }
+relacionados: [estructura-organizativa, configuraciones-de-mintzberg, entorno-de-la-organizacion]
+errores:
+  - es: 'Buscar la estructura ideal para cualquier empresa: la que conviene depende de su tamaño, edad, tecnología y entorno.'
+    en: 'Looking for the ideal structure for any business: the right one depends on its size, age, technology and environment.'

@@ -1,0 +1,13 @@
+nombre: { es: "Centralización y descentralización", en: "Centralisation and decentralisation" }
+tipo: definicion
+definicion:
+  es: 'Dónde se toman las decisiones. Una organización está centralizada si decide la cúpula y descentralizada si delega las decisiones en niveles inferiores. Relacionado con el tramo de control: el número de personas que dependen directamente de un directivo.'
+  en: 'Where decisions are taken. An organisation is centralised if top management decides and decentralised if it delegates decisions to lower levels. Related to the span of control: the number of people who report directly to a manager.'
+ejemplo:
+  es: 'En una cadena de restaurantes centralizada, la carta y los precios se deciden en la sede; en una descentralizada, cada encargado adapta la carta a su zona.'
+  en: 'In a centralised restaurant chain the menu and prices are decided at head office; in a decentralised one each manager adapts the menu to their area.'
+alias: { es: ["centralización", "descentralización", "delegación", "tramo de control", "ámbito de control"], en: ["centralization", "decentralization", "delegation", "span of control"] }
+relacionados: [estructura-organizativa, toma-de-decisiones]
+errores:
+  - es: 'Confundir descentralizar con perder el control: quien delega sigue siendo responsable y fija los límites de lo que se puede decidir.'
+    en: 'Confusing decentralising with losing control: whoever delegates is still responsible and sets the limits of what may be decided.'

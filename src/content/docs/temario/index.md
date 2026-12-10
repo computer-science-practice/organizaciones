@@ -14,7 +14,7 @@ Explicación completa de cada tema de la asignatura. Los temas se publican por b
 2. [Objetivos y estrategia](tema-2/)
 3. [La dirección](tema-3/)
 4. [Las áreas de la empresa](tema-4/)
-5. Estructura organizativa
+5. [Estructura organizativa](tema-5/)
 
 ## Finanzas
 

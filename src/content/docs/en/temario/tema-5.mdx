@@ -1,0 +1,198 @@
+---
+title: 'Topic 5. Organisational structure'
+description: How an organisation divides and coordinates work, the organisation chart, departmentalisation, centralisation, contingency factors, structural configurations and project-based organisation.
+sidebar:
+  label: '5. Organisational structure'
+  order: 5
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Topic 4 introduced the areas of a business. This topic explains how they are arranged: who
+reports to whom, who decides and how work is coordinated. There is no perfect structure: each
+organisation needs the one that fits its size, its technology and its environment.
+
+## What structure is
+
+<Explica concepto="estructura-organizativa">
+
+Every organisation solves two opposite problems:
+
+- **Differentiation**: dividing the work. Nobody can do everything, so tasks are split among
+  people and units, which specialise.
+- **Integration**: coordinating what has been divided so that it fits together. The more work is
+  divided, the more it needs coordinating.
+
+The **organisational structure** is the specific way an organisation solves both problems: who
+does what, who reports to whom and who takes decisions.
+
+Work is coordinated in several ways, from the simplest to the most elaborate:
+
+| Mechanism | How it coordinates | Example |
+|---|---|---|
+| Mutual adjustment | People talk to each other | Two programmers sharing a module |
+| Direct supervision | One person gives orders to others | The supervisor who assigns shifts |
+| Standardising processes | Rules that say how to do each task | A factory's assembly manual |
+| Standardising outputs | What must be achieved is set, not how | A sales target for each shop |
+| Standardising skills | People with the right training are hired | A hospital's doctors |
+
+A small organisation coordinates almost only by mutual adjustment; as it grows, it adds
+supervision and rules.
+
+</Explica>
+
+## The organisation chart
+
+<Explica concepto="organigrama">
+
+The **organisation chart** draws the formal structure: each box is a post or a unit and each line
+an authority relationship. Read from top to bottom, it shows the **chain of command**: whom each
+person takes orders from.
+
+```
+              General management
+        ┌───────────┼───────────┐
+   Technology    Marketing   Logistics
+```
+
+The chart is useful for seeing at a glance how units are grouped and how many levels there are,
+but it has limits: it does not show the **informal organisation** (who talks to whom, who has
+influence without holding a post) or coordination between areas on the same level.
+
+</Explica>
+
+## How units are grouped
+
+<Explica concepto="departamentalizacion">
+
+**Departmentalisation** is the criterion used to group posts into units:
+
+| Criterion | Units | Advantage | Drawback |
+|---|---|---|---|
+| Function | Production, marketing, finance… | Specialists together, no duplication | Each area looks after its own and coordination is hard |
+| Product | One unit per product or line | Each unit answers for its product | Functions are duplicated |
+| Geographical area | Europe, America… | Adapts to each market | Functions are duplicated |
+| Customer | Individuals, businesses… | Adapts to each type of customer | Functions are duplicated |
+| Process | One unit per stage of the process | Follows the workflow | The stages must be coordinated |
+
+Businesses usually **combine** criteria at different levels: a multinational is organised by area
+at the first level and, within each area, by function.
+
+</Explica>
+
+## Who decides
+
+<Explica concepto="centralizacion">
+
+An organisation is **centralised** when important decisions are taken by top management, and
+**decentralised** when they are **delegated** to lower levels.
+
+- **Centralising** brings consistency and control, but makes decisions slow and overloads
+  management.
+- **Decentralising** brings decisions closer to those who know the problem and motivates, but may
+  produce inconsistent decisions.
+
+Linked to this is the **span of control**: the number of people who report directly to a manager.
+With wide spans there are few levels (a **flat** structure); with narrow spans, many levels (a
+**tall** structure).
+
+**Example.** A business of $120$ people with spans of $10$ needs about $12$ supervisors and a
+director: three levels. With spans of $4$ it would need $30$ supervisors, about $8$ managers above
+them, $2$ more above those and the director: five levels.
+
+</Explica>
+
+## Contingency factors
+
+<Explica concepto="factores-de-contingencia">
+
+Which structure is right? It depends on each organisation's circumstances, the **contingency
+factors**:
+
+- **Age and size**: the older and larger, the more rules, specialisation and levels.
+- **Technology**: a routine production system favours rules; a complex one needs experts.
+- **Environment**: if it is stable, rules work; if it changes fast, flexibility and
+  decentralisation are needed. If it is complex, the organisation must rely on experts.
+- **Power**: who controls the organisation (the owners, the State, the experts) also matters.
+
+The central idea is that **there is no best structure in general**, only the one that fits these
+factors.
+
+</Explica>
+
+## Structural configurations
+
+<Explica concepto="configuraciones-de-mintzberg">
+
+The researcher Henry Mintzberg observed that real structures tend to resemble a few models or
+**configurations**:
+
+| Configuration | How it coordinates | Where it appears |
+|---|---|---|
+| **Simple structure** | Direct supervision: everything goes through the person in charge | Small, young businesses |
+| **Machine bureaucracy** | Rules for routine tasks | Large businesses in stable environments: factories, insurers |
+| **Professional bureaucracy** | Skills of autonomous experts | Hospitals, universities, audit firms |
+| **Divisional form** | Output targets for nearly independent divisions | Large groups with several businesses or markets |
+| **Adhocracy** | Mutual adjustment in flexible teams of experts | Innovative businesses in changing environments |
+
+The two bureaucracies differ in where knowledge lies: in the machine one, in written rules; in the
+professional one, in each expert's training.
+
+</Explica>
+
+<Explica concepto="estructura-matricial">
+
+### The matrix structure
+
+The **matrix structure** combines two criteria at once, usually **functions** and **projects**.
+Each person has **two bosses**: their area manager, who decides their training and methods, and
+the manager of the project they work on, who sets their tasks and deadlines.
+
+|  | Project A | Project B | Project C |
+|---|---|---|---|
+| **Development** | 3 people | 2 people | 4 people |
+| **Design** | 1 person | 1 person | 2 people |
+| **Testing** | 1 person | — | 1 person |
+
+It makes good use of specialists, who are shared among projects, but breaks **unity of command**:
+with two bosses, contradictory orders may arrive. It works if who decides what is clearly agreed.
+
+</Explica>
+
+## Project-based organisation
+
+<Explica concepto="organizacion-por-proyectos">
+
+A **project** is a **temporary** effort to achieve a **unique** result, with an objective, a
+deadline and a budget: developing an app, migrating the servers, opening a shop. It differs from
+**operations**, which repeat continuously (serving customers every day).
+
+Depending on how much weight projects carry, there are three ways of organising:
+
+| Organisation | Who is in charge | Role of the project manager |
+|---|---|---|
+| **Functional** | Area managers | Coordinates, with little authority |
+| **Matrix** | Shared between areas and projects | Shares authority |
+| **Project-based** | Project managers | Has full authority and their own team |
+
+Each project has its **stakeholders**: the people and groups it affects or who can influence it
+(the client, the team, management, users, suppliers). They are the stakeholders of topic 1 applied
+to a project. Identifying them at the start and knowing what each expects avoids surprises at the
+end.
+
+Organising a business by projects also requires **balancing** people across projects, so that some
+are not overloaded while others wait.
+
+</Explica>
+
+## Practice
+
+- Give an example of differentiation and another of integration in a development team.
+- Which coordination mechanism does a fast-food chain use so that the burger is the same in all its
+  restaurants?
+- Draw the organisation chart of a business organised by area at the first level and by function
+  at the second.
+- What are the advantages and drawbacks of decentralising decisions in a chain of shops?
+- Which structural configuration would you expect in a law firm? And in a ten-person startup?
+- Explain why conflicts may arise in a matrix structure and how to avoid them.
+- List the stakeholders of a project to build a city council's website.

@@ -1,0 +1,13 @@
+nombre: { es: "Estructura matricial", en: "Matrix structure" }
+tipo: definicion
+definicion:
+  es: 'Una estructura que combina dos criterios a la vez, normalmente funciones y proyectos (o productos): cada persona depende de su jefe de área y del jefe del proyecto en que trabaja. Aprovecha los especialistas, pero rompe la unidad de mando.'
+  en: 'A structure that combines two criteria at once, usually functions and projects (or products): each person reports to their area manager and to the manager of the project they work on. It makes good use of specialists, but breaks unity of command.'
+ejemplo:
+  es: 'Una programadora pertenece al área de desarrollo, que decide su formación y sus herramientas, y trabaja en el proyecto de la app de un cliente, cuyo jefe de proyecto le marca las tareas y los plazos.'
+  en: 'A programmer belongs to the development area, which decides her training and tools, and works on a client''s app project, whose project manager sets her tasks and deadlines.'
+alias: { es: ["matricial", "organización matricial", "matriz", "doble dependencia"], en: ["matrix", "matrix organisation", "dual reporting"] }
+relacionados: [organizacion-por-proyectos, configuraciones-de-mintzberg]
+errores:
+  - es: 'Olvidar su principal problema: con dos jefes pueden llegar órdenes contradictorias, así que hay que acordar quién decide qué.'
+    en: 'Forgetting its main problem: with two bosses, contradictory orders may arrive, so it must be agreed who decides what.'

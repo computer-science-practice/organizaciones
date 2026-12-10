@@ -1,0 +1,13 @@
+nombre: { es: "Organización por proyectos", en: "Project-based organisation" }
+tipo: definicion
+definicion:
+  es: 'Una forma de organizarse en la que el trabajo se agrupa en proyectos: esfuerzos temporales, con un objetivo, un plazo y un presupuesto, que dirige un jefe de proyecto. Según el peso que tengan los proyectos, la organización es funcional, matricial o basada en proyectos.'
+  en: 'A way of organising in which work is grouped into projects: temporary efforts with an objective, a deadline and a budget, led by a project manager. Depending on how much weight projects carry, the organisation is functional, matrix or project-based.'
+ejemplo:
+  es: 'Una consultora informática forma un equipo para cada cliente; cuando termina el proyecto, el equipo se deshace y sus miembros pasan a otros proyectos.'
+  en: 'An IT consultancy forms a team for each client; when the project ends, the team breaks up and its members move on to other projects.'
+alias: { es: ["proyecto", "proyectos", "gestión de proyectos", "gestión por proyectos", "jefe de proyecto", "organización proyectizada", "partes interesadas del proyecto"], en: ["project", "projects", "project management", "project manager", "projectised organisation", "project stakeholders"] }
+relacionados: [estructura-matricial, grupos-de-interes]
+errores:
+  - es: 'Confundir un proyecto con una operación: el proyecto es temporal y produce algo único; la operación se repite de forma continua.'
+    en: 'Confusing a project with an operation: a project is temporary and produces something unique; an operation repeats continuously.'

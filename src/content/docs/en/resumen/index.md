@@ -14,7 +14,7 @@ A condensed version of each topic, meant for review.
 2. [Objectives and strategy](tema-2/)
 3. [Management](tema-3/)
 4. [The areas of a business](tema-4/)
-5. Organisational structure
+5. [Organisational structure](tema-5/)
 
 ## Finance
 

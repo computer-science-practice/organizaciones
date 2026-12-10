@@ -1,0 +1,13 @@
+nombre: { es: "Estructura organizativa", en: "Organisational structure" }
+tipo: definicion
+definicion:
+  es: 'La forma en que una organización reparte el trabajo entre personas y unidades (diferenciación) y lo coordina para que todo encaje (integración). Fija quién hace qué, quién depende de quién y quién decide.'
+  en: 'The way an organisation divides work among people and units (differentiation) and coordinates it so that everything fits together (integration). It sets who does what, who reports to whom and who decides.'
+ejemplo:
+  es: 'Una empresa de software separa el trabajo en desarrollo, pruebas y soporte (diferenciación) y los coordina con reuniones semanales y un responsable de producto (integración).'
+  en: 'A software company splits work into development, testing and support (differentiation) and coordinates them with weekly meetings and a product owner (integration).'
+alias: { es: ["estructura", "estructura de la empresa", "diseño organizativo", "diferenciación", "integración"], en: ["structure", "organisation design", "differentiation", "integration"] }
+relacionados: [organigrama, departamentalizacion, centralizacion, factores-de-contingencia]
+errores:
+  - es: 'Pensar que la estructura es solo el organigrama: también incluye cómo se coordina el trabajo y quién toma las decisiones.'
+    en: 'Thinking that the structure is only the organisation chart: it also includes how work is coordinated and who takes decisions.'

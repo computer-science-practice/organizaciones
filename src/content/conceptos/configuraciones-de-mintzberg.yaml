@@ -1,0 +1,13 @@
+nombre: { es: "Configuraciones estructurales", en: "Structural configurations" }
+tipo: definicion
+definicion:
+  es: 'Los modelos de estructura que describió Henry Mintzberg: estructura simple (todo pasa por quien dirige), burocracia maquinal (tareas rutinarias y normas), burocracia profesional (expertos con autonomía), forma divisional (divisiones casi independientes) y adhocracia (equipos flexibles de expertos para problemas nuevos).'
+  en: 'The structure models described by Henry Mintzberg: simple structure (everything goes through the person in charge), machine bureaucracy (routine tasks and rules), professional bureaucracy (experts with autonomy), divisional form (nearly independent divisions) and adhocracy (flexible teams of experts for new problems).'
+ejemplo:
+  es: 'Una startup de cinco personas es una estructura simple; un hospital, una burocracia profesional; un estudio que diseña videojuegos por encargo, una adhocracia.'
+  en: 'A five-person startup is a simple structure; a hospital, a professional bureaucracy; a studio designing video games to order, an adhocracy.'
+alias: { es: ["modelos de Mintzberg", "Mintzberg", "estructura simple", "burocracia maquinal", "burocracia profesional", "estructura divisional", "adhocracia"], en: ["Mintzberg", "Mintzberg's configurations", "simple structure", "machine bureaucracy", "professional bureaucracy", "divisional form", "adhocracy"] }
+relacionados: [factores-de-contingencia, departamentalizacion, estructura-matricial]
+errores:
+  - es: 'Confundir las dos burocracias: en la maquinal manda la norma escrita; en la profesional, la formación de los expertos.'
+    en: 'Confusing the two bureaucracies: in the machine one the written rule governs; in the professional one, the experts'' training.'
