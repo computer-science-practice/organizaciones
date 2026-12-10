@@ -1,0 +1,13 @@
+nombre: { es: "Recursos humanos", en: "Human resources" }
+tipo: definicion
+definicion:
+  es: 'El área que se ocupa de las personas de la organización a lo largo de su vida en ella: planificar la plantilla, reclutar y seleccionar, acoger y formar, evaluar el desempeño, retribuir, cuidar la salud y la seguridad, y gestionar las relaciones laborales y las salidas.'
+  en: 'The area that looks after the organisation''s people throughout their time in it: workforce planning, recruiting and selecting, onboarding and training, evaluating performance, pay, health and safety, and managing employee relations and departures.'
+ejemplo:
+  es: 'Para cubrir un puesto de analista de datos, recursos humanos publica la oferta (reclutamiento), hace pruebas y entrevistas (selección) y prepara la primera semana de la persona elegida (acogida).'
+  en: 'To fill a data analyst post, human resources publishes the vacancy (recruitment), runs tests and interviews (selection) and prepares the chosen person''s first week (onboarding).'
+alias: { es: ["RR. HH.", "RRHH", "dirección de personas", "gestión de personas", "reclutamiento", "selección", "formación", "evaluación del desempeño", "retribución", "plantilla", "capital humano"], en: ["HR", "people management", "recruitment", "selection", "training", "performance appraisal", "pay", "compensation", "workforce", "human capital"] }
+relacionados: [areas-funcionales, motivacion]
+errores:
+  - es: 'Confundir reclutar con seleccionar: reclutar es atraer candidaturas; seleccionar, elegir entre ellas.'
+    en: 'Confusing recruiting with selecting: recruiting is attracting applicants; selecting is choosing among them.'

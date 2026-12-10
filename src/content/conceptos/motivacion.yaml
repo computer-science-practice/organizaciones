@@ -7,7 +7,7 @@ ejemplo:
   es: 'Subir el sueldo a un programador que se queja del salario quita el malestar (higiene), pero lo que le motiva de verdad puede ser elegir la tecnología de su próximo proyecto (motivador).'
   en: 'Raising the pay of a programmer who complains about his salary removes the dissatisfaction (hygiene), but what really motivates him may be choosing the technology for his next project (motivator).'
 alias: { es: ["Maslow", "pirámide de Maslow", "jerarquía de necesidades", "Herzberg", "factores de higiene", "factores motivadores", "teoría X", "teoría Y", "McGregor", "teoría X e Y"], en: ["Maslow", "Maslow's pyramid", "hierarchy of needs", "Herzberg", "hygiene factors", "motivators", "theory X", "theory Y", "McGregor", "theory X and theory Y"] }
-relacionados: [liderazgo, funciones-directivas]
+relacionados: [liderazgo, recursos-humanos]
 errores:
   - es: 'Pensar que el dinero lo motiva todo: según Herzberg, el salario es un factor de higiene; si falta, desmotiva, pero por sí solo no motiva mucho.'
     en: 'Thinking money motivates everything: for Herzberg, salary is a hygiene factor; its absence demotivates, but on its own it does not motivate much.'

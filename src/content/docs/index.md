@@ -27,7 +27,7 @@ Los temas se publican uno a uno, por bloques.
 1. [La organización y su entorno](temario/tema-1/) · [resumen](resumen/tema-1/)
 2. [Objetivos y estrategia](temario/tema-2/) · [resumen](resumen/tema-2/)
 3. [La dirección](temario/tema-3/) · [resumen](resumen/tema-3/)
-4. Las áreas de la empresa
+4. [Las áreas de la empresa](temario/tema-4/) · [resumen](resumen/tema-4/)
 5. Estructura organizativa
 
 ### Finanzas

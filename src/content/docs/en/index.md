@@ -28,7 +28,7 @@ Topics are published one at a time, block by block.
 1. [The organisation and its environment](temario/tema-1/) · [summary](resumen/tema-1/)
 2. [Objectives and strategy](temario/tema-2/) · [summary](resumen/tema-2/)
 3. [Management](temario/tema-3/) · [summary](resumen/tema-3/)
-4. The areas of a business
+4. [The areas of a business](temario/tema-4/) · [summary](resumen/tema-4/)
 5. Organisational structure
 
 ### Finance

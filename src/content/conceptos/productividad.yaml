@@ -1,0 +1,14 @@
+nombre: { es: "Productividad", en: "Productivity" }
+tipo: definicion
+definicion:
+  es: 'La relación entre lo que se produce y los recursos que se usan para producirlo. Se calcula para un recurso concreto (productividad del trabajo, de las máquinas…) y sirve para comparar periodos, equipos o empresas.'
+  en: 'The ratio between what is produced and the resources used to produce it. It is calculated for a specific resource (labour productivity, machine productivity…) and is used to compare periods, teams or businesses.'
+formula: '$\text{Productividad} = \dfrac{\text{producción obtenida}}{\text{recursos empleados}}$'
+ejemplo:
+  es: 'Un equipo de soporte resuelve $600$ incidencias al mes con $4$ personas: $150$ incidencias por persona y mes. Si al mes siguiente resuelve $630$ con las mismas personas, la productividad ha subido un $5\ \%$.'
+  en: 'A support team resolves $600$ incidents a month with $4$ people: $150$ incidents per person per month. If the next month it resolves $630$ with the same people, productivity has risen by $5\ \%$.'
+alias: { es: ["productividad del trabajo", "eficiencia", "eficacia"], en: ["labour productivity", "efficiency", "effectiveness"] }
+relacionados: [produccion]
+errores:
+  - es: 'Confundir producir más con ser más productivo: si se produce más usando aún más recursos, la productividad puede bajar.'
+    en: 'Confusing producing more with being more productive: if more is produced using even more resources, productivity may fall.'

@@ -1,0 +1,13 @@
+nombre: { es: "Marketing", en: "Marketing" }
+tipo: definicion
+definicion:
+  es: 'El área que conecta la empresa con el mercado: investiga qué necesitan los clientes, elige a qué segmentos dirigirse y diseña la oferta con las cuatro variables del marketing mix: producto, precio, distribución y comunicación (las 4 P).'
+  en: 'The area that connects the business with the market: it researches what customers need, chooses which segments to target and designs the offer with the four variables of the marketing mix: product, price, place and promotion (the 4 Ps).'
+ejemplo:
+  es: 'Una aplicación de recetas decide dirigirse a estudiantes que viven solos (segmento), con recetas de menos de 20 minutos (producto), gratis con anuncios o 2 € al mes sin ellos (precio), en las tiendas de aplicaciones (distribución) y con vídeos cortos en redes (comunicación).'
+  en: 'A recipe app decides to target students living alone (segment), with recipes under 20 minutes (product), free with ads or 2 € a month without them (price), in the app stores (place) and with short videos on social media (promotion).'
+alias: { es: ["marketing mix", "4 P", "cuatro P", "producto", "precio", "distribución", "comunicación", "promoción", "segmentación", "segmento", "público objetivo", "investigación de mercados", "posicionamiento"], en: ["marketing mix", "4 Ps", "four Ps", "product", "price", "place", "promotion", "segmentation", "segment", "target market", "market research", "positioning"] }
+relacionados: [areas-funcionales, estrategias-competitivas]
+errores:
+  - es: 'Reducir el marketing a la publicidad: la comunicación es solo una de las cuatro variables.'
+    en: 'Reducing marketing to advertising: promotion is only one of the four variables.'

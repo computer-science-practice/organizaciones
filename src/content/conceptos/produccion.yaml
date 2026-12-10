@@ -1,0 +1,13 @@
+nombre: { es: "Producción", en: "Production" }
+tipo: definicion
+definicion:
+  es: 'El área que transforma los recursos en los bienes o servicios que vende la empresa, con la calidad, el coste y el plazo previstos. Según el volumen y la variedad, se produce por proyecto (una unidad única), por lotes (series cortas), en serie o en cadena (grandes volúmenes iguales) o en proceso continuo (sin parar).'
+  en: 'The area that transforms resources into the goods or services the business sells, at the planned quality, cost and lead time. Depending on volume and variety, production is by project (a single unit), in batches (short runs), mass production (large identical volumes) or continuous process (non-stop).'
+ejemplo:
+  es: 'Un desarrollo a medida para un cliente es producción por proyecto; una panadería hace lotes; una fábrica de móviles, producción en cadena; una refinería, proceso continuo.'
+  en: 'Custom software for a client is project production; a bakery makes batches; a phone factory, mass production; a refinery, continuous process.'
+alias: { es: ["operaciones", "dirección de operaciones", "producción por proyecto", "producción por lotes", "producción en serie", "producción en cadena", "proceso continuo", "sistema productivo", "calidad", "logística", "inventarios"], en: ["operations", "operations management", "project production", "batch production", "mass production", "continuous production", "production system", "quality", "logistics", "inventory"] }
+relacionados: [areas-funcionales, productividad]
+errores:
+  - es: 'Pensar que la producción solo existe en las fábricas: un banco o una empresa de software también producen, aunque sean servicios.'
+    en: 'Thinking production only exists in factories: a bank or a software company also produce, even if they produce services.'

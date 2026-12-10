@@ -1,0 +1,13 @@
+nombre: { es: "Función financiera", en: "Finance function" }
+tipo: definicion
+definicion:
+  es: 'El área que se ocupa del dinero de la empresa: decide en qué invertir (máquinas, locales, proyectos) y cómo financiarlo (con dinero de los socios, con beneficios no repartidos o con deudas), y vigila que la empresa pueda pagar a tiempo y sea rentable.'
+  en: 'The area that deals with the business''s money: it decides what to invest in (machines, premises, projects) and how to finance it (with the partners'' money, with retained profits or with debt), and makes sure the business can pay on time and is profitable.'
+ejemplo:
+  es: 'Antes de comprar servidores por $50\,000$ €, el área financiera estudia si la inversión se recupera y si conviene pagarla con un préstamo o con lo ahorrado.'
+  en: 'Before buying servers for $50\,000$ €, the finance area studies whether the investment pays back and whether to pay for it with a loan or with savings.'
+alias: { es: ["finanzas", "área financiera", "dirección financiera", "decisiones de inversión", "decisiones de financiación"], en: ["finance", "finance area", "financial management", "investment decisions", "financing decisions"] }
+relacionados: [areas-funcionales]
+errores:
+  - es: 'Pensar que finanzas solo lleva las cuentas: además de registrar, decide en qué se invierte y cómo se paga.'
+    en: 'Thinking finance just keeps the books: besides recording, it decides what to invest in and how to pay for it.'

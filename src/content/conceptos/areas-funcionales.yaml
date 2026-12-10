@@ -1,0 +1,13 @@
+nombre: { es: "Áreas funcionales", en: "Functional areas" }
+tipo: definicion
+definicion:
+  es: 'Los grandes bloques de actividad en que se reparte el trabajo de una empresa: producción u operaciones (hacer el producto o prestar el servicio), marketing y ventas (conocer al cliente y venderle), recursos humanos (las personas) y finanzas (conseguir el dinero y decidir en qué invertirlo). Dependen unas de otras.'
+  en: 'The broad blocks of activity into which a business''s work is divided: production or operations (making the product or providing the service), marketing and sales (understanding customers and selling to them), human resources (people) and finance (raising money and deciding what to invest it in). They depend on each other.'
+ejemplo:
+  es: 'Si marketing promete entregas en 24 horas sin hablar con operaciones, el almacén no da abasto y los clientes se enfadan.'
+  en: 'If marketing promises 24-hour delivery without talking to operations, the warehouse cannot cope and customers get angry.'
+alias: { es: ["áreas de la empresa", "área funcional", "departamentos", "funciones de la empresa", "áreas de actividad"], en: ["business areas", "functional area", "departments", "business functions"] }
+relacionados: [recursos-humanos, marketing, produccion, funcion-financiera]
+errores:
+  - es: 'Ver cada área como un compartimento estanco: las decisiones de una afectan siempre a las demás.'
+    en: 'Seeing each area as a watertight compartment: the decisions of one always affect the others.'
