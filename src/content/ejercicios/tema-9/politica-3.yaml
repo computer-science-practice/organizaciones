@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- politica-economica
+enunciado:
+  es: El banco central baja los tipos de interés. ¿Qué política es?
+  en: The central bank lowers interest rates. What policy is this?
+opciones:
+- texto:
+    es: Monetaria, para frenar la inflación
+    en: Monetary, to curb inflation
+  porque:
+    es: Sería subir los tipos de interés.
+    en: That would be raising interest rates.
+- texto:
+    es: Fiscal, para frenar la inflación
+    en: Fiscal, to curb inflation
+  porque:
+    es: Sería menos gasto o más impuestos.
+    en: That would be less spending or higher taxes.
+- texto:
+    es: Monetaria, para impulsar la economía
+    en: Monetary, to boost the economy
+  correcta: true
+  porque:
+    es: Abarata invertir y consumir.
+    en: It makes investing and consuming cheaper.
+- texto:
+    es: Fiscal, para impulsar la economía
+    en: Fiscal, to boost the economy
+  porque:
+    es: Sería más gasto público o menos impuestos.
+    en: That would be more public spending or lower taxes.
+pistas:
+- es: ¿Quién lo decide y hace gastar más o menos?
+  en: Who decides it, and does it lead to more or less spending?
+explicacion:
+  es: La [[politica-economica|política]] fiscal es del gobierno y el parlamento; la monetaria, del banco
+    central.
+  en: Fiscal [[politica-economica|policy]] belongs to government and parliament; monetary policy to the
+    central bank.

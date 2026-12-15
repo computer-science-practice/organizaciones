@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- demanda
+enunciado:
+  es: La demanda de un producto es $Q_d = 150 - 3P$. ¿Cuántas unidades se quieren comprar a $20$ €?
+  en: Demand for a product is $Q_d = 150 - 3P$. How many units do people want to buy at €$20$?
+opciones:
+- texto:
+    es: $60$ unidades
+    en: $60$ units
+  porque:
+    es: Falta restarlo de 150.
+    en: It must be subtracted from 150.
+- texto:
+    es: $90$ unidades
+    en: $90$ units
+  correcta: true
+  porque:
+    es: 150 − 3 · 20.
+    en: 150 − 3 · 20.
+- texto:
+    es: $210$ unidades
+    en: $210$ units
+  porque:
+    es: El precio resta, no suma.
+    en: Price subtracts, it does not add.
+- texto:
+    es: $2940$ unidades
+    en: $2940$ units
+  porque:
+    es: Primero se multiplica y después se resta.
+    en: Multiply first, then subtract.
+pistas:
+- es: Sustituye el precio en la fórmula.
+  en: Substitute the price into the formula.
+explicacion:
+  es: 'Se sustituye P = 20 en la función de [[demanda|demanda]]: 90 unidades.'
+  en: 'Substitute P = 20 into the [[demanda|demand]] function: 90 units.'

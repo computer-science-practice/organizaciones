@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estructuras-de-mercado
+enunciado:
+  es: ¿Qué estructura de mercado forman las peluquerías de una ciudad grande?
+  en: Which market structure is formed by hairdressers in a large city?
+opciones:
+- texto:
+    es: Competencia monopolística
+    en: Monopolistic competition
+  correcta: true
+  porque:
+    es: Son muchas y cada una es algo distinta.
+    en: There are many and each is a little different.
+- texto:
+    es: Oligopolio
+    en: Oligopoly
+  porque:
+    es: En un oligopolio hay pocas empresas.
+    en: An oligopoly has few businesses.
+- texto:
+    es: Competencia perfecta
+    en: Perfect competition
+  porque:
+    es: En competencia perfecta hay muchas empresas con el mismo producto.
+    en: Perfect competition has many businesses with the same product.
+- texto:
+    es: Monopolio
+    en: Monopoly
+  porque:
+    es: En un monopolio hay una sola empresa.
+    en: A monopoly has a single business.
+pistas:
+- es: ¿Cuántas empresas hay y cuánto se parecen sus productos?
+  en: How many businesses are there and how alike are their products?
+explicacion:
+  es: Las [[estructuras-de-mercado|estructuras de mercado]] se distinguen por el número de empresas, el
+    producto y la facilidad para entrar.
+  en: '[[estructuras-de-mercado|Market structures]] differ in the number of businesses, the product and
+    ease of entry.'

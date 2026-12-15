@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estructuras-de-mercado
+enunciado:
+  es: ¿Qué estructura de mercado forman los fabricantes de aviones comerciales grandes?
+  en: Which market structure is formed by makers of large commercial aircraft?
+opciones:
+- texto:
+    es: Competencia perfecta
+    en: Perfect competition
+  porque:
+    es: En competencia perfecta hay muchas empresas con el mismo producto.
+    en: Perfect competition has many businesses with the same product.
+- texto:
+    es: Monopolio
+    en: Monopoly
+  porque:
+    es: En un monopolio hay una sola empresa.
+    en: A monopoly has a single business.
+- texto:
+    es: Oligopolio
+    en: Oligopoly
+  correcta: true
+  porque:
+    es: Son muy pocos.
+    en: There are very few.
+- texto:
+    es: Competencia monopolística
+    en: Monopolistic competition
+  porque:
+    es: En la monopolística hay muchas con productos algo distintos.
+    en: Monopolistic competition has many with slightly different products.
+pistas:
+- es: ¿Cuántas empresas hay y cuánto se parecen sus productos?
+  en: How many businesses are there and how alike are their products?
+explicacion:
+  es: Las [[estructuras-de-mercado|estructuras de mercado]] se distinguen por el número de empresas, el
+    producto y la facilidad para entrar.
+  en: '[[estructuras-de-mercado|Market structures]] differ in the number of businesses, the product and
+    ease of entry.'

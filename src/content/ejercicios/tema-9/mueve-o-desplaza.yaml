@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- demanda
+enunciado:
+  es: El precio del cine baja de $9$ a $6$ € y va más gente. ¿Qué ha pasado con la demanda?
+  en: Cinema prices fall from €$9$ to €$6$ and more people go. What has happened to demand?
+opciones:
+- texto:
+    es: La curva se desplaza a la izquierda
+    en: The curve shifts to the left
+  porque:
+    es: Nada hace que se quiera ir menos.
+    en: Nothing makes people want to go less.
+- texto:
+    es: La curva se desplaza a la derecha
+    en: The curve shifts to the right
+  porque:
+    es: 'Para eso tendría que cambiar otra cosa: renta, gustos…'
+    en: 'Something else would have to change: income, tastes…'
+- texto:
+    es: Se pasa a otro punto de la misma curva
+    en: There is a move to another point on the same curve
+  correcta: true
+  porque:
+    es: Solo ha cambiado el precio del propio bien.
+    en: Only the good's own price has changed.
+- texto:
+    es: La curva cambia de pendiente
+    en: The curve changes slope
+  porque:
+    es: La relación entre precio y cantidad es la misma.
+    en: The relation between price and quantity is the same.
+pistas:
+- es: ¿Ha cambiado algo que no sea el precio del cine?
+  en: Has anything other than the cinema price changed?
+explicacion:
+  es: Un cambio en el precio del propio bien no desplaza la curva de [[demanda|demanda]].
+  en: A change in the good's own price does not shift the [[demanda|demand]] curve.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- desempleo
+enunciado:
+  es: En un pueblo hay $90$ personas ocupadas y $10$ en paro. Cinco de las paradas dejan de buscar trabajo.
+    ¿Qué pasa con la tasa de paro?
+  en: A village has $90$ people employed and $10$ unemployed. Five of the unemployed stop looking for
+    work. What happens to the unemployment rate?
+opciones:
+- texto:
+    es: Baja, aunque nadie haya encontrado trabajo
+    en: It falls, even though nobody found work
+  correcta: true
+  porque:
+    es: Pasa de 10/100 a 5/95, un 5,3 %.
+    en: It goes from 10/100 to 5/95, or 5,3%.
+- texto:
+    es: Baja, porque hay más personas ocupadas
+    en: It falls, because more people are employed
+  porque:
+    es: Siguen siendo 90.
+    en: There are still 90.
+- texto:
+    es: No cambia, porque nadie ha encontrado trabajo
+    en: It does not change, as nobody found work
+  porque:
+    es: Cinco personas ya no cuentan como paradas.
+    en: Five people no longer count as unemployed.
+- texto:
+    es: Sube, porque hay menos personas activas
+    en: It rises, because fewer people are active
+  porque:
+    es: También bajan los parados, y más en proporción.
+    en: The unemployed fall too, and by more in proportion.
+pistas:
+- es: ¿En qué grupo están quienes no buscan trabajo?
+  en: Which group are those not looking for work in?
+explicacion:
+  es: La tasa de paro puede bajar porque la gente deja de buscar. Ver [[desempleo|desempleo]].
+  en: The unemployment rate can fall because people stop looking. See [[desempleo|unemployment]].

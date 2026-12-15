@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- desempleo
+enunciado:
+  es: ¿Qué tipo de paro tiene quien revelaba carretes de fotos?
+  en: 'What type of unemployment is this: someone who developed photographic film?'
+opciones:
+- texto:
+    es: Estructural
+    en: Structural
+  correcta: true
+  porque:
+    es: Ese oficio ya no se pide.
+    en: That trade is no longer needed.
+- texto:
+    es: Cíclico
+    en: Cyclical
+  porque:
+    es: El cíclico llega con la recesión.
+    en: Cyclical comes with recession.
+- texto:
+    es: Estacional
+    en: Seasonal
+  porque:
+    es: El estacional depende de la época del año.
+    en: Seasonal depends on the time of year.
+- texto:
+    es: Friccional
+    en: Frictional
+  porque:
+    es: El friccional es el de quien cambia de empleo.
+    en: Frictional is between jobs.
+pistas:
+- es: ¿La causa es un cambio, la época, la crisis o el oficio?
+  en: Is the cause a change, the season, a crisis or the trade?
+explicacion:
+  es: 'Hay cuatro tipos de paro: friccional, estacional, cíclico y estructural. Ver [[desempleo|desempleo]].'
+  en: 'There are four types: frictional, seasonal, cyclical and structural. See [[desempleo|unemployment]].'

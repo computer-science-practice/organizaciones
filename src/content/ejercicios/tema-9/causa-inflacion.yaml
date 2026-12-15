@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- inflacion
+enunciado:
+  es: Sube el gas en todo el mundo, las fábricas gastan más y casi todos los precios suben. ¿Qué tipo
+    de inflación es?
+  en: Gas prices rise worldwide, factories spend more and almost all prices go up. What kind of inflation
+    is it?
+opciones:
+- texto:
+    es: De demanda
+    en: Demand-pull
+  porque:
+    es: No se quiere comprar más que antes.
+    en: People do not want to buy more than before.
+- texto:
+    es: 'Ninguna: es un solo producto'
+    en: 'None: it is a single product'
+  porque:
+    es: El gas es uno, pero han subido casi todos.
+    en: Gas is one, but almost all have risen.
+- texto:
+    es: De costes
+    en: Cost-push
+  correcta: true
+  porque:
+    es: Las empresas pasan a sus precios lo que les cuesta producir.
+    en: Businesses pass production costs on to prices.
+- texto:
+    es: Una deflación
+    en: Deflation
+  porque:
+    es: La deflación es una bajada general.
+    en: Deflation is a general fall.
+pistas:
+- es: ¿Empieza por quien compra o por quien produce?
+  en: Does it start with buyers or producers?
+explicacion:
+  es: La [[inflacion|inflación]] puede ser de demanda o de costes.
+  en: '[[inflacion|Inflation]] can be demand-pull or cost-push.'

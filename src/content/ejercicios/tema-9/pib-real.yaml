@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- producto-interior-bruto
+enunciado:
+  es: El PIB nominal crece un $6\ \%$ y los precios suben un $4\ \%$. ¿Cuánto crece el PIB real, con un
+    decimal?
+  en: Nominal GDP grows by $6\ \%$ and prices rise by $4\ \%$. How much does real GDP grow, to one decimal
+    place?
+opciones:
+- texto:
+    es: $1{,}9$ por ciento
+    en: $1{,}9$ per cent
+  correcta: true
+  porque:
+    es: 1,06 / 1,04 − 1.
+    en: 1,06 / 1,04 − 1.
+- texto:
+    es: $4{,}0$ por ciento
+    en: $4{,}0$ per cent
+  porque:
+    es: Es la subida de precios.
+    en: That is the price rise.
+- texto:
+    es: $6{,}0$ por ciento
+    en: $6{,}0$ per cent
+  porque:
+    es: Es el crecimiento nominal.
+    en: That is nominal growth.
+- texto:
+    es: $10{,}0$ por ciento
+    en: $10{,}0$ per cent
+  porque:
+    es: Se han sumado en vez de descontar.
+    en: They were added instead of discounted.
+pistas:
+- es: Descuenta de ese crecimiento la subida de los precios.
+  en: Take the price rise out of that growth.
+explicacion:
+  es: 'El [[producto-interior-bruto|PIB]] real descuenta la inflación: 1,06 / 1,04 − 1 ≈ 1,9 %.'
+  en: 'Real [[producto-interior-bruto|GDP]] removes inflation: 1,06 / 1,04 − 1 ≈ 1,9%.'

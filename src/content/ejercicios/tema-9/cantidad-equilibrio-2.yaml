@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- equilibrio-de-mercado
+enunciado:
+  es: La demanda es $Q_d = 900 - 5P$ y la oferta, $Q_o = 4P - 90$. ¿Cuántas unidades se venden en el equilibrio?
+  en: Demand is $Q_d = 900 - 5P$ and supply is $Q_s = 4P - 90$. How many units are sold at equilibrium?
+opciones:
+- texto:
+    es: $110$ unidades
+    en: $110$ units
+  porque:
+    es: Es el precio, no la cantidad.
+    en: That is the price, not the quantity.
+- texto:
+    es: $350$ unidades
+    en: $350$ units
+  correcta: true
+  porque:
+    es: 900 − 5 · 110.
+    en: 900 − 5 · 110.
+- texto:
+    es: $440$ unidades
+    en: $440$ units
+  porque:
+    es: Falta restar 90.
+    en: 90 must be subtracted.
+- texto:
+    es: $900$ unidades
+    en: $900$ units
+  porque:
+    es: Es lo que se querría a precio cero.
+    en: That is what people would want at a zero price.
+pistas:
+- es: Calcula primero el precio y sustitúyelo.
+  en: Work out the price first and substitute it.
+explicacion:
+  es: Con P = 110 €, las dos funciones dan 350. Ver [[equilibrio-de-mercado|equilibrio de mercado]].
+  en: With P = €110, both functions give 350. See [[equilibrio-de-mercado|market equilibrium]].

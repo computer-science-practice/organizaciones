@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- inflacion
+enunciado:
+  es: El IPC pasa de $106{,}4$ a $109{,}3$. ¿Cuál es la inflación del periodo, con dos decimales?
+  en: The CPI goes from $106{,}4$ to $109{,}3$. What is inflation over the period, to two decimal places?
+opciones:
+- texto:
+    es: $2{,}65$ por ciento
+    en: $2{,}65$ per cent
+  porque:
+    es: Se ha dividido entre el valor final.
+    en: It was divided by the final value.
+- texto:
+    es: $2{,}73$ por ciento
+    en: $2{,}73$ per cent
+  correcta: true
+  porque:
+    es: ($109{,}3$ − $106{,}4$) / $106{,}4$.
+    en: ($109{,}3$ − $106{,}4$) / $106{,}4$.
+- texto:
+    es: $2{,}90$ por ciento
+    en: $2{,}90$ per cent
+  porque:
+    es: Es la diferencia de puntos, no el porcentaje.
+    en: That is the difference in points, not the percentage.
+- texto:
+    es: $9{,}30$ por ciento
+    en: $9{,}30$ per cent
+  porque:
+    es: Se ha comparado con 100, no con el valor inicial.
+    en: It was compared with 100, not with the starting value.
+pistas:
+- es: ¿Sobre qué valor se calcula el porcentaje?
+  en: On which value is the percentage calculated?
+explicacion:
+  es: '[[inflacion|Inflación]] = (IPC final − IPC inicial) / IPC inicial · 100 = $2{,}73$ %.'
+  en: '[[inflacion|Inflation]] = (final CPI − initial CPI) / initial CPI · 100 = $2{,}73$%.'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- equilibrio-de-mercado
+enunciado:
+  es: La demanda es $Q_d = 200 - 4P$ y la oferta, $Q_o = 6P - 50$. ¿Cuál es el precio de equilibrio?
+  en: Demand is $Q_d = 200 - 4P$ and supply is $Q_s = 6P - 50$. What is the equilibrium price?
+opciones:
+- texto:
+    es: $15$ euros
+    en: $15$ euros
+  porque:
+    es: El 50 pasa sumando, no restando.
+    en: The 50 moves over adding, not subtracting.
+- texto:
+    es: $20$ euros
+    en: $20$ euros
+  porque:
+    es: Falta el 50 de la oferta.
+    en: The 50 from supply is missing.
+- texto:
+    es: $25$ euros
+    en: $25$ euros
+  correcta: true
+  porque:
+    es: 200 + 50 = 10P.
+    en: 200 + 50 = 10P.
+- texto:
+    es: $125$ euros
+    en: $125$ euros
+  porque:
+    es: Los términos con P se suman.
+    en: The P terms are added.
+pistas:
+- es: Iguala las dos cantidades.
+  en: Set both quantities equal.
+explicacion:
+  es: 200 − 4P = 6P − 50, así que P = 25 €. Ver [[equilibrio-de-mercado|equilibrio de mercado]].
+  en: 200 − 4P = 6P − 50, so P = €25. See [[equilibrio-de-mercado|market equilibrium]].

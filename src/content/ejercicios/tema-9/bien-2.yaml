@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- demanda
+enunciado:
+  es: Al subir el precio de las impresoras, se vende menos tinta. Respecto a la impresora, la tinta es
+    un bien…
+  en: When printer prices rise, less ink is sold. Relative to the printer, ink is a good that is…
+opciones:
+- texto:
+    es: Sustitutivo
+    en: Substitute
+  porque:
+    es: Un sustitutivo se usa en lugar de otro.
+    en: A substitute is used instead of another good.
+- texto:
+    es: Normal
+    en: Normal
+  porque:
+    es: De un bien normal se compra más al subir la renta.
+    en: People buy more of a normal good when income rises.
+- texto:
+    es: Complementario
+    en: Complementary
+  correcta: true
+  porque:
+    es: Se usan juntas.
+    en: They are used together.
+- texto:
+    es: Inferior
+    en: Inferior
+  porque:
+    es: De un bien inferior se compra menos al subir la renta.
+    en: People buy less of an inferior good when income rises.
+pistas:
+- es: ¿Cambia por la renta o por el precio de otro bien?
+  en: Does it change because of income or another good's price?
+explicacion:
+  es: La [[demanda|demanda]] depende de la renta y del precio de los bienes relacionados.
+  en: '[[demanda|Demand]] depends on income and on the price of related goods.'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- demanda
+- oferta
+enunciado:
+  es: 'En el mercado del zumo de naranja natural: "Una máquina nueva exprime el doble con la misma luz".
+    ¿Qué ocurre directamente?'
+  en: 'In the market for fresh orange juice: "A new machine squeezes twice as much with the same power".
+    What happens directly?'
+opciones:
+- texto:
+    es: La demanda baja
+    en: Demand decreases
+  porque:
+    es: La demanda baja cuando se quiere comprar menos a todos los precios.
+    en: Demand decreases when people want to buy less at every price.
+- texto:
+    es: La demanda aumenta
+    en: Demand increases
+  porque:
+    es: La demanda aumenta cuando se quiere comprar más a todos los precios.
+    en: Demand increases when people want to buy more at every price.
+- texto:
+    es: La oferta aumenta
+    en: Supply increases
+  correcta: true
+  porque:
+    es: La tecnología abarata producir.
+    en: Technology makes producing cheaper.
+- texto:
+    es: La oferta baja
+    en: Supply decreases
+  porque:
+    es: La oferta baja cuando producir cuesta más.
+    en: Supply decreases when producing costs more.
+pistas:
+- es: ¿Afecta a quien compra o a quien produce?
+  en: Does it affect buyers or producers?
+explicacion:
+  es: Renta, gustos y otros bienes mueven la [[demanda|demanda]]; costes, tecnología e impuestos, la [[oferta|oferta]].
+  en: Income, tastes and other goods shift [[demanda|demand]]; costs, technology and taxes shift [[oferta|supply]].

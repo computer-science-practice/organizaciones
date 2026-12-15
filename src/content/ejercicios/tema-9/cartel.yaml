@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estructuras-de-mercado
+enunciado:
+  es: Las tres empresas que venden cemento en un país acuerdan en secreto subir el precio a la vez. ¿Qué
+    han formado?
+  en: The three businesses selling cement in a country secretly agree to raise prices together. What have
+    they formed?
+opciones:
+- texto:
+    es: Un monopolio natural, que se regula
+    en: A natural monopoly, which is regulated
+  porque:
+    es: Son tres empresas, no una.
+    en: They are three businesses, not one.
+- texto:
+    es: Competencia perfecta, que baja precios
+    en: Perfect competition, which lowers prices
+  porque:
+    es: Es lo contrario de competir.
+    en: It is the opposite of competing.
+- texto:
+    es: Una cooperativa, que la ley fomenta
+    en: A cooperative, which the law encourages
+  porque:
+    es: Una cooperativa es una forma jurídica.
+    en: A cooperative is a legal form.
+- texto:
+    es: Un cártel, que la ley prohíbe
+    en: A cartel, which is illegal
+  correcta: true
+  porque:
+    es: Pactan precios en perjuicio de los consumidores.
+    en: They fix prices at consumers' expense.
+pistas:
+- es: Son pocas y en vez de competir se ponen de acuerdo.
+  en: They are few and agree instead of competing.
+explicacion:
+  es: Un grupo que pacta precios es un cártel, una tentación típica del oligopolio. Ver [[estructuras-de-mercado|estructuras
+    de mercado]].
+  en: A group that fixes prices is a cartel, a typical temptation in an oligopoly. See [[estructuras-de-mercado|market
+    structures]].

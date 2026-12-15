@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- estructuras-de-mercado
+enunciado:
+  es: Un productor de trigo sube un $5\ \%$ su precio y deja de vender. Una marca de helados hace lo mismo
+    y pierde solo unos pocos clientes. ¿Por qué?
+  en: A wheat grower raises the price by $5\ \%$ and stops selling. An ice cream brand does the same and
+    loses only a few customers. Why?
+opciones:
+- texto:
+    es: El trigo es un bien inferior y el helado es un bien normal
+    en: Wheat is an inferior good and ice cream a normal one
+  porque:
+    es: Eso depende de la renta, y la renta no ha cambiado.
+    en: That depends on income, which has not changed.
+- texto:
+    es: El trigo es un monopolio y los helados son un oligopolio
+    en: Wheat is a monopoly and ice cream is an oligopoly
+  porque:
+    es: Hay muchísimos productores de trigo.
+    en: There are very many wheat growers.
+- texto:
+    es: La marca vende algo distinto y tiene algo de poder de mercado
+    en: The brand sells something different and has some market power
+  correcta: true
+  porque:
+    es: A quien le gusta esa marca no le da igual otra.
+    en: People who like that brand do not see others as equal.
+- texto:
+    es: La marca vende más barato que los productores de trigo
+    en: The brand sells more cheaply than wheat growers
+  porque:
+    es: No compiten en el mismo mercado.
+    en: They do not compete in the same market.
+pistas:
+- es: ¿Es igual el producto de sus competidores?
+  en: Is their competitors' product identical?
+explicacion:
+  es: En competencia perfecta no hay poder de mercado; al diferenciarse se gana algo. Ver [[estructuras-de-mercado|estructuras
+    de mercado]].
+  en: In perfect competition there is no market power; differentiation gives some. See [[estructuras-de-mercado|market
+    structures]].

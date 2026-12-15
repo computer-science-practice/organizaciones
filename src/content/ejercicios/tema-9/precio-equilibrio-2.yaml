@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- equilibrio-de-mercado
+enunciado:
+  es: La demanda es $Q_d = 900 - 5P$ y la oferta, $Q_o = 4P - 90$. ¿Cuál es el precio de equilibrio?
+  en: Demand is $Q_d = 900 - 5P$ and supply is $Q_s = 4P - 90$. What is the equilibrium price?
+opciones:
+- texto:
+    es: $90$ euros
+    en: $90$ euros
+  porque:
+    es: El 90 pasa sumando, no restando.
+    en: The 90 moves over adding, not subtracting.
+- texto:
+    es: $100$ euros
+    en: $100$ euros
+  porque:
+    es: Falta el 90 de la oferta.
+    en: The 90 from supply is missing.
+- texto:
+    es: $110$ euros
+    en: $110$ euros
+  correcta: true
+  porque:
+    es: 900 + 90 = 9P.
+    en: 900 + 90 = 9P.
+- texto:
+    es: $990$ euros
+    en: $990$ euros
+  porque:
+    es: Los términos con P se suman.
+    en: The P terms are added.
+pistas:
+- es: Iguala las dos cantidades.
+  en: Set both quantities equal.
+explicacion:
+  es: 900 − 5P = 4P − 90, así que P = 110 €. Ver [[equilibrio-de-mercado|equilibrio de mercado]].
+  en: 900 − 5P = 4P − 90, so P = €110. See [[equilibrio-de-mercado|market equilibrium]].

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- equilibrio-de-mercado
+enunciado:
+  es: Un método nuevo abarata fabricar paneles solares. ¿Cómo cambia el equilibrio de ese mercado?
+  en: A new method makes solar panels cheaper to produce. How does that market's equilibrium change?
+opciones:
+- texto:
+    es: Sube el precio y baja la cantidad
+    en: Price rises and quantity falls
+  porque:
+    es: Así ocurre cuando baja la oferta.
+    en: That happens when supply decreases.
+- texto:
+    es: Sube el precio y sube la cantidad
+    en: Price rises and quantity rises
+  porque:
+    es: Así ocurre cuando aumenta la demanda.
+    en: That happens when demand increases.
+- texto:
+    es: Baja el precio y sube la cantidad
+    en: Price falls and quantity rises
+  correcta: true
+  porque:
+    es: Aumenta la oferta.
+    en: Supply increases.
+- texto:
+    es: Baja el precio y baja la cantidad
+    en: Price falls and quantity falls
+  porque:
+    es: Así ocurre cuando baja la demanda.
+    en: That happens when demand decreases.
+pistas:
+- es: Decide primero qué curva se desplaza y hacia dónde.
+  en: First decide which curve shifts and in which direction.
+explicacion:
+  es: Si se mueve la demanda, precio y cantidad van juntos; si se mueve la oferta, van al revés. Ver [[equilibrio-de-mercado|equilibrio
+    de mercado]].
+  en: When demand shifts, price and quantity move together; when supply shifts, they move oppositely.
+    See [[equilibrio-de-mercado|market equilibrium]].

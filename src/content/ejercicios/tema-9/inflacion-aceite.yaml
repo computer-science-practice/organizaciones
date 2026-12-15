@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- inflacion
+enunciado:
+  es: ¿Verdadero o falso? Si este año solo sube el precio de los alquileres, hay inflación.
+  en: True or false? If only rents go up this year, there is inflation.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: ¿Sube todo o sube una cosa?
+  en: Is everything rising or just one thing?
+explicacion:
+  es: Falso. La [[inflacion|inflación]] es una subida general y continua, no la de un solo producto.
+  en: False. [[inflacion|Inflation]] is a general, sustained rise, not that of a single product.

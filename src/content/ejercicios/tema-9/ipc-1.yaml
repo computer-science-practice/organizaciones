@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- inflacion
+enunciado:
+  es: El IPC pasa de $120$ a $124{,}2$. ¿Cuál es la inflación del periodo, con dos decimales?
+  en: The CPI goes from $120$ to $124{,}2$. What is inflation over the period, to two decimal places?
+opciones:
+- texto:
+    es: $3{,}38$ por ciento
+    en: $3{,}38$ per cent
+  porque:
+    es: Se ha dividido entre el valor final.
+    en: It was divided by the final value.
+- texto:
+    es: $3{,}50$ por ciento
+    en: $3{,}50$ per cent
+  correcta: true
+  porque:
+    es: ($124{,}2$ − $120$) / $120$.
+    en: ($124{,}2$ − $120$) / $120$.
+- texto:
+    es: $4{,}20$ por ciento
+    en: $4{,}20$ per cent
+  porque:
+    es: Es la diferencia de puntos, no el porcentaje.
+    en: That is the difference in points, not the percentage.
+- texto:
+    es: $24{,}20$ por ciento
+    en: $24{,}20$ per cent
+  porque:
+    es: Se ha comparado con 100, no con el valor inicial.
+    en: It was compared with 100, not with the starting value.
+pistas:
+- es: ¿Sobre qué valor se calcula el porcentaje?
+  en: On which value is the percentage calculated?
+explicacion:
+  es: '[[inflacion|Inflación]] = (IPC final − IPC inicial) / IPC inicial · 100 = $3{,}50$ %.'
+  en: '[[inflacion|Inflation]] = (final CPI − initial CPI) / initial CPI · 100 = $3{,}50$%.'

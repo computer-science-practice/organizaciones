@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- equilibrio-de-mercado
+enunciado:
+  es: La demanda es $Q_d = 200 - 4P$ y la oferta, $Q_o = 6P - 50$. ¿Qué ocurre si el precio se fija en
+    $20$ €?
+  en: Demand is $Q_d = 200 - 4P$ and supply is $Q_s = 6P - 50$. What happens if the price is set at €$20$?
+opciones:
+- texto:
+    es: 'Faltan 50 unidades: hay escasez'
+    en: '50 units are missing: there is a shortage'
+  correcta: true
+  porque:
+    es: Se piden 120 y se ofrecen 70.
+    en: 120 are wanted and 70 offered.
+- texto:
+    es: 'Se venden 120 unidades: hay equilibrio'
+    en: '120 units are sold: there is equilibrium'
+  porque:
+    es: Solo se ofrecen 70.
+    en: Only 70 are offered.
+- texto:
+    es: 'Sobran 50 unidades: hay excedente'
+    en: '50 units are left over: there is a surplus'
+  porque:
+    es: Se ofrece menos de lo que se pide.
+    en: Less is offered than wanted.
+- texto:
+    es: 'Faltan 120 unidades: hay escasez'
+    en: '120 units are missing: there is a shortage'
+  porque:
+    es: Se piden 120, pero 70 sí se ofrecen.
+    en: 120 are wanted, but 70 are offered.
+pistas:
+- es: Calcula las dos cantidades a ese precio.
+  en: Work out both quantities at that price.
+explicacion:
+  es: 'Por debajo del [[equilibrio-de-mercado|equilibrio]] (25 €) hay escasez: 120 − 70 = 50.'
+  en: 'Below [[equilibrio-de-mercado|equilibrium]] (€25) there is a shortage: 120 − 70 = 50.'

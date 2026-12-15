@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- inflacion
+enunciado:
+  es: Hay una inflación alta que nadie esperaba. ¿A quién alivia?
+  en: There is high inflation nobody expected. Who benefits?
+opciones:
+- texto:
+    es: A quien debe un préstamo a tipo fijo
+    en: Those with a fixed-rate loan to repay
+  correcta: true
+  porque:
+    es: Devuelve euros que valen menos.
+    en: They repay euros that are worth less.
+- texto:
+    es: A quien cobra una renta fija cada mes
+    en: Those on a fixed monthly income
+  porque:
+    es: Puede comprar menos.
+    en: They can buy less.
+- texto:
+    es: A quien prestó dinero a tipo fijo
+    en: Those who lent money at a fixed rate
+  porque:
+    es: Recibe euros que valen menos.
+    en: They receive euros that are worth less.
+- texto:
+    es: A quien guarda sus ahorros en efectivo
+    en: Those who keep savings in cash
+  porque:
+    es: Su dinero compra cada vez menos.
+    en: Their money buys less and less.
+pistas:
+- es: 'El dinero va perdiendo valor: ¿a quién le conviene pagar más tarde?'
+  en: 'Money is losing value: who benefits from paying later?'
+explicacion:
+  es: La [[inflacion|inflación]] favorece a quien debe a tipo fijo y perjudica a quien presta, ahorra
+    en efectivo o cobra una cantidad fija.
+  en: '[[inflacion|Inflation]] favours fixed-rate borrowers and harms lenders, cash savers and those on
+    fixed incomes.'

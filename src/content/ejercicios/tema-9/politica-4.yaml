@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- politica-economica
+enunciado:
+  es: El parlamento recorta el gasto público. ¿Qué política es?
+  en: Parliament cuts public spending. What policy is this?
+opciones:
+- texto:
+    es: Monetaria, para frenar la inflación
+    en: Monetary, to curb inflation
+  porque:
+    es: Sería subir los tipos de interés.
+    en: That would be raising interest rates.
+- texto:
+    es: Fiscal, para frenar la inflación
+    en: Fiscal, to curb inflation
+  correcta: true
+  porque:
+    es: Se gasta menos y los precios se frenan.
+    en: Less is spent and prices slow.
+- texto:
+    es: Monetaria, para impulsar la economía
+    en: Monetary, to boost the economy
+  porque:
+    es: Sería bajar los tipos de interés.
+    en: That would be lowering interest rates.
+- texto:
+    es: Fiscal, para impulsar la economía
+    en: Fiscal, to boost the economy
+  porque:
+    es: Sería más gasto público o menos impuestos.
+    en: That would be more public spending or lower taxes.
+pistas:
+- es: ¿Quién lo decide y hace gastar más o menos?
+  en: Who decides it, and does it lead to more or less spending?
+explicacion:
+  es: La [[politica-economica|política]] fiscal es del gobierno y el parlamento; la monetaria, del banco
+    central.
+  en: Fiscal [[politica-economica|policy]] belongs to government and parliament; monetary policy to the
+    central bank.

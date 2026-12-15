@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- politica-economica
+- valor-actual-neto
+enunciado:
+  es: El Banco Central Europeo sube los tipos de interés. ¿Qué efecto tiene sobre los proyectos que estudia
+    una empresa?
+  en: The European Central Bank raises interest rates. What effect does it have on the projects a business
+    is studying?
+opciones:
+- texto:
+    es: Exige una tasa mayor y algunos dejan de convenir
+    en: It requires a higher rate and some stop being worthwhile
+  correcta: true
+  porque:
+    es: Sube la tasa de descuento y baja el VAN.
+    en: The discount rate rises and the NPV falls.
+- texto:
+    es: Exige una tasa menor y convienen más proyectos
+    en: It requires a lower rate and more are worthwhile
+  porque:
+    es: Eso ocurre cuando los tipos bajan.
+    en: That happens when rates fall.
+- texto:
+    es: Convienen más, porque la inflación será más alta
+    en: They are more worthwhile, as inflation will be higher
+  porque:
+    es: Subir los tipos sirve para frenar la inflación.
+    en: Raising rates is meant to curb inflation.
+- texto:
+    es: Los proyectos no cambian, porque sus flujos son iguales
+    en: Projects do not change, since their flows are the same
+  porque:
+    es: Cambia lo que valen hoy esos flujos.
+    en: What those flows are worth today changes.
+pistas:
+- es: Recuerda qué pasa con el VAN cuando sube la tasa.
+  en: Remember what happens to NPV when the rate rises.
+explicacion:
+  es: 'La [[politica-economica|política monetaria]] llega a la empresa por el coste del dinero: sube la
+    tasa de descuento y baja el [[valor-actual-neto|VAN]].'
+  en: '[[politica-economica|Monetary policy]] reaches businesses through the cost of money: the discount
+    rate rises and [[valor-actual-neto|NPV]] falls.'

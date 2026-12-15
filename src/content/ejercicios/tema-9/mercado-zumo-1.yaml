@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- demanda
+- oferta
+enunciado:
+  es: 'En el mercado del zumo de naranja natural: "Una helada encarece el cultivo de naranjas". ¿Qué ocurre
+    directamente?'
+  en: 'In the market for fresh orange juice: "A frost makes growing oranges more expensive". What happens
+    directly?'
+opciones:
+- texto:
+    es: La oferta aumenta
+    en: Supply increases
+  porque:
+    es: La oferta aumenta cuando producir es más fácil o barato.
+    en: Supply increases when producing is easier or cheaper.
+- texto:
+    es: La demanda baja
+    en: Demand decreases
+  porque:
+    es: La demanda baja cuando se quiere comprar menos a todos los precios.
+    en: Demand decreases when people want to buy less at every price.
+- texto:
+    es: La oferta baja
+    en: Supply decreases
+  correcta: true
+  porque:
+    es: Producir naranjas cuesta más.
+    en: Producing oranges costs more.
+- texto:
+    es: La demanda aumenta
+    en: Demand increases
+  porque:
+    es: La demanda aumenta cuando se quiere comprar más a todos los precios.
+    en: Demand increases when people want to buy more at every price.
+pistas:
+- es: ¿Afecta a quien compra o a quien produce?
+  en: Does it affect buyers or producers?
+explicacion:
+  es: Renta, gustos y otros bienes mueven la [[demanda|demanda]]; costes, tecnología e impuestos, la [[oferta|oferta]].
+  en: Income, tastes and other goods shift [[demanda|demand]]; costs, technology and taxes shift [[oferta|supply]].

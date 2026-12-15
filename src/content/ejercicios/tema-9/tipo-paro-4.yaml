@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- desempleo
+enunciado:
+  es: ¿Qué tipo de paro tiene quien ha dejado un empleo y empieza otro en tres semanas?
+  en: 'What type of unemployment is this: someone who left a job and starts another in three weeks?'
+opciones:
+- texto:
+    es: Cíclico
+    en: Cyclical
+  porque:
+    es: El cíclico llega con la recesión.
+    en: Cyclical comes with recession.
+- texto:
+    es: Estacional
+    en: Seasonal
+  porque:
+    es: El estacional depende de la época del año.
+    en: Seasonal depends on the time of year.
+- texto:
+    es: Estructural
+    en: Structural
+  porque:
+    es: En el estructural, lo que se sabe hacer ya no se pide.
+    en: With structural, the skills people have are no longer needed.
+- texto:
+    es: Friccional
+    en: Frictional
+  correcta: true
+  porque:
+    es: Es un paso entre dos trabajos.
+    en: It is a step between two jobs.
+pistas:
+- es: ¿La causa es un cambio, la época, la crisis o el oficio?
+  en: Is the cause a change, the season, a crisis or the trade?
+explicacion:
+  es: 'Hay cuatro tipos de paro: friccional, estacional, cíclico y estructural. Ver [[desempleo|desempleo]].'
+  en: 'There are four types: frictional, seasonal, cyclical and structural. See [[desempleo|unemployment]].'

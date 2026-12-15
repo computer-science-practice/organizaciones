@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- equilibrio-de-mercado
+enunciado:
+  es: La demanda es $Q_d = 200 - 4P$ y la oferta, $Q_o = 6P - 50$. ¿Cuántas unidades se venden en el equilibrio?
+  en: Demand is $Q_d = 200 - 4P$ and supply is $Q_s = 6P - 50$. How many units are sold at equilibrium?
+opciones:
+- texto:
+    es: $25$ unidades
+    en: $25$ units
+  porque:
+    es: Es el precio, no la cantidad.
+    en: That is the price, not the quantity.
+- texto:
+    es: $100$ unidades
+    en: $100$ units
+  correcta: true
+  porque:
+    es: 200 − 4 · 25.
+    en: 200 − 4 · 25.
+- texto:
+    es: $150$ unidades
+    en: $150$ units
+  porque:
+    es: Falta restar 50.
+    en: 50 must be subtracted.
+- texto:
+    es: $200$ unidades
+    en: $200$ units
+  porque:
+    es: Es lo que se querría a precio cero.
+    en: That is what people would want at a zero price.
+pistas:
+- es: Calcula primero el precio y sustitúyelo.
+  en: Work out the price first and substitute it.
+explicacion:
+  es: Con P = 25 €, las dos funciones dan 100. Ver [[equilibrio-de-mercado|equilibrio de mercado]].
+  en: With P = €25, both functions give 100. See [[equilibrio-de-mercado|market equilibrium]].

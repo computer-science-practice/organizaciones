@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- desempleo
+enunciado:
+  es: 'En una comarca hay $2000$ personas en edad de trabajar: $1080$ ocupadas, $120$ en paro y el resto,
+    inactivas. ¿Cuál es la tasa de actividad?'
+  en: 'A district has $2000$ people of working age: $1080$ employed, $120$ unemployed and the rest inactive.
+    What is the activity rate?'
+opciones:
+- texto:
+    es: $6$ por ciento
+    en: $6$ per cent
+  porque:
+    es: Los parados se dividen entre los activos, no entre toda la población.
+    en: The unemployed are divided by the active, not everyone.
+- texto:
+    es: $10$ por ciento
+    en: $10$ per cent
+  porque:
+    es: Es la tasa de paro.
+    en: That is the unemployment rate.
+- texto:
+    es: $54$ por ciento
+    en: $54$ per cent
+  porque:
+    es: Es la tasa de empleo.
+    en: That is the employment rate.
+- texto:
+    es: $60$ por ciento
+    en: $60$ per cent
+  correcta: true
+  porque:
+    es: activos / en edad de trabajar.
+    en: active / working age.
+pistas:
+- es: Los activos son ocupados más parados.
+  en: Active means employed plus unemployed.
+explicacion:
+  es: Tasa de actividad = activos / en edad de trabajar · 100 = $60$ %. Ver [[desempleo|desempleo]].
+  en: Activity rate = active / working age · 100 = $60$%. See [[desempleo|unemployment]].

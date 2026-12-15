@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- desempleo
+enunciado:
+  es: ¿Qué tipo de paro tiene un albañil despedido en plena crisis?
+  en: 'What type of unemployment is this: a builder laid off in a crisis?'
+opciones:
+- texto:
+    es: Estructural
+    en: Structural
+  porque:
+    es: En el estructural, lo que se sabe hacer ya no se pide.
+    en: With structural, the skills people have are no longer needed.
+- texto:
+    es: Cíclico
+    en: Cyclical
+  correcta: true
+  porque:
+    es: La economía está en recesión.
+    en: The economy is in recession.
+- texto:
+    es: Estacional
+    en: Seasonal
+  porque:
+    es: El estacional depende de la época del año.
+    en: Seasonal depends on the time of year.
+- texto:
+    es: Friccional
+    en: Frictional
+  porque:
+    es: El friccional es el de quien cambia de empleo.
+    en: Frictional is between jobs.
+pistas:
+- es: ¿La causa es un cambio, la época, la crisis o el oficio?
+  en: Is the cause a change, the season, a crisis or the trade?
+explicacion:
+  es: 'Hay cuatro tipos de paro: friccional, estacional, cíclico y estructural. Ver [[desempleo|desempleo]].'
+  en: 'There are four types: frictional, seasonal, cyclical and structural. See [[desempleo|unemployment]].'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- producto-interior-bruto
+enunciado:
+  es: 'En miles de millones, un país tiene: consumo, $620$; inversión, $180$; gasto público, $210$; exportaciones,
+    $340$; importaciones, $310$. ¿Cuál es su PIB, en miles de millones?'
+  en: 'In billions, a country has: consumption, $620$; investment, $180$; public spending, $210$; exports,
+    $340$; imports, $310$. What is its GDP, in billions?'
+opciones:
+- texto:
+    es: $1010$ miles de millones
+    en: $1010$ billion
+  porque:
+    es: Falta el comercio exterior.
+    en: Foreign trade is missing.
+- texto:
+    es: $1040$ miles de millones
+    en: $1040$ billion
+  correcta: true
+  porque:
+    es: 620 + 180 + 210 + (340 − 310).
+    en: 620 + 180 + 210 + (340 − 310).
+- texto:
+    es: $1350$ miles de millones
+    en: $1350$ billion
+  porque:
+    es: Falta restar las importaciones.
+    en: Imports must be subtracted.
+- texto:
+    es: $1660$ miles de millones
+    en: $1660$ billion
+  porque:
+    es: Las importaciones se restan.
+    en: Imports are subtracted.
+pistas:
+- es: Lo importado no se ha producido en el país.
+  en: What is imported was not produced in the country.
+explicacion:
+  es: '[[producto-interior-bruto|PIB]] = C + I + G + (X − M) = 1040.'
+  en: '[[producto-interior-bruto|GDP]] = C + I + G + (X − M) = 1040.'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- equilibrio-de-mercado
+enunciado:
+  es: La gente deja de usar corbata, y se mira el mercado de corbatas. ¿Cómo cambia el equilibrio de ese
+    mercado?
+  en: People stop wearing ties; consider the market for ties. How does that market's equilibrium change?
+opciones:
+- texto:
+    es: Sube el precio y sube la cantidad
+    en: Price rises and quantity rises
+  porque:
+    es: Así ocurre cuando aumenta la demanda.
+    en: That happens when demand increases.
+- texto:
+    es: Baja el precio y sube la cantidad
+    en: Price falls and quantity rises
+  porque:
+    es: Así ocurre cuando aumenta la oferta.
+    en: That happens when supply increases.
+- texto:
+    es: Sube el precio y baja la cantidad
+    en: Price rises and quantity falls
+  porque:
+    es: Así ocurre cuando baja la oferta.
+    en: That happens when supply decreases.
+- texto:
+    es: Baja el precio y baja la cantidad
+    en: Price falls and quantity falls
+  correcta: true
+  porque:
+    es: Baja la demanda.
+    en: Demand decreases.
+pistas:
+- es: Decide primero qué curva se desplaza y hacia dónde.
+  en: First decide which curve shifts and in which direction.
+explicacion:
+  es: Si se mueve la demanda, precio y cantidad van juntos; si se mueve la oferta, van al revés. Ver [[equilibrio-de-mercado|equilibrio
+    de mercado]].
+  en: When demand shifts, price and quantity move together; when supply shifts, they move oppositely.
+    See [[equilibrio-de-mercado|market equilibrium]].

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- demanda
+- oferta
+enunciado:
+  es: 'En el mercado del zumo de naranja natural: "Suben los sueldos, y el zumo natural es un bien normal".
+    ¿Qué ocurre directamente?'
+  en: 'In the market for fresh orange juice: "Wages rise, and fresh juice is a normal good". What happens
+    directly?'
+opciones:
+- texto:
+    es: La demanda baja
+    en: Demand decreases
+  porque:
+    es: La demanda baja cuando se quiere comprar menos a todos los precios.
+    en: Demand decreases when people want to buy less at every price.
+- texto:
+    es: La oferta aumenta
+    en: Supply increases
+  porque:
+    es: La oferta aumenta cuando producir es más fácil o barato.
+    en: Supply increases when producing is easier or cheaper.
+- texto:
+    es: La demanda aumenta
+    en: Demand increases
+  correcta: true
+  porque:
+    es: Con más renta se compra más de un bien normal.
+    en: With more income people buy more of a normal good.
+- texto:
+    es: La oferta baja
+    en: Supply decreases
+  porque:
+    es: La oferta baja cuando producir cuesta más.
+    en: Supply decreases when producing costs more.
+pistas:
+- es: ¿Afecta a quien compra o a quien produce?
+  en: Does it affect buyers or producers?
+explicacion:
+  es: Renta, gustos y otros bienes mueven la [[demanda|demanda]]; costes, tecnología e impuestos, la [[oferta|oferta]].
+  en: Income, tastes and other goods shift [[demanda|demand]]; costs, technology and taxes shift [[oferta|supply]].

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estructuras-de-mercado
+enunciado:
+  es: ¿Qué estructura de mercado forman miles de agricultores que venden la misma cebada?
+  en: Which market structure is formed by thousands of farmers selling the same barley?
+opciones:
+- texto:
+    es: Competencia perfecta
+    en: Perfect competition
+  correcta: true
+  porque:
+    es: Muchos y con un producto igual.
+    en: Many, with an identical product.
+- texto:
+    es: Oligopolio
+    en: Oligopoly
+  porque:
+    es: En un oligopolio hay pocas empresas.
+    en: An oligopoly has few businesses.
+- texto:
+    es: Monopolio
+    en: Monopoly
+  porque:
+    es: En un monopolio hay una sola empresa.
+    en: A monopoly has a single business.
+- texto:
+    es: Competencia monopolística
+    en: Monopolistic competition
+  porque:
+    es: En la monopolística hay muchas con productos algo distintos.
+    en: Monopolistic competition has many with slightly different products.
+pistas:
+- es: ¿Cuántas empresas hay y cuánto se parecen sus productos?
+  en: How many businesses are there and how alike are their products?
+explicacion:
+  es: Las [[estructuras-de-mercado|estructuras de mercado]] se distinguen por el número de empresas, el
+    producto y la facilidad para entrar.
+  en: '[[estructuras-de-mercado|Market structures]] differ in the number of businesses, the product and
+    ease of entry.'

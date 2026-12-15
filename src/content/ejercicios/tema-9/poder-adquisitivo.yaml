@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- inflacion
+enunciado:
+  es: Los precios suben un $5\ \%$ y el sueldo de Marta, un $3\ \%$. ¿Qué le pasa a Marta?
+  en: Prices rise by $5\ \%$ and Marta's pay by $3\ \%$. What happens to Marta?
+opciones:
+- texto:
+    es: Gana menos euros y puede comprar menos
+    en: Fewer euros, and less can be bought
+  porque:
+    es: El sueldo ha subido en euros.
+    en: Pay rose in euros.
+- texto:
+    es: Puede comprar lo mismo que antes
+    en: The same can be bought as before
+  porque:
+    es: Para eso tendría que subir un 5 %.
+    en: That would need a 5% rise.
+- texto:
+    es: Gana más euros, pero puede comprar menos
+    en: More euros, but less can be bought
+  correcta: true
+  porque:
+    es: Pierde poder adquisitivo.
+    en: Purchasing power falls.
+- texto:
+    es: Gana más euros y puede comprar más
+    en: More euros, and more can be bought
+  porque:
+    es: Los precios han subido más que su sueldo.
+    en: Prices rose more than pay.
+pistas:
+- es: Compara las dos subidas.
+  en: Compare the two rises.
+explicacion:
+  es: Si los precios suben más que el sueldo, se pierde poder adquisitivo. Ver [[inflacion|inflación]].
+  en: If prices rise more than pay, purchasing power is lost. See [[inflacion|inflation]].

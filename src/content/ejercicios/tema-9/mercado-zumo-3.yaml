@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- demanda
+- oferta
+enunciado:
+  es: 'En el mercado del zumo de naranja natural: "Baja mucho el precio del zumo de manzana". ¿Qué ocurre
+    directamente?'
+  en: 'In the market for fresh orange juice: "Apple juice becomes much cheaper". What happens directly?'
+opciones:
+- texto:
+    es: La demanda aumenta
+    en: Demand increases
+  porque:
+    es: La demanda aumenta cuando se quiere comprar más a todos los precios.
+    en: Demand increases when people want to buy more at every price.
+- texto:
+    es: La oferta aumenta
+    en: Supply increases
+  porque:
+    es: La oferta aumenta cuando producir es más fácil o barato.
+    en: Supply increases when producing is easier or cheaper.
+- texto:
+    es: La demanda baja
+    en: Demand decreases
+  correcta: true
+  porque:
+    es: 'Es un sustitutivo: parte de la gente se cambia.'
+    en: 'It is a substitute: some people switch.'
+- texto:
+    es: La oferta baja
+    en: Supply decreases
+  porque:
+    es: La oferta baja cuando producir cuesta más.
+    en: Supply decreases when producing costs more.
+pistas:
+- es: ¿Afecta a quien compra o a quien produce?
+  en: Does it affect buyers or producers?
+explicacion:
+  es: Renta, gustos y otros bienes mueven la [[demanda|demanda]]; costes, tecnología e impuestos, la [[oferta|oferta]].
+  en: Income, tastes and other goods shift [[demanda|demand]]; costs, technology and taxes shift [[oferta|supply]].

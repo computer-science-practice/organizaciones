@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estructuras-de-mercado
+enunciado:
+  es: ¿Qué estructura de mercado forman la red de alta tensión de un país?
+  en: Which market structure is formed by a country's high-voltage grid?
+opciones:
+- texto:
+    es: Competencia monopolística
+    en: Monopolistic competition
+  porque:
+    es: En la monopolística hay muchas con productos algo distintos.
+    en: Monopolistic competition has many with slightly different products.
+- texto:
+    es: Competencia perfecta
+    en: Perfect competition
+  porque:
+    es: En competencia perfecta hay muchas empresas con el mismo producto.
+    en: Perfect competition has many businesses with the same product.
+- texto:
+    es: Monopolio
+    en: Monopoly
+  correcta: true
+  porque:
+    es: 'Solo cabe una red: es un monopolio natural.'
+    en: 'Only one grid fits: it is a natural monopoly.'
+- texto:
+    es: Oligopolio
+    en: Oligopoly
+  porque:
+    es: En un oligopolio hay pocas empresas.
+    en: An oligopoly has few businesses.
+pistas:
+- es: ¿Cuántas empresas hay y cuánto se parecen sus productos?
+  en: How many businesses are there and how alike are their products?
+explicacion:
+  es: Las [[estructuras-de-mercado|estructuras de mercado]] se distinguen por el número de empresas, el
+    producto y la facilidad para entrar.
+  en: '[[estructuras-de-mercado|Market structures]] differ in the number of businesses, the product and
+    ease of entry.'

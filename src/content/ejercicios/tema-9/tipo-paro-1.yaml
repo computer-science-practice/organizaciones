@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- desempleo
+enunciado:
+  es: ¿Qué tipo de paro tiene una monitora de esquí, en agosto?
+  en: 'What type of unemployment is this: a ski instructor in August?'
+opciones:
+- texto:
+    es: Estructural
+    en: Structural
+  porque:
+    es: En el estructural, lo que se sabe hacer ya no se pide.
+    en: With structural, the skills people have are no longer needed.
+- texto:
+    es: Estacional
+    en: Seasonal
+  correcta: true
+  porque:
+    es: Su trabajo solo existe en invierno.
+    en: The job only exists in winter.
+- texto:
+    es: Cíclico
+    en: Cyclical
+  porque:
+    es: El cíclico llega con la recesión.
+    en: Cyclical comes with recession.
+- texto:
+    es: Friccional
+    en: Frictional
+  porque:
+    es: El friccional es el de quien cambia de empleo.
+    en: Frictional is between jobs.
+pistas:
+- es: ¿La causa es un cambio, la época, la crisis o el oficio?
+  en: Is the cause a change, the season, a crisis or the trade?
+explicacion:
+  es: 'Hay cuatro tipos de paro: friccional, estacional, cíclico y estructural. Ver [[desempleo|desempleo]].'
+  en: 'There are four types: frictional, seasonal, cyclical and structural. See [[desempleo|unemployment]].'

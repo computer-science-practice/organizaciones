@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- producto-interior-bruto
+enunciado:
+  es: ¿Por qué el PIB solo cuenta los bienes finales?
+  en: Why does GDP count only final goods?
+opciones:
+- texto:
+    es: Para que el PIB crezca más despacio
+    en: To make GDP grow more slowly
+  porque:
+    es: No es una decisión para frenarlo.
+    en: It is not a decision to slow it down.
+- texto:
+    es: Porque los intermedios se importan todos
+    en: Because all intermediate goods are imported
+  porque:
+    es: Muchos se producen en el país.
+    en: Many are produced domestically.
+- texto:
+    es: Porque los intermedios no tienen valor
+    en: Because intermediate goods have no value
+  porque:
+    es: Lo tienen, pero ya está incluido.
+    en: They do, but it is already included.
+- texto:
+    es: Para no contar dos veces lo mismo
+    en: To avoid counting the same thing twice
+  correcta: true
+  porque:
+    es: La madera ya está en el precio de la mesa.
+    en: The wood is already in the price of the table.
+pistas:
+- es: Piensa en la madera y la mesa.
+  en: Think of the wood and the table.
+explicacion:
+  es: El valor de lo intermedio ya está dentro del precio del bien final. Ver [[producto-interior-bruto|PIB]].
+  en: The value of intermediate goods is already in the final good's price. See [[producto-interior-bruto|GDP]].

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- demanda
+enunciado:
+  es: Al subir el precio del autobús, se alquilan más bicicletas. Respecto al autobús, la bicicleta es
+    un bien…
+  en: When bus fares rise, more bicycles are hired. Relative to the bus, the bicycle is a good that is
+    a…
+opciones:
+- texto:
+    es: Normal
+    en: Normal
+  porque:
+    es: De un bien normal se compra más al subir la renta.
+    en: People buy more of a normal good when income rises.
+- texto:
+    es: Inferior
+    en: Inferior
+  porque:
+    es: De un bien inferior se compra menos al subir la renta.
+    en: People buy less of an inferior good when income rises.
+- texto:
+    es: Complementario
+    en: Complementary
+  porque:
+    es: Un complementario se usa junto a otro.
+    en: A complementary good is used together with another.
+- texto:
+    es: Sustitutivo
+    en: Substitute
+  correcta: true
+  porque:
+    es: Una se usa en lugar del otro.
+    en: One is used instead of the other.
+pistas:
+- es: ¿Cambia por la renta o por el precio de otro bien?
+  en: Does it change because of income or another good's price?
+explicacion:
+  es: La [[demanda|demanda]] depende de la renta y del precio de los bienes relacionados.
+  en: '[[demanda|Demand]] depends on income and on the price of related goods.'

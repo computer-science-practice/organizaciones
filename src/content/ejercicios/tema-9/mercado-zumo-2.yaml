@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- demanda
+- oferta
+enunciado:
+  es: 'En el mercado del zumo de naranja natural: "Un estudio famoso recomienda tomar zumo natural cada
+    día". ¿Qué ocurre directamente?'
+  en: 'In the market for fresh orange juice: "A famous study recommends fresh juice every day". What happens
+    directly?'
+opciones:
+- texto:
+    es: La oferta aumenta
+    en: Supply increases
+  porque:
+    es: La oferta aumenta cuando producir es más fácil o barato.
+    en: Supply increases when producing is easier or cheaper.
+- texto:
+    es: La oferta baja
+    en: Supply decreases
+  porque:
+    es: La oferta baja cuando producir cuesta más.
+    en: Supply decreases when producing costs more.
+- texto:
+    es: La demanda baja
+    en: Demand decreases
+  porque:
+    es: La demanda baja cuando se quiere comprar menos a todos los precios.
+    en: Demand decreases when people want to buy less at every price.
+- texto:
+    es: La demanda aumenta
+    en: Demand increases
+  correcta: true
+  porque:
+    es: Cambian los gustos a favor.
+    en: Tastes change in its favour.
+pistas:
+- es: ¿Afecta a quien compra o a quien produce?
+  en: Does it affect buyers or producers?
+explicacion:
+  es: Renta, gustos y otros bienes mueven la [[demanda|demanda]]; costes, tecnología e impuestos, la [[oferta|oferta]].
+  en: Income, tastes and other goods shift [[demanda|demand]]; costs, technology and taxes shift [[oferta|supply]].

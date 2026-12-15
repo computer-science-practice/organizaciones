@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- inflacion
+enunciado:
+  es: Un depósito da un $5\ \%$ y la inflación es del $3\ \%$. ¿Cuál es el tipo de interés real, con dos
+    decimales?
+  en: A deposit pays $5\ \%$ and inflation is $3\ \%$. What is the real interest rate, to two decimal
+    places?
+opciones:
+- texto:
+    es: $1{,}94$ por ciento
+    en: $1{,}94$ per cent
+  correcta: true
+  porque:
+    es: 1,05 / 1,03 − 1.
+    en: 1,05 / 1,03 − 1.
+- texto:
+    es: $2{,}00$ por ciento
+    en: $2{,}00$ per cent
+  porque:
+    es: Restar solo es una aproximación.
+    en: Subtracting is only an approximation.
+- texto:
+    es: $5{,}00$ por ciento
+    en: $5{,}00$ per cent
+  porque:
+    es: Es el tipo nominal.
+    en: That is the nominal rate.
+- texto:
+    es: $8{,}00$ por ciento
+    en: $8{,}00$ per cent
+  porque:
+    es: Se han sumado.
+    en: They were added.
+pistas:
+- es: Divide, no restes.
+  en: Divide, do not subtract.
+explicacion:
+  es: Lo que se gana de verdad es 1,05 / 1,03 − 1 ≈ 1,94 %. Ver [[inflacion|inflación]].
+  en: What is really gained is 1,05 / 1,03 − 1 ≈ 1,94%. See [[inflacion|inflation]].
