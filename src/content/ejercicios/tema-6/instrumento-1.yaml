@@ -1,0 +1,61 @@
+tipo: test
+dificultad: media
+conceptos:
+- instrumentos-de-financiacion
+enunciado:
+  es: Una empresa alquila cuatro coches con el mantenimiento incluido y los devolverá en tres años. ¿Qué
+    instrumento usa?
+  en: A business rents four cars with maintenance included and will return them in three years. Which
+    instrument is it using?
+opciones:
+- texto:
+    es: Factoring
+    en: Factoring
+  porque:
+    es: En el factoring se ceden las facturas a una empresa que las gestiona.
+    en: In factoring, invoices are assigned to a firm that manages them.
+- texto:
+    es: Descuento comercial
+    en: Trade bill discounting
+  porque:
+    es: En el descuento, el banco adelanta cobros aplazados.
+    en: In discounting, the bank advances deferred receipts.
+- texto:
+    es: Leasing
+    en: Leasing (with purchase option)
+  porque:
+    es: El leasing es un alquiler con opción de compra.
+    en: Leasing is renting with an option to buy.
+- texto:
+    es: Póliza de crédito
+    en: Credit line
+  porque:
+    es: En el crédito hay un límite y se paga por lo usado.
+    en: A credit line has a limit and you pay for what you use.
+- texto:
+    es: Empréstito
+    en: Bond issue
+  porque:
+    es: El empréstito divide una deuda en títulos para inversores.
+    en: A bond issue splits a debt into securities for investors.
+- texto:
+    es: Préstamo
+    en: Loan
+  porque:
+    es: En el préstamo se recibe todo de golpe y se devuelve en cuotas.
+    en: With a loan you receive it all at once and repay in instalments.
+- texto:
+    es: Renting
+    en: Operating rental
+  correcta: true
+  porque:
+    es: Sin opción de compra y con mantenimiento.
+    en: No purchase option, with maintenance.
+pistas:
+- es: ¿Se alquila, se presta, se adelanta un cobro o se venden títulos?
+  en: Is something rented, lent, a receipt advanced or securities sold?
+explicacion:
+  es: 'Cada [[instrumentos-de-financiacion|instrumento]] resuelve una necesidad: un bien, dinero de golpe,
+    un colchón o adelantar cobros.'
+  en: 'Each [[instrumentos-de-financiacion|instrument]] meets a need: an asset, a lump sum, a cushion
+    or advancing receipts.'

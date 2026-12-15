@@ -1,0 +1,45 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cuentas-anuales
+enunciado:
+  es: ¿En qué documento de las cuentas anuales se busca cuánto debe la empresa a 31 de diciembre?
+  en: Which document in the annual accounts tells you how much the business owes at 31 December?
+opciones:
+- texto:
+    es: Estado de flujos de efectivo
+    en: Cash flow statement
+  porque:
+    es: Explica los movimientos del dinero.
+    en: It explains movements of cash.
+- texto:
+    es: Estado de cambios en el patrimonio neto
+    en: Statement of changes in equity
+  porque:
+    es: Explica cómo varía el patrimonio neto.
+    en: It explains how equity changes.
+- texto:
+    es: Cuenta de pérdidas y ganancias
+    en: Income statement
+  porque:
+    es: Recoge los ingresos, los gastos y el resultado.
+    en: It covers income, expenses and profit.
+- texto:
+    es: Memoria
+    en: Notes to the accounts
+  porque:
+    es: Amplía y explica los demás documentos.
+    en: The notes expand on and explain the other documents.
+- texto:
+    es: Balance
+    en: Balance sheet
+  correcta: true
+  porque:
+    es: Es el patrimonio en una fecha.
+    en: It is the position on a date.
+pistas:
+- es: ¿Es una foto, el resultado del año, el dinero o una explicación?
+  en: Is it a snapshot, the year's result, the cash or an explanation?
+explicacion:
+  es: Las [[cuentas-anuales|cuentas anuales]] son cinco documentos, y cada uno responde a una pregunta.
+  en: The [[cuentas-anuales|annual accounts]] are five documents, each answering one question.

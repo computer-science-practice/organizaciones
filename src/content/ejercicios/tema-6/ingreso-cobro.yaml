@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- cuenta-de-perdidas-y-ganancias
+enunciado:
+  es: En diciembre una empresa entrega un pedido de $2000$ € que cobrará en febrero. ¿Qué anota en diciembre?
+  en: In December a business delivers an order worth €$2000$ that it will be paid for in February. What
+    does it record in December?
+opciones:
+- texto:
+    es: 'Nada: el ingreso se anota en febrero, al cobrar'
+    en: 'Nothing: the income is recorded in February, when paid'
+  porque:
+    es: En febrero hay un cobro, no un ingreso nuevo.
+    en: In February there is a receipt, not new income.
+- texto:
+    es: Un gasto de 2000 € hasta que el cliente pague
+    en: An expense of €2000 until the customer pays
+  porque:
+    es: Vender no es un gasto.
+    en: Selling is not an expense.
+- texto:
+    es: Un ingreso de 2000 €, aunque no haya cobrado
+    en: Income of €2000, even though it has not been paid
+  correcta: true
+  porque:
+    es: El ingreso nace con la venta.
+    en: Income arises with the sale.
+- texto:
+    es: Un cobro de 2000 € que todavía no es un ingreso
+    en: A receipt of €2000 that is not yet income
+  porque:
+    es: Es justo al revés.
+    en: It is exactly the other way round.
+pistas:
+- es: No es lo mismo vender que cobrar.
+  en: Selling is not the same as being paid.
+explicacion:
+  es: Ingresos y gastos se anotan cuando ocurren; cobros y pagos, cuando se mueve el dinero. Ver [[cuenta-de-perdidas-y-ganancias|cuenta
+    de pérdidas y ganancias]].
+  en: Income and expenses are recorded when they occur; receipts and payments when money moves. See [[cuenta-de-perdidas-y-ganancias|income
+    statement]].

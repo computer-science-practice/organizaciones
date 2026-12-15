@@ -1,0 +1,59 @@
+tipo: test
+dificultad: baja
+conceptos:
+- balance
+enunciado:
+  es: ¿En qué masa del balance va la harina guardada en una pizzería?
+  en: Which balance sheet group does the flour stored in a pizzeria belong to?
+opciones:
+- texto:
+    es: Existencias
+    en: Inventory
+  correcta: true
+  porque:
+    es: Es material que se va a gastar.
+    en: It is material to be used up.
+- texto:
+    es: Realizable
+    en: Receivables
+  porque:
+    es: El realizable es lo que deben los clientes y otros.
+    en: Receivables are what customers and others owe.
+- texto:
+    es: Disponible
+    en: Cash
+  porque:
+    es: El disponible es el dinero en caja y bancos.
+    en: Cash is money in hand and at the bank.
+- texto:
+    es: Activo no corriente
+    en: Non-current assets
+  porque:
+    es: El activo no corriente se usa más de un año.
+    en: Non-current assets are used for more than a year.
+- texto:
+    es: Patrimonio neto
+    en: Equity
+  porque:
+    es: 'El patrimonio neto es de los socios: capital, reservas y resultado.'
+    en: 'Equity belongs to the partners: capital, reserves and profit.'
+- texto:
+    es: Pasivo no corriente
+    en: Non-current liabilities
+  porque:
+    es: El pasivo no corriente son deudas a más de un año.
+    en: Non-current liabilities are debts due in over a year.
+- texto:
+    es: Pasivo corriente
+    en: Current liabilities
+  porque:
+    es: El pasivo corriente son deudas a menos de un año.
+    en: Current liabilities are debts due within a year.
+pistas:
+- es: ¿Es algo que se tiene o de dónde salió el dinero? ¿Dura más o menos de un año?
+  en: Is it something owned, or where the money came from? Does it last more or less than a year?
+explicacion:
+  es: El [[balance|balance]] ordena el activo por el tiempo que tarda en ser dinero y el pasivo por el
+    tiempo que queda para pagarlo.
+  en: The [[balance|balance sheet]] orders assets by how long they take to become cash and liabilities
+    by when they are due.

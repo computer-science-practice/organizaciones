@@ -1,0 +1,47 @@
+tipo: test
+dificultad: baja
+conceptos:
+- fuentes-de-financiacion
+enunciado:
+  es: ¿Cuáles de estas fuentes de financiación son propias?
+  en: Which of these sources of finance are equity (own) sources?
+opciones:
+- texto:
+    es: Las reservas
+    en: Reserves
+  correcta: true
+  porque:
+    es: 'Propia: es beneficio no repartido.'
+    en: 'Own: it is undistributed profit.'
+- texto:
+    es: Una póliza de crédito
+    en: A credit line
+  porque:
+    es: 'Ajena: hay que devolver lo usado.'
+    en: 'Debt: what is used must be repaid.'
+- texto:
+    es: Una subvención
+    en: A subsidy
+  correcta: true
+  porque:
+    es: 'Propia: no hay que devolverla si se cumplen las condiciones.'
+    en: 'Own: it need not be repaid if its conditions are met.'
+- texto:
+    es: Un empréstito
+    en: A bond issue
+  porque:
+    es: 'Ajena: se debe a los inversores.'
+    en: 'Debt: it is owed to investors.'
+- texto:
+    es: Una ampliación de capital
+    en: A capital increase
+  correcta: true
+  porque:
+    es: 'Propia: la aportan los socios y no se devuelve.'
+    en: 'Own: partners contribute it and it is not repaid.'
+pistas:
+- es: ¿Hay que devolver el dinero?
+  en: Does the money have to be repaid?
+explicacion:
+  es: Las [[fuentes-de-financiacion|fuentes]] propias no se devuelven; las ajenas, sí.
+  en: Own [[fuentes-de-financiacion|sources]] are not repaid; debt is.

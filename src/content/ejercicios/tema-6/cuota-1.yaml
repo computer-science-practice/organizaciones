@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- amortizacion
+enunciado:
+  es: Una furgoneta cuesta $21\,000$ €, durará $6$ años y después se venderá por $3000$ €. ¿Cuál es la
+    cuota anual de amortización lineal?
+  en: A van costs €$21\,000$, will last $6$ years and will then be sold for €$3000$. What is the yearly
+    straight-line depreciation?
+opciones:
+- texto:
+    es: $3000$ euros
+    en: $3000$ euros
+  correcta: true
+  porque:
+    es: ($21\,000$ − $3000$) / 6.
+    en: ($21\,000$ − $3000$) / 6.
+- texto:
+    es: $3500$ euros
+    en: $3500$ euros
+  porque:
+    es: Falta restar el valor residual.
+    en: The residual value must be subtracted.
+- texto:
+    es: $4000$ euros
+    en: $4000$ euros
+  porque:
+    es: El valor residual se resta, no se suma.
+    en: The residual value is subtracted, not added.
+- texto:
+    es: $18\,000$ euros
+    en: $18\,000$ euros
+  porque:
+    es: Es el total que se amortiza, no lo de un año.
+    en: That is the total depreciated, not one year's.
+pistas:
+- es: ¿Qué parte del precio se pierde de verdad?
+  en: Which part of the price is really lost?
+explicacion:
+  es: '[[amortizacion|Cuota]] = (precio − valor residual) / años = $3000$ €.'
+  en: '[[amortizacion|Yearly charge]] = (price − residual value) / years = €$3000$.'

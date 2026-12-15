@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cuentas-anuales
+enunciado:
+  es: ¿Para qué sirve que haya un Plan General de Contabilidad?
+  en: What is the point of a General Accounting Plan?
+opciones:
+- texto:
+    es: Para que el Estado apruebe los gastos de cada empresa
+    en: To have the state approve each business's expenses
+  porque:
+    es: 'No aprueba gastos: fija cómo se anotan.'
+    en: 'It does not approve expenses: it sets how to record them.'
+- texto:
+    es: Para que todas las empresas paguen el mismo impuesto
+    en: To make every business pay the same tax
+  porque:
+    es: El impuesto depende del beneficio.
+    en: Tax depends on profit.
+- texto:
+    es: Para poder comparar las cuentas de empresas distintas
+    en: To make different businesses' accounts comparable
+  correcta: true
+  porque:
+    es: Todas usan las mismas cuentas y formatos.
+    en: They all use the same accounts and formats.
+- texto:
+    es: Para evitar que las empresas tengan pérdidas
+    en: To prevent businesses from making losses
+  porque:
+    es: Las pérdidas se anotan, no se evitan así.
+    en: Losses are recorded, not prevented this way.
+pistas:
+- es: Imagina que cada empresa llevara las cuentas a su manera.
+  en: Imagine every business keeping accounts its own way.
+explicacion:
+  es: El PGC fija qué cuentas se usan y cómo se presentan. Ver [[cuentas-anuales|cuentas anuales]].
+  en: The plan sets which accounts are used and how they are presented. See [[cuentas-anuales|annual accounts]].

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- patrimonio
+enunciado:
+  es: Una ferretería tiene un local de $90\,000$ €, mercancía por $22\,000$ € y $8000$ € en el banco,
+    y debe $45\,000$ €. ¿Cuál es su patrimonio neto?
+  en: A hardware shop has premises worth €$90\,000$, goods worth €$22\,000$ and €$8000$ in the bank, and
+    owes €$45\,000$. What is its equity?
+opciones:
+- texto:
+    es: $45\,000$ euros
+    en: $45\,000$ euros
+  porque:
+    es: Falta contar el resto del activo.
+    en: The rest of the assets are missing.
+- texto:
+    es: $75\,000$ euros
+    en: $75\,000$ euros
+  correcta: true
+  porque:
+    es: $120\,000$ − $45\,000$.
+    en: $120\,000$ − $45\,000$.
+- texto:
+    es: $120\,000$ euros
+    en: $120\,000$ euros
+  porque:
+    es: 'Es el activo: falta restar las deudas.'
+    en: 'That is total assets: the debts must be subtracted.'
+- texto:
+    es: $165\,000$ euros
+    en: $165\,000$ euros
+  porque:
+    es: Se han sumado las deudas en vez de restarlas.
+    en: The debts were added instead of subtracted.
+pistas:
+- es: Suma primero todo lo que tiene y lo que le deben.
+  en: First add up everything it has and is owed.
+explicacion:
+  es: '[[patrimonio|Patrimonio]] neto = activo − deudas = $120\,000$ − $45\,000$ = $75\,000$ €.'
+  en: '[[patrimonio|Equity]] = assets − debts = $120\,000$ − $45\,000$ = €$75\,000$.'

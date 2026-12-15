@@ -1,0 +1,46 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cuentas-anuales
+enunciado:
+  es: ¿En qué documento de las cuentas anuales se busca de dónde salió el efectivo del año y en qué se
+    usó?
+  en: Which document in the annual accounts tells you where the year's cash came from and how it was used?
+opciones:
+- texto:
+    es: Estado de cambios en el patrimonio neto
+    en: Statement of changes in equity
+  porque:
+    es: Explica cómo varía el patrimonio neto.
+    en: It explains how equity changes.
+- texto:
+    es: Balance
+    en: Balance sheet
+  porque:
+    es: El balance muestra el patrimonio en una fecha.
+    en: The balance sheet shows the position on a date.
+- texto:
+    es: Cuenta de pérdidas y ganancias
+    en: Income statement
+  porque:
+    es: Recoge los ingresos, los gastos y el resultado.
+    en: It covers income, expenses and profit.
+- texto:
+    es: Estado de flujos de efectivo
+    en: Cash flow statement
+  correcta: true
+  porque:
+    es: Sigue los movimientos de dinero.
+    en: It tracks movements of cash.
+- texto:
+    es: Memoria
+    en: Notes to the accounts
+  porque:
+    es: Amplía y explica los demás documentos.
+    en: The notes expand on and explain the other documents.
+pistas:
+- es: ¿Es una foto, el resultado del año, el dinero o una explicación?
+  en: Is it a snapshot, the year's result, the cash or an explanation?
+explicacion:
+  es: Las [[cuentas-anuales|cuentas anuales]] son cinco documentos, y cada uno responde a una pregunta.
+  en: The [[cuentas-anuales|annual accounts]] are five documents, each answering one question.

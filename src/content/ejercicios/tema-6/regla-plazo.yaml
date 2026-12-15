@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- fuentes-de-financiacion
+- instrumentos-de-financiacion
+enunciado:
+  es: Una empresa va a comprar una nave que usará treinta años. ¿Qué financiación es la menos adecuada?
+  en: A business is going to buy a warehouse it will use for thirty years. Which finance is least suitable?
+opciones:
+- texto:
+    es: Una póliza de crédito a seis meses
+    en: A six-month credit line
+  correcta: true
+  porque:
+    es: Habría que devolverla mucho antes de que la nave rinda.
+    en: It would have to be repaid long before the warehouse pays off.
+- texto:
+    es: Las reservas de otros años
+    en: Reserves from past years
+  porque:
+    es: Es dinero propio.
+    en: It is the business's own money.
+- texto:
+    es: Un préstamo a veinte años
+    en: A twenty-year loan
+  porque:
+    es: El plazo se parece a la vida del bien.
+    en: The term is close to the life of the asset.
+- texto:
+    es: Una ampliación de capital
+    en: A capital increase
+  porque:
+    es: No hay que devolverla.
+    en: It need not be repaid.
+pistas:
+- es: ¿Cuándo habría que devolver cada una?
+  en: When would each one have to be repaid?
+explicacion:
+  es: Lo que dura mucho se financia a largo plazo. Ver [[fuentes-de-financiacion|fuentes de financiación]].
+  en: What lasts a long time is financed long-term. See [[fuentes-de-financiacion|sources of finance]].

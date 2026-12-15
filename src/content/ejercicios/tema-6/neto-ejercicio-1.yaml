@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- cuenta-de-perdidas-y-ganancias
+enunciado:
+  es: Ventas, $90\,000$ €; compras, $30\,000$ €; personal, $35\,000$ €; suministros, $5000$ €; amortización,
+    $4000$ €; intereses, $2000$ €. El impuesto es del $25\ \%$. ¿Cuál es el beneficio neto?
+  en: Sales, €$90\,000$; purchases, €$30\,000$; staff, €$35\,000$; utilities, €$5000$; depreciation, €$4000$;
+    interest, €$2000$. Tax is $25\ \%$. What is the net profit?
+opciones:
+- texto:
+    es: $3500$ euros
+    en: $3500$ euros
+  porque:
+    es: Eso es el impuesto.
+    en: That is the tax.
+- texto:
+    es: $10\,500$ euros
+    en: $10\,500$ euros
+  correcta: true
+  porque:
+    es: $14\,000$ menos el 25 %.
+    en: $14\,000$ minus 25%.
+- texto:
+    es: $12\,000$ euros
+    en: $12\,000$ euros
+  porque:
+    es: Faltan los intereses.
+    en: Interest is missing.
+- texto:
+    es: $14\,000$ euros
+    en: $14\,000$ euros
+  porque:
+    es: Falta restar el impuesto.
+    en: Tax must still be subtracted.
+pistas:
+- es: 'Ve por escalones: explotación, intereses, impuesto.'
+  en: 'Go step by step: operations, interest, tax.'
+explicacion:
+  es: BAII $16\,000$ €; BAI $14\,000$ €; neto, $14\,000$ · 0,75 = $10\,500$ €. Ver [[cuenta-de-perdidas-y-ganancias|cuenta
+    de pérdidas y ganancias]].
+  en: EBIT €$16\,000$; profit before tax €$14\,000$; net, $14\,000$ · 0,75 = €$10\,500$. See [[cuenta-de-perdidas-y-ganancias|income
+    statement]].

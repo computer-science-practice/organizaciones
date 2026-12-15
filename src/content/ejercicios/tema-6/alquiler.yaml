@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- balance
+enunciado:
+  es: ¿Verdadero o falso? El local que una empresa tiene alquilado aparece en su activo no corriente.
+  en: True or false? The premises a business rents appear in its non-current assets.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: ¿De quién es el local?
+  en: Who owns the premises?
+explicacion:
+  es: 'Falso. El local es de otra persona: el [[balance|balance]] recoge lo que la empresa tiene. Si debe
+    algún mes de alquiler, esa deuda sí va en el pasivo corriente.'
+  en: 'False. The premises belong to someone else: the [[balance|balance sheet]] records what the business
+    has. If it owes rent, that debt does go in current liabilities.'

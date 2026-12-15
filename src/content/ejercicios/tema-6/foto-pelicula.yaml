@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cuenta-de-perdidas-y-ganancias
+- balance
+enunciado:
+  es: ¿Qué documento responde a "cuánto ganó la empresa el año pasado"?
+  en: Which document answers "how much did the business earn last year"?
+opciones:
+- texto:
+    es: El activo corriente del balance
+    en: The current assets on the balance sheet
+  porque:
+    es: Es lo que tiene un día, no lo que ganó en un año.
+    en: That is what it has on one day, not what it earned in a year.
+- texto:
+    es: La lista de facturas sin cobrar
+    en: The list of unpaid invoices
+  porque:
+    es: Solo dice lo que deben los clientes.
+    en: It only shows what customers owe.
+- texto:
+    es: El presupuesto del año siguiente
+    en: Next year's budget
+  porque:
+    es: Es una previsión, no lo que pasó.
+    en: It is a forecast, not what happened.
+- texto:
+    es: La cuenta de pérdidas y ganancias
+    en: The income statement
+  correcta: true
+  porque:
+    es: Recoge ingresos y gastos de todo el año.
+    en: It covers the whole year's income and expenses.
+pistas:
+- es: Busca la película, no la foto.
+  en: Look for the film, not the photograph.
+explicacion:
+  es: La [[cuenta-de-perdidas-y-ganancias|cuenta de pérdidas y ganancias]] recoge un periodo; el [[balance|balance]],
+    un instante.
+  en: The [[cuenta-de-perdidas-y-ganancias|income statement]] covers a period; the [[balance|balance sheet]],
+    an instant.

@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- balance
+enunciado:
+  es: ¿Verdadero o falso? Una empresa con pérdidas tiene un balance en el que el activo no coincide con
+    la suma de patrimonio neto y pasivo.
+  en: True or false? A business making losses has a balance sheet in which assets do not equal equity
+    plus liabilities.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: ¿A qué masa van las pérdidas?
+  en: Which group do losses go to?
+explicacion:
+  es: 'Falso. Los dos lados del [[balance|balance]] siempre suman lo mismo: las pérdidas reducen el patrimonio
+    neto.'
+  en: 'False. The two sides of the [[balance|balance sheet]] always match: losses reduce equity.'

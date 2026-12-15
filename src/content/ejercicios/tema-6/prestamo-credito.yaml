@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- instrumentos-de-financiacion
+enunciado:
+  es: Una empresa necesita $10\,000$ € durante tres meses. Puede pedir un préstamo de $40\,000$ € al $6\
+    \%$ anual o una póliza de crédito con límite de $40\,000$ € al $8\ \%$ anual. Sin comisiones, ¿qué
+    le sale más barato en esos tres meses?
+  en: A business needs €$10\,000$ for three months. It can take a €$40\,000$ loan at $6\ \%$ a year or
+    a credit line with a €$40\,000$ limit at $8\ \%$ a year. With no fees, which is cheaper over those
+    three months?
+opciones:
+- texto:
+    es: 'El crédito: $200$ € frente a $600$ €'
+    en: 'The credit line: €$200$ against €$600$'
+  correcta: true
+  porque:
+    es: Solo paga por lo que usa.
+    en: It only pays for what it uses.
+- texto:
+    es: 'El préstamo: $600$ € frente a $800$ €'
+    en: 'The loan: €$600$ against €$800$'
+  porque:
+    es: En el crédito no se paga por todo el límite.
+    en: With the credit line you do not pay on the whole limit.
+- texto:
+    es: 'El préstamo: $150$ € frente a $200$ €'
+    en: 'The loan: €$150$ against €$200$'
+  porque:
+    es: En el préstamo se pagan intereses por todo lo recibido.
+    en: With the loan, interest is paid on everything received.
+- texto:
+    es: Cuestan lo mismo, porque el importe es igual
+    en: They cost the same, since the amount is equal
+  porque:
+    es: Ni el tipo ni la cantidad que paga intereses coinciden.
+    en: Neither the rate nor the amount bearing interest is the same.
+pistas:
+- es: ¿Sobre qué cantidad se pagan intereses en cada caso?
+  en: On what amount is interest paid in each case?
+explicacion:
+  es: 'Préstamo: $40\,000$ · 0,06 · 3/12 = $600$ €. Crédito: $10\,000$ · 0,08 · 3/12 = $200$ €. Ver [[instrumentos-de-financiacion|instrumentos
+    de financiación]].'
+  en: 'Loan: $40\,000$ · 0,06 · 3/12 = €$600$. Credit line: $10\,000$ · 0,08 · 3/12 = €$200$. See [[instrumentos-de-financiacion|financing
+    instruments]].'

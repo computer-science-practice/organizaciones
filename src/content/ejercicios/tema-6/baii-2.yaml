@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- cuenta-de-perdidas-y-ganancias
+enunciado:
+  es: Ventas, $240\,000$ €; compras, $110\,000$ €; personal, $80\,000$ €; suministros, $12\,000$ €; amortización,
+    $18\,000$ €; intereses, $4000$ €. El impuesto es del $25\ \%$. ¿Cuál es el resultado de explotación
+    (BAII)?
+  en: Sales, €$240\,000$; purchases, €$110\,000$; staff, €$80\,000$; utilities, €$12\,000$; depreciation,
+    €$18\,000$; interest, €$4000$. Tax is $25\ \%$. What is the operating profit (EBIT)?
+opciones:
+- texto:
+    es: $12\,000$ euros
+    en: $12\,000$ euros
+  porque:
+    es: Es el beneficio neto.
+    en: That is net profit.
+- texto:
+    es: $16\,000$ euros
+    en: $16\,000$ euros
+  porque:
+    es: Los intereses no son gastos de explotación.
+    en: Interest is not an operating expense.
+- texto:
+    es: $20\,000$ euros
+    en: $20\,000$ euros
+  correcta: true
+  porque:
+    es: Ventas menos todos los gastos de la actividad.
+    en: Sales minus all operating expenses.
+- texto:
+    es: $38\,000$ euros
+    en: $38\,000$ euros
+  porque:
+    es: La amortización también es un gasto de explotación.
+    en: Depreciation is an operating expense too.
+pistas:
+- es: ¿Qué gastos son de la actividad y cuáles de las deudas?
+  en: Which expenses come from the activity and which from debts?
+explicacion:
+  es: 'BAII = $20\,000$ €: se restan compras, personal, suministros y amortización, pero no los intereses.
+    Ver [[cuenta-de-perdidas-y-ganancias|cuenta de pérdidas y ganancias]].'
+  en: 'EBIT = €$20\,000$: purchases, staff, utilities and depreciation are subtracted, but not interest.
+    See [[cuenta-de-perdidas-y-ganancias|income statement]].'

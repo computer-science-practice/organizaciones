@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- patrimonio
+enunciado:
+  es: Una academia tiene equipos por $16\,000$ €, le deben $5000$ €, guarda $4000$ € en el banco y debe
+    $9000$ €. ¿Cuál es su patrimonio neto?
+  en: An academy has equipment worth €$16\,000$, is owed €$5000$, keeps €$4000$ in the bank and owes €$9000$.
+    What is its equity?
+opciones:
+- texto:
+    es: $7000$ euros
+    en: $7000$ euros
+  porque:
+    es: Falta contar el resto del activo.
+    en: The rest of the assets are missing.
+- texto:
+    es: $16\,000$ euros
+    en: $16\,000$ euros
+  correcta: true
+  porque:
+    es: $25\,000$ − $9000$.
+    en: $25\,000$ − $9000$.
+- texto:
+    es: $25\,000$ euros
+    en: $25\,000$ euros
+  porque:
+    es: 'Es el activo: falta restar las deudas.'
+    en: 'That is total assets: the debts must be subtracted.'
+- texto:
+    es: $34\,000$ euros
+    en: $34\,000$ euros
+  porque:
+    es: Se han sumado las deudas en vez de restarlas.
+    en: The debts were added instead of subtracted.
+pistas:
+- es: Suma primero todo lo que tiene y lo que le deben.
+  en: First add up everything it has and is owed.
+explicacion:
+  es: '[[patrimonio|Patrimonio]] neto = activo − deudas = $25\,000$ − $9000$ = $16\,000$ €.'
+  en: '[[patrimonio|Equity]] = assets − debts = $25\,000$ − $9000$ = €$16\,000$.'

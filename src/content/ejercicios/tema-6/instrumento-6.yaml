@@ -1,0 +1,61 @@
+tipo: test
+dificultad: media
+conceptos:
+- instrumentos-de-financiacion
+enunciado:
+  es: Una empresa divide una deuda de 50 millones en títulos que compran miles de inversores. ¿Qué instrumento
+    usa?
+  en: A business splits a €50 million debt into securities bought by thousands of investors. Which instrument
+    is it using?
+opciones:
+- texto:
+    es: Factoring
+    en: Factoring
+  porque:
+    es: En el factoring se ceden las facturas a una empresa que las gestiona.
+    en: In factoring, invoices are assigned to a firm that manages them.
+- texto:
+    es: Póliza de crédito
+    en: Credit line
+  porque:
+    es: En el crédito hay un límite y se paga por lo usado.
+    en: A credit line has a limit and you pay for what you use.
+- texto:
+    es: Empréstito
+    en: Bond issue
+  correcta: true
+  porque:
+    es: Vende obligaciones.
+    en: It sells bonds.
+- texto:
+    es: Leasing
+    en: Leasing (with purchase option)
+  porque:
+    es: El leasing es un alquiler con opción de compra.
+    en: Leasing is renting with an option to buy.
+- texto:
+    es: Renting
+    en: Operating rental
+  porque:
+    es: El renting es un alquiler con mantenimiento y sin opción de compra.
+    en: An operating rental includes maintenance and has no purchase option.
+- texto:
+    es: Descuento comercial
+    en: Trade bill discounting
+  porque:
+    es: En el descuento, el banco adelanta cobros aplazados.
+    en: In discounting, the bank advances deferred receipts.
+- texto:
+    es: Préstamo
+    en: Loan
+  porque:
+    es: En el préstamo se recibe todo de golpe y se devuelve en cuotas.
+    en: With a loan you receive it all at once and repay in instalments.
+pistas:
+- es: ¿Se alquila, se presta, se adelanta un cobro o se venden títulos?
+  en: Is something rented, lent, a receipt advanced or securities sold?
+explicacion:
+  es: 'Cada [[instrumentos-de-financiacion|instrumento]] resuelve una necesidad: un bien, dinero de golpe,
+    un colchón o adelantar cobros.'
+  en: 'Each [[instrumentos-de-financiacion|instrument]] meets a need: an asset, a lump sum, a cushion
+    or advancing receipts.'

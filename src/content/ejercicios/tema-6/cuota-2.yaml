@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- amortizacion
+enunciado:
+  es: Una impresora industrial cuesta $50\,000$ €, durará $9$ años y después se venderá por $5000$ €.
+    ¿Cuál es la cuota anual de amortización lineal?
+  en: An industrial printer costs €$50\,000$, will last $9$ years and will then be sold for €$5000$. What
+    is the yearly straight-line depreciation?
+opciones:
+- texto:
+    es: $5000$ euros
+    en: $5000$ euros
+  correcta: true
+  porque:
+    es: ($50\,000$ − $5000$) / 9.
+    en: ($50\,000$ − $5000$) / 9.
+- texto:
+    es: $5556$ euros
+    en: $5556$ euros
+  porque:
+    es: Falta restar el valor residual.
+    en: The residual value must be subtracted.
+- texto:
+    es: $6111$ euros
+    en: $6111$ euros
+  porque:
+    es: El valor residual se resta, no se suma.
+    en: The residual value is subtracted, not added.
+- texto:
+    es: $45\,000$ euros
+    en: $45\,000$ euros
+  porque:
+    es: Es el total que se amortiza, no lo de un año.
+    en: That is the total depreciated, not one year's.
+pistas:
+- es: ¿Qué parte del precio se pierde de verdad?
+  en: Which part of the price is really lost?
+explicacion:
+  es: '[[amortizacion|Cuota]] = (precio − valor residual) / años = $5000$ €.'
+  en: '[[amortizacion|Yearly charge]] = (price − residual value) / years = €$5000$.'

@@ -1,0 +1,52 @@
+tipo: test
+dificultad: media
+conceptos:
+- balance
+enunciado:
+  es: '**Salas Enigma, SL** presenta estos datos a 31 de diciembre: mobiliario, $41\,000$ €; ordenadores,
+    $8000$ €; programas informáticos, $5000$ €; mercancía en el almacén, $1000$ €; facturas pendientes
+    de cobrar, $3000$ €; cuenta en el banco, $12\,000$ €; préstamo que vence en más de un año, $22\,000$
+    €; cuotas del préstamo que vencen este año, $7000$ €; facturas pendientes de pagar a proveedores,
+    $2000$ €; impuestos pendientes de pagar, $1000$ €.
+
+
+    ¿Cuánto suma su activo corriente?'
+  en: '**Salas Enigma, SL** has these figures at 31 December: furniture, €$41\,000$; computers, €$8000$;
+    software, €$5000$; goods in the warehouse, €$1000$; invoices to be collected, €$3000$; bank account,
+    €$12\,000$; loan due in more than one year, €$22\,000$; loan instalments due this year, €$7000$; supplier
+    invoices to be paid, €$2000$; taxes to be paid, €$1000$.
+
+
+    What are its total current assets?'
+opciones:
+- texto:
+    es: $15\,000$ euros
+    en: $15\,000$ euros
+  porque:
+    es: Faltan las existencias.
+    en: Inventory is missing.
+- texto:
+    es: $16\,000$ euros
+    en: $16\,000$ euros
+  correcta: true
+  porque:
+    es: $1000$ + $3000$ + $12\,000$.
+    en: $1000$ + $3000$ + $12\,000$.
+- texto:
+    es: $54\,000$ euros
+    en: $54\,000$ euros
+  porque:
+    es: Es el activo no corriente.
+    en: Those are non-current assets.
+- texto:
+    es: $70\,000$ euros
+    en: $70\,000$ euros
+  porque:
+    es: 'Es el activo total: incluye lo que dura más de un año.'
+    en: 'That is total assets: it includes what lasts over a year.'
+pistas:
+- es: ¿Qué se convertirá en dinero en menos de un año?
+  en: What will become cash within a year?
+explicacion:
+  es: Activo corriente = existencias + realizable + disponible = $16\,000$ €. Ver [[balance|balance]].
+  en: Current assets = inventory + receivables + cash = €$16\,000$. See [[balance|balance sheet]].

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- patrimonio
+enunciado:
+  es: Una librería espera cobrar $600$ € de un colegio. ¿Qué es esa cantidad en su patrimonio?
+  en: A bookshop expects to collect €$600$ from a school. What is that amount in its net worth position?
+opciones:
+- texto:
+    es: Un bien
+    en: An asset it owns
+  porque:
+    es: 'Todavía no lo tiene: se lo deben.'
+    en: 'It does not have it yet: it is owed.'
+- texto:
+    es: Un gasto
+    en: An expense
+  porque:
+    es: 'No ha consumido nada: está pendiente de cobrar.'
+    en: 'It has used nothing: it is waiting to be paid.'
+- texto:
+    es: Un derecho
+    en: A right
+  correcta: true
+  porque:
+    es: Es dinero que le deben.
+    en: It is money owed to it.
+- texto:
+    es: Una obligación
+    en: An obligation
+  porque:
+    es: Obligación es lo que la librería debe a otros.
+    en: An obligation is what the bookshop owes others.
+pistas:
+- es: ¿La librería lo tiene, se lo deben o lo debe?
+  en: Does the bookshop have it, is it owed to it, or does it owe it?
+explicacion:
+  es: El [[patrimonio|patrimonio]] reúne bienes (lo que tiene), derechos (lo que le deben) y obligaciones
+    (lo que debe).
+  en: '[[patrimonio|Net worth]] brings together assets owned, rights (what it is owed) and obligations
+    (what it owes).'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- amortizacion
+enunciado:
+  es: Una empresa anota $5000$ € de amortización. ¿Qué efecto tiene?
+  en: A business records €$5000$ of depreciation. What effect does it have?
+opciones:
+- texto:
+    es: No cambia el beneficio, pero salen 5000 €
+    en: Profit does not change, but €5000 leaves
+  porque:
+    es: 'Es un gasto: sí baja el beneficio.'
+    en: 'It is an expense: profit does fall.'
+- texto:
+    es: Sube el beneficio, porque la empresa retiene dinero
+    en: Profit rises, because the business retains money
+  porque:
+    es: Retener dinero no lo convierte en ingreso.
+    en: Retaining money does not make it income.
+- texto:
+    es: Baja el beneficio y salen 5000 € del banco
+    en: Profit falls and €5000 leaves the bank
+  porque:
+    es: El dinero salió al comprar el bien.
+    en: The money left when the asset was bought.
+- texto:
+    es: Baja el beneficio, pero no sale dinero del banco
+    en: Profit falls, but no money leaves the bank
+  correcta: true
+  porque:
+    es: Es un gasto que no es un pago.
+    en: It is an expense that is not a payment.
+pistas:
+- es: ¿A quién se paga la amortización?
+  en: Who is depreciation paid to?
+explicacion:
+  es: 'La [[amortizacion|amortización]] reparte un coste ya pagado: es gasto, pero no pago.'
+  en: '[[amortizacion|Depreciation]] spreads a cost already paid: it is an expense but not a payment.'

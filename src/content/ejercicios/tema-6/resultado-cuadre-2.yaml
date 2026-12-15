@@ -1,0 +1,57 @@
+tipo: test
+dificultad: alta
+conceptos:
+- balance
+- patrimonio
+enunciado:
+  es: '**Tueste Norte, SL** presenta estos datos a 31 de diciembre, se creó con un capital de $5000$ €
+    y no tiene reservas: mobiliario, $32\,000$ €; ordenadores, $6000$ €; programas informáticos, $2000$
+    €; mercancía en el almacén, $24\,000$ €; facturas pendientes de cobrar, $9000$ €; cuenta en el banco,
+    $4000$ €; préstamo que vence en más de un año, $30\,000$ €; cuotas del préstamo que vencen este año,
+    $8000$ €; facturas pendientes de pagar a proveedores, $26\,000$ €; impuestos pendientes de pagar,
+    $6000$ €.
+
+
+    ¿Cuál ha sido el resultado del ejercicio?'
+  en: '**Tueste Norte, SL** has these figures at 31 December, was set up with a capital of €$5000$ and
+    has no reserves: furniture, €$32\,000$; computers, €$6000$; software, €$2000$; goods in the warehouse,
+    €$24\,000$; invoices to be collected, €$9000$; bank account, €$4000$; loan due in more than one year,
+    €$30\,000$; loan instalments due this year, €$8000$; supplier invoices to be paid, €$26\,000$; taxes
+    to be paid, €$6000$.
+
+
+    What was the profit or loss for the year?'
+opciones:
+- texto:
+    es: $2000$ euros
+    en: $2000$ euros
+  correcta: true
+  porque:
+    es: $77\,000$ − $70\,000$ − $5000$.
+    en: $77\,000$ − $70\,000$ − $5000$.
+- texto:
+    es: $7000$ euros
+    en: $7000$ euros
+  porque:
+    es: 'Es el patrimonio neto: falta restar el capital.'
+    en: 'That is equity: the capital must be subtracted.'
+- texto:
+    es: $32\,000$ euros
+    en: $32\,000$ euros
+  porque:
+    es: Falta restar la deuda a largo plazo.
+    en: Long-term debt must also be subtracted.
+- texto:
+    es: $42\,000$ euros
+    en: $42\,000$ euros
+  porque:
+    es: Falta restar las deudas a corto plazo.
+    en: Short-term debts must also be subtracted.
+pistas:
+- es: El resultado es lo que falta para que los dos lados sumen lo mismo.
+  en: The profit is what is missing for both sides to match.
+explicacion:
+  es: 'Activo, $77\,000$ €; pasivo, $70\,000$ €. Patrimonio neto: $7000$ €. Sin el capital quedan $2000$
+    €. Ver [[balance|balance]].'
+  en: 'Assets, €$77\,000$; liabilities, €$70\,000$. Equity: €$7000$. Without the capital, €$2000$ remain.
+    See [[balance|balance sheet]].'
