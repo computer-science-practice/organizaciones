@@ -9,27 +9,27 @@ enunciado:
     it €$11$. How many classes must it give to avoid losing money?
 opciones:
 - texto:
-    es: $391$ unidades
-    en: $391$ units
+    es: $391$ clases
+    en: $391$ classes
   porque:
     es: El coste variable se resta, no se suma.
     en: The variable cost is subtracted, not added.
 - texto:
-    es: $514$ unidades
-    en: $514$ units
+    es: $514$ clases
+    en: $514$ classes
   porque:
     es: Falta restar el coste variable.
     en: The variable cost must be subtracted.
 - texto:
-    es: $750$ unidades
-    en: $750$ units
+    es: $750$ clases
+    en: $750$ classes
   correcta: true
   porque:
     es: $18\,000$ / (35 − 11).
     en: $18\,000$ / (35 − 11).
 - texto:
-    es: $1636$ unidades
-    en: $1636$ units
+    es: $1636$ clases
+    en: $1636$ classes
   porque:
     es: Se ha dividido entre el coste, no entre el margen.
     en: It was divided by the cost, not the margin.

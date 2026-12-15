@@ -27,11 +27,11 @@ opciones:
     es: La marca protege el nombre o signo.
     en: A trademark protects the name or sign.
 - texto:
-    es: Derechos de autor
-    en: Copyright
+    es: Propiedad intelectual
+    en: Intellectual property
   porque:
-    es: Los derechos de autor protegen obras y programas.
-    en: Copyright protects works and programs.
+    es: La propiedad intelectual protege obras y programas.
+    en: Intellectual property protects works and programs.
 - texto:
     es: Diseño industrial
     en: Industrial design

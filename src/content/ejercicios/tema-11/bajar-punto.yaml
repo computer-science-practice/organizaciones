@@ -19,8 +19,8 @@ opciones:
     es: Sube los costes fijos.
     en: It raises fixed costs.
 - texto:
-    es: Alquilar una máquina por horas en vez de mantener una propia
-    en: Renting a machine by the hour instead of running its own
+    es: Mudarse a un local igual con un alquiler más bajo
+    en: Moving to similar premises with a lower rent
   correcta: true
   porque:
     es: Baja los costes fijos.
