@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- marketing
+enunciado:
+  es: ¿Cuál de estas NO es una de las cuatro variables del marketing mix?
+  en: Which of these is NOT one of the four marketing mix variables?
+opciones:
+- texto:
+    es: Distribución
+    en: Place
+  porque:
+    es: 'Es una de las cuatro: en inglés, place.'
+    en: It is one of the four.
+- texto:
+    es: Comunicación
+    en: Promotion
+  porque:
+    es: 'Es una de las cuatro: en inglés, promotion.'
+    en: It is one of the four.
+- texto:
+    es: Proceso
+    en: Process
+  correcta: true
+  porque:
+    es: No está entre las cuatro.
+    en: It is not among the four.
+- texto:
+    es: Precio
+    en: Price
+  porque:
+    es: Es una de las cuatro.
+    en: It is one of the four.
+pistas:
+- es: Qué, cuánto, dónde y cómo se cuenta.
+  en: What, how much, where and how it is told.
+explicacion:
+  es: El [[marketing|marketing]] mix son producto, precio, distribución y comunicación.
+  en: The [[marketing|marketing]] mix is product, price, place and promotion.

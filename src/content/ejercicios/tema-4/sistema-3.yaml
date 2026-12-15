@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- produccion
+enunciado:
+  es: ¿Qué sistema de producción usa una planta que potabiliza agua día y noche?
+  en: Which production system is used by a plant treating drinking water day and night?
+opciones:
+- texto:
+    es: Por proyecto
+    en: Project production
+  porque:
+    es: Por proyecto se hace una unidad única, a medida.
+    en: Project production makes a single, custom unit.
+- texto:
+    es: Proceso continuo
+    en: Continuous process
+  correcta: true
+  porque:
+    es: No se para y el producto es homogéneo.
+    en: It never stops and the product is homogeneous.
+- texto:
+    es: En serie
+    en: Mass production
+  porque:
+    es: En serie se hacen grandes cantidades de productos iguales.
+    en: Mass production makes large quantities of identical products.
+- texto:
+    es: Por lotes
+    en: Batch production
+  porque:
+    es: Por lotes se hacen series cortas de productos distintos.
+    en: Batch production makes short runs of different products.
+pistas:
+- es: Fíjate en cuántas unidades hace y en si son iguales.
+  en: Look at how many units it makes and whether they are identical.
+explicacion:
+  es: Los sistemas de [[produccion|producción]] se distinguen por el volumen y la variedad.
+  en: '[[produccion|Production]] systems differ in volume and variety.'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-financiera
+enunciado:
+  es: Una empresa gana mucho dinero con cada venta, pero cobra a los seis meses y no puede pagar las nóminas.
+    ¿Qué le falta?
+  en: A business makes a lot on each sale, but is paid after six months and cannot pay wages. What does
+    it lack?
+opciones:
+- texto:
+    es: Productividad
+    en: Productivity
+  porque:
+    es: No se habla de recursos ni de producción.
+    en: Nothing is said about resources or output.
+- texto:
+    es: Segmentación
+    en: Segmentation
+  porque:
+    es: Es una tarea de marketing.
+    en: That is a marketing task.
+- texto:
+    es: Liquidez
+    en: Liquidity
+  correcta: true
+  porque:
+    es: No puede pagar a tiempo.
+    en: It cannot pay on time.
+- texto:
+    es: Rentabilidad
+    en: Profitability
+  porque:
+    es: Gana mucho con cada venta.
+    en: It earns a lot on each sale.
+pistas:
+- es: Una cosa es ganar y otra tener el dinero a tiempo.
+  en: Earning is one thing; having the money on time is another.
+explicacion:
+  es: 'La [[funcion-financiera|función financiera]] vigila las dos: pagar a tiempo (liquidez) y que el
+    dinero rinda (rentabilidad).'
+  en: 'The [[funcion-financiera|finance function]] watches both: paying on time (liquidity) and earning
+    a return (profitability).'

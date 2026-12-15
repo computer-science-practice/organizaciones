@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- productividad
+enunciado:
+  es: Un taller monta $360$ sillas con $8$ personas. ¿Cuál es la productividad?
+  en: A workshop assembles $360$ chairs with $8$ people. What is the productivity?
+opciones:
+- texto:
+    es: $0{,}02$ sillas por persona
+    en: $0{,}02$ chairs per person
+  porque:
+    es: La división está al revés.
+    en: The division is the wrong way round.
+- texto:
+    es: $45$ sillas por persona
+    en: $45$ chairs per person
+  correcta: true
+  porque:
+    es: 360 / 8.
+    en: 360 / 8.
+- texto:
+    es: $352$ sillas por persona
+    en: $352$ chairs per person
+  porque:
+    es: Se ha restado en vez de dividir.
+    en: It was subtracted instead of divided.
+- texto:
+    es: $2880$ sillas por persona
+    en: $2880$ chairs per person
+  porque:
+    es: Se ha multiplicado en vez de dividir.
+    en: It was multiplied instead of divided.
+pistas:
+- es: ¿Cuánto sale de cada unidad de recurso?
+  en: How much comes out of each unit of resource?
+explicacion:
+  es: 'La [[productividad|productividad]] divide la producción entre los recursos empleados: 360 / 8.'
+  en: '[[productividad|Productivity]] divides output by the resources used: 360 / 8.'

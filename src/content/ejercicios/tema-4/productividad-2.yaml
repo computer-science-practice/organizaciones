@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- productividad
+enunciado:
+  es: Una lavandería lava $450$ kg de ropa en $12$ horas de máquina. ¿Cuál es la productividad?
+  en: A laundry washes $450$ kg of clothes in $12$ machine hours. What is the productivity?
+opciones:
+- texto:
+    es: $0{,}03$ kg por hora de máquina
+    en: $0{,}03$ kg per machine hour
+  porque:
+    es: La división está al revés.
+    en: The division is the wrong way round.
+- texto:
+    es: $37{,}50$ kg por hora de máquina
+    en: $37{,}50$ kg per machine hour
+  correcta: true
+  porque:
+    es: 450 / 12.
+    en: 450 / 12.
+- texto:
+    es: $438$ kg por hora de máquina
+    en: $438$ kg per machine hour
+  porque:
+    es: Se ha restado en vez de dividir.
+    en: It was subtracted instead of divided.
+- texto:
+    es: $5400$ kg por hora de máquina
+    en: $5400$ kg per machine hour
+  porque:
+    es: Se ha multiplicado en vez de dividir.
+    en: It was multiplied instead of divided.
+pistas:
+- es: ¿Cuánto sale de cada unidad de recurso?
+  en: How much comes out of each unit of resource?
+explicacion:
+  es: 'La [[productividad|productividad]] divide la producción entre los recursos empleados: 450 / 12.'
+  en: '[[productividad|Productivity]] divides output by the resources used: 450 / 12.'

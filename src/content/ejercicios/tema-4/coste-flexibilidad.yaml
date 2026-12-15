@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- produccion
+enunciado:
+  es: Un taller que hacía muebles a medida pasa a fabricar una sola mesa en serie. ¿Qué cambia?
+  en: A workshop that made custom furniture switches to mass-producing a single table. What changes?
+opciones:
+- texto:
+    es: Sube el coste por unidad y pierde flexibilidad
+    en: Unit cost rises and it loses flexibility
+  porque:
+    es: Al repetir, el coste baja.
+    en: Repetition lowers cost.
+- texto:
+    es: Baja el coste por unidad y pierde flexibilidad
+    en: Unit cost falls and it loses flexibility
+  correcta: true
+  porque:
+    es: Repetir abarata, pero cuesta cambiar de producto.
+    en: Repetition makes it cheaper, but changing product is harder.
+- texto:
+    es: Baja el coste por unidad y gana flexibilidad
+    en: Unit cost falls and it gains flexibility
+  porque:
+    es: La serie es rígida.
+    en: Mass production is rigid.
+- texto:
+    es: Sube el coste por unidad y gana flexibilidad
+    en: Unit cost rises and it gains flexibility
+  porque:
+    es: Eso ocurre al pasar a producir a medida.
+    en: That happens when moving to custom production.
+pistas:
+- es: ¿Qué pasa cuando se repite siempre lo mismo?
+  en: What happens when you always repeat the same thing?
+explicacion:
+  es: Cuanto más se repite la [[produccion|producción]], menor es el coste por unidad y menor la flexibilidad.
+  en: The more [[produccion|production]] is repeated, the lower the unit cost and the lower the flexibility.

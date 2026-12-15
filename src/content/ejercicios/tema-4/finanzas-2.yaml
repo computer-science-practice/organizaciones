@@ -1,0 +1,47 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-financiera
+enunciado:
+  es: ¿Cuáles de estas son decisiones de financiación?
+  en: Which of these are financing decisions?
+opciones:
+- texto:
+    es: Abrir un segundo local
+    en: Opening a second shop
+  porque:
+    es: 'Se gasta hoy para obtener rendimientos mañana: inversión.'
+    en: 'Spending today for returns tomorrow: investment.'
+- texto:
+    es: Comprar una furgoneta de reparto
+    en: Buying a delivery van
+  porque:
+    es: 'Es en qué se gasta el dinero: inversión.'
+    en: 'It is what the money is spent on: investment.'
+- texto:
+    es: Pedir un crédito al banco
+    en: Taking out bank credit
+  correcta: true
+  porque:
+    es: 'Es de dónde sale el dinero: financiación.'
+    en: 'It is where the money comes from: financing.'
+- texto:
+    es: No repartir el beneficio del año
+    en: Not distributing the year's profit
+  correcta: true
+  porque:
+    es: 'El beneficio guardado es una fuente de dinero: financiación.'
+    en: 'Retained profit is a source of money: financing.'
+- texto:
+    es: Pedir a los socios una aportación nueva
+    en: Asking partners for a new contribution
+  correcta: true
+  porque:
+    es: 'Es de dónde sale el dinero: financiación.'
+    en: 'It is where the money comes from: financing.'
+pistas:
+- es: ¿De dónde sale el dinero o en qué se usa?
+  en: Where does the money come from, or what is it used for?
+explicacion:
+  es: La [[funcion-financiera|función financiera]] decide en qué invertir y cómo financiarlo.
+  en: The [[funcion-financiera|finance function]] decides what to invest in and how to finance it.

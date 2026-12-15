@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- productividad
+enunciado:
+  es: Una panadería pasa de $400$ barras en $8$ horas a $510$ barras en $11$ horas. ¿Qué ha pasado?
+  en: A bakery goes from $400$ loaves in $8$ hours to $510$ loaves in $11$ hours. What has happened?
+opciones:
+- texto:
+    es: Produce más y es igual de productiva
+    en: It produces more and is equally productive
+  porque:
+    es: Habría hecho 550 barras en 11 horas.
+    en: It would have made 550 loaves in 11 hours.
+- texto:
+    es: Produce más y es más productiva
+    en: It produces more and is more productive
+  porque:
+    es: Las horas han crecido más que las barras.
+    en: Hours have grown more than loaves.
+- texto:
+    es: Produce menos y es menos productiva
+    en: It produces less and is less productive
+  porque:
+    es: La producción sube de 400 a 510.
+    en: Output rises from 400 to 510.
+- texto:
+    es: Produce más, pero es menos productiva
+    en: It produces more but is less productive
+  correcta: true
+  porque:
+    es: Pasa de 50 a unas 46 barras por hora.
+    en: It goes from 50 to about 46 loaves per hour.
+pistas:
+- es: Compara barras por hora, no barras.
+  en: Compare loaves per hour, not loaves.
+explicacion:
+  es: La [[productividad|productividad]] puede bajar aunque la producción suba, si los recursos crecen
+    más.
+  en: '[[productividad|Productivity]] can fall even if output rises, if resources grow more.'

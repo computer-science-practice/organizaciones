@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- marketing
+enunciado:
+  es: Una marca de relojes decide hacer la correa con material reciclado. ¿Qué variable del marketing
+    mix cambia?
+  en: A watch brand decides on making the strap from recycled material. Which marketing mix variable changes?
+opciones:
+- texto:
+    es: Producto
+    en: Product
+  correcta: true
+  porque:
+    es: Cambia lo que se vende.
+    en: It changes what is sold.
+- texto:
+    es: Comunicación
+    en: Promotion
+  porque:
+    es: La comunicación es cómo se da a conocer.
+    en: Promotion is how it is made known.
+- texto:
+    es: Precio
+    en: Price
+  porque:
+    es: El precio es cuánto se cobra y cómo.
+    en: The price is how much is charged and how.
+- texto:
+    es: Distribución
+    en: Distribution (place)
+  porque:
+    es: La distribución es cómo llega al cliente.
+    en: Distribution is how it reaches the customer.
+pistas:
+- es: ¿Cambia lo que se vende, lo que cuesta, cómo llega o cómo se conoce?
+  en: Does it change what is sold, what it costs, how it arrives or how it is known?
+explicacion:
+  es: Las 4 P del [[marketing|marketing]] son producto, precio, distribución y comunicación.
+  en: The 4 Ps of [[marketing|marketing]] are product, price, place and promotion.

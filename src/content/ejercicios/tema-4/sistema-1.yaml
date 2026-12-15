@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- produccion
+enunciado:
+  es: ¿Qué sistema de producción usa una cervecera que hace tiradas de ocho variedades?
+  en: Which production system is used by a brewery making runs of eight varieties?
+opciones:
+- texto:
+    es: Proceso continuo
+    en: Continuous process
+  porque:
+    es: El proceso continuo no se para y da un producto homogéneo.
+    en: A continuous process never stops and yields a homogeneous product.
+- texto:
+    es: Por proyecto
+    en: Project production
+  porque:
+    es: Por proyecto se hace una unidad única, a medida.
+    en: Project production makes a single, custom unit.
+- texto:
+    es: En serie
+    en: Mass production
+  porque:
+    es: En serie se hacen grandes cantidades de productos iguales.
+    en: Mass production makes large quantities of identical products.
+- texto:
+    es: Por lotes
+    en: Batch production
+  correcta: true
+  porque:
+    es: Series cortas de productos distintos.
+    en: Short runs of different products.
+pistas:
+- es: Fíjate en cuántas unidades hace y en si son iguales.
+  en: Look at how many units it makes and whether they are identical.
+explicacion:
+  es: Los sistemas de [[produccion|producción]] se distinguen por el volumen y la variedad.
+  en: '[[produccion|Production]] systems differ in volume and variety.'

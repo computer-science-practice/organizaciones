@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- productividad
+enunciado:
+  es: Una gestoría tramitó $800$ declaraciones con $10$ personas el año pasado y $924$ con $11$ este año.
+    ¿Cómo cambia la productividad por persona?
+  en: An accountancy office filed $800$ tax returns with $10$ people last year and $924$ with $11$ this
+    year. How does productivity per person change?
+opciones:
+- texto:
+    es: Sube un $15{,}5\ \%$
+    en: It rises by $15{,}5\ \%$
+  porque:
+    es: Esa es la variación de la producción total.
+    en: That is the change in total output.
+- texto:
+    es: Baja un $5{,}0\ \%$
+    en: It falls by $5{,}0\ \%$
+  porque:
+    es: El porcentaje es ese, pero en sentido contrario.
+    en: The percentage is right, but the direction is wrong.
+- texto:
+    es: Sube un $10{,}0\ \%$
+    en: It rises by $10{,}0\ \%$
+  porque:
+    es: Esa es la variación de la plantilla.
+    en: That is the change in staff.
+- texto:
+    es: Sube un $5{,}0\ \%$
+    en: It rises by $5{,}0\ \%$
+  correcta: true
+  porque:
+    es: Pasa de 80 a 84 por persona.
+    en: It goes from 80 to 84 per person.
+pistas:
+- es: Calcula la productividad de cada periodo y después compáralas.
+  en: Work out productivity for each period and then compare.
+explicacion:
+  es: 'La [[productividad|productividad]] divide la producción entre los recursos empleados: 800/10 =
+    80 y 924/11 = 84.'
+  en: '[[productividad|Productivity]] divides output by the resources used: 800/10 = 80 and 924/11 = 84.'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- recursos-humanos
+enunciado:
+  es: ¿Qué tarea de recursos humanos es asignar un compañero que guíe la primera semana?
+  en: Which human resources task is assigning a colleague to guide the first week?
+opciones:
+- texto:
+    es: Seleccionar
+    en: Selecting
+  porque:
+    es: Seleccionar es elegir entre las candidaturas.
+    en: Selecting means choosing among candidates.
+- texto:
+    es: Reclutar
+    en: Recruiting
+  porque:
+    es: Reclutar es atraer candidaturas.
+    en: Recruiting means attracting candidates.
+- texto:
+    es: Acoger y formar
+    en: Onboarding and training
+  correcta: true
+  porque:
+    es: Ayuda a integrarse.
+    en: It helps the person settle in.
+- texto:
+    es: Evaluar el desempeño
+    en: Appraising performance
+  porque:
+    es: Evaluar es valorar cómo trabaja cada persona.
+    en: Appraising means assessing how each person works.
+pistas:
+- es: ¿Todavía se busca gente, se elige, se integra o ya lleva tiempo?
+  en: Is the business still looking for people, choosing, integrating, or has the person been there a
+    while?
+explicacion:
+  es: El área de [[recursos-humanos|recursos humanos]] sigue a la persona desde que se planifica su puesto
+    hasta que se va.
+  en: The [[recursos-humanos|human resources]] area follows a person from the planning of their job until
+    they leave.

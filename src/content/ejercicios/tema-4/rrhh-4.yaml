@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- recursos-humanos
+enunciado:
+  es: ¿Qué tarea de recursos humanos es reunirse cada año para comentar cómo ha ido el trabajo?
+  en: Which human resources task is meeting every year to discuss how work has gone?
+opciones:
+- texto:
+    es: Seleccionar
+    en: Selecting
+  porque:
+    es: Seleccionar es elegir entre las candidaturas.
+    en: Selecting means choosing among candidates.
+- texto:
+    es: Evaluar el desempeño
+    en: Appraising performance
+  correcta: true
+  porque:
+    es: Valora el trabajo y da una devolución.
+    en: It assesses the work and gives feedback.
+- texto:
+    es: Reclutar
+    en: Recruiting
+  porque:
+    es: Reclutar es atraer candidaturas.
+    en: Recruiting means attracting candidates.
+- texto:
+    es: Acoger y formar
+    en: Onboarding and training
+  porque:
+    es: Acoger y formar es integrar y enseñar.
+    en: Onboarding and training means integrating and teaching.
+pistas:
+- es: ¿Todavía se busca gente, se elige, se integra o ya lleva tiempo?
+  en: Is the business still looking for people, choosing, integrating, or has the person been there a
+    while?
+explicacion:
+  es: El área de [[recursos-humanos|recursos humanos]] sigue a la persona desde que se planifica su puesto
+    hasta que se va.
+  en: The [[recursos-humanos|human resources]] area follows a person from the planning of their job until
+    they leave.

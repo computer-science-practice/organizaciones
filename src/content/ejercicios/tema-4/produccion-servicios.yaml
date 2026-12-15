@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- produccion
+enunciado:
+  es: ¿Verdadero o falso? Una empresa de servicios, como una aseguradora, no tiene área de producción.
+  en: True or false? A service business, such as an insurer, has no production area.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: ¿Quién presta el servicio?
+  en: Who provides the service?
+explicacion:
+  es: 'Falso. También hay [[produccion|producción]] u operaciones en los servicios: en una aseguradora,
+    tramitar pólizas y siniestros.'
+  en: 'False. Services have [[produccion|production]] or operations too: in an insurer, processing policies
+    and claims.'

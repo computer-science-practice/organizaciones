@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- productividad
+enunciado:
+  es: Un almacén preparó $1200$ pedidos con $8$ personas en mayo y $1350$ con $10$ en junio. ¿Cómo cambia
+    la productividad por persona?
+  en: A warehouse prepared $1200$ orders with $8$ people in May and $1350$ with $10$ in June. How does
+    productivity per person change?
+opciones:
+- texto:
+    es: Baja un $10{,}0\ \%$
+    en: It falls by $10{,}0\ \%$
+  correcta: true
+  porque:
+    es: Pasa de 150 a 135 por persona.
+    en: It goes from 150 to 135 per person.
+- texto:
+    es: Sube un $25{,}0\ \%$
+    en: It rises by $25{,}0\ \%$
+  porque:
+    es: Esa es la variación de la plantilla.
+    en: That is the change in staff.
+- texto:
+    es: Sube un $10{,}0\ \%$
+    en: It rises by $10{,}0\ \%$
+  porque:
+    es: El porcentaje es ese, pero en sentido contrario.
+    en: The percentage is right, but the direction is wrong.
+- texto:
+    es: Sube un $12{,}5\ \%$
+    en: It rises by $12{,}5\ \%$
+  porque:
+    es: Esa es la variación de la producción total.
+    en: That is the change in total output.
+pistas:
+- es: Calcula la productividad de cada periodo y después compáralas.
+  en: Work out productivity for each period and then compare.
+explicacion:
+  es: 'La [[productividad|productividad]] divide la producción entre los recursos empleados: 1200/8 =
+    150 y 1350/10 = 135.'
+  en: '[[productividad|Productivity]] divides output by the resources used: 1200/8 = 150 and 1350/10 =
+    135.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- areas-funcionales
+enunciado:
+  es: En una fábrica de helados, ¿qué área se encarga de negociar un préstamo con un banco?
+  en: In an ice cream factory, which area is in charge of negotiating a loan with a bank?
+opciones:
+- texto:
+    es: Finanzas
+    en: Finance
+  correcta: true
+  porque:
+    es: Busca de dónde sale el dinero.
+    en: It finds where the money comes from.
+- texto:
+    es: Marketing y ventas
+    en: Marketing and sales
+  porque:
+    es: Marketing estudia a los clientes y llega hasta ellos.
+    en: Marketing studies customers and reaches them.
+- texto:
+    es: Producción
+    en: Production
+  porque:
+    es: Producción hace el producto o presta el servicio.
+    en: Production makes the product or provides the service.
+- texto:
+    es: Recursos humanos
+    en: Human resources
+  porque:
+    es: Recursos humanos se ocupa de las personas que trabajan.
+    en: Human resources looks after the people who work there.
+pistas:
+- es: ¿Trata de hacer el producto, de los clientes, de la plantilla o del dinero?
+  en: Is it about making the product, customers, staff or money?
+explicacion:
+  es: Las cuatro grandes [[areas-funcionales|áreas funcionales]] son producción, marketing, recursos humanos
+    y finanzas.
+  en: The four main [[areas-funcionales|functional areas]] are production, marketing, human resources
+    and finance.

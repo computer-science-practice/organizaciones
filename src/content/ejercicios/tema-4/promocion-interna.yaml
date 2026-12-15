@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- recursos-humanos
+- motivacion
+enunciado:
+  es: Una empresa ofrece primero sus vacantes a quienes ya trabajan en ella. ¿Qué consigue, además de
+    reclutar?
+  en: A business offers its vacancies first to those who already work there. What does it achieve besides
+    recruiting?
+opciones:
+- texto:
+    es: Traer ideas nuevas de fuera de la organización
+    en: Bringing in new ideas from outside the organisation
+  porque:
+    es: Eso lo da el reclutamiento externo.
+    en: That comes from external recruitment.
+- texto:
+    es: Motivar, porque la plantilla ve que puede crecer
+    en: Motivation, because staff see they can grow
+  correcta: true
+  porque:
+    es: Crecer es un factor motivador.
+    en: Growth is a motivator.
+- texto:
+    es: Ahorrarse la selección, que ya no hace falta
+    en: Skipping selection, which is no longer needed
+  porque:
+    es: Hay que elegir igualmente entre quienes se presenten.
+    en: You still have to choose among applicants.
+- texto:
+    es: Eliminar un factor de higiene que fallaba
+    en: Fixing a failing hygiene factor
+  porque:
+    es: La promoción es un motivador, no higiene.
+    en: Promotion is a motivator, not hygiene.
+pistas:
+- es: Recuerda los dos tipos de factores de Herzberg.
+  en: Remember Herzberg's two types of factor.
+explicacion:
+  es: La promoción interna es reclutar dentro y, según Herzberg, un motivador. Ver [[recursos-humanos|recursos
+    humanos]].
+  en: Internal promotion means recruiting from within and, according to Herzberg, is a motivator. See
+    [[recursos-humanos|human resources]].

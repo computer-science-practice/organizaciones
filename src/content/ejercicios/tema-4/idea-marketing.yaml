@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- marketing
+enunciado:
+  es: ¿Qué empresa aplica mejor la idea de marketing?
+  en: Which business best applies the marketing idea?
+opciones:
+- texto:
+    es: La que pregunta a ciclistas qué necesitan y después diseña el casco
+    en: The one that asks cyclists what they need and then designs the helmet
+  correcta: true
+  porque:
+    es: Parte de las necesidades del cliente.
+    en: It starts from customers' needs.
+- texto:
+    es: La que gasta más que nadie en anuncios de su casco
+    en: The one that spends more than anyone on helmet ads
+  porque:
+    es: La publicidad es solo una parte de una de las 4 P.
+    en: Advertising is only part of one of the 4 Ps.
+- texto:
+    es: La que diseña un casco y después busca cómo convencer a ciclistas
+    en: The one that designs a helmet and then looks for ways to persuade cyclists
+  porque:
+    es: Intenta vender lo que ya ha fabricado.
+    en: It tries to sell what it has already made.
+- texto:
+    es: La que fabrica el casco más barato sin estudiar el mercado
+    en: The one that makes the cheapest helmet without studying the market
+  porque:
+    es: Barato no significa que alguien lo quiera.
+    en: Cheap does not mean anyone wants it.
+pistas:
+- es: ¿Por dónde empieza cada una?
+  en: Where does each one start?
+explicacion:
+  es: El [[marketing|marketing]] no es vender lo que se fabrica, sino fabricar lo que se puede vender.
+  en: '[[marketing|Marketing]] is not selling what you make, but making what you can sell.'

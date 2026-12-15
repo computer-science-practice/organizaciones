@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- marketing
+enunciado:
+  es: Una app de idiomas se dirige solo a personal sanitario. ¿Qué ha hecho?
+  en: A language app targets only health workers. What has it done?
+opciones:
+- texto:
+    es: Elegir un canal de distribución
+    en: Chosen a distribution channel
+  porque:
+    es: Es a quién se dirige, no cómo le llega.
+    en: It is whom it targets, not how it gets there.
+- texto:
+    es: Elegir un segmento del mercado
+    en: Chosen a market segment
+  correcta: true
+  porque:
+    es: Es un grupo de clientes parecidos.
+    en: It is a group of similar customers.
+- texto:
+    es: Fijar el precio del producto
+    en: Set the product's price
+  porque:
+    es: No se dice nada del precio.
+    en: Nothing is said about price.
+- texto:
+    es: Diversificar sus productos
+    en: Diversified its products
+  porque:
+    es: No añade productos.
+    en: It adds no products.
+pistas:
+- es: ¿Ha decidido qué, cuánto o a quién?
+  en: Has it decided what, how much or to whom?
+explicacion:
+  es: Segmentar es dividir el mercado en grupos parecidos y elegir a cuáles dirigirse. Ver [[marketing|marketing]].
+  en: Segmenting means dividing the market into similar groups and choosing which to target. See [[marketing|marketing]].

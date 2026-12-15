@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- recursos-humanos
+enunciado:
+  es: ¿Cuál es el orden correcto para cubrir un puesto?
+  en: What is the right order for filling a job?
+opciones:
+- texto:
+    es: Describir el puesto, seleccionar, reclutar, acoger
+    en: Describe the job, select, recruit, onboard
+  porque:
+    es: No se puede elegir antes de tener candidaturas.
+    en: You cannot choose before having candidates.
+- texto:
+    es: Reclutar, describir el puesto, seleccionar, acoger
+    en: Recruit, describe the job, select, onboard
+  porque:
+    es: Sin describirlo no se sabe a quién atraer.
+    en: Without describing it you do not know whom to attract.
+- texto:
+    es: Describir el puesto, reclutar, seleccionar, acoger
+    en: Describe the job, recruit, select, onboard
+  correcta: true
+  porque:
+    es: Primero se sabe qué se busca; al final se integra.
+    en: First you know what you want; at the end you integrate the person.
+- texto:
+    es: Acoger, reclutar, seleccionar, describir el puesto
+    en: Onboard, recruit, select, describe the job
+  porque:
+    es: La acogida llega cuando ya se ha elegido.
+    en: Onboarding comes after choosing.
+pistas:
+- es: ¿Se puede elegir sin candidaturas? ¿Y atraerlas sin saber para qué?
+  en: Can you choose without candidates? Or attract them without knowing what for?
+explicacion:
+  es: En [[recursos-humanos|recursos humanos]], cada tarea prepara la siguiente.
+  en: In [[recursos-humanos|human resources]], each task prepares the next.

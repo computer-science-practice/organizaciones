@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- marketing
+- estrategias-competitivas
+enunciado:
+  es: Una marca se diferencia con bolsos artesanos de $400$ €. ¿Qué decisión rompe la coherencia de su
+    marketing mix?
+  en: A brand differentiates itself with €$400$ handmade bags. Which decision breaks the consistency of
+    its marketing mix?
+opciones:
+- texto:
+    es: Anunciarse en revistas de diseño y moda de autor
+    en: Advertising in design and fashion magazines
+  porque:
+    es: Llega al público que valora el diseño.
+    en: It reaches an audience that values design.
+- texto:
+    es: Venderlos en supermercados con rebajas todas las semanas
+    en: Selling them in supermarkets with weekly discounts
+  correcta: true
+  porque:
+    es: Contradice un producto exclusivo y caro.
+    en: It contradicts an exclusive, expensive product.
+- texto:
+    es: Abrir una tienda pequeña en el centro de la ciudad
+    en: Opening a small shop in the city centre
+  porque:
+    es: Encaja con un producto cuidado.
+    en: It suits a carefully made product.
+- texto:
+    es: Incluir la reparación gratuita durante diez años
+    en: Including free repairs for ten years
+  porque:
+    es: Refuerza la calidad por la que se paga.
+    en: It reinforces the quality people pay for.
+pistas:
+- es: ¿Qué decisión haría dudar de que el bolso vale lo que cuesta?
+  en: Which decision would make people doubt the bag is worth its price?
+explicacion:
+  es: Las cuatro variables del [[marketing|marketing]] mix tienen que ser coherentes entre sí y con la
+    estrategia.
+  en: The four [[marketing|marketing]] mix variables must be consistent with each other and with the strategy.

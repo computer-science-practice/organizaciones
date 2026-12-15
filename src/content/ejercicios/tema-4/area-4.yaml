@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- areas-funcionales
+enunciado:
+  es: En una fábrica de helados, ¿qué área se encarga de revisar la calidad de los helados que salen de
+    la línea?
+  en: In an ice cream factory, which area is in charge of checking the quality of ice creams coming off
+    the line?
+opciones:
+- texto:
+    es: Finanzas
+    en: Finance
+  porque:
+    es: Finanzas consigue el dinero y decide en qué invertirlo.
+    en: Finance obtains money and decides where to invest it.
+- texto:
+    es: Recursos humanos
+    en: Human resources
+  porque:
+    es: Recursos humanos se ocupa de las personas que trabajan.
+    en: Human resources looks after the people who work there.
+- texto:
+    es: Marketing y ventas
+    en: Marketing and sales
+  porque:
+    es: Marketing estudia a los clientes y llega hasta ellos.
+    en: Marketing studies customers and reaches them.
+- texto:
+    es: Producción
+    en: Production
+  correcta: true
+  porque:
+    es: El control de calidad es parte de producción.
+    en: Quality control is part of production.
+pistas:
+- es: ¿Trata de hacer el producto, de los clientes, de la plantilla o del dinero?
+  en: Is it about making the product, customers, staff or money?
+explicacion:
+  es: Las cuatro grandes [[areas-funcionales|áreas funcionales]] son producción, marketing, recursos humanos
+    y finanzas.
+  en: The four main [[areas-funcionales|functional areas]] are production, marketing, human resources
+    and finance.

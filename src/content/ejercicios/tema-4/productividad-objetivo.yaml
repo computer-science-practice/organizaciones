@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- productividad
+enunciado:
+  es: Un equipo de $6$ personas atiende $900$ consultas al mes. Quiere subir su productividad un $10\
+    \%$ y prevé $1320$ consultas. ¿Cuántas personas hacen falta?
+  en: A team of $6$ people handles $900$ queries a month. It wants to raise productivity by $10\ \%$ and
+    expects $1320$ queries. How many people are needed?
+opciones:
+- texto:
+    es: $6$ personas
+    en: $6$ people
+  porque:
+    es: Con las mismas harían falta 220 por persona.
+    en: The same team would need 220 each.
+- texto:
+    es: $7$ personas
+    en: $7$ people
+  porque:
+    es: 'Serían 189 consultas por persona: más de lo previsto.'
+    en: 'That would be 189 queries per person: more than planned.'
+- texto:
+    es: $8$ personas
+    en: $8$ people
+  correcta: true
+  porque:
+    es: Con 165 por persona, 1320 / 165 = 8.
+    en: At 165 per person, 1320 / 165 = 8.
+- texto:
+    es: $9$ personas
+    en: $9$ people
+  porque:
+    es: Con 150 por persona saldrían 8,8, pero la productividad va a subir.
+    en: At 150 per person it would be 8,8, but productivity will rise.
+pistas:
+- es: Calcula primero la productividad que se quiere alcanzar.
+  en: First work out the target productivity.
+explicacion:
+  es: 'Productividad actual: 900 / 6 = 150. Objetivo: 150 · 1,10 = 165. Personas: 1320 / 165 = 8. Ver
+    [[productividad|productividad]].'
+  en: 'Current productivity: 900 / 6 = 150. Target: 150 · 1,10 = 165. People: 1320 / 165 = 8. See [[productividad|productivity]].'

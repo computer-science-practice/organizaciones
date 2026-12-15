@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- areas-funcionales
+enunciado:
+  es: Marketing lanza una oferta y llegan el triple de pedidos, pero el taller no lo sabía y se retrasa
+    un mes. ¿Qué ha fallado?
+  en: Marketing launches an offer and orders triple, but the workshop did not know and falls a month behind.
+    What went wrong?
+opciones:
+- texto:
+    es: La selección de personal que hizo recursos humanos
+    en: The staff selection done by human resources
+  porque:
+    es: No hay datos de que el personal sea inadecuado.
+    en: Nothing suggests the staff are unsuitable.
+- texto:
+    es: La coordinación entre marketing y producción
+    en: Coordination between marketing and production
+  correcta: true
+  porque:
+    es: Un área prometió lo que la otra no podía cumplir.
+    en: One area promised what the other could not deliver.
+- texto:
+    es: La campaña de marketing, que atrajo a pocos
+    en: The marketing campaign, which attracted few people
+  porque:
+    es: 'Atrajo a muchos: el triple.'
+    en: 'It attracted many: triple.'
+- texto:
+    es: La financiación, porque no había dinero suficiente
+    en: Financing, because there was not enough money
+  porque:
+    es: El problema es de capacidad y de aviso, no de dinero.
+    en: The problem is capacity and warning, not money.
+pistas:
+- es: ¿Quién no avisó a quién?
+  en: Who failed to warn whom?
+explicacion:
+  es: Las [[areas-funcionales|áreas funcionales]] dependen unas de otras; coordinarlas es tarea de la
+    dirección.
+  en: '[[areas-funcionales|Functional areas]] depend on one another; coordinating them is management''s
+    job.'
