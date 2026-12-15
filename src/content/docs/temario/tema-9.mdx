@@ -1,0 +1,296 @@
+---
+title: 'Tema 9. La economía y la empresa'
+description: La demanda, la oferta y el equilibrio de mercado, las estructuras de mercado, el PIB y el crecimiento, la inflación, el desempleo, la política económica y cómo afectan a la empresa.
+sidebar:
+  label: '9. La economía y la empresa'
+  order: 9
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Una empresa puede hacerlo todo bien y pasarlo mal porque suben los tipos de interés o porque sus
+clientes pierden el empleo. Este tema explica el [[entorno-de-la-organizacion|entorno]] económico en
+dos escalas: el **mercado** en el que vende (microeconomía) y la **economía del país** en la que se
+mueve (macroeconomía).
+
+## La demanda
+
+<Explica concepto="demanda">
+
+La **demanda** es la cantidad de un bien que los consumidores quieren comprar a cada precio. La
+**ley de la demanda** dice que, si lo demás no cambia, cuando el precio sube se quiere comprar menos.
+
+**Ejemplo.** En una ciudad, la demanda mensual de un modelo de teclado es $Q_d = 120 - 2P$, con el
+precio $P$ en euros. A $20$ € se quieren comprar $80$ teclados; a $40$ €, solo $40$.
+
+Además del precio, influyen otras cosas. Cuando cambia una de ellas, se quiere comprar más o menos
+**a todos los precios**: la curva entera se desplaza.
+
+| Qué cambia | Efecto en la demanda | Ejemplo |
+|---|---|---|
+| **Sube la renta** | Aumenta si el bien es **normal**; baja si es **inferior** | Con más sueldo, más viajes y menos marca blanca |
+| **Sube el precio de un sustitutivo** | Aumenta | Si sube el té, se compra más café |
+| **Sube el precio de un complementario** | Baja | Si suben las consolas, se venden menos juegos |
+| **Cambian los gustos** | Aumenta o baja | Una moda, una campaña de [[marketing\|marketing]] |
+
+Un cambio en el precio **del propio bien** no desplaza la curva: se pasa de un punto a otro de la
+misma.
+
+</Explica>
+
+## La oferta
+
+<Explica concepto="oferta">
+
+La **oferta** es la cantidad que las empresas quieren vender a cada precio. La **ley de la oferta**
+va al revés que la de la demanda: si el precio sube, producir compensa más y se ofrece más.
+
+**Ejemplo.** La oferta de teclados es $Q_o = 3P - 30$. A $20$ € se ofrecen $30$; a $40$ €, $90$. Por
+debajo de $10$ € nadie fabrica, porque no cubre costes.
+
+La curva de oferta se desplaza cuando cambia algo que no es el precio del bien: el **coste** de los
+materiales, los salarios o la energía, la **tecnología**, los **impuestos** y las ayudas o el
+**número de empresas**. Una máquina que abarata la producción aumenta la oferta; una subida de la luz
+la reduce.
+
+</Explica>
+
+## El equilibrio de mercado
+
+<Explica concepto="equilibrio-de-mercado">
+
+El **equilibrio** es el precio al que se quiere comprar justo lo que se quiere vender:
+
+$$
+Q_d = Q_o
+$$
+
+**Ejemplo.** Con los teclados:
+
+$$
+120 - 2P = 3P - 30 \;\Rightarrow\; 150 = 5P \;\Rightarrow\; P = 30 \text{ €}, \quad Q = 120 - 2 \cdot 30 = 60 \text{ teclados}
+$$
+
+<svg viewBox="0 0 420 300" role="img" aria-label="Gráfica de oferta y demanda, con la cantidad en el eje horizontal y el precio en el vertical. La demanda, línea continua, baja; la oferta, línea discontinua, sube. Se cortan en 60 teclados y 30 euros." style="max-width: 32rem; width: 100%; height: auto;">
+  <g stroke="currentColor" fill="none">
+    <path d="M50 10 V250 H400" stroke-width="1.5" />
+    <path d="M50 10 L350 250" stroke-width="2.5" />
+    <path d="M50 210 L350 50" stroke-width="2.5" stroke-dasharray="9 6" />
+    <path d="M50 130 H200 V250" stroke-width="1" stroke-dasharray="2 4" />
+  </g>
+  <g fill="currentColor" font-size="14">
+    <circle cx="200" cy="130" r="5" />
+    <text x="212" y="135">Equilibrio</text>
+    <text x="355" y="244">Demanda</text>
+    <text x="355" y="46">Oferta</text>
+    <text x="22" y="135">30</text>
+    <text x="192" y="268">60</text>
+    <text x="58" y="20">Precio (€)</text>
+    <text x="330" y="288">Cantidad</text>
+  </g>
+</svg>
+
+Si el precio no es ese, el mercado empuja hacia él:
+
+- **Precio más alto.** A $40$ € se quieren comprar $40$ y se ofrecen $90$: sobran $50$. Hay
+  **excedente**, y las empresas bajan el precio para vender.
+- **Precio más bajo.** A $20$ € se quieren comprar $80$ y se ofrecen $30$: faltan $50$. Hay
+  **escasez**, y el precio sube.
+
+**Si una curva se desplaza, cambia el equilibrio.** Se pone de moda trabajar en casa y la demanda
+pasa a ser $Q_d = 170 - 2P$. El nuevo equilibrio es $170 - 2P = 3P - 30$, es decir, $P = 40$ € y
+$Q = 90$ teclados: se venden más y más caros.
+
+| Cambio | Precio de equilibrio | Cantidad de equilibrio |
+|---|---|---|
+| Aumenta la demanda | Sube | Sube |
+| Baja la demanda | Baja | Baja |
+| Aumenta la oferta | Baja | Sube |
+| Baja la oferta | Sube | Baja |
+
+</Explica>
+
+## Las estructuras de mercado
+
+<Explica concepto="estructuras-de-mercado">
+
+¿Puede una empresa elegir su precio? Depende de cuánta competencia tenga. La capacidad de influir en
+el precio se llama **poder de mercado**.
+
+| Estructura | Empresas | Producto | Entrar en el mercado | Poder de mercado | Ejemplo |
+|---|---|---|---|---|---|
+| **Competencia perfecta** | Muchas | Igual | Fácil | Ninguno | Trigo |
+| **Competencia monopolística** | Muchas | Parecido, pero distinto | Fácil | Poco | Restaurantes, ropa |
+| **Oligopolio** | Pocas | Igual o distinto | Difícil | Bastante | Telefonía móvil, aviones |
+| **Monopolio** | Una | Sin sustitutos cercanos | Casi imposible | Mucho | Agua de una ciudad |
+
+- En **competencia perfecta** la empresa acepta el precio del mercado. Si lo sube, pierde a todos sus
+  clientes.
+- En **competencia monopolística** la empresa se defiende diferenciándose, la
+  [[estrategias-competitivas|estrategia]] del tema 2.
+- En un **oligopolio** cada empresa decide mirando a las demás: si una baja los precios, las otras
+  reaccionan. Tienen la tentación de pactar precios. Un grupo que pacta se llama **cártel**, y la ley
+  lo prohíbe porque perjudica a los consumidores.
+- Un **monopolio** puede nacer de una ley, de una patente o de los costes. Es **natural** cuando la
+  inversión es tan grande que solo cabe una empresa, como una red de tuberías. Suelen estar regulados.
+
+Lo que protege a las empresas que ya están son las **barreras de entrada**: inversiones enormes,
+patentes, licencias o, en el software, que todo el mundo use ya el mismo programa.
+
+</Explica>
+
+## El PIB y el crecimiento
+
+<Explica concepto="producto-interior-bruto">
+
+El **producto interior bruto** (PIB) es el valor de todos los bienes y servicios **finales**
+producidos en un país en un año. Se cuentan solo los finales para no sumar dos veces: la harina ya
+está en el precio del pan.
+
+Una manera de calcularlo es sumar quién compra lo producido:
+
+$$
+\text{PIB} = C + I + G + (X - M)
+$$
+
+donde $C$ es el consumo de los hogares, $I$ la [[inversion|inversión]], $G$ el gasto público, $X$ las
+exportaciones y $M$ las importaciones.
+
+**PIB nominal y real.** Si el PIB sube, puede ser porque se produce más o porque todo está más caro.
+El PIB **real** descuenta la subida de los precios.
+
+**Ejemplo.** El PIB pasa de $1000$ a $1050$ millones y los precios suben un $2\ \%$. El crecimiento
+nominal es del $5\ \%$; el real:
+
+$$
+\frac{1{,}05}{1{,}02} - 1 \approx 0{,}029 = 2{,}9\ \%
+$$
+
+El **PIB per cápita** (dividido entre los habitantes) permite comparar países, pero no mide el
+bienestar: no dice cómo se reparte la riqueza ni cuenta el trabajo no pagado o la contaminación.
+
+La economía no crece siempre igual: alterna fases de **expansión** y de **recesión**. Es el **ciclo
+económico**. Se suele hablar de recesión cuando el PIB real baja dos trimestres seguidos.
+
+</Explica>
+
+## La inflación
+
+<Explica concepto="inflacion">
+
+La **inflación** es la subida **general** y **continua** de los precios. Que suba solo el aceite no es
+inflación; que suba casi todo, mes tras mes, sí. Lo contrario, una bajada general, es la
+**deflación**.
+
+Se mide con el **índice de precios al consumo** (IPC), que sigue el precio de una cesta con lo que
+compra un hogar medio. En España lo publica el Instituto Nacional de Estadística.
+
+**Ejemplo.** Si el IPC pasa de $110$ a $113{,}3$:
+
+$$
+\text{Inflación} = \frac{113{,}3 - 110}{110} \cdot 100 = 3\ \%
+$$
+
+Las causas principales son dos:
+
+- **De demanda**: se quiere comprar más de lo que se puede producir, a menudo porque hay más dinero
+  en circulación.
+- **De costes**: suben la energía, los materiales o los salarios, y las empresas lo pasan a sus
+  precios.
+
+Su efecto principal es la pérdida de **poder adquisitivo**: con el mismo dinero se compra menos.
+Perjudica a quien cobra una cantidad fija y a quien ha prestado dinero; alivia a quien debe a un tipo
+fijo. Además, crea incertidumbre y hace más difícil invertir.
+
+**El tipo de interés real.** Si una inversión da un $6\ \%$ y los precios suben un $2\ \%$, lo que se
+gana de verdad es:
+
+$$
+\frac{1{,}06}{1{,}02} - 1 \approx 0{,}039 = 3{,}9\ \%
+$$
+
+Conviene tenerlo en cuenta al calcular un [[valor-actual-neto|VAN]]: si los flujos de caja incluyen
+la subida de los precios, la tasa de descuento también tiene que incluirla.
+
+</Explica>
+
+## El desempleo
+
+<Explica concepto="desempleo">
+
+La población en edad de trabajar se divide en **activa** (trabaja o busca trabajo) e **inactiva** (no
+lo busca: estudiantes, jubilados…). La activa se divide en **ocupados** y **parados**. Con eso se
+calculan tres tasas:
+
+$$
+\text{Tasa de actividad} = \frac{\text{activos}}{\text{en edad de trabajar}} \cdot 100 \qquad
+\text{Tasa de empleo} = \frac{\text{ocupados}}{\text{en edad de trabajar}} \cdot 100
+$$
+
+$$
+\text{Tasa de paro} = \frac{\text{parados}}{\text{activos}} \cdot 100
+$$
+
+**Ejemplo.** En una localidad hay $1000$ personas en edad de trabajar: $540$ ocupadas, $60$ en paro y
+$400$ inactivas. Los activos son $600$. La tasa de actividad es del $60\ \%$, la de empleo del
+$54\ \%$ y la de paro del $\dfrac{60}{600} \cdot 100 = 10\ \%$.
+
+Cuidado con la tasa de paro: puede bajar porque la gente encuentra trabajo o porque deja de buscarlo.
+
+| Tipo de paro | Por qué ocurre | Ejemplo |
+|---|---|---|
+| **Friccional** | Se está cambiando de empleo | Quien deja un trabajo y empieza otro en un mes |
+| **Estacional** | Hay trabajo solo parte del año | Un socorrista en invierno |
+| **Cíclico** | La economía está en recesión | Despidos porque caen las ventas |
+| **Estructural** | Lo que se sabe hacer ya no es lo que se pide | Una mina que cierra en una comarca sin otra industria |
+
+Siempre hay algo de paro friccional, así que **pleno empleo** no significa un paro del $0\ \%$. El más
+difícil de resolver es el estructural: exige formación y tiempo.
+
+</Explica>
+
+## La política económica
+
+<Explica concepto="politica-economica">
+
+Los poderes públicos intentan que la economía crezca, que haya empleo y que los precios sean
+estables. Tienen dos herramientas:
+
+| Política | Quién la decide | Para impulsar la economía | Para frenar la inflación |
+|---|---|---|---|
+| **Fiscal** | El gobierno y el parlamento | Más gasto público, menos impuestos | Menos gasto, más impuestos |
+| **Monetaria** | El banco central (en la zona del euro, el Banco Central Europeo) | Bajar los tipos de interés | Subir los tipos de interés |
+
+El Banco Central Europeo busca una inflación del $2\ \%$ a medio plazo.
+
+Los objetivos chocan entre sí: subir los tipos frena los precios, pero también el crecimiento y el
+empleo.
+
+</Explica>
+
+### Cómo llega a la empresa
+
+| Qué pasa | Qué nota una empresa |
+|---|---|
+| **Suben los tipos de interés** | Sus préstamos cuestan más, la tasa de descuento sube y hay inversiones que dejan de convenir |
+| **Sube la inflación** | Suben sus costes; si no puede subir precios, baja su [[rentabilidad-de-las-ventas\|margen]] |
+| **Llega una recesión** | Vende menos y sus clientes tardan más en pagar |
+| **Baja el paro** | Le cuesta más encontrar gente y tiene que pagar mejor |
+
+**Ejemplo.** El proyecto A de Nube Clara del tema 8 tenía una [[tasa-interna-de-rentabilidad|TIR]] del
+$12{,}09\ \%$. Con una tasa exigida del $10\ \%$ convenía; si los tipos suben y la empresa pasa a exigir
+un $13\ \%$, el mismo proyecto se rechaza.
+
+## Para practicar
+
+- La demanda de un bien es $Q_d = 200 - 4P$ y la oferta, $Q_o = 6P - 50$. ¿Cuáles son el precio y la
+  cantidad de equilibrio? ¿Qué pasa si el precio se fija en $20$ €?
+- Sube el precio de la gasolina. ¿Qué ocurre con la demanda de coches eléctricos? ¿Y con la de coches
+  de gasolina?
+- Clasifica estos mercados: las peluquerías de una ciudad, los sistemas operativos de móvil, la red de
+  alta tensión.
+- El IPC pasa de $120$ a $124{,}8$. ¿Cuál es la inflación? Si tu sueldo sube un $3\ \%$, ¿ganas o
+  pierdes poder adquisitivo?
+- En un país hay $30$ millones de personas en edad de trabajar, $18$ millones ocupadas y $2$ millones
+  en paro. Calcula las tasas de actividad, empleo y paro.
+- Explica qué tipo de paro tiene una persona que reparaba máquinas de escribir.

@@ -1,0 +1,16 @@
+nombre: { es: "Inflación", en: "Inflation" }
+tipo: definicion
+definicion:
+  es: 'La subida general y continua de los precios de una economía. Hace que con el mismo dinero se pueda comprar menos. En España se mide sobre todo con el IPC, que sigue el precio de una cesta de bienes y servicios que consumen los hogares.'
+  en: 'The general and sustained rise in the prices of an economy. It means that the same money buys less. In Spain it is measured mainly with the consumer price index (IPC), which tracks the price of a basket of goods and services consumed by households.'
+formula: '$\text{Inflación} = \dfrac{\text{IPC}_t - \text{IPC}_{t-1}}{\text{IPC}_{t-1}} \cdot 100$'
+ejemplo:
+  es: 'Si el IPC pasa de $110$ a $113{,}3$, la inflación es del $3\ \%$. Quien cobra lo mismo que el año anterior puede comprar menos.'
+  en: 'If the CPI goes from $110$ to $113{,}3$, inflation is $3\ \%$. Someone earning the same as the year before can buy less.'
+alias: { es: ["IPC", "índice de precios al consumo", "poder adquisitivo", "deflación", "inflación de demanda", "inflación de costes", "tipo de interés real", "estabilidad de precios"], en: ["CPI", "IPC", "consumer price index", "purchasing power", "deflation", "demand-pull inflation", "cost-push inflation", "real interest rate", "price stability"] }
+relacionados: [politica-economica, producto-interior-bruto]
+errores:
+  - es: 'Llamar inflación a que suba un solo producto: tiene que ser general y mantenerse en el tiempo.'
+    en: 'Calling a rise in a single product inflation: it has to be general and last over time.'
+  - es: 'Pensar que si la inflación baja del $5\ \%$ al $2\ \%$, los precios bajan: siguen subiendo, pero más despacio.'
+    en: 'Thinking that if inflation falls from $5\ \%$ to $2\ \%$, prices fall: they keep rising, but more slowly.'

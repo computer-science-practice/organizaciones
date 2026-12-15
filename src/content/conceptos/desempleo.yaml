@@ -1,0 +1,14 @@
+nombre: { es: "Desempleo", en: "Unemployment" }
+tipo: definicion
+definicion:
+  es: 'La situación de quien puede trabajar y busca empleo, pero no lo encuentra. La tasa de paro es el porcentaje de la población activa (ocupados más parados) que está en paro. Puede ser friccional, estacional, cíclico o estructural.'
+  en: 'The situation of someone who can work and is looking for a job but cannot find one. The unemployment rate is the percentage of the active population (employed plus unemployed) that is out of work. It can be frictional, seasonal, cyclical or structural.'
+formula: '$\text{Tasa de paro} = \dfrac{\text{parados}}{\text{población activa}} \cdot 100$'
+ejemplo:
+  es: 'En una localidad con $540$ personas ocupadas y $60$ en paro, la población activa es de $600$ y la tasa de paro, del $10\ \%$.'
+  en: 'In a town with $540$ people employed and $60$ unemployed, the active population is $600$ and the unemployment rate is $10\ \%$.'
+alias: { es: ["paro", "tasa de paro", "tasa de desempleo", "tasa de actividad", "tasa de empleo", "población activa", "pleno empleo", "paro estructural", "paro cíclico", "paro friccional", "paro estacional"], en: ["jobless", "unemployment rate", "activity rate", "employment rate", "active population", "full employment", "structural unemployment", "cyclical unemployment", "frictional unemployment", "seasonal unemployment"] }
+relacionados: [producto-interior-bruto, politica-economica]
+errores:
+  - es: 'Dividir entre toda la población: se divide entre la población activa. Quien estudia o está jubilado y no busca empleo no cuenta como parado.'
+    en: 'Dividing by the whole population: the divisor is the active population. Someone who is studying or retired and not looking for a job does not count as unemployed.'

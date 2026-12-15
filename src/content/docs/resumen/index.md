@@ -21,7 +21,7 @@ Versión condensada de cada tema, pensada para repasar.
 6. [Patrimonio y cuentas anuales](tema-6/)
 7. [Análisis financiero](tema-7/)
 8. [Análisis de inversiones](tema-8/)
-9. La economía y la empresa
+9. [La economía y la empresa](tema-9/)
 
 ## Responsabilidad y emprendimiento
 

@@ -1,0 +1,13 @@
+nombre: { es: "Estructuras de mercado", en: "Market structures" }
+tipo: definicion
+definicion:
+  es: 'Los tipos de mercado según cuántas empresas hay y cuánto pueden influir en el precio: competencia perfecta (muchas empresas, producto igual, nadie fija el precio), competencia monopolística (muchas, producto diferenciado), oligopolio (pocas, pendientes unas de otras) y monopolio (una sola).'
+  en: 'The types of market according to how many businesses there are and how much they can influence the price: perfect competition (many businesses, identical product, nobody sets the price), monopolistic competition (many, differentiated product), oligopoly (few, watching each other) and monopoly (only one).'
+ejemplo:
+  es: 'El trigo se acerca a la competencia perfecta; los restaurantes, a la competencia monopolística; la telefonía móvil es un oligopolio, y el suministro de agua de una ciudad, un monopolio.'
+  en: 'Wheat is close to perfect competition; restaurants, to monopolistic competition; mobile telephony is an oligopoly, and a city''s water supply, a monopoly.'
+alias: { es: ["competencia perfecta", "competencia monopolística", "oligopolio", "monopolio", "monopolio natural", "cártel", "poder de mercado", "barreras de entrada"], en: ["perfect competition", "monopolistic competition", "oligopoly", "monopoly", "natural monopoly", "cartel", "market power", "barriers to entry"] }
+relacionados: [equilibrio-de-mercado, cinco-fuerzas-de-porter]
+errores:
+  - es: 'Pensar que un monopolio puede poner cualquier precio sin consecuencias: si lo sube, vende menos, porque la demanda sigue bajando con el precio.'
+    en: 'Thinking that a monopoly can set any price without consequences: if it raises it, it sells less, because demand still falls as price rises.'

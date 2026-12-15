@@ -1,0 +1,14 @@
+nombre: { es: "Equilibrio de mercado", en: "Market equilibrium" }
+tipo: definicion
+definicion:
+  es: 'El precio al que la cantidad que se quiere comprar es igual a la que se quiere vender. Por encima de ese precio sobran unidades (excedente) y el precio tiende a bajar; por debajo faltan (escasez) y tiende a subir.'
+  en: 'The price at which the quantity people want to buy equals the quantity businesses want to sell. Above that price there are units left over (surplus) and the price tends to fall; below it there are not enough (shortage) and it tends to rise.'
+formula: '$Q_d(P) = Q_o(P)$'
+ejemplo:
+  es: 'Con $Q_d = 120 - 2P$ y $Q_o = 3P - 30$: $120 - 2P = 3P - 30$, así que $P = 30$ € y $Q = 60$ unidades.'
+  en: 'With $Q_d = 120 - 2P$ and $Q_s = 3P - 30$: $120 - 2P = 3P - 30$, so $P = 30$ € and $Q = 60$ units.'
+alias: { es: ["precio de equilibrio", "cantidad de equilibrio", "excedente", "exceso de oferta", "escasez", "exceso de demanda", "mercado"], en: ["equilibrium price", "equilibrium quantity", "surplus", "excess supply", "shortage", "excess demand", "market"] }
+relacionados: [oferta, demanda, estructuras-de-mercado]
+errores:
+  - es: 'Creer que el precio de equilibrio es el justo: solo es aquel en que nadie que quiera comprar o vender a ese precio se queda sin hacerlo.'
+    en: 'Believing that the equilibrium price is the fair one: it is only the one at which nobody who wants to buy or sell at that price is left unable to.'

@@ -1,0 +1,16 @@
+nombre: { es: "Producto interior bruto (PIB)", en: "Gross domestic product (GDP)" }
+tipo: definicion
+definicion:
+  es: 'El valor de todos los bienes y servicios finales que se producen en un país durante un año. Su variación, descontada la subida de los precios (PIB real), mide el crecimiento económico; dividido entre los habitantes (PIB per cápita), sirve para comparar países.'
+  en: 'The value of all final goods and services produced in a country during a year. Its change, after removing the rise in prices (real GDP), measures economic growth; divided by the number of inhabitants (GDP per capita), it is used to compare countries.'
+formula: '$\text{PIB} = C + I + G + (X - M)$'
+ejemplo:
+  es: 'Si el PIB pasa de $1000$ a $1050$ millones y los precios han subido un $2\ \%$, el crecimiento real no es del $5\ \%$, sino de cerca del $2{,}9\ \%$.'
+  en: 'If GDP goes from $1000$ to $1050$ million and prices have risen by $2\ \%$, real growth is not $5\ \%$ but close to $2{,}9\ \%$.'
+alias: { es: ["PIB", "PIB real", "PIB nominal", "PIB per cápita", "crecimiento económico", "ciclo económico", "recesión", "expansión"], en: ["GDP", "PIB", "real GDP", "nominal GDP", "GDP per capita", "economic growth", "business cycle", "recession", "expansion"] }
+relacionados: [inflacion, desempleo, politica-economica]
+errores:
+  - es: 'Sumar los productos intermedios: la harina que compra una panadería ya está dentro del precio del pan, así que se contaría dos veces.'
+    en: 'Adding intermediate products: the flour a bakery buys is already in the price of the bread, so it would be counted twice.'
+  - es: 'Tomar el PIB como medida del bienestar: no dice cómo se reparte, ni cuenta el trabajo no pagado o el daño al medio ambiente.'
+    en: 'Taking GDP as a measure of well-being: it does not say how it is shared out, nor does it count unpaid work or environmental damage.'

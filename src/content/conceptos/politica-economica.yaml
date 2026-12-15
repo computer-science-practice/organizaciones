@@ -1,0 +1,13 @@
+nombre: { es: "Política económica", en: "Economic policy" }
+tipo: definicion
+definicion:
+  es: 'Las decisiones públicas para influir en la economía: crecimiento, empleo y estabilidad de precios. La política fiscal usa los impuestos y el gasto público, y la decide el gobierno; la política monetaria usa los tipos de interés y la cantidad de dinero, y en la zona del euro la decide el Banco Central Europeo.'
+  en: 'Public decisions to influence the economy: growth, employment and price stability. Fiscal policy uses taxes and public spending, and is decided by the government; monetary policy uses interest rates and the amount of money, and in the euro area it is decided by the European Central Bank.'
+ejemplo:
+  es: 'Con mucha inflación, el banco central sube los tipos de interés: los préstamos se encarecen, se compra e invierte menos y los precios dejan de subir tan deprisa.'
+  en: 'With high inflation, the central bank raises interest rates: loans become more expensive, people buy and invest less, and prices stop rising so fast.'
+alias: { es: ["política fiscal", "política monetaria", "tipos de interés", "Banco Central Europeo", "BCE", "déficit público"], en: ["fiscal policy", "monetary policy", "interest rates", "European Central Bank", "ECB", "public deficit"] }
+relacionados: [inflacion, desempleo, producto-interior-bruto, valor-del-dinero-en-el-tiempo]
+errores:
+  - es: 'Pensar que se pueden conseguir todos los objetivos a la vez: frenar la inflación subiendo los tipos suele costar crecimiento y empleo a corto plazo.'
+    en: 'Thinking that all the goals can be achieved at once: curbing inflation by raising rates usually costs growth and jobs in the short term.'

@@ -1,0 +1,13 @@
+nombre: { es: "Oferta", en: "Supply" }
+tipo: ley
+definicion:
+  es: 'La cantidad de un bien que las empresas quieren vender a cada precio. Según la ley de la oferta, si el precio sube y lo demás no cambia, la cantidad ofrecida sube. Si cambian los costes, la tecnología o el número de empresas, se desplaza toda la curva.'
+  en: 'The quantity of a good that businesses want to sell at each price. According to the law of supply, if the price rises and nothing else changes, the quantity supplied rises. If costs, technology or the number of businesses change, the whole curve shifts.'
+ejemplo:
+  es: 'Con $Q_o = 3P - 30$, a $30$ € se ofrecen $60$ unidades; a $40$ €, $90$.'
+  en: 'With $Q_s = 3P - 30$, at $30$ € $60$ units are offered; at $40$ €, $90$.'
+alias: { es: ["función de oferta", "curva de oferta", "ley de la oferta"], en: ["supply function", "supply curve", "law of supply"] }
+relacionados: [demanda, equilibrio-de-mercado]
+errores:
+  - es: 'Pensar que una mejora técnica mueve la demanda: abarata producir, así que desplaza la oferta.'
+    en: 'Thinking that a technical improvement moves demand: it makes producing cheaper, so it shifts supply.'

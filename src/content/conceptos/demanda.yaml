@@ -1,0 +1,13 @@
+nombre: { es: "Demanda", en: "Demand" }
+tipo: ley
+definicion:
+  es: 'La cantidad de un bien que los consumidores quieren comprar a cada precio. Según la ley de la demanda, si el precio sube y lo demás no cambia, la cantidad demandada baja. Si cambian la renta, los gustos o los precios de otros bienes, se desplaza toda la curva.'
+  en: 'The quantity of a good that consumers want to buy at each price. According to the law of demand, if the price rises and nothing else changes, the quantity demanded falls. If income, tastes or the prices of other goods change, the whole curve shifts.'
+ejemplo:
+  es: 'Con $Q_d = 120 - 2P$, a $30$ € se quieren comprar $60$ unidades; a $40$ €, solo $40$.'
+  en: 'With $Q_d = 120 - 2P$, at $30$ € people want to buy $60$ units; at $40$ €, only $40$.'
+alias: { es: ["función de demanda", "curva de demanda", "ley de la demanda", "bien normal", "bien inferior", "bienes sustitutivos", "bienes complementarios", "ceteris paribus"], en: ["demand function", "demand curve", "law of demand", "normal good", "inferior good", "substitute goods", "complementary goods", "ceteris paribus"] }
+relacionados: [oferta, equilibrio-de-mercado]
+errores:
+  - es: 'Confundir moverse por la curva con desplazarla: si cambia el precio del propio bien, se recorre la misma curva; si cambia otra cosa, se mueve la curva entera.'
+    en: 'Confusing moving along the curve with shifting it: if the good''s own price changes, you move along the same curve; if something else changes, the whole curve moves.'

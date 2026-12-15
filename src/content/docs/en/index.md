@@ -36,7 +36,7 @@ Topics are published one at a time, block by block.
 6. [Assets, liabilities and annual accounts](temario/tema-6/) · [summary](resumen/tema-6/)
 7. [Financial analysis](temario/tema-7/) · [summary](resumen/tema-7/)
 8. [Investment appraisal](temario/tema-8/) · [summary](resumen/tema-8/)
-9. The economy and the business
+9. [The economy and the business](temario/tema-9/) · [summary](resumen/tema-9/)
 
 ### Responsibility and entrepreneurship
 

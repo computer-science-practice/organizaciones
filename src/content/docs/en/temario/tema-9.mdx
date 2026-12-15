@@ -1,0 +1,295 @@
+---
+title: 'Topic 9. The economy and the business'
+description: Demand, supply and market equilibrium, market structures, GDP and growth, inflation, unemployment, economic policy and how they affect a business.
+sidebar:
+  label: '9. The economy and the business'
+  order: 9
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+A business may do everything right and still struggle because interest rates rise or its customers
+lose their jobs. This topic explains the economic [[entorno-de-la-organizacion|environment]] on two
+scales: the **market** it sells in (microeconomics) and the **country's economy** it operates in
+(macroeconomics).
+
+## Demand
+
+<Explica concepto="demanda">
+
+**Demand** is the quantity of a good that consumers want to buy at each price. The **law of demand**
+says that, if nothing else changes, when the price rises people want to buy less.
+
+**Example.** In a city, monthly demand for a model of keyboard is $Q_d = 120 - 2P$, with the price $P$
+in euros. At $20$ € people want to buy $80$ keyboards; at $40$ €, only $40$.
+
+Besides the price, other things have an influence. When one of them changes, people want to buy more or
+less **at every price**: the whole curve shifts.
+
+| What changes | Effect on demand | Example |
+|---|---|---|
+| **Income rises** | It increases if the good is **normal**; it falls if it is **inferior** | With a higher salary, more travel and fewer own-brand products |
+| **The price of a substitute rises** | It increases | If tea goes up, more coffee is bought |
+| **The price of a complement rises** | It falls | If consoles go up, fewer games are sold |
+| **Tastes change** | It increases or falls | A fashion, a [[marketing\|marketing]] campaign |
+
+A change in the price **of the good itself** does not shift the curve: you move from one point to
+another on the same one.
+
+</Explica>
+
+## Supply
+
+<Explica concepto="oferta">
+
+**Supply** is the quantity businesses want to sell at each price. The **law of supply** works the
+opposite way to that of demand: if the price rises, producing is more worthwhile and more is offered.
+
+**Example.** The supply of keyboards is $Q_s = 3P - 30$. At $20$ €, $30$ are offered; at $40$ €, $90$.
+Below $10$ € nobody makes them, because costs are not covered.
+
+The supply curve shifts when something other than the good's price changes: the **cost** of materials,
+wages or energy, **technology**, **taxes** and subsidies or the **number of businesses**. A machine
+that makes production cheaper increases supply; a rise in electricity prices reduces it.
+
+</Explica>
+
+## Market equilibrium
+
+<Explica concepto="equilibrio-de-mercado">
+
+**Equilibrium** is the price at which people want to buy exactly what businesses want to sell:
+
+$$
+Q_d = Q_s
+$$
+
+**Example.** With the keyboards:
+
+$$
+120 - 2P = 3P - 30 \;\Rightarrow\; 150 = 5P \;\Rightarrow\; P = 30 \text{ €}, \quad Q = 120 - 2 \cdot 30 = 60 \text{ keyboards}
+$$
+
+<svg viewBox="0 0 420 300" role="img" aria-label="Supply and demand graph, with quantity on the horizontal axis and price on the vertical axis. Demand, a solid line, falls; supply, a dashed line, rises. They cross at 60 keyboards and 30 euros." style="max-width: 32rem; width: 100%; height: auto;">
+  <g stroke="currentColor" fill="none">
+    <path d="M50 10 V250 H400" stroke-width="1.5" />
+    <path d="M50 10 L350 250" stroke-width="2.5" />
+    <path d="M50 210 L350 50" stroke-width="2.5" stroke-dasharray="9 6" />
+    <path d="M50 130 H200 V250" stroke-width="1" stroke-dasharray="2 4" />
+  </g>
+  <g fill="currentColor" font-size="14">
+    <circle cx="200" cy="130" r="5" />
+    <text x="212" y="135">Equilibrium</text>
+    <text x="355" y="244">Demand</text>
+    <text x="355" y="46">Supply</text>
+    <text x="22" y="135">30</text>
+    <text x="192" y="268">60</text>
+    <text x="58" y="20">Price (€)</text>
+    <text x="330" y="288">Quantity</text>
+  </g>
+</svg>
+
+If the price is any other, the market pushes towards it:
+
+- **Higher price.** At $40$ € people want to buy $40$ and $90$ are offered: $50$ are left over. There is
+  a **surplus**, and businesses lower the price in order to sell.
+- **Lower price.** At $20$ € people want to buy $80$ and $30$ are offered: $50$ are missing. There is a
+  **shortage**, and the price rises.
+
+**If a curve shifts, the equilibrium changes.** Working from home becomes popular and demand becomes
+$Q_d = 170 - 2P$. The new equilibrium is $170 - 2P = 3P - 30$, that is, $P = 40$ € and $Q = 90$
+keyboards: more are sold, and at a higher price.
+
+| Change | Equilibrium price | Equilibrium quantity |
+|---|---|---|
+| Demand increases | Rises | Rises |
+| Demand falls | Falls | Falls |
+| Supply increases | Falls | Rises |
+| Supply falls | Rises | Falls |
+
+</Explica>
+
+## Market structures
+
+<Explica concepto="estructuras-de-mercado">
+
+Can a business choose its price? It depends on how much competition it has. The ability to influence
+the price is called **market power**.
+
+| Structure | Businesses | Product | Entering the market | Market power | Example |
+|---|---|---|---|---|---|
+| **Perfect competition** | Many | Identical | Easy | None | Wheat |
+| **Monopolistic competition** | Many | Similar but different | Easy | Little | Restaurants, clothing |
+| **Oligopoly** | Few | Identical or different | Difficult | Considerable | Mobile telephony, aircraft |
+| **Monopoly** | One | No close substitutes | Almost impossible | A lot | A city's water |
+
+- In **perfect competition** the business accepts the market price. If it raises it, it loses all its
+  customers.
+- In **monopolistic competition** the business defends itself by differentiating, the
+  [[estrategias-competitivas|strategy]] of topic 2.
+- In an **oligopoly** each business decides with an eye on the others: if one lowers prices, the others
+  react. They are tempted to agree on prices. A group that does so is called a **cartel**, and the law
+  forbids it because it harms consumers.
+- A **monopoly** may arise from a law, a patent or costs. It is **natural** when the investment is so
+  large that there is room for only one business, such as a network of pipes. Monopolies are usually
+  regulated.
+
+What protects the businesses already there are **barriers to entry**: huge investments, patents,
+licences or, in software, the fact that everyone already uses the same program.
+
+</Explica>
+
+## GDP and growth
+
+<Explica concepto="producto-interior-bruto">
+
+**Gross domestic product** (GDP; in Spanish, PIB) is the value of all the **final** goods and services
+produced in a country in a year. Only final ones are counted so as not to add them twice: the flour is
+already in the price of the bread.
+
+One way of calculating it is to add up who buys what is produced:
+
+$$
+\text{GDP} = C + I + G + (X - M)
+$$
+
+where $C$ is household consumption, $I$ [[inversion|investment]], $G$ public spending, $X$ exports and
+$M$ imports.
+
+**Nominal and real GDP.** If GDP rises, it may be because more is produced or because everything is more
+expensive. **Real** GDP removes the rise in prices.
+
+**Example.** GDP goes from $1000$ to $1050$ million and prices rise by $2\ \%$. Nominal growth is
+$5\ \%$; real growth:
+
+$$
+\frac{1{,}05}{1{,}02} - 1 \approx 0{,}029 = 2{,}9\ \%
+$$
+
+**GDP per capita** (divided by the number of inhabitants) makes it possible to compare countries, but it
+does not measure well-being: it does not say how wealth is shared out, nor does it count unpaid work or
+pollution.
+
+The economy does not always grow at the same pace: phases of **expansion** and **recession** alternate.
+This is the **business cycle**. People usually speak of a recession when real GDP falls for two quarters
+in a row.
+
+</Explica>
+
+## Inflation
+
+<Explica concepto="inflacion">
+
+**Inflation** is the **general** and **sustained** rise in prices. If only olive oil goes up, that is not
+inflation; if almost everything goes up, month after month, it is. The opposite, a general fall, is
+**deflation**.
+
+It is measured with the **consumer price index** (CPI; in Spanish, IPC), which tracks the price of a
+basket of what an average household buys. In Spain it is published by the National Statistics Institute.
+
+**Example.** If the CPI goes from $110$ to $113{,}3$:
+
+$$
+\text{Inflation} = \frac{113{,}3 - 110}{110} \cdot 100 = 3\ \%
+$$
+
+There are two main causes:
+
+- **Demand-pull**: people want to buy more than can be produced, often because there is more money in
+  circulation.
+- **Cost-push**: energy, materials or wages go up, and businesses pass it on to their prices.
+
+Its main effect is the loss of **purchasing power**: the same money buys less. It harms those on a fixed
+income and those who have lent money; it relieves those who owe at a fixed rate. It also creates
+uncertainty and makes investing harder.
+
+**The real interest rate.** If an investment gives $6\ \%$ and prices rise by $2\ \%$, what is really
+gained is:
+
+$$
+\frac{1{,}06}{1{,}02} - 1 \approx 0{,}039 = 3{,}9\ \%
+$$
+
+This matters when calculating an [[valor-actual-neto|NPV]]: if the cash flows include the rise in prices,
+the discount rate must include it too.
+
+</Explica>
+
+## Unemployment
+
+<Explica concepto="desempleo">
+
+The working-age population is divided into **active** (working or looking for work) and **inactive** (not
+looking: students, retired people…). The active population is divided into **employed** and
+**unemployed**. Three rates are calculated from this:
+
+$$
+\text{Activity rate} = \frac{\text{active}}{\text{working age}} \cdot 100 \qquad
+\text{Employment rate} = \frac{\text{employed}}{\text{working age}} \cdot 100
+$$
+
+$$
+\text{Unemployment rate} = \frac{\text{unemployed}}{\text{active}} \cdot 100
+$$
+
+**Example.** A town has $1000$ people of working age: $540$ employed, $60$ unemployed and $400$ inactive.
+The active population is $600$. The activity rate is $60\ \%$, the employment rate $54\ \%$ and the
+unemployment rate $\dfrac{60}{600} \cdot 100 = 10\ \%$.
+
+Be careful with the unemployment rate: it may fall because people find work or because they stop looking
+for it.
+
+| Type of unemployment | Why it happens | Example |
+|---|---|---|
+| **Frictional** | People are changing jobs | Someone who leaves one job and starts another a month later |
+| **Seasonal** | There is work only part of the year | A lifeguard in winter |
+| **Cyclical** | The economy is in recession | Redundancies because sales fall |
+| **Structural** | What people can do is no longer what is asked for | A mine that closes in an area with no other industry |
+
+There is always some frictional unemployment, so **full employment** does not mean $0\ \%$ unemployment.
+The hardest to solve is structural: it takes training and time.
+
+</Explica>
+
+## Economic policy
+
+<Explica concepto="politica-economica">
+
+Public authorities try to make the economy grow, provide jobs and keep prices stable. They have two
+tools:
+
+| Policy | Who decides it | To boost the economy | To curb inflation |
+|---|---|---|---|
+| **Fiscal** | The government and parliament | More public spending, lower taxes | Less spending, higher taxes |
+| **Monetary** | The central bank (in the euro area, the European Central Bank) | Lower interest rates | Raise interest rates |
+
+The European Central Bank aims for $2\ \%$ inflation over the medium term.
+
+The goals clash with each other: raising rates curbs prices, but also growth and employment.
+
+</Explica>
+
+### How it reaches the business
+
+| What happens | What a business notices |
+|---|---|
+| **Interest rates rise** | Its loans cost more, the discount rate rises and some investments are no longer worthwhile |
+| **Inflation rises** | Its costs go up; if it cannot raise prices, its [[rentabilidad-de-las-ventas\|margin]] falls |
+| **A recession arrives** | It sells less and its customers take longer to pay |
+| **Unemployment falls** | It finds it harder to recruit and has to pay better |
+
+**Example.** Nube Clara's project A in topic 8 had an [[tasa-interna-de-rentabilidad|IRR]] of
+$12{,}09\ \%$. With a required rate of $10\ \%$ it was worthwhile; if rates rise and the business now
+requires $13\ \%$, the same project is rejected.
+
+## Practice
+
+- Demand for a good is $Q_d = 200 - 4P$ and supply, $Q_s = 6P - 50$. What are the equilibrium price and
+  quantity? What happens if the price is set at $20$ €?
+- The price of petrol rises. What happens to demand for electric cars? And for petrol cars?
+- Classify these markets: the hairdressers of a city, mobile operating systems, the high-voltage grid.
+- The CPI goes from $120$ to $124{,}8$. What is inflation? If your salary rises by $3\ \%$, do you gain
+  or lose purchasing power?
+- In a country there are $30$ million people of working age, $18$ million employed and $2$ million
+  unemployed. Calculate the activity, employment and unemployment rates.
+- Explain what type of unemployment affects a person who used to repair typewriters.

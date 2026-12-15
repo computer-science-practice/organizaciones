@@ -21,7 +21,7 @@ A full explanation of each topic of the course. Topics are published block by bl
 6. [Assets, liabilities and annual accounts](tema-6/)
 7. [Financial analysis](tema-7/)
 8. [Investment appraisal](tema-8/)
-9. The economy and the business
+9. [The economy and the business](tema-9/)
 
 ## Responsibility and entrepreneurship
 
