@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- calidad-de-los-datos
+enunciado:
+  es: Una lista tiene $12\,000$ fichas de clientes, pero $3000$ son copias repetidas. Este año han comprado
+    $4500$ clientes distintos. ¿Qué porcentaje de los clientes reales ha comprado?
+  en: A list has $12\,000$ customer records, but $3000$ are duplicate copies. This year $4500$ different
+    customers have bought. What percentage of real customers bought?
+opciones:
+- texto:
+    es: $25{,}0$ por ciento
+    en: $25{,}0$ per cent
+  porque:
+    es: Es el porcentaje de copias.
+    en: That is the percentage of copies.
+- texto:
+    es: $30{,}0$ por ciento
+    en: $30{,}0$ per cent
+  porque:
+    es: Las copias se restan, no se suman.
+    en: Copies are subtracted, not added.
+- texto:
+    es: $37{,}5$ por ciento
+    en: $37{,}5$ per cent
+  porque:
+    es: Cuenta también las copias.
+    en: It also counts the copies.
+- texto:
+    es: $50{,}0$ por ciento
+    en: $50{,}0$ per cent
+  correcta: true
+  porque:
+    es: 4500 / 9000.
+    en: 4500 / 9000.
+pistas:
+- es: ¿Cuántos clientes hay de verdad?
+  en: How many customers are there really?
+explicacion:
+  es: 'Hay 9000 clientes reales: los repetidos falseaban el resultado. Ver [[calidad-de-los-datos|calidad
+    de los datos]].'
+  en: 'There are 9000 real customers: duplicates distorted the result. See [[calidad-de-los-datos|data
+    quality]].'

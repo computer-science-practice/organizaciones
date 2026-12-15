@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- proteccion-de-datos
+enunciado:
+  es: Una empresa usa tu dirección para traerte la compra que has pagado. ¿En qué base legal se apoya?
+  en: A business uses your address to deliver the shopping you paid for. Which legal basis does it rely
+    on?
+opciones:
+- texto:
+    es: Los intereses vitales
+    en: Vital interests
+  porque:
+    es: Es proteger la vida de alguien.
+    en: It is protecting someone's life.
+- texto:
+    es: Un contrato
+    en: A contract
+  correcta: true
+  porque:
+    es: Sin la dirección no puede cumplir.
+    en: Without the address it cannot deliver.
+- texto:
+    es: El consentimiento
+    en: Consent
+  porque:
+    es: El consentimiento es un sí libre y claro.
+    en: Consent is a free, clear yes.
+- texto:
+    es: Una obligación legal
+    en: A legal obligation
+  porque:
+    es: Es lo que una ley obliga a hacer.
+    en: It is what a law requires.
+pistas:
+- es: ¿Se lo has permitido, se lo has encargado o la obligan?
+  en: Did you allow it, order it or is it required?
+explicacion:
+  es: Para tratar datos hace falta una de las seis bases del RGPD; el consentimiento es solo una. Ver
+    [[proteccion-de-datos|protección de datos]].
+  en: Processing data needs one of the GDPR's six bases; consent is only one. See [[proteccion-de-datos|data
+    protection]].

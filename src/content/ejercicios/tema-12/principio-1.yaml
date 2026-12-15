@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- proteccion-de-datos
+enunciado:
+  es: '"Para enviar un boletín por correo se pide también el estado civil". ¿Qué principio del RGPD se
+    incumple sobre todo?'
+  en: '"To send an email newsletter, marital status is also requested". Which GDPR principle is mainly
+    breached?'
+opciones:
+- texto:
+    es: Minimización
+    en: Data minimisation
+  correcta: true
+  porque:
+    es: Ese dato no hace falta.
+    en: That data is not needed.
+- texto:
+    es: Exactitud
+    en: Accuracy
+  porque:
+    es: Los datos tienen que ser correctos.
+    en: Data must be correct.
+- texto:
+    es: Limitación del plazo de conservación
+    en: Storage limitation
+  porque:
+    es: No se guardan más tiempo del necesario.
+    en: Data is not kept longer than necessary.
+- texto:
+    es: Limitación de la finalidad
+    en: Purpose limitation
+  porque:
+    es: Los datos se usan solo para lo que se pidieron.
+    en: Data is used only for what it was requested for.
+pistas:
+- es: ¿Se pide de más, se usa para otra cosa o se guarda demasiado?
+  en: Is too much requested, used for something else or kept too long?
+explicacion:
+  es: El RGPD fija qué se puede pedir, para qué y cuánto tiempo. Ver [[proteccion-de-datos|protección
+    de datos]].
+  en: The GDPR sets what can be requested, why and for how long. See [[proteccion-de-datos|data protection]].

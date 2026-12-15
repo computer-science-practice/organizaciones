@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- conocimiento-tacito-y-explicito
+enunciado:
+  es: La única persona que sabe ajustar una máquina se jubila en seis meses. ¿Qué es lo más útil?
+  en: The only person who knows how to adjust a machine retires in six months. What is most useful?
+opciones:
+- texto:
+    es: Contratar a alguien cuando ya se haya jubilado
+    en: Hiring someone once they have retired
+  porque:
+    es: Nadie podría enseñarle.
+    en: Nobody could teach the new person.
+- texto:
+    es: Que trabaje con un aprendiz y lo documenten juntos
+    en: Having them work with an apprentice and document it together
+  correcta: true
+  porque:
+    es: Pasa lo tácito practicando y deja lo demás escrito.
+    en: It passes on tacit knowledge by practice and writes down the rest.
+- texto:
+    es: Pedirle un informe escrito durante su última semana
+    en: Asking for a written report during their last week
+  porque:
+    es: Mucho de lo que sabe no cabe en un informe.
+    en: Much of what they know does not fit in a report.
+- texto:
+    es: Guardar copia de seguridad de todos sus correos
+    en: Backing up all of their emails
+  porque:
+    es: Su habilidad no está en los correos.
+    en: Their skill is not in the emails.
+pistas:
+- es: Es un saber que se aprende haciendo.
+  en: It is knowledge learned by doing.
+explicacion:
+  es: El [[conocimiento-tacito-y-explicito|conocimiento tácito]] se va con la persona si no se transmite
+    a tiempo.
+  en: '[[conocimiento-tacito-y-explicito|Tacit knowledge]] leaves with the person unless passed on in
+    time.'

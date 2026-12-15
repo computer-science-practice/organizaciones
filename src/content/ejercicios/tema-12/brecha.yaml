@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- proteccion-de-datos
+enunciado:
+  es: Roban a una empresa una base de datos con fichas médicas sin cifrar. ¿Qué tiene que hacer?
+  en: A database of unencrypted medical records is stolen from a business. What must it do?
+opciones:
+- texto:
+    es: Avisar a la autoridad en 72 horas como mucho
+    en: Notify the authority within 72 hours
+  correcta: true
+  porque:
+    es: Es el plazo del RGPD.
+    en: That is the GDPR deadline.
+- texto:
+    es: Avisar a las personas afectadas
+    en: Notify the people affected
+  correcta: true
+  porque:
+    es: El riesgo para ellas es alto.
+    en: The risk to them is high.
+- texto:
+    es: Callarlo mientras no salga en la prensa
+    en: Keep quiet unless the press finds out
+  porque:
+    es: Ocultarlo es otra infracción.
+    en: Hiding it is another infringement.
+- texto:
+    es: Esperar un mes para ver si alguien reclama
+    en: Wait a month to see if anyone complains
+  porque:
+    es: El mes es para responder a quien ejerce un derecho.
+    en: The month is for answering someone exercising a right.
+pistas:
+- es: Hay dos destinatarios del aviso.
+  en: Two parties must be told.
+explicacion:
+  es: Con riesgo alto se avisa a la autoridad y a los afectados. Ver [[proteccion-de-datos|protección
+    de datos]].
+  en: With high risk, both the authority and those affected are told. See [[proteccion-de-datos|data protection]].

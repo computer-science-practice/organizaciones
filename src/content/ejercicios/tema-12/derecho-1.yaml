@@ -1,0 +1,46 @@
+tipo: test
+dificultad: baja
+conceptos:
+- proteccion-de-datos
+enunciado:
+  es: Una persona pide a una empresa que le corrijan el apellido. ¿Qué derecho ejerce?
+  en: A person asks a business for their surname corrected. Which right are they exercising?
+opciones:
+- texto:
+    es: Oposición
+    en: Objection
+  porque:
+    es: 'Oposición: que dejen de usarlos para algo.'
+    en: 'Objection: having them stop using data for something.'
+- texto:
+    es: Acceso
+    en: Access
+  porque:
+    es: 'Acceso: saber qué datos tienen.'
+    en: 'Access: knowing what data they hold.'
+- texto:
+    es: Supresión
+    en: Erasure
+  porque:
+    es: 'Supresión: que los borren.'
+    en: 'Erasure: having data deleted.'
+- texto:
+    es: Portabilidad
+    en: Portability
+  porque:
+    es: 'Portabilidad: llevárselos a otro servicio.'
+    en: 'Portability: taking data to another service.'
+- texto:
+    es: Rectificación
+    en: Rectification
+  correcta: true
+  porque:
+    es: Hay un dato mal.
+    en: One piece of data is wrong.
+pistas:
+- es: ¿Ver, corregir, llevarse o frenar el uso?
+  en: See, correct, take away or stop the use?
+explicacion:
+  es: La empresa tiene, por lo general, un mes para responder. Ver [[proteccion-de-datos|protección de
+    datos]].
+  en: The business generally has one month to answer. See [[proteccion-de-datos|data protection]].

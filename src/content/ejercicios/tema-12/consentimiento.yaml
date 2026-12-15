@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- proteccion-de-datos
+enunciado:
+  es: ¿Cuál de estas formas de pedir el consentimiento es válida?
+  en: Which of these ways of asking for consent is valid?
+opciones:
+- texto:
+    es: Un aviso de que seguir en la web es aceptar
+    en: A notice saying that staying means accepting
+  porque:
+    es: Seguir navegando no es un sí claro.
+    en: Continuing to browse is not a clear yes.
+- texto:
+    es: Una casilla ya marcada que se puede quitar
+    en: A ticked box you can untick
+  porque:
+    es: No decir nada no es consentir.
+    en: Saying nothing is not consenting.
+- texto:
+    es: Una cláusula escondida en las condiciones
+    en: A clause hidden in the terms
+  porque:
+    es: Hay que informar con claridad.
+    en: Information must be clear.
+- texto:
+    es: Una casilla vacía que se marca si se quiere
+    en: An empty box you tick if you want
+  correcta: true
+  porque:
+    es: Es un acto claro y libre.
+    en: It is a clear and free act.
+pistas:
+- es: Tiene que ser un sí claro.
+  en: It must be a clear yes.
+explicacion:
+  es: El consentimiento es libre, informado, específico y claro, y se puede retirar. Ver [[proteccion-de-datos|protección
+    de datos]].
+  en: Consent is free, informed, specific and clear, and can be withdrawn. See [[proteccion-de-datos|data
+    protection]].

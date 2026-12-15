@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- inteligencia-de-negocio
+enunciado:
+  es: En inteligencia de negocio, ¿qué pieza mide si se está logrando entregar en 24 horas?
+  en: In business intelligence, which piece measures whether 24-hour delivery is being achieved?
+opciones:
+- texto:
+    es: Un panel
+    en: A dashboard
+  porque:
+    es: Un panel muestra los indicadores de un vistazo.
+    en: A dashboard shows indicators at a glance.
+- texto:
+    es: Un KPI
+    en: A KPI
+  correcta: true
+  porque:
+    es: Es un indicador ligado a un objetivo.
+    en: It is an indicator tied to a goal.
+- texto:
+    es: El almacén de datos
+    en: The data warehouse
+  porque:
+    es: El almacén reúne los datos ya limpios para analizarlos.
+    en: The warehouse gathers clean data for analysis.
+- texto:
+    es: El proceso ETL
+    en: The ETL process
+  porque:
+    es: El ETL extrae, transforma y carga datos.
+    en: ETL extracts, transforms and loads data.
+pistas:
+- es: 'Piensa en el camino: de los sistemas a la pantalla.'
+  en: 'Think of the path: from the systems to the screen.'
+explicacion:
+  es: Los datos pasan por el ETL, llegan al almacén y se ven en paneles con indicadores. Ver [[inteligencia-de-negocio|inteligencia
+    de negocio]].
+  en: Data goes through ETL, reaches the warehouse and is seen on dashboards with indicators. See [[inteligencia-de-negocio|business
+    intelligence]].

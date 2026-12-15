@@ -1,0 +1,46 @@
+tipo: test
+dificultad: baja
+conceptos:
+- big-data
+enunciado:
+  es: ¿Con cuál de las cinco V de los macrodatos tiene que ver sobre todo responder en milésimas a cada
+    pago con tarjeta?
+  en: Which of the five Vs of big data is most related to responding in milliseconds to each card payment?
+opciones:
+- texto:
+    es: Volumen
+    en: Volume
+  porque:
+    es: Volumen es la cantidad.
+    en: Volume is the amount.
+- texto:
+    es: Valor
+    en: Value
+  porque:
+    es: Valor es lo que se gana con ellos.
+    en: Value is what is gained from them.
+- texto:
+    es: Veracidad
+    en: Veracity
+  porque:
+    es: Veracidad es cuánto se puede confiar.
+    en: Veracity is how far data can be trusted.
+- texto:
+    es: Variedad
+    en: Variety
+  porque:
+    es: Variedad son los distintos tipos.
+    en: Variety is the different types.
+- texto:
+    es: Velocidad
+    en: Velocity
+  correcta: true
+  porque:
+    es: Los datos llegan y se tratan al momento.
+    en: Data arrives and is processed instantly.
+pistas:
+- es: ¿Cantidad, ritmo, tipos, confianza o utilidad?
+  en: Amount, pace, types, trust or usefulness?
+explicacion:
+  es: Las cinco V son volumen, velocidad, variedad, veracidad y valor. Ver [[big-data|macrodatos]].
+  en: The five Vs are volume, velocity, variety, veracity and value. See [[big-data|big data]].

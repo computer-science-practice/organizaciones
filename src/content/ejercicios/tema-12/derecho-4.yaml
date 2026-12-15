@@ -1,0 +1,46 @@
+tipo: test
+dificultad: baja
+conceptos:
+- proteccion-de-datos
+enunciado:
+  es: Una persona pide a una empresa que dejen de usar sus datos para publicidad. ¿Qué derecho ejerce?
+  en: A person asks a business for their data no longer used for advertising. Which right are they exercising?
+opciones:
+- texto:
+    es: Portabilidad
+    en: Portability
+  porque:
+    es: 'Portabilidad: llevárselos a otro servicio.'
+    en: 'Portability: taking data to another service.'
+- texto:
+    es: Rectificación
+    en: Rectification
+  porque:
+    es: 'Rectificación: corregir lo que está mal.'
+    en: 'Rectification: correcting what is wrong.'
+- texto:
+    es: Supresión
+    en: Erasure
+  porque:
+    es: 'Supresión: que los borren.'
+    en: 'Erasure: having data deleted.'
+- texto:
+    es: Acceso
+    en: Access
+  porque:
+    es: 'Acceso: saber qué datos tienen.'
+    en: 'Access: knowing what data they hold.'
+- texto:
+    es: Oposición
+    en: Objection
+  correcta: true
+  porque:
+    es: No pide borrarlos, sino que no los usen para eso.
+    en: They do not ask for deletion, only to stop that use.
+pistas:
+- es: ¿Ver, corregir, llevarse o frenar el uso?
+  en: See, correct, take away or stop the use?
+explicacion:
+  es: La empresa tiene, por lo general, un mes para responder. Ver [[proteccion-de-datos|protección de
+    datos]].
+  en: The business generally has one month to answer. See [[proteccion-de-datos|data protection]].

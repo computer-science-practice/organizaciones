@@ -1,0 +1,48 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conocimiento-tacito-y-explicito
+enunciado:
+  es: ¿Cuáles de estos son ejemplos de conocimiento explícito?
+  en: Which of these are examples of explicit knowledge?
+opciones:
+- texto:
+    es: El manual de uso de una máquina
+    en: A machine's user manual
+  correcta: true
+  porque:
+    es: 'Explícito: está escrito.'
+    en: 'Explicit: it is written down.'
+- texto:
+    es: La mano de una cocinera para dar el punto a la masa
+    en: A cook's feel for getting the dough right
+  porque:
+    es: 'Tácito: se aprende practicando.'
+    en: 'Tacit: it is learned by practice.'
+- texto:
+    es: La receta escrita de una salsa
+    en: The written recipe for a sauce
+  correcta: true
+  porque:
+    es: 'Explícito: cualquiera puede leerla.'
+    en: 'Explicit: anyone can read it.'
+- texto:
+    es: El oído de un mecánico para saber qué falla
+    en: A mechanic's ear for what is wrong
+  porque:
+    es: 'Tácito: está en su cabeza.'
+    en: 'Tacit: it is in their head.'
+- texto:
+    es: El vídeo que explica cómo cerrar la caja
+    en: The video explaining how to close the till
+  correcta: true
+  porque:
+    es: 'Explícito: está grabado y se comparte.'
+    en: 'Explicit: it is recorded and shared.'
+pistas:
+- es: ¿Está escrito o grabado en alguna parte?
+  en: Is it written or recorded anywhere?
+explicacion:
+  es: El [[conocimiento-tacito-y-explicito|conocimiento tácito]] está en las personas; el explícito, en
+    documentos.
+  en: '[[conocimiento-tacito-y-explicito|Tacit knowledge]] is in people; explicit knowledge is in documents.'

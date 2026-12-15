@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- datos-personales
+enunciado:
+  es: ¿Cuáles de estos datos son de categorías especiales?
+  en: Which of these belong to special categories of data?
+opciones:
+- texto:
+    es: El número de cuenta del banco
+    en: A bank account number
+  porque:
+    es: Es delicado, pero no está en la lista.
+    en: It is sensitive but not on the list.
+- texto:
+    es: La dirección de correo electrónico
+    en: An email address
+  porque:
+    es: Es personal, pero no especial.
+    en: It is personal but not special.
+- texto:
+    es: La afiliación a un sindicato
+    en: Trade union membership
+  correcta: true
+  porque:
+    es: Es una categoría especial.
+    en: It is a special category.
+- texto:
+    es: El resultado de un análisis de sangre
+    en: A blood test result
+  correcta: true
+  porque:
+    es: Es un dato de salud.
+    en: It is health data.
+pistas:
+- es: Son los que pueden servir para discriminar.
+  en: They are the ones that can be used to discriminate.
+explicacion:
+  es: 'Salud, ideología, religión, origen étnico, sindicato, orientación sexual o huella para identificar:
+    todos ellos tienen más protección. Ver [[datos-personales|datos personales]].'
+  en: 'Health, beliefs, religion, ethnic origin, union, sexual orientation or fingerprints for identification:
+    all have extra protection. See [[datos-personales|personal data]].'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- inteligencia-de-negocio
+enunciado:
+  es: En inteligencia de negocio, ¿qué pieza enseña en una pantalla los indicadores del mes?
+  en: In business intelligence, which piece shows the month's indicators on one screen?
+opciones:
+- texto:
+    es: El almacén de datos
+    en: The data warehouse
+  porque:
+    es: El almacén reúne los datos ya limpios para analizarlos.
+    en: The warehouse gathers clean data for analysis.
+- texto:
+    es: El proceso ETL
+    en: The ETL process
+  porque:
+    es: El ETL extrae, transforma y carga datos.
+    en: ETL extracts, transforms and loads data.
+- texto:
+    es: Un panel
+    en: A dashboard
+  correcta: true
+  porque:
+    es: Es una pantalla para ver cómo va todo.
+    en: It is a screen to see how things are going.
+- texto:
+    es: Un KPI
+    en: A KPI
+  porque:
+    es: Un KPI es un indicador que mide un objetivo.
+    en: A KPI is an indicator measuring a goal.
+pistas:
+- es: 'Piensa en el camino: de los sistemas a la pantalla.'
+  en: 'Think of the path: from the systems to the screen.'
+explicacion:
+  es: Los datos pasan por el ETL, llegan al almacén y se ven en paneles con indicadores. Ver [[inteligencia-de-negocio|inteligencia
+    de negocio]].
+  en: Data goes through ETL, reaches the warehouse and is seen on dashboards with indicators. See [[inteligencia-de-negocio|business
+    intelligence]].

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- proteccion-de-datos
+enunciado:
+  es: Las infracciones más graves del RGPD tienen como límite 20 millones de euros o el $4\ \%$ de las
+    ventas mundiales, la cifra mayor. Una empresa vende $1200$ millones. ¿Cuál es su multa máxima, en
+    millones de euros?
+  en: The most serious GDPR infringements are capped at 20 million euros or $4\ \%$ of worldwide sales,
+    whichever is higher. A business has sales of $1200$ million. What is its maximum fine, in millions
+    of euros?
+opciones:
+- texto:
+    es: $20$ millones
+    en: $20$ million
+  porque:
+    es: Se aplica la cifra mayor, no la menor.
+    en: The higher figure applies, not the lower.
+- texto:
+    es: $24$ millones
+    en: $24$ million
+  porque:
+    es: Es el 2 %, no el 4 %.
+    en: That is 2%, not 4%.
+- texto:
+    es: $48$ millones
+    en: $48$ million
+  correcta: true
+  porque:
+    es: El 4 % de 1200 es 48, más que 20.
+    en: 4% of 1200 is 48, more than 20.
+- texto:
+    es: $68$ millones
+    en: $68$ million
+  porque:
+    es: Las dos cifras no se suman.
+    en: The two figures are not added.
+pistas:
+- es: Calcula el porcentaje y compáralo con 20.
+  en: Work out the percentage and compare it with 20.
+explicacion:
+  es: Para las grandes empresas manda el porcentaje. Ver [[proteccion-de-datos|protección de datos]].
+  en: For large businesses the percentage prevails. See [[proteccion-de-datos|data protection]].

@@ -1,0 +1,46 @@
+tipo: test
+dificultad: baja
+conceptos:
+- big-data
+enunciado:
+  es: ¿Con cuál de las cinco V de los macrodatos tiene que ver sobre todo gastar en guardar datos que
+    nadie usa para decidir?
+  en: Which of the five Vs of big data is most related to spending on storing data nobody uses to decide?
+opciones:
+- texto:
+    es: Volumen
+    en: Volume
+  porque:
+    es: Volumen es la cantidad.
+    en: Volume is the amount.
+- texto:
+    es: Veracidad
+    en: Veracity
+  porque:
+    es: Veracidad es cuánto se puede confiar.
+    en: Veracity is how far data can be trusted.
+- texto:
+    es: Valor
+    en: Value
+  correcta: true
+  porque:
+    es: No se saca nada útil de ellos.
+    en: Nothing useful is gained from them.
+- texto:
+    es: Velocidad
+    en: Velocity
+  porque:
+    es: Velocidad es el ritmo al que llegan.
+    en: Velocity is the pace at which data arrives.
+- texto:
+    es: Variedad
+    en: Variety
+  porque:
+    es: Variedad son los distintos tipos.
+    en: Variety is the different types.
+pistas:
+- es: ¿Cantidad, ritmo, tipos, confianza o utilidad?
+  en: Amount, pace, types, trust or usefulness?
+explicacion:
+  es: Las cinco V son volumen, velocidad, variedad, veracidad y valor. Ver [[big-data|macrodatos]].
+  en: The five Vs are volume, velocity, variety, veracity and value. See [[big-data|big data]].

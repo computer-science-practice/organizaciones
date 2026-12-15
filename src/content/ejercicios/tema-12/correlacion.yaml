@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- analitica-de-datos
+enunciado:
+  es: Los días en que más se vende helado hay también más personas rescatadas en la playa. ¿Qué se puede
+    concluir?
+  en: On days when most ice cream is sold, more people are also rescued at the beach. What can be concluded?
+opciones:
+- texto:
+    es: Que las dos cosas pueden deberse al calor
+    en: That both may be due to the heat
+  correcta: true
+  porque:
+    es: Una tercera causa explica las dos.
+    en: A third cause explains both.
+- texto:
+    es: Que los datos de ventas están equivocados
+    en: That the sales data is wrong
+  porque:
+    es: 'Pueden ser correctos: falla la conclusión.'
+    en: 'They may be right: the conclusion is what fails.'
+- texto:
+    es: Que los rescates hacen que se venda helado
+    en: That rescues make people buy ice cream
+  porque:
+    es: Tampoco se deduce en el otro sentido.
+    en: It does not follow the other way either.
+- texto:
+    es: Que comer helado hace más peligroso nadar
+    en: That eating ice cream makes swimming riskier
+  porque:
+    es: Que vayan juntas no prueba que una cause la otra.
+    en: Moving together does not prove one causes the other.
+pistas:
+- es: ¿Qué tienen en común esos días?
+  en: What do those days have in common?
+explicacion:
+  es: Correlación no es causalidad. Ver [[analitica-de-datos|analítica de datos]].
+  en: Correlation is not causation. See [[analitica-de-datos|data analytics]].

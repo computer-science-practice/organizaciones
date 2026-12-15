@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- analitica-de-datos
+enunciado:
+  es: Una tienda cree que su nueva web vende más. ¿Cómo se comprueba mejor que la causa es la web?
+  en: A shop believes its new website sells more. What best checks that the website is the cause?
+opciones:
+- texto:
+    es: Comparar a quien elige la web nueva con quien no
+    en: Comparing those who choose the new site with those who do not
+  porque:
+    es: Quien la elige puede ser ya mejor cliente.
+    en: Those who choose it may already be better customers.
+- texto:
+    es: Preguntar al equipo que la diseñó si ha funcionado
+    en: Asking the team that designed it whether it worked
+  porque:
+    es: Es una opinión interesada.
+    en: It is a biased opinion.
+- texto:
+    es: Comparar las ventas de diciembre con las de noviembre
+    en: Comparing December sales with November sales
+  porque:
+    es: En diciembre influye la Navidad.
+    en: Christmas affects December.
+- texto:
+    es: Enseñar una u otra web al azar y comparar las ventas
+    en: Showing one site or the other at random and comparing sales
+  correcta: true
+  porque:
+    es: 'Solo cambia la web: lo demás se reparte por igual.'
+    en: 'Only the website changes: everything else is spread evenly.'
+pistas:
+- es: Hay que cambiar una sola cosa cada vez.
+  en: Only one thing should change at a time.
+explicacion:
+  es: Para hablar de causa hay que descartar las demás explicaciones. Ver [[analitica-de-datos|analítica]].
+  en: To speak of cause, other explanations must be ruled out. See [[analitica-de-datos|analytics]].

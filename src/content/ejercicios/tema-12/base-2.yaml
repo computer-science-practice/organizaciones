@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- proteccion-de-datos
+enunciado:
+  es: Una empresa comunica a Hacienda los sueldos de su plantilla. ¿En qué base legal se apoya?
+  en: A business reports its staff's wages to the tax office. Which legal basis does it rely on?
+opciones:
+- texto:
+    es: Una obligación legal
+    en: A legal obligation
+  correcta: true
+  porque:
+    es: Lo manda la ley.
+    en: The law requires it.
+- texto:
+    es: El consentimiento
+    en: Consent
+  porque:
+    es: El consentimiento es un sí libre y claro.
+    en: Consent is a free, clear yes.
+- texto:
+    es: Un contrato
+    en: A contract
+  porque:
+    es: El contrato permite usar lo necesario para cumplirlo.
+    en: A contract allows using what is needed to fulfil it.
+- texto:
+    es: Los intereses vitales
+    en: Vital interests
+  porque:
+    es: Es proteger la vida de alguien.
+    en: It is protecting someone's life.
+pistas:
+- es: ¿Se lo has permitido, se lo has encargado o la obligan?
+  en: Did you allow it, order it or is it required?
+explicacion:
+  es: Para tratar datos hace falta una de las seis bases del RGPD; el consentimiento es solo una. Ver
+    [[proteccion-de-datos|protección de datos]].
+  en: Processing data needs one of the GDPR's six bases; consent is only one. See [[proteccion-de-datos|data
+    protection]].

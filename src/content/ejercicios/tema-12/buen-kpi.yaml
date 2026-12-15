@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- inteligencia-de-negocio
+enunciado:
+  es: El objetivo de una tienda en línea es que sus clientes repitan. ¿Qué indicador lo mide mejor?
+  en: An online shop's goal is for customers to come back. Which indicator measures it best?
+opciones:
+- texto:
+    es: Porcentaje de clientes que vuelven a comprar en el año
+    en: Percentage of customers who buy again within the year
+  correcta: true
+  porque:
+    es: Mide justo el objetivo.
+    en: It measures exactly the goal.
+- texto:
+    es: Número total de visitas a la web durante el año
+    en: Total number of website visits during the year
+  porque:
+    es: Una visita no es una compra repetida.
+    en: A visit is not a repeat purchase.
+- texto:
+    es: Número de seguidores en las redes sociales
+    en: Number of followers on social networks
+  porque:
+    es: Luce mucho, pero no dice si repiten.
+    en: It looks good but says nothing about repeat purchases.
+- texto:
+    es: Número de productos que hay en el catálogo
+    en: Number of products in the catalogue
+  porque:
+    es: No mide a los clientes.
+    en: It does not measure customers.
+pistas:
+- es: Busca el que sube solo si se logra el objetivo.
+  en: Look for one that rises only if the goal is met.
+explicacion:
+  es: Un buen indicador está ligado a un objetivo. Ver [[inteligencia-de-negocio|inteligencia de negocio]].
+  en: A good indicator is tied to a goal. See [[inteligencia-de-negocio|business intelligence]].

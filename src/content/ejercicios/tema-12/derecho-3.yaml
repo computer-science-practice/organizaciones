@@ -1,0 +1,48 @@
+tipo: test
+dificultad: baja
+conceptos:
+- proteccion-de-datos
+enunciado:
+  es: Una persona pide a una empresa sus datos en un archivo para pasarse a otra compañía. ¿Qué derecho
+    ejerce?
+  en: A person asks a business for their data in a file to move to another company. Which right are they
+    exercising?
+opciones:
+- texto:
+    es: Supresión
+    en: Erasure
+  porque:
+    es: 'Supresión: que los borren.'
+    en: 'Erasure: having data deleted.'
+- texto:
+    es: Acceso
+    en: Access
+  porque:
+    es: 'Acceso: saber qué datos tienen.'
+    en: 'Access: knowing what data they hold.'
+- texto:
+    es: Oposición
+    en: Objection
+  porque:
+    es: 'Oposición: que dejen de usarlos para algo.'
+    en: 'Objection: having them stop using data for something.'
+- texto:
+    es: Rectificación
+    en: Rectification
+  porque:
+    es: 'Rectificación: corregir lo que está mal.'
+    en: 'Rectification: correcting what is wrong.'
+- texto:
+    es: Portabilidad
+    en: Portability
+  correcta: true
+  porque:
+    es: Se los lleva a otro servicio.
+    en: They are taking it to another service.
+pistas:
+- es: ¿Ver, corregir, llevarse o frenar el uso?
+  en: See, correct, take away or stop the use?
+explicacion:
+  es: La empresa tiene, por lo general, un mes para responder. Ver [[proteccion-de-datos|protección de
+    datos]].
+  en: The business generally has one month to answer. See [[proteccion-de-datos|data protection]].

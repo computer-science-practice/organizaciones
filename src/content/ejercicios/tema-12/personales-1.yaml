@@ -1,0 +1,48 @@
+tipo: test
+dificultad: baja
+conceptos:
+- datos-personales
+enunciado:
+  es: ¿Cuáles de estos son datos personales?
+  en: Which of these are personal data?
+opciones:
+- texto:
+    es: El total de ventas de una tienda en un año
+    en: A shop's total sales in a year
+  porque:
+    es: No habla de nadie en concreto.
+    en: It is about nobody in particular.
+- texto:
+    es: Un código de cliente que la empresa puede relacionar con su nombre
+    en: A customer code the business can link to a name
+  correcta: true
+  porque:
+    es: 'Es un seudónimo: sigue siendo dato personal.'
+    en: 'It is a pseudonym: still personal data.'
+- texto:
+    es: La matrícula del coche de un vecino
+    en: A neighbour's number plate
+  correcta: true
+  porque:
+    es: Permite llegar a una persona.
+    en: It can lead to a person.
+- texto:
+    es: La voz grabada de una clienta
+    en: A customer's recorded voice
+  correcta: true
+  porque:
+    es: Identifica a una persona.
+    en: It identifies a person.
+- texto:
+    es: El peso de un modelo de lavadora
+    en: The weight of a washing machine model
+  porque:
+    es: Es de una cosa, no de una persona.
+    en: It is about a thing, not a person.
+pistas:
+- es: ¿Se puede llegar a una persona concreta?
+  en: Can it lead to a specific person?
+explicacion:
+  es: Un [[datos-personales|dato personal]] es cualquier información sobre una persona identificada o
+    que se pueda identificar.
+  en: '[[datos-personales|Personal data]] is any information about an identified or identifiable person.'

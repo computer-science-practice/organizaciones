@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- dato-informacion-y-conocimiento
+enunciado:
+  es: '"La encargada sabe que un sábado de lluvia hay que hornear menos pan". ¿Qué es?'
+  en: '"The manager knows that less bread should be baked on a rainy Saturday". What is it?'
+opciones:
+- texto:
+    es: Conocimiento
+    en: Knowledge
+  correcta: true
+  porque:
+    es: Combina información y experiencia para decidir.
+    en: It combines information and experience to decide.
+- texto:
+    es: Información
+    en: Information
+  porque:
+    es: La información son datos ordenados y con contexto.
+    en: Information is organised data with context.
+- texto:
+    es: Un dato
+    en: A piece of data
+  porque:
+    es: Un dato es un hecho suelto, sin contexto.
+    en: Data is an isolated fact with no context.
+pistas:
+- es: ¿Está suelto, tiene contexto o sirve para decidir?
+  en: Is it isolated, in context or useful for deciding?
+explicacion:
+  es: De los datos se saca información, y de la información con experiencia, conocimiento. Ver [[dato-informacion-y-conocimiento|dato,
+    información y conocimiento]].
+  en: Data gives information, and information plus experience gives knowledge. See [[dato-informacion-y-conocimiento|data,
+    information and knowledge]].

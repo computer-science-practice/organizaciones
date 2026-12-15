@@ -1,0 +1,46 @@
+tipo: test
+dificultad: baja
+conceptos:
+- calidad-de-los-datos
+enunciado:
+  es: En una empresa, un producto pesa 2 kg y en la ficha pone 20. ¿Qué cualidad de los datos falla sobre
+    todo?
+  en: In a business, a product weighs 2 kg but the record says 20. Which data quality is mainly failing?
+opciones:
+- texto:
+    es: Integridad
+    en: Completeness
+  porque:
+    es: 'Integridad: no faltan datos.'
+    en: 'Completeness: nothing is missing.'
+- texto:
+    es: Unicidad
+    en: Uniqueness
+  porque:
+    es: 'Unicidad: no hay repetidos.'
+    en: 'Uniqueness: there are no duplicates.'
+- texto:
+    es: Exactitud
+    en: Accuracy
+  correcta: true
+  porque:
+    es: No coincide con la realidad.
+    en: It does not match reality.
+- texto:
+    es: Actualidad
+    en: Timeliness
+  porque:
+    es: 'Actualidad: no están anticuados.'
+    en: 'Timeliness: they are not out of date.'
+- texto:
+    es: Coherencia
+    en: Consistency
+  porque:
+    es: 'Coherencia: no se contradicen.'
+    en: 'Consistency: they do not contradict each other.'
+pistas:
+- es: ¿Falta, sobra, es falso, es viejo o se contradice?
+  en: Is it missing, extra, false, old or contradictory?
+explicacion:
+  es: Con datos malos, las decisiones también lo son. Ver [[calidad-de-los-datos|calidad de los datos]].
+  en: Bad data leads to bad decisions. See [[calidad-de-los-datos|data quality]].

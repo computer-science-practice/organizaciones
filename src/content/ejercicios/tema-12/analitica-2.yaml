@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- analitica-de-datos
+enunciado:
+  es: 'Una empresa de bicis de alquiler se pregunta: "¿Por qué bajaron los alquileres en el centro?".
+    ¿Qué tipo de analítica responde?'
+  en: 'A bike rental business asks: "Why did rentals fall in the centre?". Which type of analytics answers
+    it?'
+opciones:
+- texto:
+    es: Descriptiva
+    en: Descriptive
+  porque:
+    es: La descriptiva cuenta qué ha pasado.
+    en: Descriptive analytics says what happened.
+- texto:
+    es: Predictiva
+    en: Predictive
+  porque:
+    es: La predictiva estima qué pasará.
+    en: Predictive analytics estimates what will happen.
+- texto:
+    es: Prescriptiva
+    en: Prescriptive
+  porque:
+    es: La prescriptiva propone qué hacer.
+    en: Prescriptive analytics suggests what to do.
+- texto:
+    es: Diagnóstica
+    en: Diagnostic
+  correcta: true
+  porque:
+    es: Busca la causa.
+    en: It looks for the cause.
+pistas:
+- es: ¿Qué pasó, por qué, qué pasará o qué hacemos?
+  en: What happened, why, what will happen or what do we do?
+explicacion:
+  es: Los cuatro tipos de [[analitica-de-datos|analítica]] van del pasado a la acción.
+  en: The four types of [[analitica-de-datos|analytics]] go from the past to action.

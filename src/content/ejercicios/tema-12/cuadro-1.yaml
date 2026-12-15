@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- inteligencia-de-negocio
+enunciado:
+  es: En un cuadro de mando integral, ¿en qué perspectiva entra el porcentaje de piezas defectuosas?
+  en: In a balanced scorecard, which perspective does the percentage of faulty parts belong to?
+opciones:
+- texto:
+    es: Clientes
+    en: Customers
+  porque:
+    es: La de clientes mira cómo nos ven.
+    en: The customer view looks at how they see us.
+- texto:
+    es: Procesos internos
+    en: Internal processes
+  correcta: true
+  porque:
+    es: Mide cómo se trabaja por dentro.
+    en: It measures how work is done inside.
+- texto:
+    es: Aprendizaje y crecimiento
+    en: Learning and growth
+  porque:
+    es: La de aprendizaje mira a las personas y su mejora.
+    en: The learning view looks at people and their improvement.
+- texto:
+    es: Financiera
+    en: Financial
+  porque:
+    es: La financiera mira el dinero.
+    en: The financial view looks at money.
+pistas:
+- es: ¿Habla de dinero, de clientes, de cómo se trabaja o de la plantilla?
+  en: Is it about money, customers, how work is done or staff?
+explicacion:
+  es: El cuadro de mando integral mira cuatro perspectivas, no solo el dinero. Ver [[inteligencia-de-negocio|inteligencia
+    de negocio]].
+  en: A balanced scorecard takes four perspectives, not only money. See [[inteligencia-de-negocio|business
+    intelligence]].

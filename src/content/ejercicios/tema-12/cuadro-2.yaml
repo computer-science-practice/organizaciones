@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- inteligencia-de-negocio
+enunciado:
+  es: En un cuadro de mando integral, ¿en qué perspectiva entra las horas de formación por empleado?
+  en: In a balanced scorecard, which perspective does training hours per employee belong to?
+opciones:
+- texto:
+    es: Procesos internos
+    en: Internal processes
+  porque:
+    es: La de procesos mira cómo se trabaja.
+    en: The process view looks at how work is done.
+- texto:
+    es: Financiera
+    en: Financial
+  porque:
+    es: La financiera mira el dinero.
+    en: The financial view looks at money.
+- texto:
+    es: Clientes
+    en: Customers
+  porque:
+    es: La de clientes mira cómo nos ven.
+    en: The customer view looks at how they see us.
+- texto:
+    es: Aprendizaje y crecimiento
+    en: Learning and growth
+  correcta: true
+  porque:
+    es: Mide cómo mejora la gente.
+    en: It measures how people improve.
+pistas:
+- es: ¿Habla de dinero, de clientes, de cómo se trabaja o de la plantilla?
+  en: Is it about money, customers, how work is done or staff?
+explicacion:
+  es: El cuadro de mando integral mira cuatro perspectivas, no solo el dinero. Ver [[inteligencia-de-negocio|inteligencia
+    de negocio]].
+  en: A balanced scorecard takes four perspectives, not only money. See [[inteligencia-de-negocio|business
+    intelligence]].

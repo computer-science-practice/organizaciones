@@ -1,0 +1,46 @@
+tipo: test
+dificultad: baja
+conceptos:
+- big-data
+enunciado:
+  es: ¿Con cuál de las cinco V de los macrodatos tiene que ver sobre todo no saber cuántas reseñas son
+    falsas?
+  en: Which of the five Vs of big data is most related to not knowing how many reviews are fake?
+opciones:
+- texto:
+    es: Variedad
+    en: Variety
+  porque:
+    es: Variedad son los distintos tipos.
+    en: Variety is the different types.
+- texto:
+    es: Valor
+    en: Value
+  porque:
+    es: Valor es lo que se gana con ellos.
+    en: Value is what is gained from them.
+- texto:
+    es: Velocidad
+    en: Velocity
+  porque:
+    es: Velocidad es el ritmo al que llegan.
+    en: Velocity is the pace at which data arrives.
+- texto:
+    es: Veracidad
+    en: Veracity
+  correcta: true
+  porque:
+    es: No se sabe si fiarse.
+    en: It is unclear whether to trust them.
+- texto:
+    es: Volumen
+    en: Volume
+  porque:
+    es: Volumen es la cantidad.
+    en: Volume is the amount.
+pistas:
+- es: ¿Cantidad, ritmo, tipos, confianza o utilidad?
+  en: Amount, pace, types, trust or usefulness?
+explicacion:
+  es: Las cinco V son volumen, velocidad, variedad, veracidad y valor. Ver [[big-data|macrodatos]].
+  en: The five Vs are volume, velocity, variety, veracity and value. See [[big-data|big data]].

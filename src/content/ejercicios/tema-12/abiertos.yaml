@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- datos-abiertos
+enunciado:
+  es: ¿Cuál de estos conjuntos es de datos abiertos?
+  en: Which of these sets is open data?
+opciones:
+- texto:
+    es: Los historiales médicos de un hospital público de la ciudad
+    en: Medical records of a public hospital in the city
+  porque:
+    es: 'Que sea público no los abre: son datos personales.'
+    en: 'Being a public hospital does not open them: they are personal data.'
+- texto:
+    es: Un informe escaneado que está prohibido volver a publicar
+    en: A scanned report that may not be republished
+  porque:
+    es: Ni se trata bien ni se puede reutilizar.
+    en: It is neither easy to process nor reusable.
+- texto:
+    es: Las ventas que una empresa comparte solo con sus proveedores
+    en: Sales a business shares only with its suppliers
+  porque:
+    es: No están al alcance de cualquiera.
+    en: They are not available to everyone.
+- texto:
+    es: Los horarios de autobús en un archivo que cualquiera puede reutilizar
+    en: Bus timetables in a file anyone may reuse
+  correcta: true
+  porque:
+    es: Se pueden descargar, tratar y reutilizar.
+    en: They can be downloaded, processed and reused.
+pistas:
+- es: Tienen que poder usarse, modificarse y compartirse.
+  en: They must be usable, modifiable and shareable.
+explicacion:
+  es: Los [[datos-abiertos|datos abiertos]] los puede usar cualquiera, para lo que quiera.
+  en: '[[datos-abiertos|Open data]] can be used by anyone for any purpose.'

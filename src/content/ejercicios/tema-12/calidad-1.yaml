@@ -1,0 +1,46 @@
+tipo: test
+dificultad: baja
+conceptos:
+- calidad-de-los-datos
+enunciado:
+  es: En una empresa, la mitad de las fichas de clientes no tiene teléfono. ¿Qué cualidad de los datos
+    falla sobre todo?
+  en: In a business, half the customer records have no phone number. Which data quality is mainly failing?
+opciones:
+- texto:
+    es: Coherencia
+    en: Consistency
+  porque:
+    es: 'Coherencia: no se contradicen.'
+    en: 'Consistency: they do not contradict each other.'
+- texto:
+    es: Actualidad
+    en: Timeliness
+  porque:
+    es: 'Actualidad: no están anticuados.'
+    en: 'Timeliness: they are not out of date.'
+- texto:
+    es: Unicidad
+    en: Uniqueness
+  porque:
+    es: 'Unicidad: no hay repetidos.'
+    en: 'Uniqueness: there are no duplicates.'
+- texto:
+    es: Integridad
+    en: Completeness
+  correcta: true
+  porque:
+    es: Faltan datos.
+    en: Data is missing.
+- texto:
+    es: Exactitud
+    en: Accuracy
+  porque:
+    es: 'Exactitud: coinciden con la realidad.'
+    en: 'Accuracy: they match reality.'
+pistas:
+- es: ¿Falta, sobra, es falso, es viejo o se contradice?
+  en: Is it missing, extra, false, old or contradictory?
+explicacion:
+  es: Con datos malos, las decisiones también lo son. Ver [[calidad-de-los-datos|calidad de los datos]].
+  en: Bad data leads to bad decisions. See [[calidad-de-los-datos|data quality]].

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- proteccion-de-datos
+enunciado:
+  es: '"Se guardan sin motivo los currículos de hace quince años". ¿Qué principio del RGPD se incumple
+    sobre todo?'
+  en: '"Fifteen-year-old CVs are kept for no reason". Which GDPR principle is mainly breached?'
+opciones:
+- texto:
+    es: Exactitud
+    en: Accuracy
+  porque:
+    es: Los datos tienen que ser correctos.
+    en: Data must be correct.
+- texto:
+    es: Minimización
+    en: Data minimisation
+  porque:
+    es: Solo se piden los datos necesarios.
+    en: Only necessary data is requested.
+- texto:
+    es: Limitación del plazo de conservación
+    en: Storage limitation
+  correcta: true
+  porque:
+    es: Ya no hacen falta.
+    en: They are no longer needed.
+- texto:
+    es: Limitación de la finalidad
+    en: Purpose limitation
+  porque:
+    es: Los datos se usan solo para lo que se pidieron.
+    en: Data is used only for what it was requested for.
+pistas:
+- es: ¿Se pide de más, se usa para otra cosa o se guarda demasiado?
+  en: Is too much requested, used for something else or kept too long?
+explicacion:
+  es: El RGPD fija qué se puede pedir, para qué y cuánto tiempo. Ver [[proteccion-de-datos|protección
+    de datos]].
+  en: The GDPR sets what can be requested, why and for how long. See [[proteccion-de-datos|data protection]].

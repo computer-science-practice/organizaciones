@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- big-data
+enunciado:
+  es: Un banco entrena un sistema con los créditos que concedió en el pasado, cuando apenas prestaba a
+    mujeres. ¿Qué es probable que pase?
+  en: A bank trains a system on its past loans, from when it hardly lent to women. What is likely to happen?
+opciones:
+- texto:
+    es: Que repita la discriminación que había en los datos
+    en: That it repeats the discrimination in the data
+  correcta: true
+  porque:
+    es: Aprende de unos datos con sesgo.
+    en: It learns from biased data.
+- texto:
+    es: Que se arregle solo si se le dan muchos más datos
+    en: That it fixes itself if given much more data
+  porque:
+    es: Más datos con el mismo sesgo no lo corrigen.
+    en: More data with the same bias does not fix it.
+- texto:
+    es: Que sea imparcial, porque no es una persona
+    en: That it is impartial, since it is not a person
+  porque:
+    es: Un sistema hereda lo que hay en sus datos.
+    en: A system inherits what is in its data.
+- texto:
+    es: Que deje de dar créditos a todo el mundo
+    en: That it stops giving loans to everyone
+  porque:
+    es: Seguirá el patrón que ha visto.
+    en: It will follow the pattern it saw.
+pistas:
+- es: ¿De dónde aprende el sistema?
+  en: What does the system learn from?
+explicacion:
+  es: Muchos datos no son datos justos. Ver [[big-data|macrodatos]].
+  en: Lots of data is not the same as fair data. See [[big-data|big data]].

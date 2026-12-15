@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- dato-informacion-y-conocimiento
+enunciado:
+  es: '"El número 38 apuntado en una hoja, sin nada más". ¿Qué es?'
+  en: '"The number 38 written on a sheet, with nothing else". What is it?'
+opciones:
+- texto:
+    es: Un dato
+    en: A piece of data
+  correcta: true
+  porque:
+    es: Sin contexto no dice nada.
+    en: Without context it says nothing.
+- texto:
+    es: Conocimiento
+    en: Knowledge
+  porque:
+    es: El conocimiento es saber qué hacer con la información.
+    en: Knowledge is knowing what to do with information.
+- texto:
+    es: Información
+    en: Information
+  porque:
+    es: La información son datos ordenados y con contexto.
+    en: Information is organised data with context.
+pistas:
+- es: ¿Está suelto, tiene contexto o sirve para decidir?
+  en: Is it isolated, in context or useful for deciding?
+explicacion:
+  es: De los datos se saca información, y de la información con experiencia, conocimiento. Ver [[dato-informacion-y-conocimiento|dato,
+    información y conocimiento]].
+  en: Data gives information, and information plus experience gives knowledge. See [[dato-informacion-y-conocimiento|data,
+    information and knowledge]].

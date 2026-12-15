@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- datos-personales
+- proteccion-de-datos
+enunciado:
+  es: Una empresa cambia los nombres por códigos y guarda aparte la tabla que los relaciona. Dice que
+    ya no tiene que cumplir el RGPD. ¿Tiene razón?
+  en: A business replaces names with codes and keeps the matching table separately. It says it no longer
+    has to comply with the GDPR. Is it right?
+opciones:
+- texto:
+    es: 'No: son datos con seudónimo y siguen siendo personales'
+    en: 'No: the data is pseudonymised and still personal'
+  correcta: true
+  porque:
+    es: Con la tabla se vuelve a saber quién es cada cual.
+    en: The table reveals who is who.
+- texto:
+    es: Sí, siempre que la tabla esté bien cifrada
+    en: Yes, as long as the table is well encrypted
+  porque:
+    es: Cifrar protege, pero no los hace anónimos.
+    en: Encryption protects but does not anonymise.
+- texto:
+    es: 'Sí: sin nombres, los datos ya son anónimos'
+    en: 'Yes: without names the data is now anonymous'
+  porque:
+    es: Serían anónimos si nadie pudiera deshacerlo.
+    en: It would be anonymous if nobody could undo it.
+- texto:
+    es: 'No: el RGPD también se aplica a datos anónimos'
+    en: 'No: the GDPR also applies to anonymous data'
+  porque:
+    es: A los anónimos de verdad no se les aplica.
+    en: It does not apply to truly anonymous data.
+pistas:
+- es: ¿Puede alguien volver a saber quién es cada persona?
+  en: Can anyone find out again who each person is?
+explicacion:
+  es: El seudónimo se puede deshacer; lo anónimo, no. Ver [[datos-personales|datos personales]].
+  en: A pseudonym can be undone; anonymity cannot. See [[datos-personales|personal data]].

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- inteligencia-de-negocio
+enunciado:
+  es: En inteligencia de negocio, ¿qué pieza saca los datos de cada sistema, los limpia y los unifica?
+  en: In business intelligence, which piece takes data out of each system, cleans it and unifies it?
+opciones:
+- texto:
+    es: Un panel
+    en: A dashboard
+  porque:
+    es: Un panel muestra los indicadores de un vistazo.
+    en: A dashboard shows indicators at a glance.
+- texto:
+    es: El proceso ETL
+    en: The ETL process
+  correcta: true
+  porque:
+    es: Es extraer, transformar y cargar.
+    en: It is extract, transform and load.
+- texto:
+    es: El almacén de datos
+    en: The data warehouse
+  porque:
+    es: El almacén reúne los datos ya limpios para analizarlos.
+    en: The warehouse gathers clean data for analysis.
+- texto:
+    es: Un KPI
+    en: A KPI
+  porque:
+    es: Un KPI es un indicador que mide un objetivo.
+    en: A KPI is an indicator measuring a goal.
+pistas:
+- es: 'Piensa en el camino: de los sistemas a la pantalla.'
+  en: 'Think of the path: from the systems to the screen.'
+explicacion:
+  es: Los datos pasan por el ETL, llegan al almacén y se ven en paneles con indicadores. Ver [[inteligencia-de-negocio|inteligencia
+    de negocio]].
+  en: Data goes through ETL, reaches the warehouse and is seen on dashboards with indicators. See [[inteligencia-de-negocio|business
+    intelligence]].
