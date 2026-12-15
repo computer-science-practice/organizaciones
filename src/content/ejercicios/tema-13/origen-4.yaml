@@ -3,44 +3,43 @@ dificultad: baja
 conceptos:
 - riesgo
 enunciado:
-  es: Puede ocurrir que multan a la empresa por usar mal datos personales. ¿Qué tipo de riesgo es sobre
-    todo?
-  en: It may happen that the business is fined for misusing personal data. What type of risk is it mainly?
+  es: '¿Qué origen tiene sobre todo este riesgo: una huelga general de varios días?'
+  en: 'What is the main origin of this risk: a general strike lasting several days?'
 opciones:
-- texto:
-    es: Natural
-    en: Natural
-  porque:
-    es: El natural viene de fenómenos de la naturaleza.
-    en: Natural risk comes from natural events.
-- texto:
-    es: Financiero
-    en: Financial
-  porque:
-    es: El financiero tiene que ver con el dinero.
-    en: Financial risk has to do with money.
-- texto:
-    es: Operativo
-    en: Operational
-  porque:
-    es: El operativo viene de fallos en el trabajo diario.
-    en: Operational risk comes from failures in daily work.
-- texto:
-    es: Legal
-    en: Legal
-  correcta: true
-  porque:
-    es: Viene de incumplir una norma.
-    en: It comes from breaking a rule.
 - texto:
     es: Tecnológico
     en: Technological
   porque:
     es: El tecnológico viene de los sistemas.
     en: Technological risk comes from systems.
+- texto:
+    es: Ambiental
+    en: Environmental
+  porque:
+    es: El ambiental viene de la naturaleza y el clima.
+    en: Environmental risk comes from nature and climate.
+- texto:
+    es: Económico
+    en: Economic
+  porque:
+    es: El económico viene de los mercados y del dinero.
+    en: Economic risk comes from markets and money.
+- texto:
+    es: Social
+    en: Social
+  correcta: true
+  porque:
+    es: Es una acción colectiva de las personas.
+    en: It is collective action by people.
+- texto:
+    es: Geopolítico
+    en: Geopolitical
+  porque:
+    es: El geopolítico viene de conflictos entre países.
+    en: Geopolitical risk comes from conflicts between countries.
 pistas:
 - es: ¿De dónde viene el problema?
   en: Where does the problem come from?
 explicacion:
-  es: Clasificar los [[riesgo|riesgos]] por su origen ayuda a no olvidar ninguno.
-  en: Classifying [[riesgo|risks]] by origin helps not to miss any.
+  es: Agrupar los [[riesgo|riesgos]] por su origen ayuda a no olvidar ninguno.
+  en: Grouping [[riesgo|risks]] by origin helps not to miss any.

@@ -4,9 +4,9 @@ conceptos:
 - riesgo
 enunciado:
   es: La probabilidad de que falle una cámara frigorífica este año es del $5\ \%$ y el fallo costaría
-    $60\,000$ €. ¿Qué pérdida esperada tiene este riesgo?
+    $60\,000$ €. ¿Cuánto vale el riesgo, en euros al año?
   en: The probability of a cold store failing this year is $5\ \%$, and failure would cost €$60\,000$.
-    What is the expected loss of this risk?
+    What is the value of the risk, in euros a year?
 opciones:
 - texto:
     es: $3000$ euros

@@ -1,0 +1,46 @@
+tipo: test
+dificultad: baja
+conceptos:
+- riesgo
+enunciado:
+  es: '¿Qué origen tiene sobre todo este riesgo: el cierre de una frontera por un conflicto entre dos
+    países?'
+  en: 'What is the main origin of this risk: a border closing because of a conflict between two countries?'
+opciones:
+- texto:
+    es: Geopolítico
+    en: Geopolitical
+  correcta: true
+  porque:
+    es: Nace de la relación entre países.
+    en: It stems from relations between countries.
+- texto:
+    es: Tecnológico
+    en: Technological
+  porque:
+    es: El tecnológico viene de los sistemas.
+    en: Technological risk comes from systems.
+- texto:
+    es: Económico
+    en: Economic
+  porque:
+    es: El económico viene de los mercados y del dinero.
+    en: Economic risk comes from markets and money.
+- texto:
+    es: Social
+    en: Social
+  porque:
+    es: El social viene de lo que pasa con las personas en conjunto.
+    en: Social risk comes from what happens to people as a group.
+- texto:
+    es: Ambiental
+    en: Environmental
+  porque:
+    es: El ambiental viene de la naturaleza y el clima.
+    en: Environmental risk comes from nature and climate.
+pistas:
+- es: ¿De dónde viene el problema?
+  en: Where does the problem come from?
+explicacion:
+  es: Agrupar los [[riesgo|riesgos]] por su origen ayuda a no olvidar ninguno.
+  en: Grouping [[riesgo|risks]] by origin helps not to miss any.

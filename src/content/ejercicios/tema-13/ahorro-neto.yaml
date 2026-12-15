@@ -36,10 +36,10 @@ opciones:
     es: El coste del mantenimiento se resta, no se suma.
     en: The maintenance cost is subtracted, not added.
 pistas:
-- es: Compara lo que baja la pérdida esperada con lo que cuesta la medida.
-  en: Compare the drop in expected loss with the cost of the measure.
+- es: Compara lo que baja el riesgo con lo que cuesta la medida.
+  en: Compare the drop in risk with the cost of the measure.
 explicacion:
-  es: 'La pérdida esperada baja 8000 € y la medida cuesta 5000 €: compensa. Ver [[tratamiento-del-riesgo|tratamiento
+  es: 'El riesgo baja 8000 € al año y la medida cuesta 5000 €: compensa. Ver [[tratamiento-del-riesgo|tratamiento
     del riesgo]].'
-  en: 'Expected loss falls by €8000 and the measure costs €5000: it pays off. See [[tratamiento-del-riesgo|risk
+  en: 'The risk falls by €8000 a year and the measure costs €5000: it pays off. See [[tratamiento-del-riesgo|risk
     treatment]].'

@@ -5,9 +5,9 @@ conceptos:
 - riesgo
 enunciado:
   es: Un robo tiene una probabilidad anual del $20\ \%$ y costaría $50\,000$ €. Una alarma baja la probabilidad
-    al $4\ \%$. ¿Qué pérdida esperada queda al año, sin contar la alarma?
+    al $4\ \%$. ¿Qué riesgo queda al año, sin contar lo que cuesta la alarma?
   en: A theft has an annual probability of $20\ \%$ and would cost €$50\,000$. An alarm lowers the probability
-    to $4\ \%$. What expected yearly loss remains, not counting the alarm?
+    to $4\ \%$. What yearly risk remains, not counting the cost of the alarm?
 opciones:
 - texto:
     es: $2000$ euros
@@ -26,8 +26,8 @@ opciones:
     es: $10\,000$ euros
     en: $10\,000$ euros
   porque:
-    es: Es la pérdida antes de poner la alarma.
-    en: That is the loss before the alarm.
+    es: Es el riesgo antes de poner la alarma.
+    en: That is the risk before the alarm.
 - texto:
     es: $12\,000$ euros
     en: $12\,000$ euros

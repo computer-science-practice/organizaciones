@@ -3,34 +3,34 @@ dificultad: media
 conceptos:
 - riesgo
 enunciado:
-  es: ¿Qué riesgo hay que tratar antes, según su pérdida esperada?
-  en: Which risk should be dealt with first, based on its expected loss?
+  es: ¿Qué riesgo hay que tratar antes, según su probabilidad y su impacto?
+  en: Which risk should be dealt with first, based on its probability and impact?
 opciones:
 - texto:
     es: 'Avería: $50\ \%$ de probabilidad y $9000$ €'
     en: 'Breakdown: $50\ \%$ probability and €$9000$'
   porque:
-    es: 'Pérdida esperada: 4500 €. Es el más probable, pero no el mayor.'
-    en: 'Expected loss: €4500. It is the most likely, but not the largest.'
+    es: 'Riesgo: 4500 €. Es el más probable, pero no el mayor.'
+    en: 'Risk: €4500. It is the most likely, but not the largest.'
 - texto:
     es: 'Incendio: $1\ \%$ de probabilidad y $400\,000$ €'
     en: 'Fire: $1\ \%$ probability and €$400\,000$'
   porque:
-    es: 'Pérdida esperada: 4000 €. Es el más grave, pero no el mayor.'
-    en: 'Expected loss: €4000. It is the most severe, but not the largest.'
+    es: 'Riesgo: 4000 €. Es el más grave, pero no el mayor.'
+    en: 'Risk: €4000. It is the most severe, but not the largest.'
 - texto:
     es: 'Retraso: $80\ \%$ de probabilidad y $2000$ €'
     en: 'Delay: $80\ \%$ probability and €$2000$'
   porque:
-    es: 'Pérdida esperada: 1600 €.'
-    en: 'Expected loss: €1600.'
+    es: 'Riesgo: 1600 €.'
+    en: 'Risk: €1600.'
 - texto:
     es: 'Robo: $10\ \%$ de probabilidad y $80\,000$ €'
     en: 'Theft: $10\ \%$ probability and €$80\,000$'
   correcta: true
   porque:
-    es: 'Pérdida esperada: 8000 €.'
-    en: 'Expected loss: €8000.'
+    es: 'Riesgo: 8000 €.'
+    en: 'Risk: €8000.'
 pistas:
 - es: Multiplica en cada uno y compara.
   en: Multiply for each one and compare.

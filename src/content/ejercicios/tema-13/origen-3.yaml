@@ -3,8 +3,8 @@ dificultad: baja
 conceptos:
 - riesgo
 enunciado:
-  es: Puede ocurrir que un virus bloquea los servidores. ¿Qué tipo de riesgo es sobre todo?
-  en: It may happen that a virus locks the servers. What type of risk is it mainly?
+  es: '¿Qué origen tiene sobre todo este riesgo: un virus informático que bloquea los servidores?'
+  en: 'What is the main origin of this risk: a computer virus that locks the servers?'
 opciones:
 - texto:
     es: Tecnológico
@@ -14,32 +14,32 @@ opciones:
     es: Afecta a los sistemas.
     en: It affects systems.
 - texto:
-    es: Natural
-    en: Natural
+    es: Social
+    en: Social
   porque:
-    es: El natural viene de fenómenos de la naturaleza.
-    en: Natural risk comes from natural events.
+    es: El social viene de lo que pasa con las personas en conjunto.
+    en: Social risk comes from what happens to people as a group.
 - texto:
-    es: Operativo
-    en: Operational
+    es: Económico
+    en: Economic
   porque:
-    es: El operativo viene de fallos en el trabajo diario.
-    en: Operational risk comes from failures in daily work.
+    es: El económico viene de los mercados y del dinero.
+    en: Economic risk comes from markets and money.
 - texto:
-    es: Legal
-    en: Legal
+    es: Geopolítico
+    en: Geopolitical
   porque:
-    es: El legal viene de incumplir normas.
-    en: Legal risk comes from breaking rules.
+    es: El geopolítico viene de conflictos entre países.
+    en: Geopolitical risk comes from conflicts between countries.
 - texto:
-    es: Financiero
-    en: Financial
+    es: Ambiental
+    en: Environmental
   porque:
-    es: El financiero tiene que ver con el dinero.
-    en: Financial risk has to do with money.
+    es: El ambiental viene de la naturaleza y el clima.
+    en: Environmental risk comes from nature and climate.
 pistas:
 - es: ¿De dónde viene el problema?
   en: Where does the problem come from?
 explicacion:
-  es: Clasificar los [[riesgo|riesgos]] por su origen ayuda a no olvidar ninguno.
-  en: Classifying [[riesgo|risks]] by origin helps not to miss any.
+  es: Agrupar los [[riesgo|riesgos]] por su origen ayuda a no olvidar ninguno.
+  en: Grouping [[riesgo|risks]] by origin helps not to miss any.
