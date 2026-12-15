@@ -1,0 +1,14 @@
+nombre: { es: "Patrimonio", en: "Assets and liabilities" }
+tipo: definicion
+definicion:
+  es: 'El conjunto de bienes, derechos y obligaciones de una empresa en un momento dado. Los bienes y derechos forman el activo; las obligaciones (deudas), el pasivo exigible. Lo que queda al restarlos es el patrimonio neto: lo que de verdad pertenece a los dueños.'
+  en: 'The set of goods, rights and obligations of a business at a given moment. Goods and rights make up the assets; obligations (debts), the liabilities. What is left after subtracting them is equity: what really belongs to the owners.'
+formula: '$\text{Patrimonio neto} = \text{activo} - \text{pasivo exigible}$'
+ejemplo:
+  es: 'Una tienda tiene un local de $80\,000$ €, mercancía por $15\,000$ € y $5000$ € en el banco, y debe $40\,000$ € de un préstamo. Su activo es de $100\,000$ € y su patrimonio neto, de $60\,000$ €.'
+  en: 'A shop has premises worth $80\,000$ €, stock worth $15\,000$ € and $5000$ € in the bank, and owes $40\,000$ € on a loan. Its assets total $100\,000$ € and its equity is $60\,000$ €.'
+alias: { es: ["patrimonio neto", "activo", "pasivo", "pasivo exigible", "bienes", "derechos", "obligaciones", "fondos propios", "neto patrimonial"], en: ["equity", "net worth", "assets", "liabilities", "goods", "rights", "obligations", "shareholders' equity"] }
+relacionados: [balance]
+errores:
+  - es: 'Confundir el patrimonio neto con el dinero en el banco: incluye todo lo que se tiene (locales, mercancía, lo que deben los clientes) menos lo que se debe.'
+    en: 'Confusing equity with money in the bank: it includes everything owned (premises, stock, what customers owe) minus what is owed.'

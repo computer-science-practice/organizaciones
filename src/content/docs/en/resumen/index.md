@@ -18,7 +18,7 @@ A condensed version of each topic, meant for review.
 
 ## Finance
 
-6. Assets, liabilities and annual accounts
+6. [Assets, liabilities and annual accounts](tema-6/)
 7. Financial analysis
 8. Investment appraisal
 9. The economy and the business

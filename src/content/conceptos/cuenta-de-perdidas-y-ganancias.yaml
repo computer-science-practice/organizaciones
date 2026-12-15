@@ -1,0 +1,14 @@
+nombre: { es: "Cuenta de pérdidas y ganancias", en: "Income statement" }
+tipo: definicion
+definicion:
+  es: 'La cuenta anual que muestra el resultado del ejercicio: los ingresos menos los gastos de un periodo, normalmente un año. Se calcula por pasos: resultado de explotación (BAII), resultado financiero, resultado antes de impuestos (BAI) y resultado del ejercicio o beneficio neto.'
+  en: 'The annual account that shows the result for the year: income minus expenses over a period, usually a year. It is calculated in steps: operating profit (EBIT), financial result, profit before tax (EBT) and profit for the year or net profit.'
+formula: '$\text{Beneficio neto} = \text{BAII} + \text{resultado financiero} - \text{impuesto sobre beneficios}$'
+ejemplo:
+  es: 'Una empresa vende $500\,000$ € y tiene $420\,000$ € de gastos de explotación: BAII de $80\,000$ €. Paga $10\,000$ € de intereses (BAI de $70\,000$ €) y un $25\ \%$ de impuesto: beneficio neto de $52\,500$ €.'
+  en: 'A business sells $500\,000$ € and has $420\,000$ € of operating expenses: EBIT of $80\,000$ €. It pays $10\,000$ € in interest (EBT of $70\,000$ €) and $25\ \%$ tax: net profit of $52\,500$ €.'
+alias: { es: ["cuenta de resultados", "pérdidas y ganancias", "PyG", "resultado del ejercicio", "beneficio", "BAII", "BAI", "beneficio neto", "resultado de explotación", "resultado financiero", "ingresos", "gastos"], en: ["profit and loss account", "P&L", "result for the year", "profit", "EBIT", "EBT", "net profit", "operating profit", "financial result", "income", "expenses"] }
+relacionados: [cuentas-anuales, balance, amortizacion]
+errores:
+  - es: 'Confundir ingresos y gastos con cobros y pagos: una venta es un ingreso cuando se hace, aunque el cliente pague meses después.'
+    en: 'Confusing income and expenses with receipts and payments: a sale is income when it is made, even if the customer pays months later.'

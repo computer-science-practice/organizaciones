@@ -1,0 +1,233 @@
+---
+title: 'Tema 6. Patrimonio y cuentas anuales'
+description: El patrimonio de la empresa, el balance y sus masas patrimoniales, la cuenta de pérdidas y ganancias, la amortización, las cuentas anuales y las fuentes e instrumentos de financiación.
+sidebar:
+  label: '6. Patrimonio y cuentas anuales'
+  order: 6
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Este tema abre el bloque de finanzas. Para decidir con datos hay que saber qué tiene la empresa,
+qué debe, cuánto gana y de dónde saca el dinero. Todo eso lo recoge la contabilidad en unos pocos
+documentos. A lo largo del bloque se usa el mismo ejemplo: **Nube Clara, SL**, una pequeña empresa
+que desarrolla y mantiene aplicaciones para comercios.
+
+## El patrimonio
+
+<Explica concepto="patrimonio">
+
+El **patrimonio** de una empresa es el conjunto de sus **bienes** (lo que tiene: locales,
+ordenadores, mercancía, dinero), sus **derechos** (lo que le deben: facturas pendientes de cobro) y
+sus **obligaciones** (lo que debe: préstamos, facturas de proveedores) en un momento dado.
+
+- Los bienes y derechos forman el **activo**.
+- Las obligaciones forman el **pasivo exigible**: deudas que algún día hay que pagar.
+- La diferencia es el **patrimonio neto**: lo que pertenece de verdad a los dueños.
+
+$$
+\text{Patrimonio neto} = \text{activo} - \text{pasivo exigible}
+$$
+
+**Ejemplo.** Una tienda tiene un local de $80\,000$ €, mercancía por $15\,000$ € y $5000$ € en el
+banco, y debe $40\,000$ € de un préstamo. Su activo es de $100\,000$ € y su patrimonio neto, de
+$100\,000 - 40\,000 = 60\,000$ €.
+
+</Explica>
+
+## El balance
+
+<Explica concepto="balance">
+
+El **balance** muestra el patrimonio en una fecha concreta, normalmente el último día del año. Los
+elementos se agrupan en **masas patrimoniales**, ordenadas según el tiempo que tardan en
+convertirse en dinero (el activo) o en tener que pagarse (el pasivo).
+
+| Activo | Patrimonio neto y pasivo |
+|---|---|
+| **Activo no corriente** (o inmovilizado): lo que la empresa usa más de un año. Locales, equipos, programas, vehículos | **Patrimonio neto**: aportaciones de los socios (capital), beneficios no repartidos (reservas) y resultado del ejercicio |
+| **Activo corriente**: lo que se convierte en dinero en menos de un año | **Pasivo no corriente**: deudas a más de un año. Préstamos a largo plazo |
+| · **Existencias**: mercancías, materiales | **Pasivo corriente**: deudas a menos de un año. Proveedores, préstamos a corto, Hacienda |
+| · **Realizable**: lo que deben los clientes y otros deudores | |
+| · **Disponible**: dinero en caja y en el banco | |
+
+Los dos lados siempre suman lo mismo: es la **ecuación fundamental del patrimonio**.
+
+$$
+\text{Activo} = \text{patrimonio neto} + \text{pasivo no corriente} + \text{pasivo corriente}
+$$
+
+El lado derecho dice **de dónde viene** el dinero (de los socios o de terceros); el izquierdo, **en
+qué está invertido**.
+
+**Ejemplo.** El balance de Nube Clara a 31 de diciembre, en euros:
+
+| Activo | | Patrimonio neto y pasivo | |
+|---|---:|---|---:|
+| **Activo no corriente** | **48 000** | **Patrimonio neto** | **42 000** |
+| Equipos informáticos | 30 000 | Capital | 30 000 |
+| Aplicaciones informáticas | 10 000 | Reservas | 7 500 |
+| Mobiliario | 8 000 | Resultado del ejercicio | 4 500 |
+| **Activo corriente** | **22 000** | **Pasivo no corriente** | **16 000** |
+| Existencias | 2 000 | Préstamo a largo plazo | 16 000 |
+| Clientes | 14 000 | **Pasivo corriente** | **12 000** |
+| Bancos | 6 000 | Proveedores | 7 000 |
+| | | Préstamo a corto plazo | 5 000 |
+| **Total activo** | **70 000** | **Total patrimonio neto y pasivo** | **70 000** |
+
+</Explica>
+
+## La cuenta de pérdidas y ganancias
+
+<Explica concepto="cuenta-de-perdidas-y-ganancias">
+
+El balance es una foto de un día; la **cuenta de pérdidas y ganancias** es la película del año:
+recoge los **ingresos** y los **gastos** del ejercicio y calcula el **resultado**. Se hace por
+escalones, para ver de dónde viene el beneficio:
+
+1. **Resultado de explotación** o **BAII** (beneficio antes de intereses e impuestos): ingresos de
+   la actividad (ventas) menos sus gastos (compras, personal, suministros, amortizaciones…).
+2. **Resultado financiero**: ingresos financieros menos gastos financieros (sobre todo, intereses
+   de las deudas).
+3. **Resultado antes de impuestos** o **BAI** = BAII + resultado financiero.
+4. **Resultado del ejercicio** o **beneficio neto** = BAI − impuesto sobre beneficios.
+
+Ingresos y gastos no son lo mismo que cobros y pagos: una venta es un ingreso el día que se hace,
+aunque el cliente pague dos meses después.
+
+**Ejemplo.** La cuenta de pérdidas y ganancias de Nube Clara, en euros:
+
+| Concepto | Importe |
+|---|---:|
+| Ventas | 150 000 |
+| Compras y materiales | −20 000 |
+| Gastos de personal | −94 000 |
+| Otros gastos de explotación | −23 000 |
+| Amortización | −6 000 |
+| **Resultado de explotación (BAII)** | **7 000** |
+| Gastos financieros | −1 000 |
+| **Resultado antes de impuestos (BAI)** | **6 000** |
+| Impuesto sobre beneficios ($25\ \%$) | −1 500 |
+| **Resultado del ejercicio** | **4 500** |
+
+El resultado del ejercicio pasa al patrimonio neto del balance: son los $4500$ € de la tabla
+anterior.
+
+</Explica>
+
+<Explica concepto="amortizacion">
+
+### La amortización
+
+Los equipos y programas pierden valor con el uso y el tiempo. La **amortización** reparte su coste
+entre los años en que se usan: cada año se anota una parte como gasto y el valor del bien en el
+balance baja en esa cantidad. Lo más sencillo es la **amortización lineal**, la misma cantidad cada
+año:
+
+$$
+\text{Cuota anual} = \frac{\text{precio de compra} - \text{valor residual}}{\text{años de vida útil}}
+$$
+
+El valor residual es lo que se espera obtener por el bien al final de su vida útil.
+
+**Ejemplo.** Nube Clara compró servidores por $24\,000$ € que durarán $4$ años, sin valor
+residual: amortiza $24\,000 / 4 = 6000$ € al año, el gasto que aparece en su cuenta de resultados.
+Tras dos años, en el balance valen $24\,000 - 2 \cdot 6000 = 12\,000$ €.
+
+La amortización es un gasto, pero **no es un pago**: el dinero no sale de la empresa. Por eso se
+dice que la empresa "retiene" esa cantidad, que le servirá para renovar los equipos cuando se
+gasten.
+
+</Explica>
+
+## Las cuentas anuales
+
+<Explica concepto="cuentas-anuales">
+
+Al cerrar cada ejercicio, las sociedades preparan sus **cuentas anuales**. En España se elaboran
+según el **Plan General de Contabilidad** (PGC), que fija qué cuentas se usan y cómo se
+presentan, para que las de empresas distintas se puedan comparar. Son cinco documentos:
+
+| Documento | Qué muestra |
+|---|---|
+| **Balance** | El patrimonio a final del ejercicio |
+| **Cuenta de pérdidas y ganancias** | El resultado del ejercicio |
+| **Estado de cambios en el patrimonio neto** | Cómo ha variado el patrimonio neto |
+| **Estado de flujos de efectivo** | De dónde ha venido y adónde ha ido el dinero |
+| **Memoria** | Explicaciones y detalles para entender los anteriores |
+
+Las pequeñas empresas pueden presentar versiones abreviadas y no están obligadas a hacer algunos
+de estos documentos.
+
+La contabilidad interesa a muchos de los grupos de interés del tema 1: a la **dirección**, para
+decidir; a los **socios**, para saber si su inversión rinde; a los **bancos** y **proveedores**,
+para saber si cobrarán; a **Hacienda**, para calcular los impuestos; y a los **inversores**, para
+decidir si entran.
+
+</Explica>
+
+## Las fuentes de financiación
+
+<Explica concepto="fuentes-de-financiacion">
+
+Toda inversión necesita dinero, y el lado derecho del balance dice de dónde sale. Las **fuentes de
+financiación** se clasifican de tres maneras:
+
+| Criterio | Tipos |
+|---|---|
+| **Propiedad** | **Propias**: de los socios o generadas por la empresa; no se devuelven. **Ajenas**: de terceros; hay que devolverlas, normalmente con intereses |
+| **Origen** | **Internas** o **autofinanciación**: generadas por la propia empresa. **Externas**: vienen de fuera |
+| **Plazo** | **A corto plazo**: menos de un año. **A largo plazo**: más de un año |
+
+Las principales fuentes **propias** son:
+
+- **Aportaciones de los socios**: el capital inicial y las **ampliaciones de capital**.
+- **Autofinanciación**: los **beneficios no repartidos** (reservas), que hacen crecer la empresa, y
+  las **amortizaciones**, que mantienen su capacidad.
+- **Subvenciones**: ayudas públicas que no hay que devolver si se cumplen sus condiciones.
+
+La regla básica es que **lo que dura mucho se financia a largo plazo**: no se compra un local con
+dinero que hay que devolver en tres meses. El tema 7 comprueba esta regla con el fondo de
+maniobra.
+
+</Explica>
+
+<Explica concepto="instrumentos-de-financiacion">
+
+### Los instrumentos de financiación ajena
+
+| Instrumento | Cómo funciona | Plazo |
+|---|---|---|
+| **Préstamo** | El banco entrega una cantidad y la empresa la devuelve en cuotas con intereses | Largo (o corto) |
+| **Crédito** (póliza de crédito) | El banco pone a disposición un límite; se pagan intereses solo por lo usado | Corto |
+| **Leasing** | Se alquila un bien con opción de comprarlo al final | Largo |
+| **Renting** | Se alquila un bien con mantenimiento incluido, sin opción de compra | Medio |
+| **Empréstito** | Una gran empresa divide una deuda en muchos títulos (obligaciones) que vende a inversores | Largo |
+| **Proveedores** | Se pagan las compras a $30$, $60$ o $90$ días | Corto |
+| **Descuento comercial** | El banco adelanta el importe de cobros aplazados, a cambio de intereses y comisiones | Corto |
+| **Factoring** | Se ceden las facturas por cobrar a una empresa que las gestiona y adelanta el dinero | Corto |
+
+La diferencia entre **préstamo** y **crédito** se pregunta mucho: en el préstamo se recibe todo el
+dinero de golpe y se pagan intereses por todo; en el crédito se tiene un límite disponible y se
+pagan intereses solo por lo que se usa y mientras se usa.
+
+**Ejemplo.** Nube Clara compró sus servidores con un préstamo a cinco años (los $16\,000$ € de
+pasivo no corriente que le quedan) y cubre los meses en que los clientes pagan tarde con una póliza
+de crédito.
+
+</Explica>
+
+## Para practicar
+
+- Clasifica en activo no corriente, existencias, realizable, disponible, patrimonio neto, pasivo no
+  corriente o pasivo corriente: un portátil, una factura pendiente de cobrar, el capital, una deuda
+  con un proveedor a $60$ días, un préstamo a $10$ años, el dinero de la caja.
+- Una empresa tiene un activo de $90\,000$ € y deudas por $35\,000$ €. ¿Cuál es su patrimonio
+  neto?
+- Calcula el beneficio neto de una empresa con un BAII de $40\,000$ €, $5000$ € de intereses y un
+  impuesto del $25\ \%$.
+- Un equipo de $9000$ € dura $3$ años y se podrá vender por $1500$ € al final. ¿Cuál es su cuota de
+  amortización lineal?
+- Clasifica por propiedad, origen y plazo: una ampliación de capital, un leasing, las reservas, el
+  aplazamiento del pago a un proveedor.
+- ¿Por qué no conviene comprar un local con una póliza de crédito?

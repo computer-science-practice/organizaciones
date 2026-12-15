@@ -1,0 +1,13 @@
+nombre: { es: "Instrumentos de financiación ajena", en: "Debt finance instruments" }
+tipo: definicion
+definicion:
+  es: 'Las formas concretas de conseguir dinero de terceros. A largo plazo: préstamo, leasing y empréstito. A corto plazo: crédito o póliza de crédito, aplazamiento de pago a proveedores, descuento comercial y factoring. Cada uno tiene su coste y sus condiciones.'
+  en: 'The specific ways of obtaining money from third parties. Long term: loan, leasing and bond issue. Short term: credit line, deferred payment to suppliers, bill discounting and factoring. Each has its own cost and conditions.'
+ejemplo:
+  es: 'Para comprar una furgoneta, una empresa elige un leasing; para cubrir los meses en que cobra tarde, una póliza de crédito de la que solo usa lo que necesita.'
+  en: 'To buy a van, a business chooses leasing; to cover the months when customers pay late, a credit line from which it draws only what it needs.'
+alias: { es: ["préstamo", "crédito", "póliza de crédito", "leasing", "arrendamiento financiero", "renting", "factoring", "descuento comercial", "empréstito", "proveedores", "crédito comercial"], en: ["loan", "credit line", "credit facility", "leasing", "finance lease", "renting", "factoring", "bill discounting", "bond issue", "suppliers", "trade credit"] }
+relacionados: [fuentes-de-financiacion]
+errores:
+  - es: 'Confundir préstamo y crédito: en el préstamo se recibe todo el dinero de golpe y se pagan intereses por todo; en el crédito se dispone de un límite y se pagan intereses solo por lo usado.'
+    en: 'Confusing a loan with a credit line: with a loan all the money is received at once and interest is paid on all of it; with a credit line there is a limit and interest is paid only on what is used.'

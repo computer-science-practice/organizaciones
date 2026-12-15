@@ -1,0 +1,14 @@
+nombre: { es: "Balance", en: "Balance sheet" }
+tipo: definicion
+definicion:
+  es: 'La cuenta anual que muestra el patrimonio de la empresa en una fecha, ordenado en masas patrimoniales. A un lado, el activo (no corriente y corriente: existencias, realizable y disponible); al otro, el patrimonio neto y el pasivo (no corriente y corriente). Los dos lados siempre suman lo mismo.'
+  en: 'The annual account that shows the business''s assets and liabilities on a date, arranged in groups. On one side, assets (non-current and current: inventories, receivables and cash); on the other, equity and liabilities (non-current and current). Both sides always add up to the same amount.'
+formula: '$\text{Activo} = \text{patrimonio neto} + \text{pasivo no corriente} + \text{pasivo corriente}$'
+ejemplo:
+  es: 'Un ordenador de la empresa va al activo no corriente; las facturas pendientes de cobrar, al activo corriente; un préstamo a cinco años, al pasivo no corriente; lo que se debe a un proveedor a 30 días, al pasivo corriente.'
+  en: 'A company computer goes under non-current assets; unpaid customer invoices, under current assets; a five-year loan, under non-current liabilities; what is owed to a supplier at 30 days, under current liabilities.'
+alias: { es: ["balance de situación", "masas patrimoniales", "activo no corriente", "activo corriente", "pasivo no corriente", "pasivo corriente", "inmovilizado", "existencias", "realizable", "disponible", "ecuación fundamental del patrimonio"], en: ["statement of financial position", "non-current assets", "current assets", "non-current liabilities", "current liabilities", "fixed assets", "inventories", "receivables", "cash", "accounting equation"] }
+relacionados: [patrimonio, cuentas-anuales]
+errores:
+  - es: 'Clasificar por la naturaleza y no por el plazo: un préstamo es pasivo corriente o no corriente según venza antes o después de un año.'
+    en: 'Classifying by nature rather than by term: a loan is a current or non-current liability depending on whether it falls due within a year or later.'

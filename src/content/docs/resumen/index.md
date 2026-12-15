@@ -18,7 +18,7 @@ Versión condensada de cada tema, pensada para repasar.
 
 ## Finanzas
 
-6. Patrimonio y cuentas anuales
+6. [Patrimonio y cuentas anuales](tema-6/)
 7. Análisis financiero
 8. Análisis de inversiones
 9. La economía y la empresa

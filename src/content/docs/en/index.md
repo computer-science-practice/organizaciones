@@ -33,7 +33,7 @@ Topics are published one at a time, block by block.
 
 ### Finance
 
-6. Assets, liabilities and annual accounts
+6. [Assets, liabilities and annual accounts](temario/tema-6/) · [summary](resumen/tema-6/)
 7. Financial analysis
 8. Investment appraisal
 9. The economy and the business

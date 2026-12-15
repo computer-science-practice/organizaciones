@@ -32,7 +32,7 @@ Los temas se publican uno a uno, por bloques.
 
 ### Finanzas
 
-6. Patrimonio y cuentas anuales
+6. [Patrimonio y cuentas anuales](temario/tema-6/) · [resumen](resumen/tema-6/)
 7. Análisis financiero
 8. Análisis de inversiones
 9. La economía y la empresa

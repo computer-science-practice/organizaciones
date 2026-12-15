@@ -1,0 +1,233 @@
+---
+title: 'Topic 6. Assets, liabilities and annual accounts'
+description: A business's assets and liabilities, the balance sheet and its groups, the income statement, depreciation, the annual accounts and the sources and instruments of finance.
+sidebar:
+  label: '6. Assets, liabilities and annual accounts'
+  order: 6
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+This topic opens the finance block. To decide with data you need to know what the business owns,
+what it owes, how much it earns and where its money comes from. Accounting records all of this in
+a few documents. The same example is used throughout the block: **Nube Clara, SL**, a small
+business that develops and maintains apps for shops.
+
+## Assets and liabilities
+
+<Explica concepto="patrimonio">
+
+A business's **assets and liabilities** (in Spanish, its *patrimonio*) are the set of its
+**goods** (what it has: premises, computers, stock, money), its **rights** (what it is owed:
+unpaid invoices) and its **obligations** (what it owes: loans, supplier invoices) at a given
+moment.
+
+- Goods and rights make up the **assets**.
+- Obligations make up the **liabilities**: debts that must be paid some day.
+- The difference is **equity**: what really belongs to the owners.
+
+$$
+\text{Equity} = \text{assets} - \text{liabilities}
+$$
+
+**Example.** A shop has premises worth $80\,000$ €, stock worth $15\,000$ € and $5000$ € in the
+bank, and owes $40\,000$ € on a loan. Its assets total $100\,000$ € and its equity is
+$100\,000 - 40\,000 = 60\,000$ €.
+
+</Explica>
+
+## The balance sheet
+
+<Explica concepto="balance">
+
+The **balance sheet** shows assets and liabilities on a specific date, usually the last day of
+the year. Items are grouped into **asset and liability groups**, ordered by how long they take to
+turn into money (assets) or to be paid (liabilities).
+
+| Assets | Equity and liabilities |
+|---|---|
+| **Non-current assets** (or fixed assets): what the business uses for more than a year. Premises, equipment, software, vehicles | **Equity**: partners' contributions (capital), retained profits (reserves) and the result for the year |
+| **Current assets**: what turns into money within a year | **Non-current liabilities**: debts due after more than a year. Long-term loans |
+| · **Inventories**: goods, materials | **Current liabilities**: debts due within a year. Suppliers, short-term loans, the tax office |
+| · **Receivables**: what customers and other debtors owe | |
+| · **Cash**: money in the till and in the bank | |
+
+Both sides always add up to the same amount: this is the **accounting equation**.
+
+$$
+\text{Assets} = \text{equity} + \text{non-current liabilities} + \text{current liabilities}
+$$
+
+The right-hand side says **where the money comes from** (the partners or third parties); the
+left-hand side, **what it is invested in**.
+
+**Example.** Nube Clara's balance sheet at 31 December, in euros:
+
+| Assets | | Equity and liabilities | |
+|---|---:|---|---:|
+| **Non-current assets** | **48 000** | **Equity** | **42 000** |
+| Computer equipment | 30 000 | Capital | 30 000 |
+| Software | 10 000 | Reserves | 7 500 |
+| Furniture | 8 000 | Result for the year | 4 500 |
+| **Current assets** | **22 000** | **Non-current liabilities** | **16 000** |
+| Inventories | 2 000 | Long-term loan | 16 000 |
+| Customers | 14 000 | **Current liabilities** | **12 000** |
+| Bank | 6 000 | Suppliers | 7 000 |
+| | | Short-term loan | 5 000 |
+| **Total assets** | **70 000** | **Total equity and liabilities** | **70 000** |
+
+</Explica>
+
+## The income statement
+
+<Explica concepto="cuenta-de-perdidas-y-ganancias">
+
+The balance sheet is a snapshot of one day; the **income statement** is the film of the year: it
+records the year's **income** and **expenses** and calculates the **result**. It is built in steps,
+to show where the profit comes from:
+
+1. **Operating profit** or **EBIT** (earnings before interest and tax): income from the activity
+   (sales) minus its expenses (purchases, staff, utilities, depreciation…).
+2. **Financial result**: financial income minus financial expenses (mainly interest on debts).
+3. **Profit before tax** or **EBT** = EBIT + financial result.
+4. **Result for the year** or **net profit** = EBT − corporate income tax.
+
+Income and expenses are not the same as receipts and payments: a sale is income on the day it is
+made, even if the customer pays two months later.
+
+**Example.** Nube Clara's income statement, in euros:
+
+| Item | Amount |
+|---|---:|
+| Sales | 150 000 |
+| Purchases and materials | −20 000 |
+| Staff costs | −94 000 |
+| Other operating expenses | −23 000 |
+| Depreciation | −6 000 |
+| **Operating profit (EBIT)** | **7 000** |
+| Financial expenses | −1 000 |
+| **Profit before tax (EBT)** | **6 000** |
+| Corporate income tax ($25\ \%$) | −1 500 |
+| **Result for the year** | **4 500** |
+
+The result for the year goes into equity on the balance sheet: it is the $4500$ € in the previous
+table.
+
+</Explica>
+
+<Explica concepto="amortizacion">
+
+### Depreciation
+
+Equipment and software lose value through use and time. **Depreciation** spreads their cost over
+the years in which they are used: each year part of it is recorded as an expense and the asset's
+value on the balance sheet falls by that amount. The simplest method is **straight-line
+depreciation**, the same amount each year:
+
+$$
+\text{Annual charge} = \frac{\text{purchase price} - \text{residual value}}{\text{years of useful life}}
+$$
+
+The residual value is what the business expects to get for the asset at the end of its useful
+life.
+
+**Example.** Nube Clara bought servers for $24\,000$ € that will last $4$ years, with no residual
+value: it depreciates them by $24\,000 / 4 = 6000$ € a year, the expense that appears in its income
+statement. After two years they are worth $24\,000 - 2 \cdot 6000 = 12\,000$ € on the balance
+sheet.
+
+Depreciation is an expense, but **not a payment**: no money leaves the business. That is why the
+business is said to "retain" that amount, which will help it replace the equipment when it wears
+out.
+
+</Explica>
+
+## The annual accounts
+
+<Explica concepto="cuentas-anuales">
+
+At the end of each financial year, companies prepare their **annual accounts**. In Spain they are
+drawn up according to the **General Accounting Plan** (PGC), which sets which accounts are used and
+how they are presented, so that those of different businesses can be compared. There are five
+documents:
+
+| Document | What it shows |
+|---|---|
+| **Balance sheet** | Assets and liabilities at the end of the year |
+| **Income statement** | The result for the year |
+| **Statement of changes in equity** | How equity has changed |
+| **Cash flow statement** | Where the money came from and where it went |
+| **Notes** | Explanations and details for understanding the others |
+
+Small businesses may present abridged versions and are not required to prepare some of these
+documents.
+
+Accounting matters to many of the stakeholders of topic 1: to **management**, for deciding; to
+the **partners**, to know whether their investment pays off; to **banks** and **suppliers**, to
+know whether they will be paid; to the **tax office**, to calculate taxes; and to **investors**, to
+decide whether to come in.
+
+</Explica>
+
+## Sources of finance
+
+<Explica concepto="fuentes-de-financiacion">
+
+Every investment needs money, and the right-hand side of the balance sheet says where it comes
+from. **Sources of finance** are classified in three ways:
+
+| Criterion | Types |
+|---|---|
+| **Ownership** | **Own funds**: from the partners or generated by the business; not repaid. **Borrowed funds**: from third parties; must be repaid, usually with interest |
+| **Origin** | **Internal** or **self-financing**: generated by the business itself. **External**: come from outside |
+| **Term** | **Short term**: less than a year. **Long term**: more than a year |
+
+The main **own** sources are:
+
+- **Partners' contributions**: the initial capital and **capital increases**.
+- **Self-financing**: **retained profits** (reserves), which make the business grow, and
+  **depreciation**, which maintains its capacity.
+- **Grants**: public aid that need not be repaid if its conditions are met.
+
+The basic rule is that **what lasts long is financed long term**: you do not buy premises with
+money that must be repaid in three months. Topic 7 checks this rule with working capital.
+
+</Explica>
+
+<Explica concepto="instrumentos-de-financiacion">
+
+### Debt finance instruments
+
+| Instrument | How it works | Term |
+|---|---|---|
+| **Loan** | The bank hands over an amount and the business repays it in instalments with interest | Long (or short) |
+| **Credit line** | The bank makes a limit available; interest is paid only on what is used | Short |
+| **Leasing** | An asset is rented with the option to buy it at the end | Long |
+| **Renting** | An asset is rented with maintenance included, with no option to buy | Medium |
+| **Bond issue** | A large company splits a debt into many securities (bonds) sold to investors | Long |
+| **Suppliers** | Purchases are paid at $30$, $60$ or $90$ days | Short |
+| **Bill discounting** | The bank advances the amount of deferred receipts, in exchange for interest and fees | Short |
+| **Factoring** | Unpaid invoices are assigned to a firm that manages them and advances the money | Short |
+
+The difference between a **loan** and a **credit line** comes up often: with a loan all the money
+is received at once and interest is paid on all of it; with a credit line there is a limit
+available and interest is paid only on what is used, and only while it is used.
+
+**Example.** Nube Clara bought its servers with a five-year loan (the $16\,000$ € of non-current
+liabilities still outstanding) and covers the months when customers pay late with a credit line.
+
+</Explica>
+
+## Practice
+
+- Classify as non-current assets, inventories, receivables, cash, equity, non-current liabilities
+  or current liabilities: a laptop, an unpaid customer invoice, the capital, a debt to a supplier
+  at $60$ days, a $10$-year loan, the money in the till.
+- A business has assets of $90\,000$ € and debts of $35\,000$ €. What is its equity?
+- Calculate the net profit of a business with EBIT of $40\,000$ €, $5000$ € of interest and $25\ \%$
+  tax.
+- A piece of equipment costing $9000$ € lasts $3$ years and can be sold for $1500$ € at the end.
+  What is its straight-line depreciation charge?
+- Classify by ownership, origin and term: a capital increase, a leasing contract, reserves,
+  deferring payment to a supplier.
+- Why is it unwise to buy premises with a credit line?

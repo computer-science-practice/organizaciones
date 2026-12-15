@@ -1,0 +1,13 @@
+nombre: { es: "Fuentes de financiación", en: "Sources of finance" }
+tipo: definicion
+definicion:
+  es: 'De dónde saca una empresa el dinero que necesita. Se clasifican por su propiedad (propias, de los socios o de la propia empresa, o ajenas, que hay que devolver), por su origen (internas o autofinanciación, y externas) y por su plazo (a corto o a largo plazo).'
+  en: 'Where a business gets the money it needs. They are classified by ownership (own funds, from the partners or the business itself, or borrowed funds, which must be repaid), by origin (internal or self-financing, and external) and by term (short or long term).'
+ejemplo:
+  es: 'Los beneficios no repartidos son propios e internos; una ampliación de capital, propia y externa; un préstamo bancario a cinco años, ajeno, externo y a largo plazo.'
+  en: 'Retained profits are own and internal; a capital increase, own and external; a five-year bank loan, borrowed, external and long term.'
+alias: { es: ["financiación", "financiación propia", "financiación ajena", "autofinanciación", "financiación interna", "financiación externa", "recursos propios", "recursos ajenos", "ampliación de capital", "subvenciones", "reservas"], en: ["financing", "funding", "equity finance", "debt finance", "self-financing", "internal finance", "external finance", "own funds", "borrowed funds", "capital increase", "grants", "reserves"] }
+relacionados: [instrumentos-de-financiacion, funcion-financiera, patrimonio]
+errores:
+  - es: 'Pensar que la autofinanciación sale gratis: el dinero que no se reparte a los socios tiene un coste para ellos, que dejan de cobrar dividendos.'
+    en: 'Thinking that self-financing is free: money not paid out to the partners has a cost for them, as they receive no dividends.'

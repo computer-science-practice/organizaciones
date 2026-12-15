@@ -1,0 +1,13 @@
+nombre: { es: "Cuentas anuales", en: "Annual accounts" }
+tipo: definicion
+definicion:
+  es: 'Los documentos que una empresa prepara al cerrar cada ejercicio para informar de su situación: el balance, la cuenta de pérdidas y ganancias, el estado de cambios en el patrimonio neto, el estado de flujos de efectivo y la memoria. En España se elaboran según el Plan General de Contabilidad.'
+  en: 'The documents a business prepares at the end of each financial year to report its situation: the balance sheet, the income statement, the statement of changes in equity, the cash flow statement and the notes. In Spain they are prepared according to the General Accounting Plan (PGC).'
+ejemplo:
+  es: 'Un banco al que una empresa pide un préstamo revisa sus cuentas anuales de los últimos años para ver si gana dinero y si podrá devolverlo.'
+  en: 'A bank asked for a loan reviews the business''s annual accounts for the last few years to see whether it makes money and will be able to repay.'
+alias: { es: ["contabilidad", "Plan General de Contabilidad", "PGC", "memoria", "estado de flujos de efectivo", "estado de cambios en el patrimonio neto", "ejercicio", "usuarios de la contabilidad"], en: ["financial statements", "accounting", "General Accounting Plan", "notes", "cash flow statement", "statement of changes in equity", "financial year", "users of accounting"] }
+relacionados: [balance, cuenta-de-perdidas-y-ganancias, grupos-de-interes]
+errores:
+  - es: 'Pensar que la contabilidad solo interesa a Hacienda: también la usan la dirección, los socios, los bancos, los proveedores y los inversores.'
+    en: 'Thinking that accounts only matter to the tax office: management, partners, banks, suppliers and investors use them too.'

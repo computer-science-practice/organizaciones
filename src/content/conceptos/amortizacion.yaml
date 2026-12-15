@@ -1,0 +1,16 @@
+nombre: { es: "Amortización", en: "Depreciation" }
+tipo: definicion
+definicion:
+  es: 'El reparto del coste de un bien del activo no corriente entre los años en que se usa, porque pierde valor con el uso y el tiempo. Cada año se anota como gasto, aunque no suponga un pago, y el valor del bien en el balance baja en la misma cantidad.'
+  en: 'Spreading the cost of a non-current asset over the years in which it is used, because it loses value through use and time. Each year it is recorded as an expense, although it involves no payment, and the asset''s value on the balance sheet falls by the same amount.'
+formula: '$\text{Cuota anual (lineal)} = \dfrac{\text{precio de compra} - \text{valor residual}}{\text{años de vida útil}}$'
+ejemplo:
+  es: 'Unos servidores de $24\,000$ € que durarán $4$ años sin valor residual se amortizan $6000$ € al año. Tras dos años, en el balance valen $12\,000$ €.'
+  en: 'Servers costing $24\,000$ € that will last $4$ years with no residual value are depreciated by $6000$ € a year. After two years they are worth $12\,000$ € on the balance sheet.'
+alias: { es: ["amortizaciones", "depreciación", "amortización lineal", "vida útil", "valor residual", "dotación a la amortización"], en: ["amortisation", "amortization", "straight-line depreciation", "useful life", "residual value"] }
+relacionados: [balance, cuenta-de-perdidas-y-ganancias, fuentes-de-financiacion]
+errores:
+  - es: 'Tratar la amortización como un pago: es un gasto que no sale de la caja, por eso la empresa retiene ese dinero (autofinanciación de mantenimiento).'
+    en: 'Treating depreciation as a payment: it is an expense that does not leave the till, which is why the business keeps that money (maintenance self-financing).'
+  - es: 'Confundirla con la amortización de un préstamo, que es devolver parte de lo prestado.'
+    en: 'Confusing it with paying off (amortising) a loan, which means repaying part of what was borrowed.'
