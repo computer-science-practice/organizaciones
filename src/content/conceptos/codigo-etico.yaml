@@ -1,0 +1,13 @@
+nombre: { es: "Código ético", en: "Code of ethics" }
+tipo: definicion
+definicion:
+  es: 'El documento en que una organización escribe cómo se compromete a actuar y qué conductas no acepta. Orienta las decisiones del día a día y dice qué hacer ante una duda o un incumplimiento.'
+  en: 'The document in which an organisation writes down how it commits to act and which behaviour it does not accept. It guides everyday decisions and says what to do in case of doubt or a breach.'
+ejemplo:
+  es: 'Prohibir que quien compra acepte regalos de los proveedores y explicar a quién avisar si alguien los ofrece.'
+  en: 'Forbidding buyers to accept gifts from suppliers and explaining whom to tell if someone offers them.'
+alias: { es: ["código de conducta", "código deontológico", "canal de denuncias", "canal ético"], en: ["code of conduct", "professional code", "whistleblowing channel", "ethics hotline"] }
+relacionados: [etica-en-las-organizaciones]
+errores:
+  - es: 'Creer que basta con publicarlo: sin formación, ejemplo de la dirección y consecuencias, es papel mojado.'
+    en: 'Believing that publishing it is enough: without training, a good example from management and consequences, it is worthless.'

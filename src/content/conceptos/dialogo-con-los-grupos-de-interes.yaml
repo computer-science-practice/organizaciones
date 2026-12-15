@@ -1,0 +1,13 @@
+nombre: { es: "Diálogo con los grupos de interés", en: "Stakeholder engagement" }
+tipo: metodo
+definicion:
+  es: 'La manera ordenada en que una organización escucha a quienes afecta y tiene en cuenta lo que esperan. Va de menos a más: informar (la empresa habla), consultar (pregunta) e implicar (decide con ellos).'
+  en: 'The orderly way in which an organisation listens to those it affects and takes their expectations into account. It goes from less to more: informing (the business speaks), consulting (it asks) and involving (it decides with them).'
+ejemplo:
+  es: 'Antes de cambiar su horario, una biblioteca pasa una encuesta (consulta) y forma un grupo con usuarios y personal para diseñar el nuevo (implicación).'
+  en: 'Before changing its opening hours, a library runs a survey (consultation) and sets up a group of users and staff to design the new ones (involvement).'
+alias: { es: ["mapa de grupos de interés", "participación de los grupos de interés", "niveles de diálogo", "AA1000", "diálogo con stakeholders"], en: ["stakeholder dialogue", "stakeholder map", "levels of dialogue", "AA1000"] }
+relacionados: [grupos-de-interes, responsabilidad-social]
+errores:
+  - es: 'Preguntar cuando ya está todo decidido: si la respuesta no puede cambiar nada, se pierde la confianza que se quería ganar.'
+    en: 'Asking when everything has already been decided: if the answer cannot change anything, the trust the business hoped to gain is lost.'

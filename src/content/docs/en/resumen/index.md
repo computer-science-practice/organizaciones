@@ -25,7 +25,7 @@ A condensed version of each topic, meant for review.
 
 ## Responsibility and entrepreneurship
 
-10. Ethics and social responsibility
+10. [Ethics and social responsibility](tema-10/)
 11. Starting a business
 
 ## Data and risk

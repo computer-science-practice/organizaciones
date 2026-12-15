@@ -1,0 +1,14 @@
+nombre: { es: "Brecha salarial de género", en: "Gender pay gap" }
+tipo: definicion
+definicion:
+  es: 'La diferencia entre lo que cobran por hora, de media, los hombres y las mujeres, en porcentaje de lo que cobran los hombres. La brecha ajustada compara solo puestos, jornadas y experiencias parecidas.'
+  en: 'The difference between what men and women earn per hour on average, as a percentage of what men earn. The adjusted gap compares only similar positions, working hours and experience.'
+formula: '$\text{Brecha} = \dfrac{\text{salario medio hombres} - \text{salario medio mujeres}}{\text{salario medio hombres}} \cdot 100$'
+ejemplo:
+  es: 'Si los hombres de una empresa cobran de media $16$ € por hora y las mujeres $14$ €, la brecha es del $12{,}5\ \%$.'
+  en: 'If the men in a business earn $16$ € per hour on average and the women $14$ €, the gap is $12{,}5\ \%$.'
+alias: { es: ["brecha de género", "brecha salarial ajustada", "registro retributivo", "segregación horizontal", "igualdad retributiva"], en: ["gender gap", "adjusted pay gap", "pay register", "horizontal segregation", "equal pay"] }
+relacionados: [plan-de-igualdad, techo-de-cristal]
+errores:
+  - es: 'Pensar que si en cada puesto se cobra lo mismo no hay brecha: también la crea que las mujeres estén sobre todo en los puestos peor pagados.'
+    en: 'Thinking that if everyone in each position earns the same there is no gap: it also arises when women are mostly in the worst-paid positions.'

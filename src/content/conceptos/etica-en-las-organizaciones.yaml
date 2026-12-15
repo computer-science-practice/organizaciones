@@ -1,0 +1,13 @@
+nombre: { es: "Ética en las organizaciones", en: "Ethics in organisations" }
+tipo: definicion
+definicion:
+  es: 'La reflexión sobre qué decisiones de una organización son justas y cuáles no, y la manera de conseguir que se actúe bien. No depende solo de que las personas sean honradas: influyen los objetivos, los incentivos y la cultura de la organización.'
+  en: 'The reflection on which decisions of an organisation are fair and which are not, and on how to make sure people act well. It does not depend only on people being honest: the organisation''s goals, incentives and culture play a part.'
+ejemplo:
+  es: 'Si una empresa premia solo las ventas, es más fácil que su personal engañe a los clientes, aunque nadie se lo haya pedido.'
+  en: 'If a business rewards only sales, its staff are more likely to mislead customers, even if nobody has asked them to.'
+alias: { es: ["ética empresarial", "ética de la empresa", "ética profesional", "cultura ética", "dilema ético"], en: ["business ethics", "corporate ethics", "professional ethics", "ethical culture", "ethical dilemma"] }
+relacionados: [mision-vision-y-valores, grupos-de-interes]
+errores:
+  - es: 'Confundir lo legal con lo ético: cumplir la ley es el mínimo. Hay decisiones legales que son injustas.'
+    en: 'Confusing what is legal with what is ethical: obeying the law is the minimum. Some legal decisions are unfair.'

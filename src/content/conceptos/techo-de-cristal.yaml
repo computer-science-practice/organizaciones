@@ -1,0 +1,13 @@
+nombre: { es: "Techo de cristal", en: "Glass ceiling" }
+tipo: definicion
+definicion:
+  es: 'La barrera que frena el ascenso de las mujeres a los puestos de dirección sin que ninguna norma lo impida. La forman los prejuicios, las decisiones de ascenso poco claras y el reparto desigual de los cuidados.'
+  en: 'The barrier that holds back women''s promotion to management positions without any rule preventing it. It is made up of prejudice, unclear promotion decisions and the unequal sharing of care work.'
+ejemplo:
+  es: 'En una empresa la mitad de la plantilla son mujeres, pero en el comité de dirección hay una de ocho.'
+  en: 'In a business half the staff are women, but on the management committee there is one out of eight.'
+alias: { es: ["segregación vertical", "suelo pegajoso", "promoción interna"], en: ["vertical segregation", "sticky floor", "internal promotion"] }
+relacionados: [brecha-salarial, plan-de-igualdad, niveles-directivos]
+errores:
+  - es: 'Creer que se resuelve solo con el tiempo: hay empresas con mujeres en los niveles bajos desde hace décadas y casi ninguna arriba.'
+    en: 'Believing that time alone will solve it: some businesses have had women at the lower levels for decades and hardly any at the top.'

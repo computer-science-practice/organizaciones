@@ -1,0 +1,13 @@
+nombre: { es: "Marcos de responsabilidad social", en: "Social responsibility frameworks" }
+tipo: definicion
+definicion:
+  es: 'Las referencias internacionales que ayudan a las organizaciones a ser responsables. Las más conocidas son el Pacto Mundial de las Naciones Unidas (diez principios), los Objetivos de Desarrollo Sostenible (17 objetivos para 2030), los Principios rectores sobre empresas y derechos humanos, las líneas directrices de la OCDE y la norma ISO 26000.'
+  en: 'The international references that help organisations to be responsible. The best known are the United Nations Global Compact (ten principles), the Sustainable Development Goals (17 goals for 2030), the Guiding Principles on Business and Human Rights, the OECD guidelines and the ISO 26000 standard.'
+ejemplo:
+  es: 'Una empresa firma el Pacto Mundial, elige los ODS en los que más influye y usa ISO 26000 como guía para organizar el trabajo.'
+  en: 'A business signs the Global Compact, chooses the SDGs on which it has most influence and uses ISO 26000 as a guide to organise the work.'
+alias: { es: ["ODS", "Objetivos de Desarrollo Sostenible", "Agenda 2030", "Pacto Mundial", "ISO 26000", "Principios rectores", "directrices de la OCDE"], en: ["SDG", "Sustainable Development Goals", "2030 Agenda", "Global Compact", "ISO 26000", "Guiding Principles", "OECD guidelines"] }
+relacionados: [responsabilidad-social]
+errores:
+  - es: 'Decir que una empresa está certificada en ISO 26000: es una guía y no se certifica, a diferencia de ISO 14001.'
+    en: 'Saying that a business is ISO 26000 certified: it is a guide and cannot be certified, unlike ISO 14001.'

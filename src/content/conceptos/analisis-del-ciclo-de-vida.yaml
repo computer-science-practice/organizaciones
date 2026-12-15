@@ -1,0 +1,13 @@
+nombre: { es: "Análisis del ciclo de vida", en: "Life cycle assessment" }
+tipo: metodo
+definicion:
+  es: 'El método que mide el impacto ambiental de un producto en todas sus etapas: obtener las materias primas, fabricarlo, transportarlo, usarlo y desecharlo. Se cuentan los recursos que entran y las emisiones y residuos que salen en cada una.'
+  en: 'The method that measures a product''s environmental impact at every stage: obtaining the raw materials, making it, transporting it, using it and disposing of it. The resources that go in and the emissions and waste that come out are counted at each one.'
+ejemplo:
+  es: 'En un teléfono móvil, la mayor parte de las emisiones se produce al fabricarlo: usarlo un año más reduce su impacto más que cargarlo con cuidado.'
+  en: 'For a mobile phone, most emissions are produced when making it: using it for one more year reduces its impact more than charging it carefully.'
+alias: { es: ["ACV", "ciclo de vida de un producto", "de la cuna a la tumba", "ecodiseño", "huella de carbono"], en: ["LCA", "product life cycle", "cradle to grave", "ecodesign", "carbon footprint"] }
+relacionados: [ecoetiquetas, gestion-ambiental]
+errores:
+  - es: 'Mirar solo una etapa: un coche eléctrico no emite al circular, pero sí al fabricarse y al producir la electricidad que usa.'
+    en: 'Looking at only one stage: an electric car does not emit while running, but making it and producing the electricity it uses do.'

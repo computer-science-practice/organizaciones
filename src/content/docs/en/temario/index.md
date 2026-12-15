@@ -25,7 +25,7 @@ A full explanation of each topic of the course. Topics are published block by bl
 
 ## Responsibility and entrepreneurship
 
-10. Ethics and social responsibility
+10. [Ethics and social responsibility](tema-10/)
 11. Starting a business
 
 ## Data and risk

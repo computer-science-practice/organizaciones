@@ -1,0 +1,13 @@
+nombre: { es: "Ecoetiquetas", en: "Ecolabels" }
+tipo: definicion
+definicion:
+  es: 'Las señales que informan del comportamiento ambiental de un producto. Las normas ISO distinguen tres tipos: I, un sello que da un tercero independiente; II, una afirmación del propio fabricante; III, una declaración con datos verificados del ciclo de vida.'
+  en: 'The signs that inform about a product''s environmental performance. ISO standards distinguish three types: I, a seal awarded by an independent third party; II, a claim by the manufacturer itself; III, a declaration with verified life cycle data.'
+ejemplo:
+  es: 'La etiqueta ecológica europea, con una flor, es de tipo I; un envase que dice "hecho con un $50\ \%$ de plástico reciclado", de tipo II.'
+  en: 'The EU Ecolabel, with a flower, is type I; packaging that says "made with $50\ \%$ recycled plastic", type II.'
+alias: { es: ["etiqueta ecológica", "etiquetado ecológico", "EU Ecolabel", "declaración ambiental de producto", "ecopostureo", "lavado verde"], en: ["eco-labels", "green label", "EU Ecolabel", "environmental product declaration", "greenwashing"] }
+relacionados: [analisis-del-ciclo-de-vida, responsabilidad-social]
+errores:
+  - es: 'Fiarse igual de las tres: en el tipo II nadie externo ha comprobado lo que dice el fabricante.'
+    en: 'Trusting all three equally: with type II nobody external has checked what the manufacturer says.'

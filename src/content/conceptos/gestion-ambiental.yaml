@@ -1,0 +1,13 @@
+nombre: { es: "Sistema de gestión ambiental", en: "Environmental management system" }
+tipo: metodo
+definicion:
+  es: 'La forma organizada en que una empresa controla y mejora su efecto en el medio ambiente: fija una política, planifica, actúa, comprueba y corrige, una y otra vez. Puede certificarse con la norma internacional ISO 14001 o registrarse en el sistema europeo EMAS, más exigente.'
+  en: 'The organised way in which a business controls and improves its effect on the environment: it sets a policy, plans, acts, checks and corrects, over and over. It can be certified under the international standard ISO 14001 or registered in the European scheme EMAS, which is stricter.'
+ejemplo:
+  es: 'Una imprenta se propone gastar un $10\ \%$ menos de papel, cambia su proceso, mide el resultado a los seis meses y ajusta el plan.'
+  en: 'A printing firm sets out to use $10\ \%$ less paper, changes its process, measures the result after six months and adjusts the plan.'
+alias: { es: ["SGA", "política ambiental", "ISO 14001", "EMAS", "ciclo de mejora continua", "PDCA", "auditoría ambiental"], en: ["EMS", "environmental policy", "ISO 14001", "EMAS", "continuous improvement cycle", "PDCA", "environmental audit"] }
+relacionados: [ecoeficiencia, analisis-del-ciclo-de-vida]
+errores:
+  - es: 'Pensar que el certificado dice que el producto es ecológico: certifica la forma de gestionar de la empresa. Lo del producto lo dicen las ecoetiquetas.'
+    en: 'Thinking that the certificate says the product is green: it certifies how the business manages itself. Ecolabels are what speaks about the product.'

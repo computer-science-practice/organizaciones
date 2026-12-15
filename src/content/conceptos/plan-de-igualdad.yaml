@@ -1,0 +1,13 @@
+nombre: { es: "Plan de igualdad", en: "Equality plan" }
+tipo: metodo
+definicion:
+  es: 'El conjunto ordenado de medidas con que una empresa busca la igualdad entre mujeres y hombres. Parte de un diagnóstico, fija objetivos, medidas y plazos, y se revisa. En España es obligatorio para las empresas de $50$ o más personas y se negocia con la representación de la plantilla.'
+  en: 'The organised set of measures with which a business seeks equality between women and men. It starts from a diagnosis, sets goals, measures and deadlines, and is reviewed. In Spain it is compulsory for businesses with $50$ or more people and is negotiated with the staff''s representatives.'
+ejemplo:
+  es: 'El diagnóstico muestra que casi no llegan mujeres a jefa de equipo. El plan publica los criterios de ascenso, fija un objetivo para dentro de dos años y mide cada semestre.'
+  en: 'The diagnosis shows that hardly any women become team leaders. The plan publishes the promotion criteria, sets a two-year target and measures progress every six months.'
+alias: { es: ["igualdad de género", "igualdad de oportunidades", "conciliación", "currículum ciego", "acción positiva", "acoso sexual", "acoso por razón de sexo", "corresponsabilidad"], en: ["gender equality", "equal opportunities", "work-life balance", "blind CV", "positive action", "sexual harassment", "shared responsibility"] }
+relacionados: [brecha-salarial, techo-de-cristal, recursos-humanos]
+errores:
+  - es: 'Escribir las medidas antes del diagnóstico: sin saber qué falla, no se puede saber qué hay que cambiar.'
+    en: 'Writing the measures before the diagnosis: without knowing what is wrong, there is no way to know what must change.'

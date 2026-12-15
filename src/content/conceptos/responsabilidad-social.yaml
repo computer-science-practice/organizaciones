@@ -1,0 +1,13 @@
+nombre: { es: "Responsabilidad social", en: "Social responsibility" }
+tipo: definicion
+definicion:
+  es: 'La responsabilidad de una organización por los efectos de sus decisiones en la sociedad y el medio ambiente. Consiste en tenerlos en cuenta en la gestión, más allá de lo que exige la ley, y en rendir cuentas en tres dimensiones: económica, social y ambiental.'
+  en: 'An organisation''s responsibility for the effects of its decisions on society and the environment. It means taking them into account in management, beyond what the law requires, and being accountable in three dimensions: economic, social and environmental.'
+ejemplo:
+  es: 'Una empresa de ropa comprueba en qué condiciones se trabaja en las fábricas de sus proveedores y publica el resultado.'
+  en: 'A clothing business checks the working conditions in its suppliers'' factories and publishes the result.'
+alias: { es: ["RSC", "RSE", "responsabilidad social corporativa", "responsabilidad social empresarial", "sostenibilidad", "triple balance", "ASG", "memoria de sostenibilidad"], en: ["CSR", "corporate social responsibility", "sustainability", "triple bottom line", "ESG", "sustainability report"] }
+relacionados: [grupos-de-interes, etica-en-las-organizaciones, marcos-de-responsabilidad-social]
+errores:
+  - es: 'Confundirla con donar dinero: se puede donar mucho y tratar mal a la plantilla. Lo que cuenta es cómo se gana el dinero, no solo en qué se gasta.'
+    en: 'Confusing it with donating money: a business may donate a lot and treat its staff badly. What counts is how the money is made, not only how it is spent.'

@@ -1,0 +1,13 @@
+nombre: { es: "Ecoeficiencia", en: "Eco-efficiency" }
+tipo: definicion
+definicion:
+  es: 'Producir lo mismo o más con menos recursos y menos contaminación. Une la mejora económica y la ambiental: lo que se deja de gastar en energía o materiales también es dinero.'
+  en: 'Producing the same or more with fewer resources and less pollution. It joins economic and environmental improvement: what is not spent on energy or materials is also money.'
+ejemplo:
+  es: 'Un centro de datos que aprovecha el aire frío de la calle para refrigerarse gasta menos electricidad con los mismos servidores.'
+  en: 'A data centre that uses cold outside air for cooling spends less electricity with the same servers.'
+alias: { es: ["eficiencia ecológica", "posición ambiental de la empresa", "empresa proactiva", "empresa reactiva"], en: ["ecoefficiency", "environmental stance", "proactive business", "reactive business"] }
+relacionados: [productividad, gestion-ambiental]
+errores:
+  - es: 'Pensar que ser ecoeficiente garantiza contaminar menos: si se gasta la mitad por unidad pero se produce el triple, el impacto total crece.'
+    en: 'Thinking that being eco-efficient guarantees less pollution: if half as much is spent per unit but three times as much is produced, the total impact grows.'
