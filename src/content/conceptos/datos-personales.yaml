@@ -1,0 +1,13 @@
+nombre: { es: "Datos personales", en: "Personal data" }
+tipo: definicion
+definicion:
+  es: 'Cualquier información sobre una persona viva identificada o que se pueda identificar, sola o junto con otros datos: nombre, correo, matrícula, ubicación, dirección IP. Algunos, como los de salud, ideología u origen étnico, son especialmente sensibles y tienen más protección.'
+  en: 'Any information about a living person who is identified or can be identified, on its own or together with other data: name, email, number plate, location, IP address. Some, such as those on health, beliefs or ethnic origin, are especially sensitive and have more protection.'
+ejemplo:
+  es: 'Una lista sin nombres con fecha de nacimiento, código postal y sexo puede seguir siendo de datos personales: con los tres juntos es fácil saber de quién se habla.'
+  en: 'A list without names that has date of birth, postcode and sex may still be personal data: with all three together it is easy to tell who it is about.'
+alias: { es: ["información personal", "datos sensibles", "categorías especiales de datos", "anonimización", "seudonimización", "privacidad"], en: ["personal information", "sensitive data", "special categories of data", "anonymisation", "pseudonymisation", "privacy"] }
+relacionados: [proteccion-de-datos, datos-abiertos]
+errores:
+  - es: 'Creer que quitar el nombre basta: si se puede volver a saber de quién son, los datos están seudonimizados, no son anónimos, y la ley se sigue aplicando.'
+    en: 'Believing that removing the name is enough: if it is still possible to find out whose they are, the data are pseudonymised, not anonymous, and the law still applies.'

@@ -1,0 +1,13 @@
+nombre: { es: "Inteligencia de negocio", en: "Business intelligence" }
+tipo: metodo
+definicion:
+  es: 'El conjunto de métodos y herramientas que reúnen los datos de toda la organización y los presentan de forma que ayuden a decidir. Responde a qué ha pasado y cómo vamos, casi siempre con informes y cuadros de mando.'
+  en: 'The set of methods and tools that gather data from the whole organisation and present them in a way that helps to decide. It answers what has happened and how we are doing, almost always with reports and dashboards.'
+ejemplo:
+  es: 'Una cadena de tiendas ve cada mañana en una pantalla las ventas, las devoluciones y las existencias de cada local, comparadas con el objetivo.'
+  en: 'Every morning a chain of shops sees on one screen the sales, returns and stock of each outlet, compared with the target.'
+alias: { es: ["business intelligence", "BI", "cuadro de mando", "cuadro de mando integral", "indicador clave", "KPI", "almacén de datos", "data warehouse", "ETL"], en: ["BI", "dashboard", "balanced scorecard", "key performance indicator", "KPI", "data warehouse", "ETL"] }
+relacionados: [sistemas-de-informacion-para-la-direccion, analitica-de-datos, objetivos-empresariales]
+errores:
+  - es: 'Llenar el cuadro de mando de indicadores: si hay cuarenta, nadie mira ninguno. Se eligen los pocos que pueden cambiar una decisión.'
+    en: 'Filling the dashboard with indicators: if there are forty, nobody looks at any. Choose the few that can change a decision.'

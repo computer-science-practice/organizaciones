@@ -44,5 +44,5 @@ Los temas se publican uno a uno, por bloques.
 
 ### Datos y riesgos
 
-12. Los datos en la organización
+12. [Los datos en la organización](temario/tema-12/) · [resumen](resumen/tema-12/)
 13. Riesgos y continuidad

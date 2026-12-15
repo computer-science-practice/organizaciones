@@ -1,0 +1,13 @@
+nombre: { es: "Protección de datos", en: "Data protection" }
+tipo: regla
+definicion:
+  es: 'Las reglas que debe cumplir quien trata datos personales. En la Unión Europea las fija el Reglamento General de Protección de Datos (RGPD): tener una razón legal, usar los datos solo para lo que se dijo, pedir los mínimos, tenerlos al día, borrarlos cuando no hagan falta, protegerlos y poder demostrarlo.'
+  en: 'The rules that anyone processing personal data must follow. In the European Union they are set by the General Data Protection Regulation (GDPR): having a legal reason, using the data only for what was stated, asking for the minimum, keeping them up to date, deleting them when they are no longer needed, protecting them and being able to prove it.'
+ejemplo:
+  es: 'Una tienda en línea pide la dirección para enviar el pedido, pero no el estado civil: no lo necesita. Si quiere mandar publicidad, lo explica aparte.'
+  en: 'An online shop asks for the address to send the order, but not for marital status: it does not need it. If it wants to send advertising, it explains this separately.'
+alias: { es: ["RGPD", "LOPDGDD", "consentimiento", "minimización de datos", "derecho de supresión", "derecho al olvido", "derecho de acceso", "brecha de datos", "AEPD", "delegado de protección de datos"], en: ["GDPR", "RGPD", "consent", "data minimisation", "right to erasure", "right to be forgotten", "right of access", "data breach", "data protection officer"] }
+relacionados: [datos-personales, etica-en-las-organizaciones]
+errores:
+  - es: 'Pensar que siempre hace falta el consentimiento: es una de las seis razones legales. Para entregar un pedido basta el contrato; para pagar impuestos, la obligación legal.'
+    en: 'Thinking that consent is always needed: it is one of six legal grounds. To deliver an order the contract is enough; to pay taxes, the legal obligation.'

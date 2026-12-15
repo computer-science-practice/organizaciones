@@ -1,0 +1,13 @@
+nombre: { es: "Calidad de los datos", en: "Data quality" }
+tipo: definicion
+definicion:
+  es: 'La medida en que los datos sirven para lo que se quieren usar: exactos, completos, actuales, coherentes entre sí, pertinentes y accesibles para quien los necesita. Con datos malos se toman malas decisiones, por buena que sea la herramienta.'
+  en: 'The extent to which data are fit for their intended use: accurate, complete, up to date, consistent with each other, relevant and accessible to whoever needs them. Bad data lead to bad decisions, however good the tool.'
+ejemplo:
+  es: 'Si el mismo cliente aparece tres veces con el nombre escrito distinto, la empresa cree tener más clientes de los que tiene.'
+  en: 'If the same customer appears three times with the name spelt differently, the business thinks it has more customers than it does.'
+alias: { es: ["datos de calidad", "valor de la información", "saturación informativa", "desinformación"], en: ["quality data", "value of information", "information overload", "misinformation"] }
+relacionados: [dato-informacion-y-conocimiento, toma-de-decisiones]
+errores:
+  - es: 'Confundir exacto con útil: un dato perfecto que llega después de decidir no vale para nada.'
+    en: 'Confusing accurate with useful: a perfect piece of data that arrives after the decision is worthless.'

@@ -1,0 +1,13 @@
+nombre: { es: "Dato, información y conocimiento", en: "Data, information and knowledge" }
+tipo: definicion
+definicion:
+  es: 'Tres escalones. Un dato es un hecho suelto, sin significado por sí mismo. La información son datos tratados que dicen algo a quien los recibe. El conocimiento es saber qué hacer con esa información, gracias a la experiencia.'
+  en: 'Three steps. A piece of data is an isolated fact, with no meaning of its own. Information is processed data that tells something to whoever receives it. Knowledge is knowing what to do with that information, thanks to experience.'
+ejemplo:
+  es: '"38,9" es un dato; "la paciente tiene $38{,}9$ °C de fiebre", información; saber qué hacer con esa fiebre, conocimiento.'
+  en: '"38,9" is data; "the patient has a temperature of $38{,}9$ °C", information; knowing what to do about that fever, knowledge.'
+alias: { es: ["dato", "datos", "información", "conocimiento", "documento", "activos intangibles", "activo intangible"], en: ["datum", "data", "information", "knowledge", "document", "intangible assets"] }
+relacionados: [sistemas-de-informacion-para-la-direccion]
+errores:
+  - es: 'Pensar que tener más datos es saber más: sin tratarlos ni entender su contexto, solo ocupan espacio.'
+    en: 'Thinking that having more data means knowing more: without processing them or understanding their context, they only take up space.'

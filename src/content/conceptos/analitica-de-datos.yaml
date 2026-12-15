@@ -1,0 +1,13 @@
+nombre: { es: "Analítica de datos", en: "Data analytics" }
+tipo: metodo
+definicion:
+  es: 'El uso de la estadística y los algoritmos para encontrar patrones en los datos y apoyar decisiones. Puede ser descriptiva (qué ha pasado), diagnóstica (por qué), predictiva (qué es probable que pase) o prescriptiva (qué conviene hacer).'
+  en: 'The use of statistics and algorithms to find patterns in data and support decisions. It can be descriptive (what has happened), diagnostic (why), predictive (what is likely to happen) or prescriptive (what should be done).'
+ejemplo:
+  es: 'Una empresa de suscripciones detecta que quien no entra en dos semanas suele darse de baja y le escribe antes de que ocurra.'
+  en: 'A subscription business finds that people who do not log in for two weeks tend to cancel and writes to them before it happens.'
+alias: { es: ["business analytics", "analítica descriptiva", "analítica diagnóstica", "analítica predictiva", "analítica prescriptiva", "minería de datos", "ciencia de datos"], en: ["business analytics", "descriptive analytics", "diagnostic analytics", "predictive analytics", "prescriptive analytics", "data mining", "data science"] }
+relacionados: [inteligencia-de-negocio, big-data]
+errores:
+  - es: 'Tomar una coincidencia por una causa: que dos cosas suban a la vez no significa que una provoque la otra.'
+    en: 'Taking a coincidence for a cause: two things rising at the same time does not mean that one causes the other.'

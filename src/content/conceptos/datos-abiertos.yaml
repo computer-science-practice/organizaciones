@@ -1,0 +1,13 @@
+nombre: { es: "Datos abiertos", en: "Open data" }
+tipo: definicion
+definicion:
+  es: 'Los datos que cualquiera puede consultar, usar y volver a publicar, gratis y sin más condición, como mucho, que citar la fuente. Tienen que estar en un formato que un programa pueda leer. Muchos los publican las administraciones públicas.'
+  en: 'Data that anyone can consult, use and republish, free of charge and with no condition other than, at most, citing the source. They have to be in a format a program can read. Many are published by public administrations.'
+ejemplo:
+  es: 'Una aplicación avisa de cuándo llega el autobús gracias a los horarios y posiciones que publica el ayuntamiento.'
+  en: 'An app tells you when the bus is coming thanks to the timetables and positions published by the city council.'
+alias: { es: ["open data", "reutilización de la información pública", "transparencia", "gobierno abierto", "gobernanza inteligente"], en: ["reuse of public information", "transparency", "open government", "smart governance"] }
+relacionados: [big-data, datos-personales]
+errores:
+  - es: 'Llamar datos abiertos a un PDF escaneado: se puede leer, pero no reutilizar sin copiarlo a mano.'
+    en: 'Calling a scanned PDF open data: it can be read, but not reused without copying it by hand.'

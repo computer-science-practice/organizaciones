@@ -1,0 +1,288 @@
+---
+title: 'Topic 12. Data in the organisation'
+description: Data, information and knowledge, tacit and explicit knowledge, data quality, business intelligence, analytics, big data, open data, personal data and its protection.
+sidebar:
+  label: '12. Data in the organisation'
+  order: 12
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Two shops sell the same things. One orders stock "by eye"; the other knows what sells on each day of the week
+and when it will run out. The difference is not in the premises or the money, but in what they know. This
+topic explains how an organisation turns data into decisions and what limits it has when those data are about
+people.
+
+## From data to knowledge
+
+<Explica concepto="dato-informacion-y-conocimiento">
+
+They are used as if they were the same, but they are three steps:
+
+| | What it is | Example in a shop |
+|---|---|---|
+| **Data** | An isolated fact, with no meaning of its own | "14" |
+| **Information** | Processed data that tells something to whoever receives it | "Yesterday $14$ umbrellas were sold, twice as many as on a normal Tuesday" |
+| **Knowledge** | Knowing what to do with that information | "When rain is forecast, umbrellas must be ordered two days before" |
+
+To go from data to information you have to **work on it**: give it context (of what, from when), classify it,
+calculate, correct errors and summarise. To go from information to knowledge you need **experience**:
+comparing with other cases and understanding the consequences.
+
+When information is fixed on a medium (a contract, a manual, an email) it is a **document**. It is used to
+remember, to share and to **prove** what was done.
+
+Data, information and knowledge are **intangible assets**: they cannot be touched, but they are worth a lot.
+They have one advantage over a machine: they do not wear out when used. And one drawback: they are easy to
+copy and hardly ever appear on the [[balance|balance sheet]].
+
+</Explica>
+
+<Explica concepto="conocimiento-tacito-y-explicito">
+
+### Tacit and explicit knowledge
+
+- **Explicit** knowledge can be written down: a manual, a recipe, a patent. It is easy to pass on… and to
+  copy.
+- **Tacit** knowledge lies in people's experience. It is learnt by practising alongside someone who has it. It
+  is hard to copy, but **it leaves with the person**.
+
+**Software** is a curious case: it carries knowledge inside and lets you use it without having it. Someone
+using a payroll program applies employment rules without knowing them.
+
+| To avoid losing it | What is done |
+|---|---|
+| From tacit to tacit | Working in pairs, mentoring |
+| From tacit to explicit | Documenting decisions, writing guides |
+| From explicit to explicit | Organising and joining documents |
+| From explicit to tacit | Training with practice |
+
+**Example.** At Nube Clara only one person knows how the servers are updated. Before going on holiday they
+write a guide and do an update with a colleague beside them: the guide captures the explicit part; the session
+together, part of the tacit one.
+
+</Explica>
+
+## Data quality
+
+<Explica concepto="calidad-de-los-datos">
+
+A decision cannot be better than the data it relies on. Quality data are:
+
+| Quality | Question | Typical fault |
+|---|---|---|
+| **Accurate** | Are they true? | A price with one zero too many |
+| **Complete** | Is anything missing? | Half the customers without a phone number |
+| **Up to date** | Do they arrive in time? | April's sales are known in July |
+| **Consistent** | Do they say the same everywhere? | One customer repeated under three names |
+| **Relevant** | Are they useful for this decision? | An $80$-page report for one question |
+| **Accessible** | Does whoever needs them have them? | They are on the computer of someone on sick leave |
+
+Bad data cost money: work is repeated, customers are lost and decisions are poor. So do **too many** data: when
+what matters cannot be told apart, decisions are delayed.
+
+Improving quality also costs money, so most care is taken with the data that affect important decisions.
+
+</Explica>
+
+## From data to decisions
+
+Topic 3 presented [[sistemas-de-informacion-para-la-direccion|information systems]], which record each day's
+operations. Layers have been added on top of them, each with more ambitious questions.
+
+<Explica concepto="inteligencia-de-negocio">
+
+### Business intelligence
+
+**Business intelligence** gathers the data of the whole organisation to answer **what has happened and how we
+are doing**. The usual path is:
+
+```
+Sales, warehouse, accounts → clean and join → data warehouse → reports and dashboards
+```
+
+The cleaning and joining step is called **ETL** (extract, transform and load). The **data warehouse** keeps the
+history in a single place, separate from the day-to-day systems so as not to slow them down.
+
+The **dashboard** shows a few **key performance indicators** (KPIs), chosen according to the
+[[objetivos-empresariales|objectives]]. A good indicator can be measured, has a target value and leads to
+action if it goes wrong.
+
+The best known is the **balanced scorecard**, which does not look only at money. It combines four points of
+view:
+
+| Point of view | Question | Nube Clara's indicator |
+|---|---|---|
+| **Financial** | Do we earn enough? | Return on sales |
+| **Customers** | Are they happy? | Customers who renew each year |
+| **Internal processes** | Do we work well? | Hours to fix a fault |
+| **Learning** | Are we ready to improve? | Training hours per person |
+
+The idea is that the last three **give early warning**: if customers stop renewing, the money will show it
+months later.
+
+</Explica>
+
+<Explica concepto="analitica-de-datos">
+
+### Data analytics
+
+**Analytics** uses statistics and algorithms to find patterns. It climbs four steps:
+
+| Type | Question | Example |
+|---|---|---|
+| **Descriptive** | What has happened? | $40$ customers have cancelled this month |
+| **Diagnostic** | Why? | Most of them had a fault the month before |
+| **Predictive** | What is likely to happen? | These $25$ customers may leave next month |
+| **Prescriptive** | What should be done? | Call the $10$ who spend the most |
+
+The first two steps look back, like business intelligence; the last two look ahead.
+
+**Careful with causes.** In summer, ice cream sales and drownings rise at the same time, and neither causes the
+other: both depend on the heat. Two data moving together (**correlation**) does not prove that one causes the
+other (**causation**). To find out, you have to think of a mechanism and, if possible, run a test.
+
+</Explica>
+
+<Explica concepto="big-data">
+
+### Big data
+
+**Big data** are sets that the usual tools cannot handle. They are described with five Vs:
+
+| V | What it means |
+|---|---|
+| **Volume** | There are huge amounts |
+| **Velocity** | They arrive non-stop and sometimes an instant answer is needed |
+| **Variety** | Tables, texts, images, sounds, sensors |
+| **Veracity** | Not all of them are reliable |
+| **Value** | They are worthwhile only if they are useful for something |
+
+Data in tables with fixed columns are called **structured**; a video or a message is **unstructured**, and today
+these are the majority.
+
+| | Classic systems | Big data |
+|---|---|---|
+| **Sources** | Internal | Internal and external: networks, sensors, open data |
+| **Format** | Structured | Of every kind |
+| **Way of working** | It starts from a question | Sometimes the data suggest the question |
+
+They are used to detect fraud, recommend products, foresee breakdowns or regulate traffic. Their main risk is
+**bias**: a program that learns from past decisions repeats their injustices. If a business hardly ever hired
+women, a system trained with those data may rule them out.
+
+Many businesses do not need them. With a few hundred customers, a well-kept spreadsheet gives almost all the
+value.
+
+</Explica>
+
+## Open data
+
+<Explica concepto="datos-abiertos">
+
+**Open data** are those anyone can use and republish, free of charge and, at most, citing the source. They must
+meet three conditions:
+
+1. **Be available** in full and without asking for permission.
+2. **Be reusable**: in a format a program can read (a CSV table is; a scanned PDF is not).
+3. **Be for everyone**: without excluding anybody or any use, including commercial use.
+
+Public administrations publish many: transport, weather, budgets, air quality. They are useful for three
+things:
+
+- **Transparency**: citizens see what the money is spent on.
+- **Business**: businesses create services with them, such as transport apps.
+- **Better policies**: with good data, a city decides where a health centre is needed and measures whether it
+  works. This is **smart governance**.
+
+The limit is personal data: before publishing, it must be certain that nobody can be recognised.
+
+</Explica>
+
+## Personal data
+
+<Explica concepto="datos-personales">
+
+**Personal data** are any information about a living person who is identified or can be identified, directly
+(name, ID number) or by joining several data (postcode, age and profession). An IP address, a number plate or a
+phone's location are too.
+
+Some have greater protection: those on health, beliefs, religion, ethnic origin, sex life, genetics or
+biometrics. These are the **special categories**.
+
+**Anonymous or pseudonymous.** If the name is replaced with a code, but someone keeps the list that links the
+two, the data are **pseudonymised**: they are still personal. They are **anonymous** only if nobody can find out
+whose they are any more, and that is harder than it seems.
+
+**Why they are worth money.** They are used to tailor advertising, decide who gets a loan or set prices. Many
+free services are paid for this way. The problem is that people hardly ever know what is collected or what it is
+worth: the business has all the information and they have almost none.
+
+Each party wants something different:
+
+| Who | What they seek |
+|---|---|
+| **Businesses** | Selling more and better |
+| **People** | Good services without losing their privacy |
+| **The public sector** | Protecting rights, allowing innovation and using data for its services |
+
+</Explica>
+
+<Explica concepto="proteccion-de-datos">
+
+### Data protection
+
+In the European Union, the protection of people's data is a **fundamental right**. It is regulated by the
+**General Data Protection Regulation** (GDPR; in Spanish, RGPD), supplemented in Spain by an organic law. Anyone
+processing personal data must follow these principles:
+
+| Principle | What it requires |
+|---|---|
+| **Lawfulness, fairness and transparency** | Having a legal ground and explaining it clearly |
+| **Purpose** | Using them only for what was stated |
+| **Minimisation** | Asking only for those needed |
+| **Accuracy** | Keeping them up to date |
+| **Limited storage** | Deleting them when they are no longer needed |
+| **Integrity and confidentiality** | Protecting them |
+| **Accountability** | Being able to prove that all the above is met |
+
+There are **six legal grounds** for processing data: consent, a contract, a legal obligation, protecting
+someone's life, a task in the public interest and the business's legitimate interest, if the person's rights do
+not weigh more. **Consent** must be free, informed and clear: a box already ticked is not valid.
+
+People have **rights**: to know what data about them are held (**access**), to correct them (**rectification**),
+to ask for them to be deleted (**erasure**), to refuse a use (**objection**), to ask for their use to be blocked
+while a doubt is cleared up (**restriction**), to take them to another service (**portability**) and not to be
+subject to important decisions made only by a machine. The business has one month to answer, as a general rule.
+
+If there is a **breach** (data are lost or leaked) that may harm people, the authority must be notified within
+**$72$ hours**; in Spain it is the Spanish Data Protection Agency. The most serious fines reach $20$ million euros
+or $4\ \%$ of worldwide turnover, whichever is higher.
+
+The best way to comply is to think about it **by design**. Before adding a field to a form, ask what it is needed
+for.
+
+**Example.** Nube Clara designs the sign-up form for its booking app:
+
+| Field | Is it asked for? | Why |
+|---|---|---|
+| Name and phone number | Yes | They are needed for the booking (contract) |
+| Email for offers | Optional | It needs separate consent |
+| Date of birth | No | It is not needed to book |
+| Allergies | Only if the person wishes to state them | It is health data: explicit consent and more protection |
+
+Bookings are deleted after two years, a period explained on the page.
+
+</Explica>
+
+## Practice
+
+- With a website's access data, give an example of data, one of information and one of knowledge.
+- Give an example of tacit knowledge and another of explicit knowledge in a programmer's work.
+- Choose four indicators, one for each point of view of the balanced scorecard, for a library.
+- Classify as descriptive, diagnostic, predictive or prescriptive: "on Thursday there will not be enough delivery
+  staff", "two more should be hired", "last month there were $300$ delays", "the delays are due to the rain".
+- A city council wants to publish traffic fines as open data. What should it remove first?
+- A torch app asks for access to your contacts. Which principle does it breach?
+- On a Friday a business finds out that its customers' emails and passwords have been copied. What must it do, and
+  within what time limit?

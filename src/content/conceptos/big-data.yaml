@@ -1,0 +1,13 @@
+nombre: { es: "Datos masivos (big data)", en: "Big data" }
+tipo: definicion
+definicion:
+  es: 'Conjuntos de datos tan grandes, rápidos o variados que las herramientas habituales no bastan para tratarlos. Se describen con varias uves: volumen, velocidad, variedad, veracidad y valor.'
+  en: 'Data sets so large, fast or varied that the usual tools are not enough to process them. They are described with several Vs: volume, velocity, variety, veracity and value.'
+ejemplo:
+  es: 'Los sensores, cámaras y validaciones de billetes de una red de metro, analizados al momento para decidir cuántos trenes hacen falta.'
+  en: 'The sensors, cameras and ticket validations of an underground network, analysed on the spot to decide how many trains are needed.'
+alias: { es: ["big data", "datos masivos", "macrodatos", "las uves del big data", "datos estructurados", "datos no estructurados"], en: ["massive data", "the Vs of big data", "structured data", "unstructured data"] }
+relacionados: [analitica-de-datos, calidad-de-los-datos]
+errores:
+  - es: 'Creer que con muchos datos desaparecen los sesgos: un conjunto enorme que deja fuera a parte de la población sigue equivocándose sobre ella.'
+    en: 'Believing that with a lot of data biases disappear: a huge set that leaves out part of the population is still wrong about it.'

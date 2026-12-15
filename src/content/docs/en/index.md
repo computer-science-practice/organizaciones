@@ -45,5 +45,5 @@ Topics are published one at a time, block by block.
 
 ### Data and risk
 
-12. Data in the organisation
+12. [Data in the organisation](temario/tema-12/) · [summary](resumen/tema-12/)
 13. Risk and continuity

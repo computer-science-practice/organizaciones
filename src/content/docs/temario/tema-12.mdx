@@ -1,0 +1,295 @@
+---
+title: 'Tema 12. Los datos en la organización'
+description: Dato, información y conocimiento, conocimiento tácito y explícito, calidad de los datos, inteligencia de negocio, analítica, datos masivos, datos abiertos, datos personales y su protección.
+sidebar:
+  label: '12. Los datos en la organización'
+  order: 12
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Dos tiendas venden lo mismo. Una pide mercancía "a ojo"; la otra sabe qué se vende cada día de la semana
+y cuándo se le va a acabar. La diferencia no está en los locales ni en el dinero, sino en lo que saben.
+Este tema explica cómo una organización convierte los datos en decisiones y qué límites tiene cuando esos
+datos hablan de personas.
+
+## Del dato al conocimiento
+
+<Explica concepto="dato-informacion-y-conocimiento">
+
+Se usan como si fueran lo mismo, pero son tres escalones:
+
+| | Qué es | Ejemplo en una tienda |
+|---|---|---|
+| **Dato** | Un hecho suelto, sin significado por sí mismo | "14" |
+| **Información** | Datos tratados que dicen algo a quien los recibe | "Ayer se vendieron $14$ paraguas, el doble que un martes normal" |
+| **Conocimiento** | Saber qué hacer con esa información | "Cuando anuncian lluvia hay que pedir paraguas dos días antes" |
+
+Para pasar de dato a información hay que **trabajarlo**: darle contexto (de qué, de cuándo), clasificarlo,
+calcular, corregir errores y resumir. Para pasar de información a conocimiento hace falta **experiencia**:
+comparar con otros casos y entender las consecuencias.
+
+Cuando la información se fija en un soporte (un contrato, un manual, un correo) es un **documento**. Sirve
+para recordar, para compartir y para **probar** qué se hizo.
+
+Datos, información y conocimiento son **activos intangibles**: no se pueden tocar, pero valen mucho. Tienen
+una ventaja sobre una máquina: no se gastan al usarlos. Y un inconveniente: son fáciles de copiar y casi
+nunca aparecen en el [[balance|balance]].
+
+</Explica>
+
+<Explica concepto="conocimiento-tacito-y-explicito">
+
+### Conocimiento tácito y explícito
+
+- El conocimiento **explícito** se puede escribir: un manual, una receta, una patente. Es fácil de
+  transmitir… y de copiar.
+- El conocimiento **tácito** está en la experiencia de las personas. Se aprende practicando junto a quien
+  sabe. Es difícil de copiar, pero **se va con la persona**.
+
+El **software** es un caso curioso: lleva conocimiento dentro y deja usarlo sin tenerlo. Quien usa un
+programa de nóminas aplica las normas laborales sin conocerlas.
+
+| Para que no se pierda | Qué se hace |
+|---|---|
+| De tácito a tácito | Trabajar por parejas, tutorías |
+| De tácito a explícito | Documentar las decisiones, escribir guías |
+| De explícito a explícito | Ordenar y unir documentos |
+| De explícito a tácito | Formación con práctica |
+
+**Ejemplo.** En Nube Clara solo una persona sabe cómo se actualizan los servidores. Antes de sus vacaciones
+escribe una guía y hace una actualización con un compañero al lado: la guía recoge lo explícito; la sesión
+juntos, parte de lo tácito.
+
+</Explica>
+
+## La calidad de los datos
+
+<Explica concepto="calidad-de-los-datos">
+
+Una decisión no puede ser mejor que los datos en que se apoya. Los datos de calidad son:
+
+| Cualidad | Pregunta | Fallo típico |
+|---|---|---|
+| **Exactos** | ¿Son ciertos? | Un precio con un cero de más |
+| **Completos** | ¿Falta algo? | La mitad de los clientes, sin teléfono |
+| **Actuales** | ¿Llegan a tiempo? | Las ventas de abril se conocen en julio |
+| **Coherentes** | ¿Dicen lo mismo en todas partes? | Un cliente repetido con tres nombres |
+| **Pertinentes** | ¿Sirven para esta decisión? | Un informe de $80$ páginas para una pregunta |
+| **Accesibles** | ¿Los tiene quien los necesita? | Están en el ordenador de quien está de baja |
+
+Los datos malos cuestan dinero: se repite trabajo, se pierden clientes y se decide mal. Los **demasiados**
+datos también: cuando no se distingue lo importante, las decisiones se retrasan.
+
+Mejorar la calidad también cuesta, así que se cuida más la de los datos que afectan a decisiones
+importantes.
+
+</Explica>
+
+## De los datos a las decisiones
+
+En el tema 3 se vieron los
+[[sistemas-de-informacion-para-la-direccion|sistemas de información]], que registran las operaciones de
+cada día. Sobre ellos se han ido añadiendo capas, cada una con preguntas más ambiciosas.
+
+<Explica concepto="inteligencia-de-negocio">
+
+### La inteligencia de negocio
+
+La **inteligencia de negocio** (en inglés, *business intelligence*) reúne los datos de toda la organización
+para responder a **qué ha pasado y cómo vamos**. El camino habitual es:
+
+```
+Ventas, almacén, contabilidad → limpiar y unir → almacén de datos → informes y cuadros de mando
+```
+
+El paso de limpiar y unir se llama **ETL** (extraer, transformar y cargar). El **almacén de datos** guarda la
+historia en un solo lugar, separada de los sistemas del día a día para no frenarlos.
+
+El **cuadro de mando** muestra pocos **indicadores clave** (KPI, en inglés), elegidos según los
+[[objetivos-empresariales|objetivos]]. Un buen indicador se puede medir, tiene un valor deseado y lleva a
+hacer algo si va mal.
+
+El más conocido es el **cuadro de mando integral**, que no mira solo el dinero. Combina cuatro puntos de
+vista:
+
+| Punto de vista | Pregunta | Indicador de Nube Clara |
+|---|---|---|
+| **Financiero** | ¿Ganamos lo suficiente? | Margen de las ventas |
+| **Clientes** | ¿Están contentos? | Clientes que renuevan cada año |
+| **Procesos internos** | ¿Trabajamos bien? | Horas hasta resolver una avería |
+| **Aprendizaje** | ¿Estamos preparados para mejorar? | Horas de formación por persona |
+
+La idea es que los tres últimos **avisan antes**: si los clientes dejan de renovar, el dinero lo notará
+meses después.
+
+</Explica>
+
+<Explica concepto="analitica-de-datos">
+
+### La analítica de datos
+
+La **analítica** usa estadística y algoritmos para encontrar patrones. Sube cuatro escalones:
+
+| Tipo | Pregunta | Ejemplo |
+|---|---|---|
+| **Descriptiva** | ¿Qué ha pasado? | Este mes se han dado de baja $40$ clientes |
+| **Diagnóstica** | ¿Por qué? | La mayoría tuvo una avería el mes anterior |
+| **Predictiva** | ¿Qué es probable que pase? | Estos $25$ clientes pueden irse el mes que viene |
+| **Prescriptiva** | ¿Qué conviene hacer? | Llamar a los $10$ que más facturan |
+
+Los dos primeros escalones miran atrás, como la inteligencia de negocio; los dos últimos, adelante.
+
+**Cuidado con las causas.** En verano suben a la vez las ventas de helados y los ahogamientos, y ninguna
+cosa provoca la otra: las dos dependen del calor. Que dos datos se muevan juntos (**correlación**) no prueba
+que uno cause el otro (**causalidad**). Para saberlo hay que pensar un mecanismo y, si se puede, hacer una
+prueba.
+
+</Explica>
+
+<Explica concepto="big-data">
+
+### Los datos masivos
+
+Los **datos masivos** (*big data*) son conjuntos que las herramientas habituales no pueden manejar. Se
+describen con cinco uves:
+
+| Uve | Qué significa |
+|---|---|
+| **Volumen** | Son muchísimos |
+| **Velocidad** | Llegan sin parar y a veces hay que responder al momento |
+| **Variedad** | Tablas, textos, imágenes, sonidos, sensores |
+| **Veracidad** | No todos son fiables |
+| **Valor** | Solo merecen la pena si sirven para algo |
+
+Los datos en tablas con columnas fijas se llaman **estructurados**; un vídeo o un mensaje son **no
+estructurados**, y hoy son la mayoría.
+
+| | Sistemas clásicos | Datos masivos |
+|---|---|---|
+| **Fuentes** | Internas | Internas y externas: redes, sensores, datos abiertos |
+| **Formato** | Estructurado | De todo tipo |
+| **Forma de trabajar** | Se parte de una pregunta | A veces los datos sugieren la pregunta |
+
+Se usan para detectar fraudes, recomendar productos, prever averías o regular el tráfico. Su riesgo
+principal son los **sesgos**: un programa que aprende de decisiones pasadas repite sus injusticias. Si una
+empresa casi no contrató mujeres, un sistema entrenado con esos datos puede descartarlas.
+
+Muchas empresas no los necesitan. Con unos cientos de clientes, una hoja de cálculo bien llevada da casi
+todo el valor.
+
+</Explica>
+
+## Los datos abiertos
+
+<Explica concepto="datos-abiertos">
+
+Los **datos abiertos** (*open data*) son los que cualquiera puede usar y volver a publicar, gratis y, como
+mucho, citando la fuente. Deben cumplir tres condiciones:
+
+1. **Estar disponibles** completos y sin pedir permiso.
+2. **Poder reutilizarse**: en un formato que un programa pueda leer (una tabla CSV sí; un PDF escaneado, no).
+3. **Ser para todos**: sin excluir a nadie ni ningún uso, tampoco el comercial.
+
+Las administraciones públicas publican muchos: transporte, meteorología, presupuestos, calidad del aire.
+Sirven para tres cosas:
+
+- **Transparencia**: la ciudadanía ve en qué se gasta el dinero.
+- **Negocio**: las empresas crean servicios con ellos, como las aplicaciones de transporte.
+- **Mejores políticas**: con buenos datos, una ciudad decide dónde hace falta un centro de salud y mide si
+  funciona. Es la **gobernanza inteligente**.
+
+El límite son los datos personales: antes de publicar hay que asegurarse de que no se puede reconocer a
+nadie.
+
+</Explica>
+
+## Los datos personales
+
+<Explica concepto="datos-personales">
+
+Es **dato personal** cualquier información sobre una persona viva que esté identificada o se pueda
+identificar, directamente (nombre, número de documento) o uniendo varios datos (código postal, edad y
+profesión). También lo son una dirección IP, una matrícula o la ubicación del móvil.
+
+Algunos tienen una protección mayor: los de salud, ideología, religión, origen étnico, vida sexual,
+genéticos o biométricos. Son las **categorías especiales**.
+
+**Anónimo o seudónimo.** Si se cambia el nombre por un código, pero alguien guarda la lista que une los dos,
+los datos están **seudonimizados**: siguen siendo personales. Solo son **anónimos** si ya nadie puede saber
+de quién son, y eso es más difícil de lo que parece.
+
+**Por qué valen dinero.** Con ellos se adapta la publicidad, se decide a quién dar un crédito o se fijan
+precios. Muchos servicios gratuitos se pagan así. El problema es que la persona casi nunca sabe qué se recoge
+ni qué vale: la empresa tiene toda la información y ella, casi ninguna.
+
+Cada parte quiere algo distinto:
+
+| Quién | Qué busca |
+|---|---|
+| **Las empresas** | Vender más y mejor |
+| **Las personas** | Buenos servicios sin perder su intimidad |
+| **El sector público** | Proteger derechos, permitir la innovación y usar datos para sus servicios |
+
+</Explica>
+
+<Explica concepto="proteccion-de-datos">
+
+### La protección de datos
+
+En la Unión Europea, la protección de los datos personales es un **derecho fundamental**. La regula el **Reglamento
+General de Protección de Datos** (RGPD), que en España completa una ley orgánica. Quien trata datos
+personales debe cumplir estos principios:
+
+| Principio | Qué exige |
+|---|---|
+| **Licitud, lealtad y transparencia** | Tener una razón legal y explicarlo con claridad |
+| **Finalidad** | Usarlos solo para lo que se dijo |
+| **Minimización** | Pedir solo los necesarios |
+| **Exactitud** | Tenerlos al día |
+| **Plazo limitado** | Borrarlos cuando ya no hagan falta |
+| **Integridad y confidencialidad** | Protegerlos |
+| **Responsabilidad proactiva** | Poder demostrar que se cumple todo lo anterior |
+
+Hay **seis razones legales** para tratar datos: el consentimiento, un contrato, una obligación legal,
+proteger la vida de alguien, una misión de interés público y el interés legítimo de la empresa, si no pesan
+más los derechos de la persona. El **consentimiento** debe ser libre, informado y claro: una casilla ya
+marcada no vale.
+
+La persona tiene **derechos**: saber qué datos suyos hay (**acceso**), corregirlos (**rectificación**),
+pedir que se borren (**supresión**), negarse a un uso (**oposición**), pedir que se bloquee su uso mientras
+se aclara una duda (**limitación**), llevárselos a otro servicio (**portabilidad**) y no quedar sometida a
+decisiones importantes tomadas solo por una máquina. La empresa tiene un mes para responder, como norma
+general.
+
+Si hay una **brecha** (se pierden o se filtran datos) que pueda perjudicar a las personas, hay que avisar a
+la autoridad en **$72$ horas**; en España es la Agencia Española de Protección de Datos. Las multas más
+graves llegan a $20$ millones de euros o al $4\ \%$ de la facturación mundial, lo que sea mayor.
+
+La mejor manera de cumplir es pensarlo **desde el diseño**. Antes de añadir un campo a un formulario, hay
+que preguntarse para qué se necesita.
+
+**Ejemplo.** Nube Clara diseña el registro de su aplicación de reservas:
+
+| Campo | ¿Se pide? | Por qué |
+|---|---|---|
+| Nombre y teléfono | Sí | Hacen falta para la reserva (contrato) |
+| Correo para ofertas | Opcional | Necesita consentimiento aparte |
+| Fecha de nacimiento | No | No hace falta para reservar |
+| Alergias | Solo si la persona quiere indicarlas | Es un dato de salud: consentimiento expreso y más protección |
+
+Las reservas se borran a los dos años, plazo que se explica en la página.
+
+</Explica>
+
+## Para practicar
+
+- Con los datos de acceso de una web, pon un ejemplo de dato, uno de información y uno de conocimiento.
+- Da un ejemplo de conocimiento tácito y otro explícito en el trabajo de una persona que programa.
+- Elige cuatro indicadores, uno por cada punto de vista del cuadro de mando integral, para una biblioteca.
+- Clasifica como descriptiva, diagnóstica, predictiva o prescriptiva: "el jueves faltarán repartidores",
+  "conviene contratar dos más", "el mes pasado hubo $300$ retrasos", "los retrasos se deben a la lluvia".
+- Un ayuntamiento quiere publicar las multas de tráfico como datos abiertos. ¿Qué debería quitar antes?
+- Una aplicación de linterna pide acceso a tus contactos. ¿Qué principio incumple?
+- Una empresa detecta un viernes que han copiado los correos y contraseñas de sus clientes. ¿Qué tiene que
+  hacer y en qué plazo?

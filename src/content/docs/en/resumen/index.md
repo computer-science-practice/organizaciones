@@ -30,5 +30,5 @@ A condensed version of each topic, meant for review.
 
 ## Data and risk
 
-12. Data in the organisation
+12. [Data in the organisation](tema-12/)
 13. Risk and continuity

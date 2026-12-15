@@ -30,5 +30,5 @@ Explicación completa de cada tema de la asignatura. Los temas se publican por b
 
 ## Datos y riesgos
 
-12. Los datos en la organización
+12. [Los datos en la organización](tema-12/)
 13. Riesgos y continuidad
