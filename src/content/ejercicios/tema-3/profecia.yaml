@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- motivacion
+enunciado:
+  es: 'Un jefe cree que su equipo no tiene iniciativa, así que revisa cada correo y no acepta propuestas.
+    Al cabo de un año nadie propone nada, y él dice: "Ya lo sabía". ¿Qué explica mejor lo ocurrido?'
+  en: 'A manager believes his team has no initiative, so he checks every email and accepts no proposals.
+    After a year nobody proposes anything, and he says: "I knew it". What best explains what happened?'
+opciones:
+- texto:
+    es: Al aplicar la teoría Y, les ha dado demasiada libertad
+    en: By applying Theory Y, he has given them too much freedom
+  porque:
+    es: Revisar cada correo es lo contrario de la teoría Y.
+    en: Checking every email is the opposite of Theory Y.
+- texto:
+    es: Un equipo sin iniciativa necesita siempre un líder liberal
+    en: A team without initiative always needs a laissez-faire leader
+  porque:
+    es: Ningún estilo conviene siempre, y aquí la iniciativa se ha cortado.
+    en: No style is always suitable, and here initiative has been cut off.
+- texto:
+    es: Al dirigirlos según la teoría X, ha provocado lo que esperaba
+    en: By managing them according to Theory X, he has caused what he expected
+  correcta: true
+  porque:
+    es: Lo que se cree de las personas condiciona cómo se las dirige, y eso cambia su conducta.
+    en: What is believed about people shapes how they are managed, and that changes their behaviour.
+- texto:
+    es: Los hechos demuestran que la teoría X era cierta para ellos
+    en: The facts prove that Theory X was true for them
+  porque:
+    es: No ha dado ocasión de comprobar lo contrario.
+    en: He has given no chance to see the opposite.
+pistas:
+- es: '¿Qué fue antes: la falta de propuestas o no aceptarlas?'
+  en: 'Which came first: the lack of proposals or refusing them?'
+explicacion:
+  es: Las teorías X e Y de McGregor describen lo que quien dirige cree. Esa creencia acaba condicionando
+    la [[motivacion|motivación]] del equipo.
+  en: McGregor's Theories X and Y describe what managers believe. That belief ends up shaping the [[motivacion|motivation]]
+    of the team.

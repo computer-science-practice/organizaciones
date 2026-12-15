@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- toma-de-decisiones
+enunciado:
+  es: El encargado de una heladería decide cuánto helado pedir para mañana. La previsión da un $70\ \%$
+    de probabilidad de sol. ¿Cómo es su decisión?
+  en: The manager of an ice cream shop decides how much ice cream to order for tomorrow. The forecast
+    gives a $70\ \%$ chance of sun. What kind of decision is it?
+opciones:
+- texto:
+    es: Táctica y con certeza
+    en: Tactical and under certainty
+  porque:
+    es: No es de un área a un año vista, ni sabe seguro qué tiempo hará.
+    en: It is not for an area over a year, nor is the weather certain.
+- texto:
+    es: Operativa y con incertidumbre
+    en: Operational and under uncertainty
+  porque:
+    es: Con incertidumbre no sabría ni las probabilidades.
+    en: Under uncertainty, not even the probabilities would be known.
+- texto:
+    es: Operativa y con riesgo
+    en: Operational and under risk
+  correcta: true
+  porque:
+    es: Es del día a día y conoce las probabilidades.
+    en: It is day-to-day and the probabilities are known.
+- texto:
+    es: Estratégica y con riesgo
+    en: Strategic and under risk
+  porque:
+    es: No afecta a toda la empresa ni a largo plazo.
+    en: It does not affect the whole company or the long term.
+pistas:
+- es: 'Responde por separado: ¿qué alcance tiene?, ¿qué sabe de lo que va a pasar?'
+  en: 'Answer separately: what is its scope? What is known about what will happen?'
+explicacion:
+  es: Una misma [[toma-de-decisiones|decisión]] se clasifica por su nivel y por la información disponible.
+  en: The same [[toma-de-decisiones|decision]] is classified by its level and by the information available.

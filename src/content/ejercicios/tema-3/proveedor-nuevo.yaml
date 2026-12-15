@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- toma-de-decisiones
+enunciado:
+  es: Los pedidos llegan tarde y una empresa cambia de proveedor. Tres meses después siguen llegando tarde.
+    ¿Qué es lo más razonable según el proceso de decisión?
+  en: Orders arrive late, and a company changes supplier. Three months later they still arrive late. What
+    is most reasonable according to the decision process?
+opciones:
+- texto:
+    es: Esperar un año para no precipitarse
+    en: Waiting a year so as not to rush
+  porque:
+    es: 'Ya se ha comprobado el resultado: toca actuar.'
+    en: 'The result has already been checked: it is time to act.'
+- texto:
+    es: Volver a estudiar la causa de los retrasos
+    en: Studying the cause of the delays again
+  correcta: true
+  porque:
+    es: Si con otro proveedor pasa lo mismo, quizá el problema no era ese.
+    en: If the same happens with another supplier, that may not have been the problem.
+- texto:
+    es: Cambiar de proveedor otra vez cuanto antes
+    en: Changing supplier again as soon as possible
+  porque:
+    es: Repite una solución que no ha funcionado.
+    en: It repeats a solution that has not worked.
+- texto:
+    es: Dar por bueno el cambio, porque se meditó
+    en: Accepting the change as good, because it was thought through
+  porque:
+    es: La decisión se juzga por su resultado, y no ha resuelto nada.
+    en: The decision is judged by its result, and it has solved nothing.
+pistas:
+- es: El último paso es comprobar… ¿y si no funciona?
+  en: The last step is checking… and if it does not work?
+explicacion:
+  es: 'La [[toma-de-decisiones|toma de decisiones]] es un ciclo: si el resultado no llega, se vuelve a
+    identificar el problema y sus causas.'
+  en: '[[toma-de-decisiones|Decision-making]] is a cycle: if the result does not come, the problem and
+    its causes are identified again.'

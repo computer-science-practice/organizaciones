@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funciones-directivas
+enunciado:
+  es: Un almacén planeó preparar $120$ pedidos al día y prepara $96$. ¿Qué respuesta de su responsable
+    completa la función de control?
+  en: A warehouse planned to prepare $120$ orders a day and is preparing $96$. Which response from its
+    manager completes the control function?
+opciones:
+- texto:
+    es: Ver que faltan $24$, averiguar que falla una cinta y arreglarla
+    en: Seeing that $24$ are missing, finding out that a conveyor is failing and repairing it
+  correcta: true
+  porque:
+    es: Mide, compara, busca la causa y corrige.
+    en: It measures, compares, looks for the cause and corrects.
+- texto:
+    es: Animar al equipo y recordarle lo importante que es cada pedido
+    en: Encouraging the team and reminding them how important each order is
+  porque:
+    es: Eso es dirigir, y no sirve si la causa es una cinta averiada.
+    en: That is leading, and it does not help if the cause is a broken conveyor.
+- texto:
+    es: Fijar $96$ pedidos como nuevo objetivo para poder cumplirlo
+    en: Setting $96$ orders as the new target so that it can be met
+  porque:
+    es: Borra la desviación sin entenderla.
+    en: It erases the deviation without understanding it.
+- texto:
+    es: Anotar cada día los pedidos preparados en un informe mensual
+    en: Writing down the orders prepared each day in a monthly report
+  porque:
+    es: 'Solo mide: falta comparar y corregir.'
+    en: 'It only measures: comparing and correcting are missing.'
+pistas:
+- es: Controlar no es solo medir.
+  en: Controlling is not only measuring.
+explicacion:
+  es: En las [[funciones-directivas|funciones directivas]], controlar es medir, comparar con lo planificado
+    y corregir la causa de la desviación.
+  en: Among the [[funciones-directivas|management functions]], controlling means measuring, comparing
+    with the plan and correcting the cause of the deviation.

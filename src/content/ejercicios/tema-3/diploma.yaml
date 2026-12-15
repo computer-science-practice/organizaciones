@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- motivacion
+enunciado:
+  es: En una fábrica, los contratos acaban la semana que viene y nadie sabe si seguirá. La empresa crea
+    el diploma de "persona del mes" y no anima a nadie. ¿Qué diría Maslow?
+  en: In a factory, contracts end next week and nobody knows whether they will stay. The company creates
+    a "person of the month" certificate and it encourages nobody. What would Maslow say?
+opciones:
+- texto:
+    es: Que el reconocimiento no es una necesidad de las personas
+    en: That recognition is not a human need
+  porque:
+    es: 'Sí lo es: está en el cuarto escalón.'
+    en: 'It is: it is on the fourth level.'
+- texto:
+    es: Que habría que ofrecer antes la autorrealización
+    en: That self-actualisation should be offered first
+  porque:
+    es: Está aún más arriba en la pirámide.
+    en: It is even higher up the pyramid.
+- texto:
+    es: Que el diploma es un factor de higiene y evita el malestar
+    en: That the certificate is a hygiene factor and avoids discomfort
+  porque:
+    es: Esa idea es de Herzberg, y además para él el reconocimiento motiva.
+    en: That idea is Herzberg's, and for him recognition is a motivator.
+- texto:
+    es: Que antes hay que cubrir la necesidad de seguridad
+    en: That the need for safety must be met first
+  correcta: true
+  porque:
+    es: El reconocimiento está más arriba y no motiva mientras falla la base.
+    en: Recognition is higher up and does not motivate while the base is failing.
+pistas:
+- es: Sitúa en la pirámide lo que falta y lo que se ofrece.
+  en: Place on the pyramid what is missing and what is being offered.
+explicacion:
+  es: En la pirámide de Maslow, las necesidades de arriba solo [[motivacion|motivan]] cuando las de abajo
+    están cubiertas.
+  en: In Maslow's pyramid, higher needs only [[motivacion|motivate]] when the lower ones are met.

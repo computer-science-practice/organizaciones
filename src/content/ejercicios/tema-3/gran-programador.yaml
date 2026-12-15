@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- niveles-directivos
+enunciado:
+  es: Un gran programador asciende a jefe de equipo. Su código es excelente y sus planes, realistas, pero
+    dos personas llevan un mes sin hablarse y él lo evita. ¿Qué habilidades tiene que desarrollar sobre
+    todo?
+  en: A great programmer is promoted to team leader. His code is excellent and his plans are realistic,
+    but two people have not spoken for a month and he avoids the issue. Which skills does he most need
+    to develop?
+opciones:
+- texto:
+    es: Las conceptuales
+    en: Conceptual skills
+  porque:
+    es: Pesan más en la alta dirección, y el problema es un conflicto en el equipo.
+    en: They matter more in senior management, and the problem is a conflict in the team.
+- texto:
+    es: Las técnicas
+    en: Technical skills
+  porque:
+    es: 'Ya las tiene: su código es excelente.'
+    en: 'He already has them: his code is excellent.'
+- texto:
+    es: 'Ninguna: el conflicto no es asunto suyo'
+    en: 'None: the conflict is not his concern'
+  porque:
+    es: Dirigir un equipo incluye que pueda trabajar junto.
+    en: Leading a team includes making sure it can work together.
+- texto:
+    es: Las humanas
+    en: Human skills
+  correcta: true
+  porque:
+    es: Resolver conflictos y comunicarse hace falta en todos los niveles.
+    en: Resolving conflicts and communicating are needed at every level.
+pistas:
+- es: ¿Qué tarea está evitando?
+  en: Which task is he avoiding?
+explicacion:
+  es: Ser muy bueno en lo técnico no prepara para dirigir. Las [[niveles-directivos|habilidades]] humanas
+    hacen falta por igual en todos los niveles.
+  en: Being very good technically does not prepare anyone to manage. Human [[niveles-directivos|skills]]
+    are needed equally at every level.

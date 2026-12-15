@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- motivacion
+enunciado:
+  es: En un estudio se quejan de que el sueldo es bajo y de que su trabajo es copiar y pegar. Según Herzberg,
+    ¿qué par de medidas quita el malestar **y** además motiva?
+  en: In a studio, people complain that pay is low and that their job is copying and pasting. According
+    to Herzberg, which pair of measures removes the discomfort **and** also motivates?
+opciones:
+- texto:
+    es: Subir el sueldo y mejorar el aire acondicionado
+    en: Raising pay and improving the air conditioning
+  porque:
+    es: 'Los dos son de higiene: la queja baja, pero nadie se entusiasma.'
+    en: 'Both are hygiene factors: complaints fall, but nobody becomes enthusiastic.'
+- texto:
+    es: Dar proyectos propios y premiar el trabajo bien hecho
+    en: Giving people their own projects and rewarding good work
+  porque:
+    es: Los dos motivan, pero el malestar por el sueldo sigue.
+    en: Both motivate, but the discomfort over pay remains.
+- texto:
+    es: Subir el sueldo y dar a cada persona un proyecto propio
+    en: Raising pay and giving each person a project of their own
+  correcta: true
+  porque:
+    es: El sueldo es de higiene; la responsabilidad, motivadora.
+    en: Pay is a hygiene factor; responsibility is a motivator.
+- texto:
+    es: Mejorar el aire acondicionado y alargar los contratos
+    en: Improving the air conditioning and extending contracts
+  porque:
+    es: Los dos son de higiene, y ninguno responde a lo que se quejan.
+    en: Both are hygiene factors, and neither addresses the complaints.
+pistas:
+- es: Hace falta uno de cada tipo.
+  en: One of each type is needed.
+explicacion:
+  es: 'Para Herzberg, la higiene evita la insatisfacción y los motivadores crean satisfacción: son dos
+    problemas distintos de la [[motivacion|motivación]].'
+  en: 'For Herzberg, hygiene prevents dissatisfaction and motivators create satisfaction: they are two
+    different issues in [[motivacion|motivation]].'

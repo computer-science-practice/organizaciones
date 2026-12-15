@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- liderazgo
+enunciado:
+  es: Un jefe dirigía muy bien a investigadoras veteranas dejándolas hacer. Pasa a un grupo de becarios
+    recién llegados y no cambia nada. ¿Qué es lo más probable y qué conviene?
+  en: A manager led a group of veteran researchers very well by leaving them to it. He moves to a group
+    of newly arrived interns and changes nothing. What is most likely, and what should he do?
+opciones:
+- texto:
+    es: Se desmotivarán por exceso de órdenes; conviene dejarlos solos
+    en: They will lose motivation from too many orders; he should leave them alone
+  porque:
+    es: 'No reciben ninguna orden: ese es el problema.'
+    en: 'They receive no orders: that is the problem.'
+- texto:
+    es: Irá igual de bien; un buen líder no cambia de estilo
+    en: It will go just as well; a good leader does not change style
+  porque:
+    es: El liderazgo situacional dice justo lo contrario.
+    en: Situational leadership says exactly the opposite.
+- texto:
+    es: Habrá desorden; conviene dar instrucciones claras al principio
+    en: There will be disorder; he should give clear instructions at first
+  correcta: true
+  porque:
+    es: El estilo liberal funciona con equipos expertos, no con equipos nuevos.
+    en: A laissez-faire style works with expert teams, not with new ones.
+- texto:
+    es: Habrá desorden; conviene ser autocrático para siempre
+    en: There will be disorder; he should be autocratic from now on
+  porque:
+    es: Al principio sirve dar instrucciones, pero después hay que ir soltando.
+    en: Giving instructions helps at first, but control should then be loosened.
+pistas:
+- es: '¿Qué ha cambiado: el líder o el equipo?'
+  en: 'What has changed: the leader or the team?'
+explicacion:
+  es: Según el [[liderazgo|liderazgo]] situacional, el estilo se adapta a la madurez del equipo, y cambia
+    cuando el equipo crece.
+  en: According to situational [[liderazgo|leadership]], style adapts to the maturity of the team, and
+    changes as the team develops.

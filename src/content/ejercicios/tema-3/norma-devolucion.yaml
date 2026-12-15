@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- toma-de-decisiones
+enunciado:
+  es: Una tienda recibe por primera vez una devolución sin tique y la dueña dedica una hora a pensar qué
+    hacer. Después escribe una norma para estos casos. ¿Qué ha conseguido?
+  en: A shop receives its first return without a receipt, and the owner spends an hour thinking about
+    what to do. She then writes a rule for such cases. What has she achieved?
+opciones:
+- texto:
+    es: Que ya no haga falta decidir con información
+    en: That information is no longer needed to decide
+  porque:
+    es: La norma se aplica mirando los datos de cada caso.
+    en: The rule is applied by looking at the facts of each case.
+- texto:
+    es: Que no vuelva a haber devoluciones sin tique
+    en: That there will be no more returns without a receipt
+  porque:
+    es: La norma dice qué hacer con ellas, no las impide.
+    en: The rule says what to do with them; it does not prevent them.
+- texto:
+    es: Que la próxima sea una decisión estratégica y la tome ella
+    en: That the next one is a strategic decision taken by her
+  porque:
+    es: Una devolución es del día a día.
+    en: A return is a day-to-day matter.
+- texto:
+    es: Que la próxima sea una decisión programada y la tome cualquiera
+    en: That the next one is a programmed decision anyone can take
+  correcta: true
+  porque:
+    es: Con una regla escrita ya no hay que pensarla de nuevo.
+    en: With a written rule, there is no need to think it through again.
+pistas:
+- es: Compara lo que cuesta decidir la primera vez y la segunda.
+  en: Compare the effort of deciding the first time and the second.
+explicacion:
+  es: Convertir en regla lo que se repite deja tiempo para las [[toma-de-decisiones|decisiones]] no programadas.
+  en: Turning what is repeated into a rule frees time for non-programmed [[toma-de-decisiones|decisions]].

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- niveles-directivos
+enunciado:
+  es: En una mañana, una directora negocia el alquiler de una nave, recibe a una delegación en nombre
+    de la empresa y pregunta a sus jefes de área cómo va el mes. ¿Qué roles de Mintzberg ejerce, en ese
+    orden?
+  en: In one morning, a manager negotiates the rent of a warehouse, welcomes a delegation on behalf of
+    the company and asks her area heads how the month is going. Which of Mintzberg's roles does she play,
+    in that order?
+opciones:
+- texto:
+    es: Informativo, interpersonal y decisorio
+    en: Informational, interpersonal and decisional
+  porque:
+    es: 'Está al revés: la información se recoge al final.'
+    en: 'It is the wrong way round: information is gathered at the end.'
+- texto:
+    es: Decisorio, interpersonal e informativo
+    en: Decisional, interpersonal and informational
+  correcta: true
+  porque:
+    es: Negociar es decidir; representar, relacionarse; y preguntar, recoger información.
+    en: Negotiating is deciding; representing is relating to others; and asking is gathering information.
+- texto:
+    es: Interpersonal, informativo y decisorio
+    en: Interpersonal, informational and decisional
+  porque:
+    es: Negociar, aunque sea con personas, es un rol decisorio.
+    en: Negotiating, even though it involves people, is a decisional role.
+- texto:
+    es: Decisorio, informativo e interpersonal
+    en: Decisional, informational and interpersonal
+  porque:
+    es: Recibir a una delegación es representar a la empresa, no informarse.
+    en: Welcoming a delegation is representing the company, not gathering information.
+pistas:
+- es: 'Pregunta en cada caso: ¿compromete a la empresa, la representa o se entera de algo?'
+  en: 'Ask in each case: is she committing the company, representing it or finding something out?'
+explicacion:
+  es: 'Mintzberg vio que el trabajo de quien dirige está muy fragmentado: en una mañana se mezclan [[niveles-directivos|roles]]
+    de los tres tipos.'
+  en: 'Mintzberg saw that managers'' work is very fragmented: a single morning mixes [[niveles-directivos|roles]]
+    of all three types.'

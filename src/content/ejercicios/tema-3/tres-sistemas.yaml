@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sistemas-de-informacion-para-la-direccion
+enunciado:
+  es: En una cadena de cines, la taquilla registra cada entrada, la encargada recibe cada lunes la ocupación
+    por sala y la dirección calcula qué pasaría si subiera el precio un euro. ¿Qué sistemas usan, en ese
+    orden?
+  en: In a cinema chain, the box office records every ticket, the manager receives occupancy per screen
+    every Monday, and senior management calculates what would happen if the price went up by one euro.
+    Which systems do they use, in that order?
+opciones:
+- texto:
+    es: Transaccional, de gestión y de apoyo a la decisión
+    en: Transactional, management information and decision support
+  correcta: true
+  porque:
+    es: Registrar, resumir en informes y simular.
+    en: Recording, summarising in reports and simulating.
+- texto:
+    es: De gestión, transaccional y de apoyo a la decisión
+    en: Management information, transactional and decision support
+  porque:
+    es: Registrar cada venta es tarea del transaccional.
+    en: Recording each sale is the job of the transactional system.
+- texto:
+    es: De apoyo a la decisión, de gestión y transaccional
+    en: Decision support, management information and transactional
+  porque:
+    es: 'Está al revés: la simulación es lo último.'
+    en: 'It is the wrong way round: the simulation comes last.'
+- texto:
+    es: Transaccional, de apoyo a la decisión y de gestión
+    en: Transactional, decision support and management information
+  porque:
+    es: El informe periódico es de gestión; la simulación, de apoyo.
+    en: The periodic report is management information; the simulation is decision support.
+pistas:
+- es: 'Busca los verbos: registrar, resumir, simular.'
+  en: 'Look for the verbs: record, summarise, simulate.'
+explicacion:
+  es: Cada nivel necesita un [[sistemas-de-informacion-para-la-direccion|sistema de información]] distinto,
+    y el de arriba se alimenta de los datos que registra el de abajo.
+  en: Each level needs a different [[sistemas-de-informacion-para-la-direccion|information system]], and
+    the upper ones feed on the data recorded below.
