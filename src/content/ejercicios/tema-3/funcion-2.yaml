@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funciones-directivas
+enunciado:
+  es: La directora de un teatro asigna a cada técnico los ensayos que le tocan. ¿Qué función directiva
+    está ejerciendo?
+  en: The director of a theatre assigns each technician their rehearsals. Which management function is
+    she performing?
+opciones:
+- texto:
+    es: Planificar
+    en: Planning
+  porque:
+    es: Planificar es fijar objetivos y decidir cómo alcanzarlos.
+    en: Planning means setting objectives and deciding how to reach them.
+- texto:
+    es: Organizar
+    en: Organising
+  correcta: true
+  porque:
+    es: Reparte el trabajo.
+    en: She allocates the work.
+- texto:
+    es: Controlar
+    en: Controlling
+  porque:
+    es: Controlar es medir, comparar con lo previsto y corregir.
+    en: Controlling means measuring, comparing with the plan and correcting.
+- texto:
+    es: Dirigir
+    en: Leading
+  porque:
+    es: Dirigir es guiar, comunicar y motivar.
+    en: Leading means guiding, communicating and motivating.
+pistas:
+- es: ¿Decide el futuro, reparte, anima o comprueba?
+  en: Is it deciding the future, allocating, encouraging or checking?
+explicacion:
+  es: Las cuatro [[funciones-directivas|funciones directivas]] son planificar, organizar, dirigir y controlar.
+  en: The four [[funciones-directivas|management functions]] are planning, organising, leading and controlling.

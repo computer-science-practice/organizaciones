@@ -1,0 +1,37 @@
+tipo: test
+dificultad: media
+conceptos:
+- niveles-directivos
+enunciado:
+  es: Según los roles de Mintzberg, ¿cuál ejerce un directivo cuando cuenta a su equipo lo que se ha acordado
+    en el consejo?
+  en: According to Mintzberg's roles, which one is a manager playing when the manager tells the team what
+    the board has agreed?
+opciones:
+- texto:
+    es: Informativo
+    en: Informational
+  correcta: true
+  porque:
+    es: Difunde información.
+    en: It spreads information.
+- texto:
+    es: Interpersonal
+    en: Interpersonal
+  porque:
+    es: Los roles interpersonales son representar, liderar y relacionarse.
+    en: Interpersonal roles are representing, leading and liaising.
+- texto:
+    es: Decisorio
+    en: Decisional
+  porque:
+    es: Los roles decisorios son emprender, resolver, asignar y negociar.
+    en: Decisional roles are initiating change, solving, allocating and negotiating.
+pistas:
+- es: ¿Trata con personas, con información o toma una decisión?
+  en: Is it dealing with people, with information or making a decision?
+explicacion:
+  es: Mintzberg agrupó el trabajo [[niveles-directivos|directivo]] en roles interpersonales, informativos
+    y decisorios.
+  en: Mintzberg grouped [[niveles-directivos|managerial]] work into interpersonal, informational and decisional
+    roles.

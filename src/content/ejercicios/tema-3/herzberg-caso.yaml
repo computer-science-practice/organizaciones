@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- motivacion
+enunciado:
+  es: En un centro de llamadas hace calor, las sillas están rotas y el trabajo es siempre igual. La empresa
+    arregla las sillas y el aire acondicionado. ¿Qué cabe esperar según Herzberg?
+  en: A call centre is hot, the chairs are broken and the work is always the same. The business fixes
+    the chairs and the air conditioning. What does Herzberg predict?
+opciones:
+- texto:
+    es: Mucho entusiasmo y ninguna queja
+    en: Great enthusiasm and no complaints
+  porque:
+    es: El entusiasmo viene de los motivadores.
+    en: Enthusiasm comes from motivators.
+- texto:
+    es: Ningún cambio de ningún tipo
+    en: No change of any kind
+  porque:
+    es: El malestar por las condiciones sí baja.
+    en: Discontent about conditions does fall.
+- texto:
+    es: Más quejas, por no subir el salario
+    en: More complaints, for not raising pay
+  porque:
+    es: El salario es otro factor de higiene, del que no se habla aquí.
+    en: Pay is another hygiene factor, not mentioned here.
+- texto:
+    es: Menos quejas, pero poco entusiasmo
+    en: Fewer complaints, but little enthusiasm
+  correcta: true
+  porque:
+    es: Ha corregido la higiene, no el trabajo en sí.
+    en: It fixed hygiene, not the work itself.
+pistas:
+- es: ¿Se ha cambiado el trabajo o solo lo que lo rodea?
+  en: Has the work changed, or only what surrounds it?
+explicacion:
+  es: Mejorar la higiene quita el malestar; para la [[motivacion|motivación]] hacen falta logro, responsabilidad
+    o un trabajo interesante.
+  en: Improving hygiene removes discontent; [[motivacion|motivation]] needs achievement, responsibility
+    or interesting work.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sistemas-de-informacion-para-la-direccion
+enunciado:
+  es: Un sistema calcula qué pasaría si se abriera también los domingos. ¿De qué tipo es?
+  en: A system works out what would happen if it also opened on Sundays. What type is it?
+opciones:
+- texto:
+    es: Transaccional
+    en: Transaction processing
+  porque:
+    es: El transaccional registra las operaciones diarias.
+    en: A transaction processing system records daily operations.
+- texto:
+    es: Para la alta dirección
+    en: Executive information
+  porque:
+    es: El de alta dirección muestra los indicadores clave de un vistazo.
+    en: An executive information system shows key indicators at a glance.
+- texto:
+    es: De apoyo a la decisión
+    en: Decision support
+  correcta: true
+  porque:
+    es: Simula un escenario.
+    en: It simulates a scenario.
+- texto:
+    es: De información para la gestión
+    en: Management information
+  porque:
+    es: El de gestión resume las operaciones en informes periódicos.
+    en: A management information system summarises operations in regular reports.
+pistas:
+- es: ¿Registra, resume, simula o muestra lo esencial?
+  en: Does it record, summarise, simulate or show the essentials?
+explicacion:
+  es: Cada nivel necesita un tipo de [[sistemas-de-informacion-para-la-direccion|sistema de información]].
+  en: Each level needs a type of [[sistemas-de-informacion-para-la-direccion|information system]].

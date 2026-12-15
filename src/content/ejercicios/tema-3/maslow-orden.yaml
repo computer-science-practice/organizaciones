@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- motivacion
+enunciado:
+  es: ¿Cuál es el orden de la pirámide de Maslow, de la base a la cima?
+  en: What is the order of Maslow's pyramid, from base to top?
+opciones:
+- texto:
+    es: Autorrealización, reconocimiento, pertenencia, seguridad, fisiológicas
+    en: Self-actualisation, esteem, belonging, safety, physiological
+  porque:
+    es: 'Es el orden contrario: de la cima a la base.'
+    en: 'That is the reverse order: from top to base.'
+- texto:
+    es: Fisiológicas, seguridad, reconocimiento, pertenencia, autorrealización
+    en: Physiological, safety, esteem, belonging, self-actualisation
+  porque:
+    es: Primero se es parte del grupo; después, se es valorado.
+    en: First you belong to the group; then you are valued.
+- texto:
+    es: Seguridad, fisiológicas, pertenencia, reconocimiento, autorrealización
+    en: Safety, physiological, belonging, esteem, self-actualisation
+  porque:
+    es: Comer y descansar van antes que la seguridad.
+    en: Eating and resting come before safety.
+- texto:
+    es: Fisiológicas, seguridad, pertenencia, reconocimiento, autorrealización
+    en: Physiological, safety, belonging, esteem, self-actualisation
+  correcta: true
+  porque:
+    es: De lo más básico a lo más personal.
+    en: From the most basic to the most personal.
+pistas:
+- es: Lo primero es sobrevivir.
+  en: Survival comes first.
+explicacion:
+  es: La base son las necesidades fisiológicas y la cima, la autorrealización. Ver [[motivacion|motivación]].
+  en: The base is physiological needs and the top is self-actualisation. See [[motivacion|motivation]].

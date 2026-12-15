@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- motivacion
+enunciado:
+  es: Una empresa instala cámaras y multa los retrasos porque "si no los vigilas, no trabajan". ¿Qué visión
+    de las personas tiene?
+  en: A business installs cameras and fines lateness because "if you do not watch them, they do not work".
+    What view of people does it hold?
+opciones:
+- texto:
+    es: La teoría X de McGregor
+    en: McGregor's theory X
+  correcta: true
+  porque:
+    es: Cree que evitan el trabajo y hay que presionarlas.
+    en: It believes they avoid work and must be pressed.
+- texto:
+    es: Los motivadores de Herzberg
+    en: Herzberg's motivators
+  porque:
+    es: Las multas no son un motivador.
+    en: Fines are not a motivator.
+- texto:
+    es: La teoría Y de McGregor
+    en: McGregor's theory Y
+  porque:
+    es: La Y confía en que se impliquen.
+    en: Y trusts them to get involved.
+- texto:
+    es: La pirámide de Maslow
+    en: Maslow's pyramid
+  porque:
+    es: Maslow ordena necesidades, no formas de ver a las personas.
+    en: Maslow orders needs, not views of people.
+pistas:
+- es: ¿Confía o desconfía?
+  en: Does it trust or distrust?
+explicacion:
+  es: La teoría X supone que las personas evitan el trabajo; la Y, que pueden disfrutarlo. Ver [[motivacion|motivación]].
+  en: Theory X assumes people avoid work; theory Y, that they can enjoy it. See [[motivacion|motivation]].

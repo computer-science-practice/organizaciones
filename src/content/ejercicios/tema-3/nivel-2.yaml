@@ -1,0 +1,34 @@
+tipo: test
+dificultad: baja
+conceptos:
+- niveles-directivos
+enunciado:
+  es: ¿A qué nivel directivo corresponde decidir quién cubre el turno de esta tarde?
+  en: Which management level should decide who covers this afternoon's shift?
+opciones:
+- texto:
+    es: Mandos intermedios
+    en: Middle management
+  porque:
+    es: Los mandos intermedios aplican la estrategia en su área.
+    en: Middle managers apply the strategy in their area.
+- texto:
+    es: Alta dirección
+    en: Top management
+  porque:
+    es: La alta dirección decide la estrategia de toda la organización.
+    en: Top management decides the strategy of the whole organisation.
+- texto:
+    es: Mandos operativos
+    en: Supervisory management
+  correcta: true
+  porque:
+    es: Es trabajo del día a día.
+    en: It is day-to-day work.
+pistas:
+- es: ¿Afecta a toda la organización, a un área o a un equipo?
+  en: Does it affect the whole organisation, an area or a team?
+explicacion:
+  es: Los [[niveles-directivos|niveles directivos]] se distinguen por el alcance y el plazo de lo que
+    deciden.
+  en: '[[niveles-directivos|Management levels]] differ in the scope and time horizon of what they decide.'

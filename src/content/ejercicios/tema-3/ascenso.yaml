@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- niveles-directivos
+enunciado:
+  es: Una jefa de turno asciende a directora general. ¿Cómo cambia el peso de sus habilidades?
+  en: A shift supervisor is promoted to chief executive. How does the weight of their skills change?
+opciones:
+- texto:
+    es: Más conceptuales, menos técnicas y las mismas humanas
+    en: More conceptual, less technical and the same human skills
+  correcta: true
+  porque:
+    es: Las humanas hacen falta igual en todos los niveles.
+    en: Human skills are needed equally at every level.
+- texto:
+    es: Las tres pesan igual en todos los niveles directivos
+    en: All three weigh the same at every management level
+  porque:
+    es: Solo las humanas pesan igual.
+    en: Only human skills weigh the same.
+- texto:
+    es: Más conceptuales, menos humanas y las mismas técnicas
+    en: More conceptual, less human and the same technical skills
+  porque:
+    es: Las humanas no pierden peso al subir.
+    en: Human skills do not lose weight higher up.
+- texto:
+    es: Más técnicas, menos conceptuales y las mismas humanas
+    en: More technical, less conceptual and the same human skills
+  porque:
+    es: 'Es al revés: las técnicas pesan más abajo.'
+    en: 'The other way round: technical skills matter more lower down.'
+pistas:
+- es: Solo uno de los tres tipos pesa igual en todos los niveles.
+  en: Only one of the three types weighs the same at every level.
+explicacion:
+  es: Al subir de [[niveles-directivos|nivel directivo]], pesan menos las habilidades técnicas y más las
+    conceptuales.
+  en: Moving up the [[niveles-directivos|management levels]], technical skills weigh less and conceptual
+    ones more.

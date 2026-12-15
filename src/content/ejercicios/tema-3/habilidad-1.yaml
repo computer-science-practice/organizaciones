@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- niveles-directivos
+enunciado:
+  es: '"Calma un enfrentamiento entre dos compañeros". ¿Qué tipo de habilidades directivas demuestra?'
+  en: '"Calms a dispute between two colleagues". Which type of management skills does this show?'
+opciones:
+- texto:
+    es: Humanas
+    en: Human
+  correcta: true
+  porque:
+    es: Resuelve un conflicto entre personas.
+    en: It resolves a conflict between people.
+- texto:
+    es: Técnicas
+    en: Technical
+  porque:
+    es: Las técnicas son saber hacer el trabajo del área.
+    en: Technical skills mean knowing how to do the area's work.
+- texto:
+    es: Conceptuales
+    en: Conceptual
+  porque:
+    es: Las conceptuales son ver el conjunto y pensar a largo plazo.
+    en: Conceptual skills mean seeing the whole and thinking long-term.
+pistas:
+- es: ¿Trata con una tarea, con personas o con el conjunto?
+  en: Is it dealing with a task, with people or with the whole?
+explicacion:
+  es: Los [[niveles-directivos|directivos]] necesitan habilidades técnicas, humanas y conceptuales.
+  en: '[[niveles-directivos|Managers]] need technical, human and conceptual skills.'

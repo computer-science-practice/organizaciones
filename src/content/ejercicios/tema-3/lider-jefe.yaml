@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- liderazgo
+enunciado:
+  es: ¿Verdadero o falso? Una persona sin ningún cargo puede ser la líder de un equipo.
+  en: True or false? A person with no formal position can be the leader of a team.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: ¿Es lo mismo influir que mandar?
+  en: Is influencing the same as commanding?
+explicacion:
+  es: Verdadero. El [[liderazgo|liderazgo]] es capacidad de influir; el cargo da autoridad formal, que
+    es otra cosa.
+  en: True. [[liderazgo|Leadership]] is the ability to influence; a position gives formal authority, which
+    is something else.

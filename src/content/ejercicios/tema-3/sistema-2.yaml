@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sistemas-de-informacion-para-la-direccion
+enunciado:
+  es: Un sistema envía cada mes un informe de préstamos por barrio. ¿De qué tipo es?
+  en: A system sends a monthly report of loans by neighbourhood. What type is it?
+opciones:
+- texto:
+    es: Para la alta dirección
+    en: Executive information
+  porque:
+    es: El de alta dirección muestra los indicadores clave de un vistazo.
+    en: An executive information system shows key indicators at a glance.
+- texto:
+    es: De información para la gestión
+    en: Management information
+  correcta: true
+  porque:
+    es: Resume operaciones en un informe periódico.
+    en: It summarises operations in a regular report.
+- texto:
+    es: De apoyo a la decisión
+    en: Decision support
+  porque:
+    es: El de apoyo a la decisión simula escenarios.
+    en: A decision support system simulates scenarios.
+- texto:
+    es: Transaccional
+    en: Transaction processing
+  porque:
+    es: El transaccional registra las operaciones diarias.
+    en: A transaction processing system records daily operations.
+pistas:
+- es: ¿Registra, resume, simula o muestra lo esencial?
+  en: Does it record, summarise, simulate or show the essentials?
+explicacion:
+  es: Cada nivel necesita un tipo de [[sistemas-de-informacion-para-la-direccion|sistema de información]].
+  en: Each level needs a type of [[sistemas-de-informacion-para-la-direccion|information system]].

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funciones-directivas
+enunciado:
+  es: La directora de un teatro decide que luces y sonido dependan de la misma persona. ¿Qué función directiva
+    está ejerciendo?
+  en: The director of a theatre decides that lighting and sound report to the same person. Which management
+    function is she performing?
+opciones:
+- texto:
+    es: Organizar
+    en: Organising
+  correcta: true
+  porque:
+    es: Decide quién depende de quién.
+    en: She decides who reports to whom.
+- texto:
+    es: Dirigir
+    en: Leading
+  porque:
+    es: Dirigir es guiar, comunicar y motivar.
+    en: Leading means guiding, communicating and motivating.
+- texto:
+    es: Controlar
+    en: Controlling
+  porque:
+    es: Controlar es medir, comparar con lo previsto y corregir.
+    en: Controlling means measuring, comparing with the plan and correcting.
+- texto:
+    es: Planificar
+    en: Planning
+  porque:
+    es: Planificar es fijar objetivos y decidir cómo alcanzarlos.
+    en: Planning means setting objectives and deciding how to reach them.
+pistas:
+- es: ¿Decide el futuro, reparte, anima o comprueba?
+  en: Is it deciding the future, allocating, encouraging or checking?
+explicacion:
+  es: Las cuatro [[funciones-directivas|funciones directivas]] son planificar, organizar, dirigir y controlar.
+  en: The four [[funciones-directivas|management functions]] are planning, organising, leading and controlling.

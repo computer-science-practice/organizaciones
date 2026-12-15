@@ -1,0 +1,34 @@
+tipo: test
+dificultad: baja
+conceptos:
+- niveles-directivos
+enunciado:
+  es: ¿A qué nivel directivo corresponde decidir entrar o no en el mercado asiático?
+  en: Which management level should decide whether to enter the Asian market?
+opciones:
+- texto:
+    es: Mandos intermedios
+    en: Middle management
+  porque:
+    es: Los mandos intermedios aplican la estrategia en su área.
+    en: Middle managers apply the strategy in their area.
+- texto:
+    es: Alta dirección
+    en: Top management
+  correcta: true
+  porque:
+    es: Es una decisión estratégica.
+    en: It is a strategic decision.
+- texto:
+    es: Mandos operativos
+    en: Supervisory management
+  porque:
+    es: Los mandos operativos llevan el trabajo diario.
+    en: Supervisors run the daily work.
+pistas:
+- es: ¿Afecta a toda la organización, a un área o a un equipo?
+  en: Does it affect the whole organisation, an area or a team?
+explicacion:
+  es: Los [[niveles-directivos|niveles directivos]] se distinguen por el alcance y el plazo de lo que
+    deciden.
+  en: '[[niveles-directivos|Management levels]] differ in the scope and time horizon of what they decide.'

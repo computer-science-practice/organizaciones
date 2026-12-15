@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- niveles-directivos
+enunciado:
+  es: '"Configura un servidor que ha dejado de responder". ¿Qué tipo de habilidades directivas demuestra?'
+  en: '"Configures a server that has stopped responding". Which type of management skills does this show?'
+opciones:
+- texto:
+    es: Conceptuales
+    en: Conceptual
+  porque:
+    es: Las conceptuales son ver el conjunto y pensar a largo plazo.
+    en: Conceptual skills mean seeing the whole and thinking long-term.
+- texto:
+    es: Humanas
+    en: Human
+  porque:
+    es: Las humanas son comunicarse y trabajar con personas.
+    en: Human skills mean communicating and working with people.
+- texto:
+    es: Técnicas
+    en: Technical
+  correcta: true
+  porque:
+    es: Sabe hacer el trabajo del área.
+    en: It is knowing how to do the area's work.
+pistas:
+- es: ¿Trata con una tarea, con personas o con el conjunto?
+  en: Is it dealing with a task, with people or with the whole?
+explicacion:
+  es: Los [[niveles-directivos|directivos]] necesitan habilidades técnicas, humanas y conceptuales.
+  en: '[[niveles-directivos|Managers]] need technical, human and conceptual skills.'

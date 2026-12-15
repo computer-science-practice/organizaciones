@@ -1,0 +1,34 @@
+tipo: test
+dificultad: media
+conceptos:
+- toma-de-decisiones
+enunciado:
+  es: '"Una empresa lanza un producto que no se parece a nada anterior". ¿En qué situación decide?'
+  en: '"A business launches a product unlike anything before". Under what condition is the decision made?'
+opciones:
+- texto:
+    es: Incertidumbre
+    en: Uncertainty
+  correcta: true
+  porque:
+    es: No hay datos para saber qué es probable.
+    en: There is no data on what is likely.
+- texto:
+    es: Riesgo
+    en: Risk
+  porque:
+    es: Con riesgo se conocen las probabilidades.
+    en: With risk you know the probabilities.
+- texto:
+    es: Certeza
+    en: Certainty
+  porque:
+    es: Con certeza se sabe qué pasará.
+    en: With certainty you know what will happen.
+pistas:
+- es: ¿Se sabe el resultado, solo su probabilidad o nada?
+  en: Is the result known, only its probability, or nothing?
+explicacion:
+  es: Según la información, se [[toma-de-decisiones|decide]] con certeza, con riesgo o con incertidumbre.
+  en: Depending on the information, [[toma-de-decisiones|decisions]] are made under certainty, risk or
+    uncertainty.

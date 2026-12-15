@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- liderazgo
+enunciado:
+  es: Salta la alarma de incendios en una fábrica. ¿Qué estilo de liderazgo conviene en ese momento?
+  en: The fire alarm goes off in a factory. Which leadership style is appropriate at that moment?
+opciones:
+- texto:
+    es: 'Democrático: se vota la ruta de salida'
+    en: 'Democratic: a vote on the exit route'
+  porque:
+    es: Se perdería un tiempo vital.
+    en: Vital time would be lost.
+- texto:
+    es: 'Autocrático: órdenes claras y rápidas'
+    en: 'Autocratic: clear, quick orders'
+  correcta: true
+  porque:
+    es: En una emergencia no hay tiempo para debatir.
+    en: In an emergency there is no time for debate.
+- texto:
+    es: 'Liberal: que cada persona decida'
+    en: 'Laissez-faire: each person decides'
+  porque:
+    es: Habría desorden y peligro.
+    en: There would be disorder and danger.
+- texto:
+    es: El mismo que se use cada día
+    en: Whichever one is used every day
+  porque:
+    es: El estilo se adapta a la situación.
+    en: The style adapts to the situation.
+pistas:
+- es: '¿Qué importa más aquí: la rapidez o la participación?'
+  en: 'What matters more here: speed or participation?'
+explicacion:
+  es: Según el [[liderazgo|liderazgo]] situacional, el estilo depende del momento y del equipo.
+  en: Under situational [[liderazgo|leadership]], the style depends on the moment and the team.

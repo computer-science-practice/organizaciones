@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- sistemas-de-informacion-para-la-direccion
+enunciado:
+  es: Ventas, almacén y contabilidad usan programas distintos y cada pedido se teclea tres veces. ¿Qué
+    lo resolvería mejor?
+  en: Sales, warehouse and accounting use different programs and every order is typed three times. What
+    would solve it best?
+opciones:
+- texto:
+    es: Un cuadro de mando para la dirección general
+    en: A dashboard for top management
+  porque:
+    es: Muestra indicadores, pero se seguiría tecleando tres veces.
+    en: It shows indicators, but data would still be typed three times.
+- texto:
+    es: Un programa nuevo solo para el almacén
+    en: A new program for the warehouse only
+  porque:
+    es: Los datos seguirían separados.
+    en: The data would still be separate.
+- texto:
+    es: Un simulador de escenarios de precios
+    en: A pricing scenario simulator
+  porque:
+    es: Sirve para decidir, no para compartir datos.
+    en: It is for deciding, not for sharing data.
+- texto:
+    es: Un ERP que comparta los datos entre las áreas
+    en: An ERP that shares data between areas
+  correcta: true
+  porque:
+    es: El pedido se registra una vez y lo ven todas.
+    en: The order is recorded once and seen by all.
+pistas:
+- es: El problema es que los datos no se comparten.
+  en: The problem is that data is not shared.
+explicacion:
+  es: Un ERP integra en un solo sistema los datos de todas las áreas. Ver [[sistemas-de-informacion-para-la-direccion|sistemas
+    de información]].
+  en: An ERP integrates every area's data in a single system. See [[sistemas-de-informacion-para-la-direccion|information
+    systems]].

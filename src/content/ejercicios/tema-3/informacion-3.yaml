@@ -1,0 +1,35 @@
+tipo: test
+dificultad: media
+conceptos:
+- toma-de-decisiones
+enunciado:
+  es: '"Una tesorera elige entre dos depósitos con interés fijo y garantizado". ¿En qué situación decide?'
+  en: '"A treasurer chooses between two deposits with fixed, guaranteed interest". Under what condition
+    is the decision made?'
+opciones:
+- texto:
+    es: Certeza
+    en: Certainty
+  correcta: true
+  porque:
+    es: Se sabe exactamente cuánto dará cada uno.
+    en: The exact return on each is known.
+- texto:
+    es: Riesgo
+    en: Risk
+  porque:
+    es: Con riesgo se conocen las probabilidades.
+    en: With risk you know the probabilities.
+- texto:
+    es: Incertidumbre
+    en: Uncertainty
+  porque:
+    es: Con incertidumbre no se conocen ni las probabilidades.
+    en: With uncertainty not even the probabilities are known.
+pistas:
+- es: ¿Se sabe el resultado, solo su probabilidad o nada?
+  en: Is the result known, only its probability, or nothing?
+explicacion:
+  es: Según la información, se [[toma-de-decisiones|decide]] con certeza, con riesgo o con incertidumbre.
+  en: Depending on the information, [[toma-de-decisiones|decisions]] are made under certainty, risk or
+    uncertainty.

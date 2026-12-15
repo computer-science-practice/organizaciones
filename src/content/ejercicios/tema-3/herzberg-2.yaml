@@ -1,0 +1,48 @@
+tipo: test
+dificultad: media
+conceptos:
+- motivacion
+enunciado:
+  es: Según Herzberg, ¿cuáles son factores motivadores?
+  en: According to Herzberg, which are motivators?
+opciones:
+- texto:
+    es: Tener más responsabilidad
+    en: Having more responsibility
+  correcta: true
+  porque:
+    es: 'Motivador: permite crecer.'
+    en: 'Motivator: it allows growth.'
+- texto:
+    es: El salario
+    en: Pay
+  porque:
+    es: 'De higiene: si falla, genera malestar, pero no entusiasma.'
+    en: 'Hygiene: if it fails it causes discontent, but it does not inspire.'
+- texto:
+    es: La temperatura de la oficina
+    en: The office temperature
+  porque:
+    es: 'De higiene: es una condición de trabajo.'
+    en: 'Hygiene: it is a working condition.'
+- texto:
+    es: Que te encarguen un reto interesante
+    en: Being given an interesting challenge
+  correcta: true
+  porque:
+    es: 'Motivador: es un trabajo interesante.'
+    en: 'Motivator: it is interesting work.'
+- texto:
+    es: El reconocimiento por un logro
+    en: Recognition for an achievement
+  correcta: true
+  porque:
+    es: 'Motivador: genera satisfacción.'
+    en: 'Motivator: it generates satisfaction.'
+pistas:
+- es: ¿Viene del propio trabajo o de lo que lo rodea?
+  en: Does it come from the work itself or from what surrounds it?
+explicacion:
+  es: Herzberg separa los factores de higiene, que evitan el malestar, de los motivadores, que generan
+    [[motivacion|motivación]].
+  en: Herzberg separates hygiene factors, which prevent discontent, from motivators, which create [[motivacion|motivation]].

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- toma-de-decisiones
+enunciado:
+  es: Las ventas de una tienda bajan y su dueño contrata publicidad enseguida. Después descubre que la
+    puerta automática fallaba y la gente no entraba. ¿Qué paso se saltó?
+  en: A shop's sales fall and its owner immediately buys advertising. Later it turns out the automatic
+    door was faulty and people could not get in. Which step was skipped?
+opciones:
+- texto:
+    es: Comprobar el resultado de la decisión
+    en: Checking the result of the decision
+  porque:
+    es: Gracias a mirar después lo descubrió.
+    en: Looking afterwards is how it was discovered.
+- texto:
+    es: Poner en práctica la decisión tomada
+    en: Putting the decision into practice
+  porque:
+    es: La publicidad sí se contrató.
+    en: The advertising was bought.
+- texto:
+    es: Elegir una de las alternativas posibles
+    en: Choosing one of the possible alternatives
+  porque:
+    es: Eligió una, pero para otro problema.
+    en: One was chosen, but for another problem.
+- texto:
+    es: Identificar el problema y sus causas
+    en: Identifying the problem and its causes
+  correcta: true
+  porque:
+    es: Actuó sobre una causa que no era.
+    en: The action addressed the wrong cause.
+pistas:
+- es: ¿Por qué bajaban las ventas en realidad?
+  en: Why were sales really falling?
+explicacion:
+  es: La [[toma-de-decisiones|toma de decisiones]] empieza por las causas; si no, se resuelve un problema
+    que no existe.
+  en: '[[toma-de-decisiones|Decision-making]] starts with the causes; otherwise you solve a problem that
+    does not exist.'

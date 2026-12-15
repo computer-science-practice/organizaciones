@@ -1,0 +1,49 @@
+tipo: test
+dificultad: baja
+conceptos:
+- toma-de-decisiones
+enunciado:
+  es: ¿Cuáles de estas decisiones son del tipo "no programada"?
+  en: Which of these decisions are of the "non-programmed" type?
+opciones:
+- texto:
+    es: Pagar las nóminas el último día del mes
+    en: Paying wages on the last day of the month
+  porque:
+    es: Es rutinaria.
+    en: It is routine.
+- texto:
+    es: Devolver el dinero si el producto llega roto
+    en: Refunding the money if the product arrives broken
+  porque:
+    es: Se aplica siempre la misma norma.
+    en: The same rule always applies.
+- texto:
+    es: Responder a un robo de datos nunca visto
+    en: Responding to an unprecedented data theft
+  correcta: true
+  porque:
+    es: No hay precedentes.
+    en: There are no precedents.
+- texto:
+    es: Elegir el país donde abrir la primera filial
+    en: Choosing the country for the first subsidiary
+  correcta: true
+  porque:
+    es: Es nueva y no hay regla.
+    en: It is new and there is no rule.
+- texto:
+    es: Decidir si se compra a un competidor
+    en: Deciding whether to buy a competitor
+  correcta: true
+  porque:
+    es: Cada compra es distinta.
+    en: Every purchase is different.
+pistas:
+- es: ¿Se repite con una regla o hay que pensarla de nuevo?
+  en: Does it recur with a rule or must it be thought out afresh?
+explicacion:
+  es: En la [[toma-de-decisiones|toma de decisiones]], las programadas siguen una regla; las no programadas
+    son nuevas.
+  en: In [[toma-de-decisiones|decision-making]], programmed decisions follow a rule; non-programmed ones
+    are new.

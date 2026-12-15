@@ -1,0 +1,36 @@
+tipo: test
+dificultad: media
+conceptos:
+- toma-de-decisiones
+enunciado:
+  es: '"Una aseguradora fija un precio sabiendo que 3 de cada 100 clientes tendrán un accidente". ¿En
+    qué situación decide?'
+  en: '"An insurer sets a price knowing that 3 in 100 customers will have an accident". Under what condition
+    is the decision made?'
+opciones:
+- texto:
+    es: Riesgo
+    en: Risk
+  correcta: true
+  porque:
+    es: Conoce las probabilidades.
+    en: It knows the probabilities.
+- texto:
+    es: Incertidumbre
+    en: Uncertainty
+  porque:
+    es: Con incertidumbre no se conocen ni las probabilidades.
+    en: With uncertainty not even the probabilities are known.
+- texto:
+    es: Certeza
+    en: Certainty
+  porque:
+    es: Con certeza se sabe qué pasará.
+    en: With certainty you know what will happen.
+pistas:
+- es: ¿Se sabe el resultado, solo su probabilidad o nada?
+  en: Is the result known, only its probability, or nothing?
+explicacion:
+  es: Según la información, se [[toma-de-decisiones|decide]] con certeza, con riesgo o con incertidumbre.
+  en: Depending on the information, [[toma-de-decisiones|decisions]] are made under certainty, risk or
+    uncertainty.

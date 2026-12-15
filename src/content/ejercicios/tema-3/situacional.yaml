@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- liderazgo
+enunciado:
+  es: 'Una jefa lidera igual a un becario en su primer día y a una ingeniera con veinte años de oficio:
+    a los dos les explica cada paso y revisa todo. ¿Qué diría el liderazgo situacional?'
+  en: 'A manager leads an intern on their first day and an engineer with twenty years'' experience in
+    the same way: explaining every step and checking everything. What would situational leadership say?'
+opciones:
+- texto:
+    es: Acierta con los dos, porque tratar igual es lo justo
+    en: Right for both, because equal treatment is fair
+  porque:
+    es: Dar a cada cual lo que necesita no es injusto.
+    en: Giving each what they need is not unfair.
+- texto:
+    es: Acierta con la ingeniera; al becario debería delegarle
+    en: Right for the engineer; the intern should be delegated to
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: 'Falla con los dos: hay que dejar hacer siempre'
+    en: 'Wrong for both: people should always be left to it'
+  porque:
+    es: A quien empieza, dejarlo solo lo lleva al desorden.
+    en: Leaving a beginner alone leads to disorder.
+- texto:
+    es: Acierta con el becario; a la ingeniera debería delegarle
+    en: Right for the intern; the engineer should be delegated to
+  correcta: true
+  porque:
+    es: El estilo se ajusta a la madurez de cada persona.
+    en: The style is adjusted to each person's maturity.
+pistas:
+- es: ¿Qué necesita quien empieza y qué necesita quien ya sabe?
+  en: What does a beginner need, and what does an expert need?
+explicacion:
+  es: Con personas nuevas, instrucciones claras; con expertas, delegar. Es la idea del [[liderazgo|liderazgo]]
+    situacional.
+  en: Clear instructions for newcomers; delegation for experts. That is the idea of situational [[liderazgo|leadership]].

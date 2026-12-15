@@ -1,0 +1,47 @@
+tipo: test
+dificultad: baja
+conceptos:
+- motivacion
+enunciado:
+  es: En la pirámide de Maslow, ¿qué necesidad cubre sobre todo una comida semanal con el equipo?
+  en: In Maslow's pyramid, which need is mainly met by a weekly lunch with the team?
+opciones:
+- texto:
+    es: Reconocimiento
+    en: Esteem
+  porque:
+    es: El reconocimiento es que se valore lo que haces.
+    en: Esteem is having what you do valued.
+- texto:
+    es: Autorrealización
+    en: Self-actualisation
+  porque:
+    es: La autorrealización es desarrollar todo tu potencial.
+    en: Self-actualisation is developing your full potential.
+- texto:
+    es: Fisiológicas
+    en: Physiological
+  porque:
+    es: Las fisiológicas son comer, beber o descansar.
+    en: Physiological needs are eating, drinking or resting.
+- texto:
+    es: Seguridad
+    en: Safety
+  porque:
+    es: La seguridad es sentirse protegido y estable.
+    en: Safety is feeling protected and stable.
+- texto:
+    es: Pertenencia
+    en: Belonging
+  correcta: true
+  porque:
+    es: Ayuda a sentirse parte del grupo.
+    en: It helps people feel part of the group.
+pistas:
+- es: 'De abajo arriba: cuerpo, protección, grupo, aprecio y potencial.'
+  en: 'From the bottom up: body, protection, group, appreciation and potential.'
+explicacion:
+  es: En la pirámide de Maslow, una teoría de la [[motivacion|motivación]], las necesidades de arriba
+    motivan cuando las de abajo están cubiertas.
+  en: In Maslow's pyramid, a theory of [[motivacion|motivation]], higher needs motivate once the lower
+    ones are met.

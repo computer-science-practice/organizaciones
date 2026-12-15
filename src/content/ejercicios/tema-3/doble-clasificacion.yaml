@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- toma-de-decisiones
+- niveles-directivos
+enunciado:
+  es: El consejo de una cadena de farmacias decide si deja de tener tiendas y vende solo por internet.
+    ¿Cómo es esa decisión?
+  en: The board of a pharmacy chain decides whether to close its shops and sell only online. What kind
+    of decision is this?
+opciones:
+- texto:
+    es: Estratégica, no programada y con incertidumbre
+    en: Strategic, non-programmed and under uncertainty
+  correcta: true
+  porque:
+    es: Afecta a todo, es única y no hay probabilidades conocidas.
+    en: It affects everything, is unique and has no known probabilities.
+- texto:
+    es: Estratégica, programada y con incertidumbre
+    en: Strategic, programmed and under uncertainty
+  porque:
+    es: No se repite ni tiene una regla.
+    en: It is not repeated and has no rule.
+- texto:
+    es: Táctica, no programada y con certeza
+    en: Tactical, non-programmed and under certainty
+  porque:
+    es: No es de una sola área ni se sabe el resultado.
+    en: It is not about one area, nor is the result known.
+- texto:
+    es: Operativa, programada y con riesgo
+    en: Operational, programmed and under risk
+  porque:
+    es: No es una tarea diaria.
+    en: It is not a daily task.
+pistas:
+- es: Clasifica por separado el alcance, la repetición y la información.
+  en: Classify scope, repetition and information separately.
+explicacion:
+  es: Cuanto más arriba, más [[toma-de-decisiones|decisiones]] estratégicas, no programadas y con incertidumbre.
+  en: The higher up, the more [[toma-de-decisiones|decisions]] are strategic, non-programmed and uncertain.

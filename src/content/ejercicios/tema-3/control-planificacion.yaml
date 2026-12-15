@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- funciones-directivas
+enunciado:
+  es: ¿Por qué no se puede controlar sin haber planificado?
+  en: Why can you not control without having planned?
+opciones:
+- texto:
+    es: Porque el control se hace siempre al empezar el año
+    en: Because control is always done at the start of the year
+  porque:
+    es: Se controla durante y después.
+    en: Control takes place during and afterwards.
+- texto:
+    es: Porque sin un plan la plantilla no estaría motivada
+    en: Because without a plan staff would not be motivated
+  porque:
+    es: 'Motivar es otra función: dirigir.'
+    en: 'Motivating is another function: leading.'
+- texto:
+    es: Porque no habría nada con lo que comparar los resultados
+    en: Because there would be nothing to compare results with
+  correcta: true
+  porque:
+    es: Controlar es comparar lo conseguido con lo previsto.
+    en: Controlling means comparing what was achieved with the plan.
+- texto:
+    es: Porque planificar lo hace siempre una persona distinta
+    en: Because planning is always done by someone else
+  porque:
+    es: La misma persona suele hacer las dos cosas.
+    en: The same person usually does both.
+pistas:
+- es: ¿Qué dos cosas se ponen una al lado de la otra al controlar?
+  en: Which two things are put side by side when controlling?
+explicacion:
+  es: 'Las [[funciones-directivas|funciones directivas]] forman un ciclo: el plan da la referencia y el
+    control, la información para el siguiente plan.'
+  en: 'The [[funciones-directivas|management functions]] form a cycle: the plan gives the reference, and
+    control gives the information for the next plan.'

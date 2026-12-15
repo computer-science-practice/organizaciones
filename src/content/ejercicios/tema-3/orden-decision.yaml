@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- toma-de-decisiones
+enunciado:
+  es: ¿Qué se hace justo después de buscar las alternativas?
+  en: What comes right after looking for alternatives?
+opciones:
+- texto:
+    es: Elegir una
+    en: Choosing one
+  porque:
+    es: Antes hay que compararlas.
+    en: They must be compared first.
+- texto:
+    es: Identificar el problema
+    en: Identifying the problem
+  porque:
+    es: Eso es lo primero de todo.
+    en: That is the very first step.
+- texto:
+    es: Comprobar el resultado
+    en: Checking the result
+  porque:
+    es: Es el último paso.
+    en: It is the last step.
+- texto:
+    es: Evaluarlas
+    en: Evaluating them
+  correcta: true
+  porque:
+    es: Se comparan costes, beneficios y riesgos.
+    en: Costs, benefits and risks are compared.
+pistas:
+- es: Ya tienes varias opciones. ¿Puedes elegir sin más?
+  en: You already have several options. Can you just choose?
+explicacion:
+  es: 'Orden de la [[toma-de-decisiones|toma de decisiones]]: problema, alternativas, evaluación, elección,
+    puesta en práctica y comprobación.'
+  en: 'Order of [[toma-de-decisiones|decision-making]]: problem, alternatives, evaluation, choice, implementation
+    and checking.'

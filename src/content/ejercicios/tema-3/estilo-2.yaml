@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- liderazgo
+enunciado:
+  es: Quien lidera un equipo anuncia el plan ya decidido y reparte las órdenes. ¿Qué estilo es?
+  en: A team leader announces an already decided plan and hands out orders. Which style is this?
+opciones:
+- texto:
+    es: Autocrático
+    en: Autocratic
+  correcta: true
+  porque:
+    es: Decide sin contar con nadie.
+    en: The decision is made without consulting anyone.
+- texto:
+    es: Liberal
+    en: Laissez-faire
+  porque:
+    es: El liberal deja hacer y casi no interviene.
+    en: A laissez-faire leader hardly intervenes.
+- texto:
+    es: Democrático
+    en: Democratic
+  porque:
+    es: El democrático decide con el equipo.
+    en: A democratic leader decides with the team.
+pistas:
+- es: ¿Quién toma la decisión?
+  en: Who makes the decision?
+explicacion:
+  es: Los estilos clásicos de [[liderazgo|liderazgo]] son autocrático, democrático y liberal.
+  en: The classic [[liderazgo|leadership]] styles are autocratic, democratic and laissez-faire.

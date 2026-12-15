@@ -1,0 +1,37 @@
+tipo: test
+dificultad: media
+conceptos:
+- niveles-directivos
+enunciado:
+  es: Según los roles de Mintzberg, ¿cuál ejerce un directivo cuando inaugura una sede en nombre de la
+    empresa?
+  en: According to Mintzberg's roles, which one is a manager playing when the manager opens a new site
+    on behalf of the business?
+opciones:
+- texto:
+    es: Decisorio
+    en: Decisional
+  porque:
+    es: Los roles decisorios son emprender, resolver, asignar y negociar.
+    en: Decisional roles are initiating change, solving, allocating and negotiating.
+- texto:
+    es: Informativo
+    en: Informational
+  porque:
+    es: Los roles informativos son recoger y difundir información.
+    en: Informational roles are gathering and spreading information.
+- texto:
+    es: Interpersonal
+    en: Interpersonal
+  correcta: true
+  porque:
+    es: Representa a la organización.
+    en: It represents the organisation.
+pistas:
+- es: ¿Trata con personas, con información o toma una decisión?
+  en: Is it dealing with people, with information or making a decision?
+explicacion:
+  es: Mintzberg agrupó el trabajo [[niveles-directivos|directivo]] en roles interpersonales, informativos
+    y decisorios.
+  en: Mintzberg grouped [[niveles-directivos|managerial]] work into interpersonal, informational and decisional
+    roles.

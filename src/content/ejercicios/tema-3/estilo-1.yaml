@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- liderazgo
+enunciado:
+  es: Quien lidera un equipo reúne al equipo, escucha sus propuestas y se vota. ¿Qué estilo es?
+  en: A team leader gathers the team, listens to proposals and a vote is taken. Which style is this?
+opciones:
+- texto:
+    es: Autocrático
+    en: Autocratic
+  porque:
+    es: El autocrático decide solo y da instrucciones.
+    en: An autocratic leader decides alone and gives instructions.
+- texto:
+    es: Democrático
+    en: Democratic
+  correcta: true
+  porque:
+    es: Se decide con el equipo.
+    en: The decision is made with the team.
+- texto:
+    es: Liberal
+    en: Laissez-faire
+  porque:
+    es: El liberal deja hacer y casi no interviene.
+    en: A laissez-faire leader hardly intervenes.
+pistas:
+- es: ¿Quién toma la decisión?
+  en: Who makes the decision?
+explicacion:
+  es: Los estilos clásicos de [[liderazgo|liderazgo]] son autocrático, democrático y liberal.
+  en: The classic [[liderazgo|leadership]] styles are autocratic, democratic and laissez-faire.

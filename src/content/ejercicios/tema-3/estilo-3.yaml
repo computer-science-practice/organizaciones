@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- liderazgo
+enunciado:
+  es: Quien lidera un equipo deja que cada investigador elija tema, método y horario. ¿Qué estilo es?
+  en: A team leader lets each researcher choose topic, method and hours. Which style is this?
+opciones:
+- texto:
+    es: Liberal
+    en: Laissez-faire
+  correcta: true
+  porque:
+    es: Casi no interviene.
+    en: There is hardly any intervention.
+- texto:
+    es: Democrático
+    en: Democratic
+  porque:
+    es: El democrático decide con el equipo.
+    en: A democratic leader decides with the team.
+- texto:
+    es: Autocrático
+    en: Autocratic
+  porque:
+    es: El autocrático decide solo y da instrucciones.
+    en: An autocratic leader decides alone and gives instructions.
+pistas:
+- es: ¿Quién toma la decisión?
+  en: Who makes the decision?
+explicacion:
+  es: Los estilos clásicos de [[liderazgo|liderazgo]] son autocrático, democrático y liberal.
+  en: The classic [[liderazgo|leadership]] styles are autocratic, democratic and laissez-faire.

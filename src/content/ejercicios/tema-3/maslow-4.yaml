@@ -1,0 +1,47 @@
+tipo: test
+dificultad: baja
+conceptos:
+- motivacion
+enunciado:
+  es: En la pirámide de Maslow, ¿qué necesidad cubre sobre todo una pausa para descansar a mitad del turno?
+  en: In Maslow's pyramid, which need is mainly met by a rest break halfway through the shift?
+opciones:
+- texto:
+    es: Fisiológicas
+    en: Physiological
+  correcta: true
+  porque:
+    es: Descansar es una necesidad básica.
+    en: Resting is a basic need.
+- texto:
+    es: Pertenencia
+    en: Belonging
+  porque:
+    es: La pertenencia es sentirse parte de un grupo.
+    en: Belonging is feeling part of a group.
+- texto:
+    es: Autorrealización
+    en: Self-actualisation
+  porque:
+    es: La autorrealización es desarrollar todo tu potencial.
+    en: Self-actualisation is developing your full potential.
+- texto:
+    es: Reconocimiento
+    en: Esteem
+  porque:
+    es: El reconocimiento es que se valore lo que haces.
+    en: Esteem is having what you do valued.
+- texto:
+    es: Seguridad
+    en: Safety
+  porque:
+    es: La seguridad es sentirse protegido y estable.
+    en: Safety is feeling protected and stable.
+pistas:
+- es: 'De abajo arriba: cuerpo, protección, grupo, aprecio y potencial.'
+  en: 'From the bottom up: body, protection, group, appreciation and potential.'
+explicacion:
+  es: En la pirámide de Maslow, una teoría de la [[motivacion|motivación]], las necesidades de arriba
+    motivan cuando las de abajo están cubiertas.
+  en: In Maslow's pyramid, a theory of [[motivacion|motivation]], higher needs motivate once the lower
+    ones are met.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sistemas-de-informacion-para-la-direccion
+enunciado:
+  es: Un sistema muestra en una pantalla los cinco indicadores clave de la red. ¿De qué tipo es?
+  en: A system shows the network's five key indicators on one screen. What type is it?
+opciones:
+- texto:
+    es: De apoyo a la decisión
+    en: Decision support
+  porque:
+    es: El de apoyo a la decisión simula escenarios.
+    en: A decision support system simulates scenarios.
+- texto:
+    es: Para la alta dirección
+    en: Executive information
+  correcta: true
+  porque:
+    es: Es un cuadro de mando.
+    en: It is a dashboard.
+- texto:
+    es: De información para la gestión
+    en: Management information
+  porque:
+    es: El de gestión resume las operaciones en informes periódicos.
+    en: A management information system summarises operations in regular reports.
+- texto:
+    es: Transaccional
+    en: Transaction processing
+  porque:
+    es: El transaccional registra las operaciones diarias.
+    en: A transaction processing system records daily operations.
+pistas:
+- es: ¿Registra, resume, simula o muestra lo esencial?
+  en: Does it record, summarise, simulate or show the essentials?
+explicacion:
+  es: Cada nivel necesita un tipo de [[sistemas-de-informacion-para-la-direccion|sistema de información]].
+  en: Each level needs a type of [[sistemas-de-informacion-para-la-direccion|information system]].

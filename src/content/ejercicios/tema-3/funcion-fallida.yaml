@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funciones-directivas
+enunciado:
+  es: Un equipo conoce su objetivo, está motivado y revisa sus datos cada semana. Aun así, dos personas
+    hacen la misma tarea y otra queda sin hacer. ¿Qué función falla?
+  en: A team knows its objective, is motivated and reviews its data every week. Even so, two people do
+    the same task and another is left undone. Which function is failing?
+opciones:
+- texto:
+    es: Planificar
+    en: Planning
+  porque:
+    es: El objetivo está fijado y lo conocen.
+    en: The objective is set and known.
+- texto:
+    es: Organizar
+    en: Organising
+  correcta: true
+  porque:
+    es: No está claro quién hace qué.
+    en: It is not clear who does what.
+- texto:
+    es: Controlar
+    en: Controlling
+  porque:
+    es: Revisan los datos cada semana.
+    en: They review their data weekly.
+- texto:
+    es: Dirigir
+    en: Leading
+  porque:
+    es: El equipo está motivado.
+    en: The team is motivated.
+pistas:
+- es: Descarta las funciones que el enunciado dice que van bien.
+  en: Rule out the functions the question says are working.
+explicacion:
+  es: 'Repartir las tareas es [[funciones-directivas|organizar]]: ahí nacen las duplicidades y los huecos.'
+  en: 'Allocating tasks is [[funciones-directivas|organising]]: that is where overlaps and gaps arise.'
