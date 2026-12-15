@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- politica-economica
+- inflacion
+enunciado:
+  es: 'Se encarece la energía: los precios suben un $8\ \%$, las empresas producen menos y crece el paro.
+    El banco central sube mucho los tipos de interés. ¿Qué efecto cabe esperar?'
+  en: 'Energy becomes more expensive: prices rise by $8\ \%$, companies produce less and unemployment
+    grows. The central bank raises interest rates sharply. What effect can be expected?'
+opciones:
+- texto:
+    es: Frena la inflación, pero puede agravar el paro
+    en: It curbs inflation, but may make unemployment worse
+  correcta: true
+  porque:
+    es: 'Con tipos altos se gasta e invierte menos: ayuda a un objetivo y daña al otro.'
+    en: 'With high rates there is less spending and investment: it helps one goal and harms the other.'
+- texto:
+    es: No tiene efecto, porque la causa es la energía
+    en: It has no effect, because energy is the cause
+  porque:
+    es: No abarata la energía, pero sí frena el gasto y, con él, los precios.
+    en: It does not make energy cheaper, but it does curb spending and, with it, prices.
+- texto:
+    es: Aumenta la inflación, pero reduce mucho el paro
+    en: It increases inflation, but greatly reduces unemployment
+  porque:
+    es: Eso se acerca más al efecto de bajar los tipos.
+    en: That is closer to the effect of cutting rates.
+- texto:
+    es: Frena la inflación y reduce a la vez el paro
+    en: It curbs inflation and reduces unemployment at the same time
+  porque:
+    es: Los préstamos más caros no ayudan a contratar.
+    en: More expensive loans do not help hiring.
+pistas:
+- es: ¿Qué les pasa a las empresas que piden préstamos?
+  en: What happens to companies that borrow?
+explicacion:
+  es: 'Los objetivos de la [[politica-economica|política económica]] chocan, y más cuando la inflación
+    es de costes: lo que frena los precios también frena el empleo.'
+  en: 'The goals of [[politica-economica|economic policy]] clash, especially when inflation is cost-driven:
+    whatever curbs prices also curbs employment.'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- inflacion
+enunciado:
+  es: Un banco prestó dinero a un $4\ \%$ fijo y la inflación de ese año fue del $6\ \%$. ¿Cuál fue el
+    tipo de interés real para el banco, con un decimal?
+  en: A bank lent money at a fixed $4\ \%$, and inflation that year was $6\ \%$. What was the real interest
+    rate for the bank, to one decimal place?
+opciones:
+- texto:
+    es: $-1{,}9$ por ciento
+    en: $-1{,}9$ per cent
+  correcta: true
+  porque:
+    es: Recupera más euros, pero con ellos compra menos que antes.
+    en: It gets back more euros, but they buy less than before.
+- texto:
+    es: $1{,}9$ por ciento
+    en: $1{,}9$ per cent
+  porque:
+    es: 'El signo importa: el banco pierde poder de compra.'
+    en: 'The sign matters: the bank loses purchasing power.'
+- texto:
+    es: $4{,}0$ por ciento
+    en: $4{,}0$ per cent
+  porque:
+    es: Es el tipo nominal, sin contar la inflación.
+    en: That is the nominal rate, ignoring inflation.
+- texto:
+    es: $10{,}2$ por ciento
+    en: $10{,}2$ per cent
+  porque:
+    es: Multiplica los dos porcentajes en vez de descontar la inflación.
+    en: It multiplies the two percentages instead of discounting inflation.
+pistas:
+- es: Divide lo que crece el dinero entre lo que crecen los precios.
+  en: Divide the growth of the money by the growth of prices.
+explicacion:
+  es: $\frac{1{,}04}{1{,}06} - 1 \approx -0{,}019 = -1{,}9\ \%$. Por eso la [[inflacion|inflación]] perjudica
+    a quien ha prestado a tipo fijo y alivia a quien debe.
+  en: $\frac{1{,}04}{1{,}06} - 1 \approx -0{,}019 = -1{,}9\ \%$. That is why [[inflacion|inflation]] harms
+    those who have lent at a fixed rate and relieves those who owe.

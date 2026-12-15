@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- producto-interior-bruto
+enunciado:
+  es: Una familia compra un coche fabricado en otro país, que se importa este año por $20\,000$ €. Sin
+    contar el trabajo de la tienda, ¿cuánto cambia el PIB de su país?
+  en: A family buys a car made in another country, imported this year for €$20\,000$. Ignoring the dealer's
+    work, how much does their country's GDP change?
+opciones:
+- texto:
+    es: 'No cambia: suben igual consumo e importaciones'
+    en: 'It does not change: consumption and imports rise equally'
+  correcta: true
+  porque:
+    es: En la fórmula, uno suma y el otro resta.
+    en: In the formula, one is added and the other is subtracted.
+- texto:
+    es: Sube $20\,000$ €, porque es consumo de un hogar
+    en: It rises by €$20\,000$, because it is household consumption
+  porque:
+    es: 'Falta restar la importación: no se ha producido en el país.'
+    en: 'The import must be subtracted: it was not produced in the country.'
+- texto:
+    es: Sube $40\,000$ €, porque cuenta en dos partidas
+    en: It rises by €$40\,000$, because it counts under two items
+  porque:
+    es: Está en dos partidas, pero con signos contrarios.
+    en: It is in two items, but with opposite signs.
+- texto:
+    es: Baja $20\,000$ €, porque el dinero sale del país
+    en: It falls by €$20\,000$, because the money leaves the country
+  porque:
+    es: Falta sumar el consumo.
+    en: Consumption must be added.
+pistas:
+- es: Escribe la fórmula y marca qué letras cambian.
+  en: Write the formula and mark which letters change.
+explicacion:
+  es: '$\text{PIB} = C + I + G + (X - M)$: $C$ sube $20\,000$ € y $M$ también. El [[producto-interior-bruto|PIB]]
+    mide lo que se produce dentro, no lo que se compra.'
+  en: '$\text{GDP} = C + I + G + (X - M)$: $C$ rises by €$20\,000$ and so does $M$. [[producto-interior-bruto|GDP]]
+    measures what is produced inside the country, not what is bought.'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- equilibrio-de-mercado
+enunciado:
+  es: Se pone de moda el aceite de oliva y, a la vez, una sequía arruina la cosecha. ¿Qué se puede asegurar
+    sobre el nuevo equilibrio?
+  en: Olive oil becomes fashionable and, at the same time, a drought ruins the harvest. What can be stated
+    for certain about the new equilibrium?
+opciones:
+- texto:
+    es: 'No cambia nada: los dos efectos se anulan'
+    en: 'Nothing changes: the two effects cancel out'
+  porque:
+    es: En el precio se suman.
+    en: On the price, they add up.
+- texto:
+    es: El precio sube; de la cantidad no se sabe
+    en: The price rises; the quantity is not known
+  correcta: true
+  porque:
+    es: Las dos cosas empujan el precio hacia arriba, pero la cantidad, en sentidos contrarios.
+    en: Both push the price up, but they push the quantity in opposite directions.
+- texto:
+    es: La cantidad baja; del precio no se sabe
+    en: The quantity falls; the price is not known
+  porque:
+    es: 'Es el precio el que se conoce: las dos curvas lo suben.'
+    en: 'It is the price that is known: both curves raise it.'
+- texto:
+    es: El precio y la cantidad suben
+    en: The price and the quantity rise
+  porque:
+    es: La sequía reduce la cantidad, y no se sabe qué efecto pesa más.
+    en: The drought reduces the quantity, and it is not known which effect is stronger.
+pistas:
+- es: Estudia cada cambio por separado y compara qué hace con el precio y con la cantidad.
+  en: Study each change separately and compare what it does to price and to quantity.
+explicacion:
+  es: 'Más demanda: suben precio y cantidad. Menos oferta: sube el precio y baja la cantidad. El [[equilibrio-de-mercado|equilibrio]]
+    es más caro seguro; la cantidad depende de cuál de los dos cambios sea mayor.'
+  en: 'More demand: price and quantity rise. Less supply: price rises and quantity falls. The [[equilibrio-de-mercado|equilibrium]]
+    price is certainly higher; the quantity depends on which change is larger.'

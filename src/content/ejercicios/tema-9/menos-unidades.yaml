@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- equilibrio-de-mercado
+- oferta
+enunciado:
+  es: La demanda de un producto es $Q_d = 180 - 3P$ y su oferta, $Q_o = 2P - 20$. Suben los materiales
+    y la oferta pasa a ser $Q_o = 2P - 45$. ¿Cuántas unidades **menos** se venden en el nuevo equilibrio?
+  en: The demand for a product is $Q_d = 180 - 3P$ and its supply, $Q_o = 2P - 20$. Materials become more
+    expensive and supply becomes $Q_o = 2P - 45$. How many **fewer** units are sold at the new equilibrium?
+opciones:
+- texto:
+    es: $5$ unidades
+    en: $5$ units
+  porque:
+    es: Es lo que sube el precio, en euros.
+    en: That is the rise in the price, in euros.
+- texto:
+    es: $15$ unidades
+    en: $15$ units
+  correcta: true
+  porque:
+    es: Se pasa de 60 a 45 unidades.
+    en: It goes from 60 to 45 units.
+- texto:
+    es: $25$ unidades
+    en: $25$ units
+  porque:
+    es: Es lo que baja la oferta a cada precio, pero el precio también cambia.
+    en: That is the fall in supply at each price, but the price changes too.
+- texto:
+    es: $45$ unidades
+    en: $45$ units
+  porque:
+    es: Es la cantidad del nuevo equilibrio, no la diferencia.
+    en: That is the quantity at the new equilibrium, not the difference.
+pistas:
+- es: Resuelve los dos equilibrios y compara las cantidades.
+  en: Solve both equilibria and compare the quantities.
+explicacion:
+  es: 'Antes: $180 - 3P = 2P - 20$, $P = 40$ €, $Q = 60$. Después: $180 - 3P = 2P - 45$, $P = 45$ €, $Q
+    = 45$. Se venden $15$ menos y más caras: lo propio de un [[equilibrio-de-mercado|equilibrio]] en el
+    que baja la oferta.'
+  en: 'Before: $180 - 3P = 2P - 20$, $P =$ €$40$, $Q = 60$. After: $180 - 3P = 2P - 45$, $P =$ €$45$,
+    $Q = 45$. $15$ fewer are sold, at a higher price: typical of an [[equilibrio-de-mercado|equilibrium]]
+    when supply falls.'

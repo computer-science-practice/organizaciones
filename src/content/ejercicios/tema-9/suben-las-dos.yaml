@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- desempleo
+enunciado:
+  es: 'Hay $1000$ personas en edad de trabajar: $540$ ocupadas, $60$ en paro y $400$ inactivas. Al año
+    siguiente, $40$ inactivas empiezan a buscar trabajo y la mitad lo encuentra. El resto sigue igual.
+    ¿Qué pasa con las tasas?'
+  en: 'There are $1000$ people of working age: $540$ employed, $60$ unemployed and $400$ inactive. The
+    following year, $40$ inactive people start looking for work and half of them find it. Everything else
+    stays the same. What happens to the rates?'
+opciones:
+- texto:
+    es: Sube la de empleo y la de paro no cambia
+    en: The employment rate rises and the unemployment rate does not change
+  porque:
+    es: Pasa de 60 entre 600 a 80 entre 640.
+    en: It goes from 60 out of 600 to 80 out of 640.
+- texto:
+    es: Suben la de empleo y la de paro
+    en: Both the employment and the unemployment rate rise
+  correcta: true
+  porque:
+    es: 'Empleo: del 54 % al 56 %. Paro: del 10 % al 12,5 %.'
+    en: 'Employment: from 54% to 56%. Unemployment: from 10% to 12.5%.'
+- texto:
+    es: Baja la de empleo y sube la de paro
+    en: The employment rate falls and the unemployment rate rises
+  porque:
+    es: Hay 20 ocupados más sobre la misma población.
+    en: There are 20 more employed people out of the same population.
+- texto:
+    es: Sube la de empleo y baja la de paro
+    en: The employment rate rises and the unemployment rate falls
+  porque:
+    es: Hay 20 parados más que antes.
+    en: There are 20 more unemployed people than before.
+pistas:
+- es: 'Rehaz los grupos: ocupados, parados y activos.'
+  en: 'Redo the groups: employed, unemployed and active.'
+explicacion:
+  es: 'Quedan $560$ ocupados y $80$ parados, $640$ activos. La tasa de paro puede subir aunque se cree
+    empleo, porque más gente se anima a buscarlo: el [[desempleo|desempleo]] se lee junto a las otras
+    tasas.'
+  en: 'There are now $560$ employed and $80$ unemployed people, $640$ active. The unemployment rate can
+    rise even when jobs are created, because more people start looking: [[desempleo|unemployment]] is
+    read together with the other rates.'

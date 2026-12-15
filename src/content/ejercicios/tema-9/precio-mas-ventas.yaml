@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- demanda
+enunciado:
+  es: La demanda de un curso es $Q_d = 100 - 2P$. ¿Con cuál de estos precios se ingresa más dinero por
+    ventas?
+  en: The demand for a course is $Q_d = 100 - 2P$. Which of these prices brings in the most sales revenue?
+opciones:
+- texto:
+    es: $15$ euros
+    en: $15$ euros
+  porque:
+    es: 'Se venden 70 cursos: 1050 €.'
+    en: '70 courses are sold: €1050.'
+- texto:
+    es: $25$ euros
+    en: $25$ euros
+  correcta: true
+  porque:
+    es: 'Se venden 50 cursos: 1250 €.'
+    en: '50 courses are sold: €1250.'
+- texto:
+    es: $30$ euros
+    en: $30$ euros
+  porque:
+    es: 'Se venden 40 cursos: 1200 €.'
+    en: '40 courses are sold: €1200.'
+- texto:
+    es: $40$ euros
+    en: $40$ euros
+  porque:
+    es: 'Se venden 20 cursos: 800 €.'
+    en: '20 courses are sold: €800.'
+pistas:
+- es: Para cada precio, calcula cuántos se venden y multiplica.
+  en: For each price, work out how many are sold and multiply.
+explicacion:
+  es: 'Ingresos: $P \cdot (100 - 2P)$. A $15$ €, $1050$ €; a $25$ €, $1250$ €; a $30$ €, $1200$ €; a $40$
+    €, $800$ €. Un precio más alto no siempre da más dinero, porque baja la cantidad [[demanda|demandada]].'
+  en: 'Revenue: $P \cdot (100 - 2P)$. At €$15$, €$1050$; at €$25$, €$1250$; at €$30$, €$1200$; at €$40$,
+    €$800$. A higher price does not always bring in more money, because the quantity [[demanda|demanded]]
+    falls.'
