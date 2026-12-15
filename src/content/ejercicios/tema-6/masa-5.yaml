@@ -3,8 +3,8 @@ dificultad: baja
 conceptos:
 - balance
 enunciado:
-  es: ¿En qué masa del balance va el dinero que pusieron los socios al empezar?
-  en: Which balance sheet group does the money the partners put in at the start belong to?
+  es: '¿A qué masa del balance pertenece este elemento: el dinero que pusieron los socios al empezar?'
+  en: 'Which balance sheet group does this item belong to: the money the partners put in at the start?'
 opciones:
 - texto:
     es: Realizable

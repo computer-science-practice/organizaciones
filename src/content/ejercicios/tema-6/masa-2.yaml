@@ -3,8 +3,8 @@ dificultad: baja
 conceptos:
 - balance
 enunciado:
-  es: ¿En qué masa del balance va la harina guardada en una pizzería?
-  en: Which balance sheet group does the flour stored in a pizzeria belong to?
+  es: '¿A qué masa del balance pertenece este elemento: la harina guardada en una pizzería?'
+  en: 'Which balance sheet group does this item belong to: the flour stored in a pizzeria?'
 opciones:
 - texto:
     es: Existencias

@@ -3,8 +3,8 @@ dificultad: baja
 conceptos:
 - balance
 enunciado:
-  es: ¿En qué masa del balance va el horno de una pizzería?
-  en: Which balance sheet group does a pizzeria's oven belong to?
+  es: '¿A qué masa del balance pertenece este elemento: el horno de una pizzería?'
+  en: 'Which balance sheet group does this item belong to: a pizzeria''s oven?'
 opciones:
 - texto:
     es: Activo no corriente

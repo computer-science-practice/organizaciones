@@ -3,8 +3,9 @@ dificultad: baja
 conceptos:
 - balance
 enunciado:
-  es: ¿En qué masa del balance va la licencia de un programa que se usará cinco años?
-  en: Which balance sheet group does a software licence to be used for five years belong to?
+  es: '¿A qué masa del balance pertenece este elemento: la licencia de un programa que se usará cinco
+    años?'
+  en: 'Which balance sheet group does this item belong to: a software licence to be used for five years?'
 opciones:
 - texto:
     es: Pasivo corriente

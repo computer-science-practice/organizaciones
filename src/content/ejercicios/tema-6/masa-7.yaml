@@ -3,8 +3,8 @@ dificultad: baja
 conceptos:
 - balance
 enunciado:
-  es: ¿En qué masa del balance va la factura del queso, que se paga a 60 días?
-  en: Which balance sheet group does the cheese invoice, payable in 60 days belong to?
+  es: '¿A qué masa del balance pertenece este elemento: la factura del queso, que se paga a 60 días?'
+  en: 'Which balance sheet group does this item belong to: the cheese invoice, payable in 60 days?'
 opciones:
 - texto:
     es: Pasivo no corriente

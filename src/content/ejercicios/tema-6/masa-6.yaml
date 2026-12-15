@@ -3,8 +3,8 @@ dificultad: baja
 conceptos:
 - balance
 enunciado:
-  es: ¿En qué masa del balance va una hipoteca a quince años?
-  en: Which balance sheet group does a fifteen-year mortgage belong to?
+  es: '¿A qué masa del balance pertenece este elemento: una hipoteca a quince años?'
+  en: 'Which balance sheet group does this item belong to: a fifteen-year mortgage?'
 opciones:
 - texto:
     es: Existencias

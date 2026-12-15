@@ -3,8 +3,8 @@ dificultad: baja
 conceptos:
 - balance
 enunciado:
-  es: ¿En qué masa del balance va el beneficio de otros años que no se repartió?
-  en: Which balance sheet group does profit from past years that was not distributed belong to?
+  es: '¿A qué masa del balance pertenece este elemento: el beneficio de otros años que no se repartió?'
+  en: 'Which balance sheet group does this item belong to: profit from past years that was not distributed?'
 opciones:
 - texto:
     es: Activo no corriente

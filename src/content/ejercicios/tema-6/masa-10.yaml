@@ -3,8 +3,9 @@ dificultad: baja
 conceptos:
 - balance
 enunciado:
-  es: ¿En qué masa del balance va el IVA que hay que pagar a Hacienda el mes que viene?
-  en: Which balance sheet group does VAT due to the tax office next month belong to?
+  es: '¿A qué masa del balance pertenece este elemento: el IVA que hay que pagar a Hacienda el mes que
+    viene?'
+  en: 'Which balance sheet group does this item belong to: VAT due to the tax office next month?'
 opciones:
 - texto:
     es: Patrimonio neto
