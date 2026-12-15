@@ -36,7 +36,7 @@ pistas:
 - es: Son los que pueden servir para discriminar.
   en: They are the ones that can be used to discriminate.
 explicacion:
-  es: 'Salud, ideología, religión, origen étnico, sindicato, orientación sexual o huella para identificar:
-    todos ellos tienen más protección. Ver [[datos-personales|datos personales]].'
-  en: 'Health, beliefs, religion, ethnic origin, union, sexual orientation or fingerprints for identification:
-    all have extra protection. See [[datos-personales|personal data]].'
+  es: 'Salud, ideología, religión, afiliación sindical, origen étnico, vida sexual, datos genéticos o
+    biométricos: todos tienen más protección. Ver [[datos-personales|datos personales]].'
+  en: 'Health, political views, religion, trade union membership, ethnic origin, sex life, genetic or
+    biometric data: all have extra protection. See [[datos-personales|personal data]].'

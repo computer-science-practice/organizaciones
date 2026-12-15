@@ -3,8 +3,10 @@ dificultad: media
 conceptos:
 - inteligencia-de-negocio
 enunciado:
-  es: En un cuadro de mando integral, ¿en qué perspectiva entra el porcentaje de piezas defectuosas?
-  en: In a balanced scorecard, which perspective does the percentage of faulty parts belong to?
+  es: 'En un cuadro de mando integral, ¿a qué punto de vista pertenece este indicador: el porcentaje de
+    piezas defectuosas?'
+  en: 'In a balanced scorecard, which point of view does this indicator belong to: the percentage of faulty
+    parts?'
 opciones:
 - texto:
     es: Clientes
@@ -20,8 +22,8 @@ opciones:
     es: Mide cómo se trabaja por dentro.
     en: It measures how work is done inside.
 - texto:
-    es: Aprendizaje y crecimiento
-    en: Learning and growth
+    es: Aprendizaje
+    en: Learning
   porque:
     es: La de aprendizaje mira a las personas y su mejora.
     en: The learning view looks at people and their improvement.
@@ -35,7 +37,7 @@ pistas:
 - es: ¿Habla de dinero, de clientes, de cómo se trabaja o de la plantilla?
   en: Is it about money, customers, how work is done or staff?
 explicacion:
-  es: El cuadro de mando integral mira cuatro perspectivas, no solo el dinero. Ver [[inteligencia-de-negocio|inteligencia
+  es: El cuadro de mando integral combina cuatro puntos de vista, no solo el dinero. Ver [[inteligencia-de-negocio|inteligencia
     de negocio]].
-  en: A balanced scorecard takes four perspectives, not only money. See [[inteligencia-de-negocio|business
+  en: A balanced scorecard combines four points of view, not only money. See [[inteligencia-de-negocio|business
     intelligence]].

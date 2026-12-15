@@ -7,11 +7,11 @@ enunciado:
   en: In business intelligence, which piece takes data out of each system, cleans it and unifies it?
 opciones:
 - texto:
-    es: Un panel
-    en: A dashboard
+    es: El cuadro de mando
+    en: The dashboard
   porque:
-    es: Un panel muestra los indicadores de un vistazo.
-    en: A dashboard shows indicators at a glance.
+    es: El cuadro de mando muestra los indicadores de un vistazo.
+    en: The dashboard shows indicators at a glance.
 - texto:
     es: El proceso ETL
     en: The ETL process
@@ -26,16 +26,16 @@ opciones:
     es: El almacén reúne los datos ya limpios para analizarlos.
     en: The warehouse gathers clean data for analysis.
 - texto:
-    es: Un KPI
-    en: A KPI
+    es: Un indicador clave (KPI)
+    en: A key indicator (KPI)
   porque:
-    es: Un KPI es un indicador que mide un objetivo.
-    en: A KPI is an indicator measuring a goal.
+    es: Un indicador clave mide un objetivo.
+    en: A key indicator measures a goal.
 pistas:
 - es: 'Piensa en el camino: de los sistemas a la pantalla.'
   en: 'Think of the path: from the systems to the screen.'
 explicacion:
-  es: Los datos pasan por el ETL, llegan al almacén y se ven en paneles con indicadores. Ver [[inteligencia-de-negocio|inteligencia
-    de negocio]].
+  es: Los datos pasan por el ETL, llegan al almacén y se ven en cuadros de mando con indicadores. Ver
+    [[inteligencia-de-negocio|inteligencia de negocio]].
   en: Data goes through ETL, reaches the warehouse and is seen on dashboards with indicators. See [[inteligencia-de-negocio|business
     intelligence]].

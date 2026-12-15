@@ -1,0 +1,54 @@
+tipo: test
+dificultad: baja
+conceptos:
+- calidad-de-los-datos
+enunciado:
+  es: En una empresa, las ventas están en un archivo que la encargada no puede abrir. ¿Qué cualidad les
+    falta sobre todo a esos datos?
+  en: In a business, sales are in a file the manager cannot open. Which quality does that data mainly
+    lack?
+opciones:
+- texto:
+    es: Actuales
+    en: Up to date
+  porque:
+    es: 'Actuales: llegan a tiempo.'
+    en: 'Up to date: they arrive in time.'
+- texto:
+    es: Coherentes
+    en: Consistent
+  porque:
+    es: 'Coherentes: dicen lo mismo en todas partes.'
+    en: 'Consistent: they say the same everywhere.'
+- texto:
+    es: Completos
+    en: Complete
+  porque:
+    es: 'Completos: no falta nada.'
+    en: 'Complete: nothing is missing.'
+- texto:
+    es: Accesibles
+    en: Accessible
+  correcta: true
+  porque:
+    es: Existen, pero no llegan a quien los necesita.
+    en: They exist but do not reach whoever needs them.
+- texto:
+    es: Exactos
+    en: Accurate
+  porque:
+    es: 'Exactos: son ciertos.'
+    en: 'Accurate: they are true.'
+- texto:
+    es: Pertinentes
+    en: Relevant
+  porque:
+    es: 'Pertinentes: sirven para la decisión.'
+    en: 'Relevant: they are useful for the decision.'
+pistas:
+- es: ¿Faltan, son falsos, llegan tarde, se contradicen, sobran o no se pueden ver?
+  en: Are they missing, false, late, contradictory, beside the point or out of reach?
+explicacion:
+  es: Una decisión no puede ser mejor que los datos en que se apoya. Ver [[calidad-de-los-datos|calidad
+    de los datos]].
+  en: A decision cannot be better than the data behind it. See [[calidad-de-los-datos|data quality]].

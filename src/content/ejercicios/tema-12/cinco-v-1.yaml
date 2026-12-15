@@ -3,7 +3,7 @@ dificultad: baja
 conceptos:
 - big-data
 enunciado:
-  es: ¿Con cuál de las cinco V de los macrodatos tiene que ver sobre todo mezclar vídeos, textos, audios
+  es: ¿Con cuál de las cinco V de los datos masivos tiene que ver sobre todo mezclar vídeos, textos, audios
     y tablas?
   en: Which of the five Vs of big data is most related to mixing videos, texts, audio and tables?
 opciones:
@@ -42,5 +42,5 @@ pistas:
 - es: ¿Cantidad, ritmo, tipos, confianza o utilidad?
   en: Amount, pace, types, trust or usefulness?
 explicacion:
-  es: Las cinco V son volumen, velocidad, variedad, veracidad y valor. Ver [[big-data|macrodatos]].
+  es: Las cinco V son volumen, velocidad, variedad, veracidad y valor. Ver [[big-data|datos masivos]].
   en: The five Vs are volume, velocity, variety, veracity and value. See [[big-data|big data]].

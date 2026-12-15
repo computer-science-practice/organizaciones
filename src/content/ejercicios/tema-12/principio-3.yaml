@@ -15,20 +15,20 @@ opciones:
     en: Data must be correct.
 - texto:
     es: Minimización
-    en: Data minimisation
+    en: Minimisation
   porque:
     es: Solo se piden los datos necesarios.
     en: Only necessary data is requested.
 - texto:
-    es: Limitación del plazo de conservación
-    en: Storage limitation
+    es: Plazo limitado
+    en: Limited storage
   correcta: true
   porque:
     es: Ya no hacen falta.
     en: They are no longer needed.
 - texto:
-    es: Limitación de la finalidad
-    en: Purpose limitation
+    es: Finalidad
+    en: Purpose
   porque:
     es: Los datos se usan solo para lo que se pidieron.
     en: Data is used only for what it was requested for.

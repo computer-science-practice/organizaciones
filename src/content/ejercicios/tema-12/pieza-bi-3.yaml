@@ -7,14 +7,14 @@ enunciado:
   en: In business intelligence, which piece measures whether 24-hour delivery is being achieved?
 opciones:
 - texto:
-    es: Un panel
-    en: A dashboard
+    es: El cuadro de mando
+    en: The dashboard
   porque:
-    es: Un panel muestra los indicadores de un vistazo.
-    en: A dashboard shows indicators at a glance.
+    es: El cuadro de mando muestra los indicadores de un vistazo.
+    en: The dashboard shows indicators at a glance.
 - texto:
-    es: Un KPI
-    en: A KPI
+    es: Un indicador clave (KPI)
+    en: A key indicator (KPI)
   correcta: true
   porque:
     es: Es un indicador ligado a un objetivo.
@@ -35,7 +35,7 @@ pistas:
 - es: 'Piensa en el camino: de los sistemas a la pantalla.'
   en: 'Think of the path: from the systems to the screen.'
 explicacion:
-  es: Los datos pasan por el ETL, llegan al almacén y se ven en paneles con indicadores. Ver [[inteligencia-de-negocio|inteligencia
-    de negocio]].
+  es: Los datos pasan por el ETL, llegan al almacén y se ven en cuadros de mando con indicadores. Ver
+    [[inteligencia-de-negocio|inteligencia de negocio]].
   en: Data goes through ETL, reaches the warehouse and is seen on dashboards with indicators. See [[inteligencia-de-negocio|business
     intelligence]].

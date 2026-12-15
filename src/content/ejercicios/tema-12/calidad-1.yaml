@@ -3,44 +3,51 @@ dificultad: baja
 conceptos:
 - calidad-de-los-datos
 enunciado:
-  es: En una empresa, la mitad de las fichas de clientes no tiene teléfono. ¿Qué cualidad de los datos
-    falla sobre todo?
-  en: In a business, half the customer records have no phone number. Which data quality is mainly failing?
+  es: En una empresa, la mitad de las fichas de proveedores no tiene correo. ¿Qué cualidad les falta sobre
+    todo a esos datos?
+  en: In a business, half the supplier records have no email. Which quality does that data mainly lack?
 opciones:
 - texto:
-    es: Coherencia
-    en: Consistency
+    es: Accesibles
+    en: Accessible
   porque:
-    es: 'Coherencia: no se contradicen.'
-    en: 'Consistency: they do not contradict each other.'
+    es: 'Accesibles: los tiene quien los necesita.'
+    en: 'Accessible: whoever needs them has them.'
 - texto:
-    es: Actualidad
-    en: Timeliness
+    es: Pertinentes
+    en: Relevant
   porque:
-    es: 'Actualidad: no están anticuados.'
-    en: 'Timeliness: they are not out of date.'
+    es: 'Pertinentes: sirven para la decisión.'
+    en: 'Relevant: they are useful for the decision.'
 - texto:
-    es: Unicidad
-    en: Uniqueness
+    es: Actuales
+    en: Up to date
   porque:
-    es: 'Unicidad: no hay repetidos.'
-    en: 'Uniqueness: there are no duplicates.'
+    es: 'Actuales: llegan a tiempo.'
+    en: 'Up to date: they arrive in time.'
 - texto:
-    es: Integridad
-    en: Completeness
+    es: Coherentes
+    en: Consistent
+  porque:
+    es: 'Coherentes: dicen lo mismo en todas partes.'
+    en: 'Consistent: they say the same everywhere.'
+- texto:
+    es: Completos
+    en: Complete
   correcta: true
   porque:
     es: Faltan datos.
     en: Data is missing.
 - texto:
-    es: Exactitud
-    en: Accuracy
+    es: Exactos
+    en: Accurate
   porque:
-    es: 'Exactitud: coinciden con la realidad.'
-    en: 'Accuracy: they match reality.'
+    es: 'Exactos: son ciertos.'
+    en: 'Accurate: they are true.'
 pistas:
-- es: ¿Falta, sobra, es falso, es viejo o se contradice?
-  en: Is it missing, extra, false, old or contradictory?
+- es: ¿Faltan, son falsos, llegan tarde, se contradicen, sobran o no se pueden ver?
+  en: Are they missing, false, late, contradictory, beside the point or out of reach?
 explicacion:
-  es: Con datos malos, las decisiones también lo son. Ver [[calidad-de-los-datos|calidad de los datos]].
-  en: Bad data leads to bad decisions. See [[calidad-de-los-datos|data quality]].
+  es: Una decisión no puede ser mejor que los datos en que se apoya. Ver [[calidad-de-los-datos|calidad
+    de los datos]].
+  en: A decision cannot be better than the data behind it. See [[calidad-de-los-datos|data quality]].

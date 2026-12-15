@@ -19,23 +19,23 @@ opciones:
     es: El ETL extrae, transforma y carga datos.
     en: ETL extracts, transforms and loads data.
 - texto:
-    es: Un panel
-    en: A dashboard
+    es: El cuadro de mando
+    en: The dashboard
   correcta: true
   porque:
     es: Es una pantalla para ver cómo va todo.
     en: It is a screen to see how things are going.
 - texto:
-    es: Un KPI
-    en: A KPI
+    es: Un indicador clave (KPI)
+    en: A key indicator (KPI)
   porque:
-    es: Un KPI es un indicador que mide un objetivo.
-    en: A KPI is an indicator measuring a goal.
+    es: Un indicador clave mide un objetivo.
+    en: A key indicator measures a goal.
 pistas:
 - es: 'Piensa en el camino: de los sistemas a la pantalla.'
   en: 'Think of the path: from the systems to the screen.'
 explicacion:
-  es: Los datos pasan por el ETL, llegan al almacén y se ven en paneles con indicadores. Ver [[inteligencia-de-negocio|inteligencia
-    de negocio]].
+  es: Los datos pasan por el ETL, llegan al almacén y se ven en cuadros de mando con indicadores. Ver
+    [[inteligencia-de-negocio|inteligencia de negocio]].
   en: Data goes through ETL, reaches the warehouse and is seen on dashboards with indicators. See [[inteligencia-de-negocio|business
     intelligence]].

@@ -3,38 +3,37 @@ dificultad: media
 conceptos:
 - analitica-de-datos
 enunciado:
-  es: Los días en que más se vende helado hay también más personas rescatadas en la playa. ¿Qué se puede
-    concluir?
-  en: On days when most ice cream is sold, more people are also rescued at the beach. What can be concluded?
+  es: En los incendios a los que acuden más bomberos hay también más daños. ¿Qué se puede concluir?
+  en: In fires attended by more firefighters there is also more damage. What can be concluded?
 opciones:
 - texto:
-    es: Que las dos cosas pueden deberse al calor
-    en: That both may be due to the heat
+    es: Que las dos cosas pueden deberse al tamaño del incendio
+    en: That both may be due to the size of the fire
   correcta: true
   porque:
     es: Una tercera causa explica las dos.
     en: A third cause explains both.
 - texto:
-    es: Que los datos de ventas están equivocados
-    en: That the sales data is wrong
+    es: Que los datos sobre los daños tienen que ser falsos
+    en: That the data on damage must be false
   porque:
-    es: 'Pueden ser correctos: falla la conclusión.'
-    en: 'They may be right: the conclusion is what fails.'
+    es: 'Pueden ser correctos: lo que hay que cuidar es la conclusión.'
+    en: 'They may be right: the conclusion is what needs care.'
 - texto:
-    es: Que los rescates hacen que se venda helado
-    en: That rescues make people buy ice cream
+    es: Que habría menos daños si acudieran menos bomberos
+    en: That there would be less damage with fewer firefighters
   porque:
-    es: Tampoco se deduce en el otro sentido.
-    en: It does not follow the other way either.
+    es: 'Es el mismo error: tomar la relación como causa.'
+    en: 'It is the same mistake: taking the link as a cause.'
 - texto:
-    es: Que comer helado hace más peligroso nadar
-    en: That eating ice cream makes swimming riskier
+    es: Que los bomberos provocan una buena parte de los daños
+    en: That firefighters cause a good part of the damage
   porque:
     es: Que vayan juntas no prueba que una cause la otra.
     en: Moving together does not prove one causes the other.
 pistas:
-- es: ¿Qué tienen en común esos días?
-  en: What do those days have in common?
+- es: ¿Qué tienen en común los incendios con más bomberos?
+  en: What do fires with more firefighters have in common?
 explicacion:
   es: Correlación no es causalidad. Ver [[analitica-de-datos|analítica de datos]].
   en: Correlation is not causation. See [[analitica-de-datos|data analytics]].

@@ -3,44 +3,51 @@ dificultad: baja
 conceptos:
 - calidad-de-los-datos
 enunciado:
-  es: En una empresa, un producto pesa 2 kg y en la ficha pone 20. ¿Qué cualidad de los datos falla sobre
-    todo?
-  en: In a business, a product weighs 2 kg but the record says 20. Which data quality is mainly failing?
+  es: En una empresa, las existencias de enero se conocen en marzo. ¿Qué cualidad les falta sobre todo
+    a esos datos?
+  en: In a business, January's stock is known in March. Which quality does that data mainly lack?
 opciones:
 - texto:
-    es: Integridad
-    en: Completeness
+    es: Exactos
+    en: Accurate
   porque:
-    es: 'Integridad: no faltan datos.'
-    en: 'Completeness: nothing is missing.'
+    es: 'Exactos: son ciertos.'
+    en: 'Accurate: they are true.'
 - texto:
-    es: Unicidad
-    en: Uniqueness
+    es: Pertinentes
+    en: Relevant
   porque:
-    es: 'Unicidad: no hay repetidos.'
-    en: 'Uniqueness: there are no duplicates.'
+    es: 'Pertinentes: sirven para la decisión.'
+    en: 'Relevant: they are useful for the decision.'
 - texto:
-    es: Exactitud
-    en: Accuracy
+    es: Accesibles
+    en: Accessible
+  porque:
+    es: 'Accesibles: los tiene quien los necesita.'
+    en: 'Accessible: whoever needs them has them.'
+- texto:
+    es: Actuales
+    en: Up to date
   correcta: true
   porque:
-    es: No coincide con la realidad.
-    en: It does not match reality.
+    es: Cuando llegan ya no sirven.
+    en: By the time they arrive they are useless.
 - texto:
-    es: Actualidad
-    en: Timeliness
+    es: Coherentes
+    en: Consistent
   porque:
-    es: 'Actualidad: no están anticuados.'
-    en: 'Timeliness: they are not out of date.'
+    es: 'Coherentes: dicen lo mismo en todas partes.'
+    en: 'Consistent: they say the same everywhere.'
 - texto:
-    es: Coherencia
-    en: Consistency
+    es: Completos
+    en: Complete
   porque:
-    es: 'Coherencia: no se contradicen.'
-    en: 'Consistency: they do not contradict each other.'
+    es: 'Completos: no falta nada.'
+    en: 'Complete: nothing is missing.'
 pistas:
-- es: ¿Falta, sobra, es falso, es viejo o se contradice?
-  en: Is it missing, extra, false, old or contradictory?
+- es: ¿Faltan, son falsos, llegan tarde, se contradicen, sobran o no se pueden ver?
+  en: Are they missing, false, late, contradictory, beside the point or out of reach?
 explicacion:
-  es: Con datos malos, las decisiones también lo son. Ver [[calidad-de-los-datos|calidad de los datos]].
-  en: Bad data leads to bad decisions. See [[calidad-de-los-datos|data quality]].
+  es: Una decisión no puede ser mejor que los datos en que se apoya. Ver [[calidad-de-los-datos|calidad
+    de los datos]].
+  en: A decision cannot be better than the data behind it. See [[calidad-de-los-datos|data quality]].

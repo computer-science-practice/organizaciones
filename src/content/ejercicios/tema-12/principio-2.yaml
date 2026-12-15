@@ -9,8 +9,8 @@ enunciado:
     mainly breached?'
 opciones:
 - texto:
-    es: Limitación de la finalidad
-    en: Purpose limitation
+    es: Finalidad
+    en: Purpose
   correcta: true
   porque:
     es: Se usan para otra cosa.
@@ -22,14 +22,14 @@ opciones:
     es: Los datos tienen que ser correctos.
     en: Data must be correct.
 - texto:
-    es: Limitación del plazo de conservación
-    en: Storage limitation
+    es: Plazo limitado
+    en: Limited storage
   porque:
     es: No se guardan más tiempo del necesario.
     en: Data is not kept longer than necessary.
 - texto:
     es: Minimización
-    en: Data minimisation
+    en: Minimisation
   porque:
     es: Solo se piden los datos necesarios.
     en: Only necessary data is requested.

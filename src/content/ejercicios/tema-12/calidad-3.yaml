@@ -3,45 +3,52 @@ dificultad: baja
 conceptos:
 - calidad-de-los-datos
 enunciado:
-  es: En una empresa, un pedido figura entregado en un sistema y pendiente en otro. ¿Qué cualidad de los
-    datos falla sobre todo?
-  en: In a business, an order is delivered in one system and pending in another. Which data quality is
-    mainly failing?
+  es: En una empresa, un producto pesa 2 kg y todas las fichas dicen 20. ¿Qué cualidad les falta sobre
+    todo a esos datos?
+  en: In a business, a product weighs 2 kg and every record says 20. Which quality does that data mainly
+    lack?
 opciones:
 - texto:
-    es: Integridad
-    en: Completeness
+    es: Accesibles
+    en: Accessible
   porque:
-    es: 'Integridad: no faltan datos.'
-    en: 'Completeness: nothing is missing.'
+    es: 'Accesibles: los tiene quien los necesita.'
+    en: 'Accessible: whoever needs them has them.'
 - texto:
-    es: Actualidad
-    en: Timeliness
+    es: Coherentes
+    en: Consistent
   porque:
-    es: 'Actualidad: no están anticuados.'
-    en: 'Timeliness: they are not out of date.'
+    es: 'Coherentes: dicen lo mismo en todas partes.'
+    en: 'Consistent: they say the same everywhere.'
 - texto:
-    es: Unicidad
-    en: Uniqueness
+    es: Pertinentes
+    en: Relevant
   porque:
-    es: 'Unicidad: no hay repetidos.'
-    en: 'Uniqueness: there are no duplicates.'
+    es: 'Pertinentes: sirven para la decisión.'
+    en: 'Relevant: they are useful for the decision.'
 - texto:
-    es: Coherencia
-    en: Consistency
+    es: Actuales
+    en: Up to date
+  porque:
+    es: 'Actuales: llegan a tiempo.'
+    en: 'Up to date: they arrive in time.'
+- texto:
+    es: Exactos
+    en: Accurate
   correcta: true
   porque:
-    es: Los dos sistemas se contradicen.
-    en: The two systems contradict each other.
+    es: Coinciden entre sí, pero no es verdad.
+    en: They agree with each other, but it is not true.
 - texto:
-    es: Exactitud
-    en: Accuracy
+    es: Completos
+    en: Complete
   porque:
-    es: 'Exactitud: coinciden con la realidad.'
-    en: 'Accuracy: they match reality.'
+    es: 'Completos: no falta nada.'
+    en: 'Complete: nothing is missing.'
 pistas:
-- es: ¿Falta, sobra, es falso, es viejo o se contradice?
-  en: Is it missing, extra, false, old or contradictory?
+- es: ¿Faltan, son falsos, llegan tarde, se contradicen, sobran o no se pueden ver?
+  en: Are they missing, false, late, contradictory, beside the point or out of reach?
 explicacion:
-  es: Con datos malos, las decisiones también lo son. Ver [[calidad-de-los-datos|calidad de los datos]].
-  en: Bad data leads to bad decisions. See [[calidad-de-los-datos|data quality]].
+  es: Una decisión no puede ser mejor que los datos en que se apoya. Ver [[calidad-de-los-datos|calidad
+    de los datos]].
+  en: A decision cannot be better than the data behind it. See [[calidad-de-los-datos|data quality]].

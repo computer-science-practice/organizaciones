@@ -36,5 +36,5 @@ pistas:
 - es: ¿De dónde aprende el sistema?
   en: What does the system learn from?
 explicacion:
-  es: Muchos datos no son datos justos. Ver [[big-data|macrodatos]].
+  es: Muchos datos no son datos justos. Ver [[big-data|datos masivos]].
   en: Lots of data is not the same as fair data. See [[big-data|big data]].

@@ -3,9 +3,10 @@ dificultad: media
 conceptos:
 - proteccion-de-datos
 enunciado:
-  es: Una empresa usa tu dirección para traerte la compra que has pagado. ¿En qué base legal se apoya?
-  en: A business uses your address to deliver the shopping you paid for. Which legal basis does it rely
-    on?
+  es: Una empresa usa tu dirección para traerte la compra que has pagado. ¿Qué razón legal tiene para
+    hacerlo?
+  en: A business uses your address to deliver the shopping you paid for. Which legal ground does it have
+    for doing so?
 opciones:
 - texto:
     es: Los intereses vitales
@@ -36,7 +37,7 @@ pistas:
 - es: ¿Se lo has permitido, se lo has encargado o la obligan?
   en: Did you allow it, order it or is it required?
 explicacion:
-  es: Para tratar datos hace falta una de las seis bases del RGPD; el consentimiento es solo una. Ver
-    [[proteccion-de-datos|protección de datos]].
-  en: Processing data needs one of the GDPR's six bases; consent is only one. See [[proteccion-de-datos|data
+  es: Para tratar datos hace falta una de las seis razones legales del RGPD; el consentimiento es solo
+    una. Ver [[proteccion-de-datos|protección de datos]].
+  en: Processing data needs one of the GDPR's six legal grounds; consent is only one. See [[proteccion-de-datos|data
     protection]].
