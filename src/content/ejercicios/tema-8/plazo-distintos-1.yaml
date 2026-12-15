@@ -15,8 +15,8 @@ opciones:
     es: Al acabar ese año todavía falta dinero.
     en: Money is still missing at the end of that year.
 - texto:
-    es: $2{,}62$ años
-    en: $2{,}62$ years
+    es: $2{,}63$ años
+    en: $2{,}63$ years
   correcta: true
   porque:
     es: Tras 2 años faltan $5000$ € de los $8000$ € del siguiente.
@@ -37,6 +37,6 @@ pistas:
 - es: Ve sumando flujos hasta llegar a la inversión.
   en: Add up the flows until you reach the investment.
 explicacion:
-  es: 'Se suman flujos hasta cubrir $24\,000$ €: $2{,}62$ años. Ver [[plazo-de-recuperacion|plazo de recuperación]].'
-  en: 'Flows are added up until €$24\,000$ is covered: $2{,}62$ years. See [[plazo-de-recuperacion|payback
+  es: 'Se suman flujos hasta cubrir $24\,000$ €: $2{,}63$ años. Ver [[plazo-de-recuperacion|plazo de recuperación]].'
+  en: 'Flows are added up until €$24\,000$ is covered: $2{,}63$ years. See [[plazo-de-recuperacion|payback
     period]].'
