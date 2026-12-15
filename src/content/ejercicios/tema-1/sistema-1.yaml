@@ -3,8 +3,9 @@ dificultad: baja
 conceptos:
 - organizacion
 enunciado:
-  es: Si se mira la organización como un sistema abierto, ¿qué es la harina que compra una panadería?
-  en: Seen as an open system, what is the flour a bakery buys for the organisation?
+  es: 'Mira la organización como un sistema abierto. ¿Qué papel tiene este elemento: la harina que compra
+    una panadería?'
+  en: 'See the organisation as an open system. What role does this element play: the flour a bakery buys?'
 opciones:
 - texto:
     es: Salida

@@ -3,8 +3,10 @@ dificultad: baja
 conceptos:
 - organizacion
 enunciado:
-  es: Si se mira la organización como un sistema abierto, ¿qué es el amasado y el horneado en una panadería?
-  en: Seen as an open system, what is kneading and baking in a bakery for the organisation?
+  es: 'Mira la organización como un sistema abierto. ¿Qué papel tiene este elemento: el amasado y el horneado
+    en una panadería?'
+  en: 'See the organisation as an open system. What role does this element play: kneading and baking in
+    a bakery?'
 opciones:
 - texto:
     es: Entrada

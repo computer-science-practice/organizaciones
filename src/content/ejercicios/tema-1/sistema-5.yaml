@@ -3,9 +3,10 @@ dificultad: baja
 conceptos:
 - organizacion
 enunciado:
-  es: Si se mira la organización como un sistema abierto, ¿qué es el agua y la electricidad que consume
-    un hotel?
-  en: Seen as an open system, what is the water and electricity a hotel uses for the organisation?
+  es: 'Mira la organización como un sistema abierto. ¿Qué papel tiene este elemento: el agua y la electricidad
+    que consume un hotel?'
+  en: 'See the organisation as an open system. What role does this element play: the water and electricity
+    a hotel uses?'
 opciones:
 - texto:
     es: Retroalimentación

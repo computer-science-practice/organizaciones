@@ -3,9 +3,10 @@ dificultad: baja
 conceptos:
 - organizacion
 enunciado:
-  es: Si se mira la organización como un sistema abierto, ¿qué es las noches de alojamiento que presta
-    un hotel?
-  en: Seen as an open system, what is the nights of accommodation a hotel provides for the organisation?
+  es: 'Mira la organización como un sistema abierto. ¿Qué papel tiene este elemento: las noches de alojamiento
+    que presta un hotel?'
+  en: 'See the organisation as an open system. What role does this element play: the nights of accommodation
+    a hotel provides?'
 opciones:
 - texto:
     es: Retroalimentación
