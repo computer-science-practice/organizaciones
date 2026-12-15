@@ -3,9 +3,9 @@ dificultad: baja
 conceptos:
 - areas-funcionales
 enunciado:
-  es: En una fábrica de helados, ¿qué área se encarga de estudiar si conviene comprar una congeladora
-    nueva?
-  en: In an ice cream factory, which area is in charge of studying whether to buy a new freezer?
+  es: En una fábrica de helados, ¿qué área se encarga de calcular si será rentable la compra de una congeladora?
+  en: In an ice cream factory, which area is in charge of working out whether buying a freezer will be
+    profitable?
 opciones:
 - texto:
     es: Finanzas
