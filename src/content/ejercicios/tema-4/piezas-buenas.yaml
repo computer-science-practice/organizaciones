@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- productividad
+- produccion
+enunciado:
+  es: La máquina A hace $900$ piezas en $6$ horas y el $10\ \%$ sale defectuoso. La B hace $800$ en $5$
+    horas y falla el $5\ \%$. ¿Cuántas piezas **buenas** por hora hace la más productiva?
+  en: Machine A makes $900$ parts in $6$ hours and $10\ \%$ are defective. Machine B makes $800$ in $5$
+    hours and $5\ \%$ fail. How many **good** parts per hour does the more productive one make?
+opciones:
+- texto:
+    es: $135$ unidades
+    en: $135$ units
+  porque:
+    es: Son las de la máquina A, que es la menos productiva.
+    en: Those are the figures for machine A, the less productive one.
+- texto:
+    es: $152$ unidades
+    en: $152$ units
+  correcta: true
+  porque:
+    es: La B hace 760 piezas buenas en 5 horas.
+    en: Machine B makes 760 good parts in 5 hours.
+- texto:
+    es: $160$ unidades
+    en: $160$ units
+  porque:
+    es: Cuenta también las piezas defectuosas de la B.
+    en: That also counts the defective parts from machine B.
+- texto:
+    es: $760$ unidades
+    en: $760$ units
+  porque:
+    es: Son las piezas buenas de la B en sus 5 horas, no en una.
+    en: Those are the good parts from machine B in its 5 hours, not in one.
+pistas:
+- es: Quita primero las defectuosas y divide después entre las horas.
+  en: Remove the defective ones first and then divide by the hours.
+explicacion:
+  es: 'A: $\frac{900 \cdot 0{,}9}{6} = 135$. B: $\frac{800 \cdot 0{,}95}{5} = 152$. Una pieza que se tira
+    gasta recursos y no cuenta en la [[productividad|productividad]].'
+  en: 'A: $\frac{900 \cdot 0{,}9}{6} = 135$. B: $\frac{800 \cdot 0{,}95}{5} = 152$. A part that is thrown
+    away uses resources and does not count towards [[productividad|productivity]].'

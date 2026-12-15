@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- areas-funcionales
+enunciado:
+  es: Marketing promete entregar en $24$ horas, finanzas ordena dejar el almacén casi vacío para gastar
+    menos y producción tarda tres días en fabricar. ¿Qué hay que hacer?
+  en: Marketing promises delivery in $24$ hours, finance orders the warehouse to be kept almost empty
+    to save money, and production takes three days to make each order. What should be done?
+opciones:
+- texto:
+    es: Que marketing retire la promesa y no vuelva a hacer ninguna
+    en: Marketing withdraws the promise and never makes another
+  porque:
+    es: Quizá haya que cambiar el plazo, pero acordándolo, no renunciando a él.
+    en: The delivery time may need changing, but by agreement, not by giving up on it.
+- texto:
+    es: Que las tres acuerden juntas el plazo, las existencias y el gasto
+    en: The three agree together on delivery time, stock and spending
+  correcta: true
+  porque:
+    es: Cada objetivo tiene sentido solo, pero los tres a la vez son imposibles.
+    en: Each goal makes sense alone, but all three at once are impossible.
+- texto:
+    es: Que cada área cumpla su objetivo por separado y sin interferir
+    en: Each area meets its own goal separately and without interfering
+  porque:
+    es: Es lo que está pasando, y no puede funcionar.
+    en: That is what is happening, and it cannot work.
+- texto:
+    es: Que finanzas decida, porque el dinero es lo más importante
+    en: Finance decides, because money is the most important thing
+  porque:
+    es: Con el almacén vacío, la promesa de marketing se incumple.
+    en: With an empty warehouse, marketing's promise is broken.
+pistas:
+- es: Comprueba si los tres objetivos pueden cumplirse a la vez.
+  en: Check whether the three goals can be met at the same time.
+explicacion:
+  es: 'Las [[areas-funcionales|áreas funcionales]] dependen unas de otras: lo mejor para cada una por
+    separado puede ser malo para la empresa.'
+  en: '[[areas-funcionales|Functional areas]] depend on one another: what is best for each one separately
+    may be bad for the company.'

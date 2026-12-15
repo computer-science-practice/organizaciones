@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- produccion
+enunciado:
+  es: Una imprenta hace carteles distintos en tiradas de $300$ a $500$ copias. Le ofrecen imprimir dos
+    millones de etiquetas iguales cada mes durante años. ¿Qué sistema de producción pide ese encargo y
+    qué cambia?
+  en: A printing company makes different posters in runs of $300$ to $500$ copies. It is offered a job
+    printing two million identical labels every month for years. Which production system does the job
+    call for, and what changes?
+opciones:
+- texto:
+    es: 'Por lotes: sube el coste por copia y gana flexibilidad'
+    en: 'Batch production: cost per copy rises and flexibility is gained'
+  porque:
+    es: Por lotes es como trabaja ahora, con series cortas y distintas.
+    en: Batch production is how it works now, with short, varied runs.
+- texto:
+    es: 'Por proyecto: baja el coste por copia y gana flexibilidad'
+    en: 'Project production: cost per copy falls and flexibility is gained'
+  porque:
+    es: Un proyecto es una unidad única, y suele ser lo más caro.
+    en: A project is a one-off unit, and is usually the most expensive.
+- texto:
+    es: 'En serie: sube el coste por copia y pierde flexibilidad'
+    en: 'Mass production: cost per copy rises and flexibility is lost'
+  porque:
+    es: El sistema es ese, pero repetir abarata cada unidad.
+    en: That is the system, but repetition makes each unit cheaper.
+- texto:
+    es: 'En serie: baja el coste por copia y pierde flexibilidad'
+    en: 'Mass production: cost per copy falls and flexibility is lost'
+  correcta: true
+  porque:
+    es: Es mucha cantidad de un producto igual, y se puede automatizar.
+    en: It is a large quantity of an identical product, and can be automated.
+pistas:
+- es: Mira el volumen y la variedad del encargo nuevo.
+  en: Look at the volume and variety of the new job.
+explicacion:
+  es: En [[produccion|producción]], cuanto más se repite el producto, más se automatiza, más baja el coste
+    por unidad y menos flexible es el sistema.
+  en: In [[produccion|production]], the more a product is repeated, the more it is automated, the lower
+    the unit cost and the less flexible the system.

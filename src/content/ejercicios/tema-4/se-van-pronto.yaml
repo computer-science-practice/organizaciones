@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- recursos-humanos
+enunciado:
+  es: 'En una empresa, las personas contratadas tienen buen perfil y buen sueldo, pero una de cada tres
+    se va el primer mes. Todas dicen: "Nadie me explicó nada". ¿Qué tarea de recursos humanos hay que
+    arreglar?'
+  en: 'In a company, the people hired have a good profile and good pay, but one in three leaves in the
+    first month. They all say: "Nobody explained anything to me". Which human resources task needs fixing?'
+opciones:
+- texto:
+    es: La acogida
+    en: Induction
+  correcta: true
+  porque:
+    es: Falla lo que pasa justo después de entrar.
+    en: What fails is what happens just after joining.
+- texto:
+    es: La retribución
+    en: Pay
+  porque:
+    es: El sueldo es bueno, y nadie se queja de él.
+    en: Pay is good, and nobody complains about it.
+- texto:
+    es: El reclutamiento
+    en: Recruitment
+  porque:
+    es: Llegan buenas candidaturas.
+    en: Good applications arrive.
+- texto:
+    es: La selección
+    en: Selection
+  porque:
+    es: 'Eligen bien: el perfil es bueno.'
+    en: 'They choose well: the profile is good.'
+pistas:
+- es: Descarta las tareas que los datos dicen que van bien.
+  en: Rule out the tasks that the facts show are going well.
+explicacion:
+  es: 'Las tareas de [[recursos-humanos|recursos humanos]] forman una cadena: de poco sirve seleccionar
+    bien si la acogida falla.'
+  en: '[[recursos-humanos|Human resources]] tasks form a chain: selecting well is of little use if induction
+    fails.'

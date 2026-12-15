@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- recursos-humanos
+enunciado:
+  es: Una empresa evalúa cada año a su plantilla, guarda los informes y no se los enseña a nadie. ¿Qué
+    es lo principal que se pierde?
+  en: A company evaluates its staff every year, files the reports and shows them to nobody. What is the
+    main thing that is lost?
+opciones:
+- texto:
+    es: El derecho de la empresa a firmar nuevos contratos
+    en: The company's right to sign new contracts
+  porque:
+    es: Los contratos no dependen de esos informes.
+    en: Contracts do not depend on those reports.
+- texto:
+    es: La posibilidad de calcular el salario mínimo de la plantilla
+    en: The possibility of calculating the minimum wage of the staff
+  porque:
+    es: El salario mínimo no depende de la evaluación.
+    en: The minimum wage does not depend on evaluation.
+- texto:
+    es: La descripción de los puestos que habrá que cubrir
+    en: The description of the posts to be filled
+  porque:
+    es: Eso se hace al planificar la plantilla.
+    en: That is done when planning staffing.
+- texto:
+    es: La devolución a cada persona, que es lo que le permite mejorar
+    en: The feedback to each person, which is what allows them to improve
+  correcta: true
+  porque:
+    es: Evaluar el desempeño incluye contar a cada uno cómo lo ve la empresa.
+    en: Performance evaluation includes telling each person how the company sees their work.
+pistas:
+- es: ¿Para quién tendría que ser útil una evaluación?
+  en: Who should an evaluation be useful to?
+explicacion:
+  es: La evaluación del desempeño en [[recursos-humanos|recursos humanos]] sirve para hablar con la persona;
+    guardada en un cajón no cambia nada.
+  en: Performance evaluation in [[recursos-humanos|human resources]] is for talking with the person; kept
+    in a drawer, it changes nothing.

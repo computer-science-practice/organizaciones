@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funcion-financiera
+enunciado:
+  es: 'Una panadería compra un horno de $20\,000$ €: pide un préstamo de $15\,000$ € y pone $5000$ € de
+    beneficios que no repartió. ¿Qué decisiones financieras ha tomado?'
+  en: 'A bakery buys an oven for €$20\,000$: it takes out a loan of €$15\,000$ and uses €$5000$ of profit
+    it did not distribute. Which financial decisions has it made?'
+opciones:
+- texto:
+    es: 'Dos de inversión: el horno y los beneficios que se usan'
+    en: 'Two investment decisions: the oven and the profit used'
+  porque:
+    es: Los beneficios guardados son una fuente de dinero, no un destino.
+    en: Retained profit is a source of money, not a use.
+- texto:
+    es: Una de inversión, el horno, y una de financiación con dos fuentes
+    en: One investment decision, the oven, and one financing decision with two sources
+  correcta: true
+  porque:
+    es: En qué se gasta y de dónde sale el dinero son preguntas distintas.
+    en: What the money is spent on and where it comes from are different questions.
+- texto:
+    es: Una de inversión, el préstamo, y una de financiación, el horno
+    en: One investment decision, the loan, and one financing decision, the oven
+  porque:
+    es: Está al revés.
+    en: It is the wrong way round.
+- texto:
+    es: 'Una de financiación: todo el dinero sale de algún sitio'
+    en: 'One financing decision: all the money comes from somewhere'
+  porque:
+    es: 'Falta la decisión principal: en qué se gasta.'
+    en: 'The main decision is missing: what it is spent on.'
+pistas:
+- es: Separa en qué se usa el dinero de su procedencia.
+  en: Separate what the money is used for from where it comes from.
+explicacion:
+  es: La [[funcion-financiera|función financiera]] decide a la vez la inversión (el horno) y la financiación
+    (el préstamo y los beneficios guardados).
+  en: The [[funcion-financiera|financial function]] decides both on the investment (the oven) and on its
+    financing (the loan and the retained profit).

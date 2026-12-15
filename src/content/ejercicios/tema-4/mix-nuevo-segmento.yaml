@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- marketing
+enunciado:
+  es: Una aplicación de recetas para estudiantes, gratis y con anuncios, decide dirigirse ahora a cocineros
+    profesionales. ¿Qué marketing mix es coherente con ese segmento?
+  en: A recipe app for students, free and with adverts, now decides to target professional chefs. Which
+    marketing mix is consistent with that segment?
+opciones:
+- texto:
+    es: Recetas de menos de $20$ minutos, suscripción cara y anuncios en revistas de hostelería
+    en: Recipes under $20$ minutes, an expensive subscription and adverts in catering magazines
+  porque:
+    es: El producto sigue pensado para estudiantes.
+    en: The product is still designed for students.
+- texto:
+    es: Fichas con costes por plato, suscripción mensual y anuncios en revistas de hostelería
+    en: Cards with the cost per dish, a monthly subscription and adverts in catering magazines
+  correcta: true
+  porque:
+    es: Producto, precio y comunicación piensan en el mismo cliente.
+    en: Product, price and promotion all have the same customer in mind.
+- texto:
+    es: Fichas con costes por plato, gratis con anuncios de juegos y vídeos para adolescentes
+    en: Cards with the cost per dish, free with game adverts and videos for teenagers
+  porque:
+    es: 'Solo cambia el producto: el precio y la comunicación siguen en el segmento antiguo.'
+    en: 'Only the product changes: price and promotion are still aimed at the old segment.'
+- texto:
+    es: Las mismas recetas y el mismo precio, pero con un logotipo más serio
+    en: The same recipes and the same price, but with a more serious logo
+  porque:
+    es: Cambiar la imagen no adapta la oferta.
+    en: Changing the image does not adapt the offering.
+pistas:
+- es: Todas las variables tienen que hablarle a la misma persona.
+  en: All the variables have to speak to the same person.
+explicacion:
+  es: 'Al cambiar de segmento hay que revisar las cuatro variables del [[marketing|marketing]] a la vez:
+    si una se queda atrás, la oferta no se entiende.'
+  en: 'When the segment changes, all four [[marketing|marketing]] variables must be reviewed together:
+    if one lags behind, the offering makes no sense.'

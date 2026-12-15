@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- marketing
+enunciado:
+  es: Dos hoteles se dirigen a familias con niños. Uno quiere que lo vean como el más barato y el otro,
+    como el más seguro. ¿Qué comparten y en qué se diferencian?
+  en: Two hotels target families with children. One wants to be seen as the cheapest and the other as
+    the safest. What do they share and how do they differ?
+opciones:
+- texto:
+    es: Comparten el marketing mix y tienen distinto mercado
+    en: They share the marketing mix and have different markets
+  porque:
+    es: Un hotel barato y uno seguro tendrán precios y mensajes distintos.
+    en: A cheap hotel and a safe one will have different prices and messages.
+- texto:
+    es: Comparten el posicionamiento y tienen distinto segmento
+    en: They share the positioning and have different segments
+  porque:
+    es: 'Está al revés: el segmento son las familias.'
+    en: 'It is the wrong way round: the segment is families.'
+- texto:
+    es: Comparten el segmento y tienen distinto posicionamiento
+    en: They share the segment and have different positioning
+  correcta: true
+  porque:
+    es: El cliente es el mismo; cambia cómo quieren que los vea.
+    en: The customer is the same; what changes is how they want to be seen.
+- texto:
+    es: No comparten nada, porque ofrecen cosas distintas
+    en: They share nothing, because they offer different things
+  porque:
+    es: Buscan a los mismos clientes.
+    en: They are after the same customers.
+pistas:
+- es: Separa a quién se dirigen de cómo quieren que los recuerden.
+  en: Separate who they target from how they want to be remembered.
+explicacion:
+  es: En [[marketing|marketing]], segmentar es elegir a quién; posicionarse, decidir qué lugar ocupar
+    en su cabeza.
+  en: In [[marketing|marketing]], segmenting is choosing who; positioning is deciding what place to occupy
+    in their mind.

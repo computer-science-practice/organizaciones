@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- productividad
+enunciado:
+  es: Un operario cuesta $120$ € al día y hace $40$ piezas. Tras un curso, su productividad sube un $25\
+    \%$ y cobra lo mismo. ¿Cuánto baja el coste de mano de obra de cada pieza?
+  en: A worker costs €$120$ a day and makes $40$ parts. After a training course, his productivity rises
+    by $25\ \%$ and his pay stays the same. By how much does the labour cost of each part fall?
+opciones:
+- texto:
+    es: $0{,}60$ euros
+    en: $0{,}60$ euros
+  correcta: true
+  porque:
+    es: Pasa de 3 a 2,40 euros por pieza.
+    en: It goes from 3 to 2.40 euros per part.
+- texto:
+    es: $0{,}75$ euros
+    en: $0{,}75$ euros
+  porque:
+    es: Es el 25 % de 3 €, pero el coste no baja en la misma proporción en que sube la productividad.
+    en: That is 25% of €3, but cost does not fall in the same proportion as productivity rises.
+- texto:
+    es: $2{,}40$ euros
+    en: $2{,}40$ euros
+  porque:
+    es: Es el coste nuevo de cada pieza, no lo que baja.
+    en: That is the new cost of each part, not the fall.
+- texto:
+    es: $3{,}00$ euros
+    en: $3{,}00$ euros
+  porque:
+    es: Es el coste de antes del curso.
+    en: That is the cost before the course.
+pistas:
+- es: Calcula el coste por pieza antes y después.
+  en: Work out the cost per part before and after.
+explicacion:
+  es: 'Antes: $\frac{120}{40} = 3$ €. Después hace $50$ piezas: $\frac{120}{50} = 2{,}40$ €. Baja $0{,}60$
+    €, un $20\ \%$, no un $25\ \%$.'
+  en: 'Before: $\frac{120}{40} =$ €$3$. Afterwards he makes $50$ parts: $\frac{120}{50} =$ €$2{,}40$.
+    It falls by €$0{,}60$, that is, $20\ \%$, not $25\ \%$.'

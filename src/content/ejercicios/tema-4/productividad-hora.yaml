@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- productividad
+enunciado:
+  es: En mayo, $5$ personas trabajan $8$ horas al día durante $20$ días y montan $1600$ lámparas. En junio
+    son $6$ personas, a $7$ horas al día durante $20$ días, y montan $1764$. ¿Cuánto sube la productividad
+    por hora de trabajo?
+  en: In May, $5$ people work $8$ hours a day for $20$ days and assemble $1600$ lamps. In June there are
+    $6$ people, working $7$ hours a day for $20$ days, and they assemble $1764$. By how much does productivity
+    per hour worked rise?
+opciones:
+- texto:
+    es: $5{,}0$ por ciento
+    en: $5{,}0$ per cent
+  correcta: true
+  porque:
+    es: Pasa de 2 a 2,1 lámparas por hora.
+    en: It goes from 2 to 2.1 lamps per hour.
+- texto:
+    es: $8{,}8$ por ciento
+    en: $8{,}8$ per cent
+  porque:
+    es: Compara la producción por persona, que además baja.
+    en: That compares output per person, which actually falls.
+- texto:
+    es: $10{,}3$ por ciento
+    en: $10{,}3$ per cent
+  porque:
+    es: Es lo que sube la producción, sin mirar las horas.
+    en: That is the rise in output, ignoring the hours.
+- texto:
+    es: $20{,}0$ por ciento
+    en: $20{,}0$ per cent
+  porque:
+    es: Es lo que sube el número de personas.
+    en: That is the rise in the number of people.
+pistas:
+- es: Calcula primero las horas totales de cada mes.
+  en: First work out the total hours of each month.
+explicacion:
+  es: 'Mayo: $\frac{1600}{800} = 2$ lámparas por hora. Junio: $\frac{1764}{840} = 2{,}1$. La [[productividad|productividad]]
+    por hora sube un $5\ \%$, aunque por persona baje, porque la jornada es más corta.'
+  en: 'May: $\frac{1600}{800} = 2$ lamps per hour. June: $\frac{1764}{840} = 2{,}1$. [[productividad|Productivity]]
+    per hour rises by $5\ \%$, although per person it falls, because the working day is shorter.'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- marketing
+enunciado:
+  es: 'Un equipo pasa dos años diseñando un robot de cocina. Cuando está terminado, llama a marketing:
+    "Ahora buscad a quién vendérselo". ¿Qué error ha cometido?'
+  en: 'A team spends two years designing a kitchen robot. When it is finished, it calls marketing: "Now
+    find someone to sell it to". What mistake has it made?'
+opciones:
+- texto:
+    es: Ha elegido un segmento demasiado pequeño de clientes
+    en: It has chosen too small a customer segment
+  porque:
+    es: 'No ha elegido ninguno: ese es el problema.'
+    en: 'It has chosen none: that is the problem.'
+- texto:
+    es: Ha fabricado antes de saber qué necesitan los clientes
+    en: It has built the product before knowing what customers need
+  correcta: true
+  porque:
+    es: El marketing empieza investigando el mercado, no al final.
+    en: Marketing starts by researching the market, not at the end.
+- texto:
+    es: Ha avisado a marketing antes de hacer la publicidad
+    en: It has told marketing before doing the advertising
+  porque:
+    es: La publicidad es solo una parte de una de las cuatro variables.
+    en: Advertising is only part of one of the four variables.
+- texto:
+    es: Ha diseñado el producto sin fijar antes la tienda
+    en: It has designed the product without first choosing the shop
+  porque:
+    es: La distribución importa, pero también depende de conocer al cliente.
+    en: Distribution matters, but it also depends on knowing the customer.
+pistas:
+- es: ¿Cuál es el primer paso del trabajo de marketing?
+  en: What is the first step in marketing work?
+explicacion:
+  es: El [[marketing|marketing]] no consiste en vender lo que se fabrica, sino en fabricar lo que se puede
+    vender.
+  en: '[[marketing|Marketing]] is not about selling what is made, but about making what can be sold.'

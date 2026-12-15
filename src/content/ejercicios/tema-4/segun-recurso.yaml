@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- productividad
+enunciado:
+  es: Una fábrica compra el doble de máquinas. La producción por persona pasa de $50$ a $80$ piezas al
+    día y la producción por hora de máquina, de $20$ a $16$. ¿Qué se puede afirmar?
+  en: A factory doubles its machines. Output per person goes from $50$ to $80$ parts a day, and output
+    per machine hour from $20$ to $16$. What can be said?
+opciones:
+- texto:
+    es: Mejora toda la productividad, porque se fabrica más que antes
+    en: All productivity improves, because more is made than before
+  porque:
+    es: Por hora de máquina se obtiene menos.
+    en: Less is obtained per machine hour.
+- texto:
+    es: 'Los datos se contradicen: no pueden ser ciertos los dos'
+    en: 'The figures contradict each other: they cannot both be true'
+  porque:
+    es: Miden recursos distintos y pueden moverse en sentidos contrarios.
+    en: They measure different resources and can move in opposite directions.
+- texto:
+    es: Mejora la productividad del trabajo y empeora la de las máquinas
+    en: Labour productivity improves and machine productivity worsens
+  correcta: true
+  porque:
+    es: Cada persona hace más, pero cada máquina se aprovecha menos.
+    en: Each person makes more, but each machine is used less well.
+- texto:
+    es: Empeora toda la productividad, porque hay máquinas de sobra
+    en: All productivity worsens, because there are too many machines
+  porque:
+    es: Por persona se obtiene bastante más.
+    en: Considerably more is obtained per person.
+pistas:
+- es: La productividad siempre es de un recurso concreto.
+  en: Productivity always refers to a specific resource.
+explicacion:
+  es: La [[productividad|productividad]] divide la producción entre un recurso. Para saber si la compra
+    compensa hay que mirar también lo que cuesta cada uno.
+  en: '[[productividad|Productivity]] divides output by one resource. To know whether the purchase is
+    worthwhile, the cost of each must also be considered.'
