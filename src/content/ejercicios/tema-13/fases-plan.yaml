@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- plan-de-continuidad
+- analisis-de-impacto
+enunciado:
+  es: Una empresa empieza su plan de continuidad comprando servidores de reserva. ¿Qué tendría que haber
+    hecho antes?
+  en: A business starts its continuity plan by buying spare servers. What should it have done first?
+opciones:
+- texto:
+    es: Probar el plan con un simulacro de toda la plantilla
+    en: Testing the plan with a drill for all staff
+  porque:
+    es: Todavía no hay nada que probar.
+    en: There is nothing to test yet.
+- texto:
+    es: Analizar qué procesos son críticos y sus plazos
+    en: Analysing which processes are critical and their deadlines
+  correcta: true
+  porque:
+    es: Sin eso no sabe si los necesita.
+    en: Without that it does not know if it needs them.
+- texto:
+    es: Contar a la prensa que ya tiene un plan preparado
+    en: Telling the press that it already has a plan ready
+  porque:
+    es: No aporta nada a la continuidad.
+    en: It adds nothing to continuity.
+- texto:
+    es: Revisar el plan con los cambios del último año
+    en: Reviewing the plan with the last year's changes
+  porque:
+    es: La revisión es la última fase.
+    en: Review is the last phase.
+pistas:
+- es: Primero hay que saber qué proteger.
+  en: First you must know what to protect.
+explicacion:
+  es: El [[analisis-de-impacto|análisis de impacto]] va antes que las soluciones del [[plan-de-continuidad|plan
+    de continuidad]].
+  en: '[[analisis-de-impacto|Impact analysis]] comes before the solutions in the [[plan-de-continuidad|continuity
+    plan]].'

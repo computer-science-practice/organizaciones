@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- copia-de-seguridad
+enunciado:
+  es: Una gestoría copia cada noche sus datos en un disco siempre conectado al servidor. Un ransomware
+    cifra el servidor. ¿Qué es probable que pase?
+  en: An accounting firm backs up every night to a disk always connected to the server. Ransomware encrypts
+    the server. What is likely to happen?
+opciones:
+- texto:
+    es: Que cifre también la copia
+    en: That it encrypts the backup too
+  correcta: true
+  porque:
+    es: Estaba al alcance del virus.
+    en: It was within the virus's reach.
+- texto:
+    es: Que se recupere todo al momento
+    en: That everything is recovered at once
+  porque:
+    es: Solo si la copia hubiera estado aparte.
+    en: Only if the backup had been kept apart.
+- texto:
+    es: Que la copia detenga el ataque
+    en: That the backup stops the attack
+  porque:
+    es: Una copia sirve para recuperar, no para frenar.
+    en: A backup helps recover, not stop.
+- texto:
+    es: Que se pierda solo el último día
+    en: That only the last day is lost
+  porque:
+    es: Eso pasaría si la copia siguiera sana.
+    en: That would happen if the backup were intact.
+pistas:
+- es: ¿A qué llega un virus desde el servidor?
+  en: What can a virus reach from the server?
+explicacion:
+  es: Al menos una [[copia-de-seguridad|copia]] tiene que estar desconectada o fuera.
+  en: At least one [[copia-de-seguridad|copy]] must be offline or off site.

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tratamiento-del-riesgo
+enunciado:
+  es: Una empresa asume que cada año se romperán algunas tazas. ¿Qué hace con el riesgo?
+  en: A business assumes a few cups will break each year. What is it doing with the risk?
+opciones:
+- texto:
+    es: Evitar
+    en: Avoid
+  porque:
+    es: Evitar es dejar la actividad que lo causa.
+    en: Avoiding is giving up the activity that causes it.
+- texto:
+    es: Aceptar
+    en: Accept
+  correcta: true
+  porque:
+    es: Protegerse costaría más que las tazas.
+    en: Protection would cost more than the cups.
+- texto:
+    es: Reducir
+    en: Reduce
+  porque:
+    es: Reducir es bajar la probabilidad o el impacto.
+    en: Reducing is lowering probability or impact.
+- texto:
+    es: Transferir
+    en: Transfer
+  porque:
+    es: Transferir es que otro asuma el coste.
+    en: Transferring is having someone else bear the cost.
+pistas:
+- es: ¿Lo elimina, lo baja, lo pasa a otro o lo asume?
+  en: Does it remove it, lower it, pass it on or take it on?
+explicacion:
+  es: Las cuatro respuestas son evitar, reducir, transferir y aceptar. Ver [[tratamiento-del-riesgo|tratamiento
+    del riesgo]].
+  en: The four responses are avoid, reduce, transfer and accept. See [[tratamiento-del-riesgo|risk treatment]].

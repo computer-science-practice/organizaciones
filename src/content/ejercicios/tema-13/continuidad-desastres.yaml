@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- plan-de-continuidad
+enunciado:
+  es: ¿En qué se distingue un plan de continuidad de uno de recuperación ante desastres?
+  en: How does a continuity plan differ from a disaster recovery plan?
+opciones:
+- texto:
+    es: El primero es para empresas grandes; el segundo, para pymes
+    en: The first is for large businesses; the second, for small ones
+  porque:
+    es: Los dos sirven para cualquier tamaño.
+    en: Both suit any size.
+- texto:
+    es: El primero evita los riesgos; el segundo los pasa a un seguro
+    en: The first avoids risks; the second passes them to an insurer
+  porque:
+    es: Los dos tratan de cómo seguir si algo falla.
+    en: Both are about carrying on if something fails.
+- texto:
+    es: El primero cubre todo el negocio; el segundo, la informática
+    en: The first covers the whole business; the second, its IT
+  correcta: true
+  porque:
+    es: La recuperación es una parte de la continuidad.
+    en: Recovery is one part of continuity.
+- texto:
+    es: El primero se escribe después del desastre; el segundo, antes
+    en: The first is written after the disaster; the second, before
+  porque:
+    es: Los dos se escriben antes.
+    en: Both are written before.
+pistas:
+- es: ¿Cuál es más amplio?
+  en: Which is broader?
+explicacion:
+  es: El [[plan-de-continuidad|plan de continuidad]] incluye personas, locales, proveedores y sistemas.
+  en: The [[plan-de-continuidad|continuity plan]] includes people, premises, suppliers and systems.

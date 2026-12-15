@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- analisis-de-impacto
+enunciado:
+  es: Un proceso tiene un MTD de 24 horas. ¿Qué RTO es razonable?
+  en: A process has an MTD of 24 hours. Which RTO is reasonable?
+opciones:
+- texto:
+    es: Uno de 30 horas
+    en: One of 30 hours
+  porque:
+    es: Se pasa del límite.
+    en: It exceeds the limit.
+- texto:
+    es: Uno de 72 horas
+    en: One of 72 hours
+  porque:
+    es: Llegaría demasiado tarde.
+    en: It would be far too late.
+- texto:
+    es: Uno de 48 horas
+    en: One of 48 hours
+  porque:
+    es: Es el doble del límite.
+    en: It is twice the limit.
+- texto:
+    es: Uno de 12 horas
+    en: One of 12 hours
+  correcta: true
+  porque:
+    es: Deja margen antes del límite.
+    en: It leaves a margin before the limit.
+pistas:
+- es: ¿Qué plazo tiene que ser menor?
+  en: Which time must be shorter?
+explicacion:
+  es: El RTO tiene que ser menor que el MTD. Ver [[analisis-de-impacto|análisis de impacto]].
+  en: The RTO must be shorter than the MTD. See [[analisis-de-impacto|impact analysis]].

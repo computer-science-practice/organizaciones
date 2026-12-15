@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- seguridad-de-la-informacion
+enunciado:
+  es: 'Ocurre esto: alguien cambia en secreto las notas de un examen. ¿Qué se ha perdido sobre todo?'
+  en: 'This happens: someone secretly changes exam marks. What has mainly been lost?'
+opciones:
+- texto:
+    es: Confidencialidad
+    en: Confidentiality
+  porque:
+    es: 'Confidencialidad: solo accede quien debe.'
+    en: 'Confidentiality: only the right people have access.'
+- texto:
+    es: Rentabilidad
+    en: Profitability
+  porque:
+    es: No es una de las tres propiedades de la seguridad.
+    en: It is not one of the three security properties.
+- texto:
+    es: Integridad
+    en: Integrity
+  correcta: true
+  porque:
+    es: Los datos ya no son los correctos.
+    en: The data is no longer correct.
+- texto:
+    es: Disponibilidad
+    en: Availability
+  porque:
+    es: 'Disponibilidad: están cuando hacen falta.'
+    en: 'Availability: data is there when needed.'
+pistas:
+- es: ¿Lo ve quien no debe, está cambiado o no se puede usar?
+  en: Is it seen by the wrong people, changed or unusable?
+explicacion:
+  es: La [[seguridad-de-la-informacion|seguridad de la información]] protege confidencialidad, integridad
+    y disponibilidad.
+  en: '[[seguridad-de-la-informacion|Information security]] protects confidentiality, integrity and availability.'

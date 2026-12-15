@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- activo-amenaza-y-vulnerabilidad
+enunciado:
+  es: Al estudiar un posible ataque a una tienda en línea, ¿qué es un grupo que roba datos por internet?
+  en: When studying a possible attack on an online shop, what is a group that steals data online?
+opciones:
+- texto:
+    es: Impacto
+    en: Impact
+  porque:
+    es: 'Impacto: el daño que produce.'
+    en: 'Impact: the harm it causes.'
+- texto:
+    es: Activo
+    en: Asset
+  porque:
+    es: 'Activo: lo que tiene valor.'
+    en: 'Asset: what has value.'
+- texto:
+    es: Vulnerabilidad
+    en: Vulnerability
+  porque:
+    es: 'Vulnerabilidad: la debilidad que lo facilita.'
+    en: 'Vulnerability: the weakness that makes it easier.'
+- texto:
+    es: Amenaza
+    en: Threat
+  correcta: true
+  porque:
+    es: Es quien puede causar el daño.
+    en: It is who may cause the harm.
+pistas:
+- es: ¿Es lo valioso, lo que ataca, la debilidad o el daño?
+  en: Is it what is valuable, what attacks, the weakness or the harm?
+explicacion:
+  es: Hay riesgo cuando una amenaza puede aprovechar una vulnerabilidad. Ver [[activo-amenaza-y-vulnerabilidad|activo,
+    amenaza y vulnerabilidad]].
+  en: There is risk when a threat can exploit a vulnerability. See [[activo-amenaza-y-vulnerabilidad|asset,
+    threat and vulnerability]].

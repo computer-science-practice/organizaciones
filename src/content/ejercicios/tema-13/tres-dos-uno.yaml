@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- copia-de-seguridad
+enunciado:
+  es: ¿Qué dice la regla 3-2-1 de las copias de seguridad?
+  en: What does the 3-2-1 backup rule say?
+opciones:
+- texto:
+    es: Tres discos iguales, dos llenos y uno de reserva
+    en: Three identical disks, two full and one spare
+  porque:
+    es: Pide soportes distintos.
+    en: It requires different media.
+- texto:
+    es: Tres copias, en dos soportes y una fuera del edificio
+    en: Three copies, on two media and one off site
+  correcta: true
+  porque:
+    es: Así ningún accidente se las lleva todas.
+    en: So no accident destroys them all.
+- texto:
+    es: Tres personas, dos claves y una copia cifrada
+    en: Three people, two passwords and one encrypted copy
+  porque:
+    es: Cuenta copias y lugares, no personas.
+    en: It counts copies and places, not people.
+- texto:
+    es: Tres copias al día, dos a la semana y una al mes
+    en: Three copies a day, two a week and one a month
+  porque:
+    es: No habla de la frecuencia.
+    en: It is not about frequency.
+pistas:
+- es: Piensa en un incendio en la oficina.
+  en: Think of a fire at the office.
+explicacion:
+  es: La [[copia-de-seguridad|copia de seguridad]] tiene que sobrevivir a lo que destruya el original.
+  en: A [[copia-de-seguridad|backup]] must survive whatever destroys the original.

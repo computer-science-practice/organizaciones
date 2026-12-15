@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- analisis-de-impacto
+enunciado:
+  es: '"Si pasamos dos días parados, cerramos". ¿Qué medida del análisis de impacto es?'
+  en: '"If we are down for two days, we close". Which impact analysis measure is it?'
+opciones:
+- texto:
+    es: RTO
+    en: RTO
+  porque:
+    es: 'RTO: en cuánto tiempo se quiere volver.'
+    en: 'RTO: how soon it aims to be back.'
+- texto:
+    es: MTD
+    en: MTD
+  correcta: true
+  porque:
+    es: Es el límite que no se puede pasar.
+    en: It is the limit that cannot be exceeded.
+- texto:
+    es: ROL
+    en: ROL
+  porque:
+    es: 'ROL: el nivel mínimo de servicio al volver.'
+    en: 'ROL: the minimum service level on return.'
+- texto:
+    es: RPO
+    en: RPO
+  porque:
+    es: 'RPO: cuántos datos recientes se pueden perder.'
+    en: 'RPO: how much recent data can be lost.'
+pistas:
+- es: ¿Habla del límite, del objetivo, de los datos o del nivel de servicio?
+  en: Is it about the limit, the target, data or service level?
+explicacion:
+  es: MTD es el límite; RTO, el objetivo de tiempo; RPO, los datos que se pueden perder; ROL, el nivel
+    mínimo. Ver [[analisis-de-impacto|análisis de impacto]].
+  en: MTD is the limit; RTO, the time target; RPO, the data that can be lost; ROL, the minimum level.
+    See [[analisis-de-impacto|impact analysis]].

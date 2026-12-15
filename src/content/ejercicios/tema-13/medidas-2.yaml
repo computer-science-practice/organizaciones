@@ -1,0 +1,48 @@
+tipo: test
+dificultad: baja
+conceptos:
+- seguridad-de-la-informacion
+enunciado:
+  es: ¿Cuáles de estas son medidas organizativas?
+  en: Which of these are organisational measures?
+opciones:
+- texto:
+    es: Pedir un segundo paso para entrar
+    en: Requiring a second login step
+  porque:
+    es: 'Técnica: es un control del sistema.'
+    en: 'Technical: it is a system control.'
+- texto:
+    es: Fijar un procedimiento para dar de baja usuarios
+    en: Setting a procedure for removing users
+  correcta: true
+  porque:
+    es: 'Organizativa: es un procedimiento.'
+    en: 'Organisational: it is a procedure.'
+- texto:
+    es: Escribir quién puede ver cada dato
+    en: Writing down who may see each piece of data
+  correcta: true
+  porque:
+    es: 'Organizativa: es una norma de la empresa.'
+    en: 'Organisational: it is a company rule.'
+- texto:
+    es: Dar un curso para reconocer engaños
+    en: Giving a course on recognising scams
+  porque:
+    es: 'Humana: forma a las personas.'
+    en: 'Human: it trains people.'
+- texto:
+    es: Cifrar los discos de los portátiles
+    en: Encrypting laptop disks
+  porque:
+    es: 'Técnica: la hace un sistema.'
+    en: 'Technical: a system does it.'
+pistas:
+- es: ¿Lo hace un sistema, una norma o la formación?
+  en: Is it done by a system, a rule or training?
+explicacion:
+  es: 'La tecnología sola no basta: hacen falta también normas y personas formadas. Ver [[seguridad-de-la-informacion|seguridad
+    de la información]].'
+  en: 'Technology alone is not enough: rules and trained people are needed too. See [[seguridad-de-la-informacion|information
+    security]].'

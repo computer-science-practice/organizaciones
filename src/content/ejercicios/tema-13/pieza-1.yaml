@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- activo-amenaza-y-vulnerabilidad
+enunciado:
+  es: Al estudiar un posible ataque a una tienda en línea, ¿qué es la base de datos de pedidos?
+  en: When studying a possible attack on an online shop, what is the order database?
+opciones:
+- texto:
+    es: Activo
+    en: Asset
+  correcta: true
+  porque:
+    es: Es lo que hay que proteger.
+    en: It is what must be protected.
+- texto:
+    es: Amenaza
+    en: Threat
+  porque:
+    es: 'Amenaza: lo que puede causar el daño.'
+    en: 'Threat: what may cause harm.'
+- texto:
+    es: Impacto
+    en: Impact
+  porque:
+    es: 'Impacto: el daño que produce.'
+    en: 'Impact: the harm it causes.'
+- texto:
+    es: Vulnerabilidad
+    en: Vulnerability
+  porque:
+    es: 'Vulnerabilidad: la debilidad que lo facilita.'
+    en: 'Vulnerability: the weakness that makes it easier.'
+pistas:
+- es: ¿Es lo valioso, lo que ataca, la debilidad o el daño?
+  en: Is it what is valuable, what attacks, the weakness or the harm?
+explicacion:
+  es: Hay riesgo cuando una amenaza puede aprovechar una vulnerabilidad. Ver [[activo-amenaza-y-vulnerabilidad|activo,
+    amenaza y vulnerabilidad]].
+  en: There is risk when a threat can exploit a vulnerability. See [[activo-amenaza-y-vulnerabilidad|asset,
+    threat and vulnerability]].

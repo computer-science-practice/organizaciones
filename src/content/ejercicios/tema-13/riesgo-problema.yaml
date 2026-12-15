@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- riesgo
+enunciado:
+  es: ¿Verdadero o falso? Un servidor que ya se ha quemado es un riesgo.
+  en: True or false? A server that has already burnt out is a risk.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: ¿Puede pasar o ya ha pasado?
+  en: May it happen or has it already happened?
+explicacion:
+  es: Falso. Un [[riesgo|riesgo]] es algo que puede ocurrir; si ya ha ocurrido, es un problema.
+  en: False. A [[riesgo|risk]] is something that may happen; once it has happened, it is a problem.

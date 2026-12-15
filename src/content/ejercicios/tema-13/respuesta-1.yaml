@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tratamiento-del-riesgo
+enunciado:
+  es: Una empresa contrata un seguro contra incendios. ¿Qué hace con el riesgo?
+  en: A business takes out fire insurance. What is it doing with the risk?
+opciones:
+- texto:
+    es: Transferir
+    en: Transfer
+  correcta: true
+  porque:
+    es: La aseguradora paga el daño.
+    en: The insurer pays for the harm.
+- texto:
+    es: Evitar
+    en: Avoid
+  porque:
+    es: Evitar es dejar la actividad que lo causa.
+    en: Avoiding is giving up the activity that causes it.
+- texto:
+    es: Aceptar
+    en: Accept
+  porque:
+    es: Aceptar es asumirlo a sabiendas.
+    en: Accepting is knowingly taking it on.
+- texto:
+    es: Reducir
+    en: Reduce
+  porque:
+    es: Reducir es bajar la probabilidad o el impacto.
+    en: Reducing is lowering probability or impact.
+pistas:
+- es: ¿Lo elimina, lo baja, lo pasa a otro o lo asume?
+  en: Does it remove it, lower it, pass it on or take it on?
+explicacion:
+  es: Las cuatro respuestas son evitar, reducir, transferir y aceptar. Ver [[tratamiento-del-riesgo|tratamiento
+    del riesgo]].
+  en: The four responses are avoid, reduce, transfer and accept. See [[tratamiento-del-riesgo|risk treatment]].

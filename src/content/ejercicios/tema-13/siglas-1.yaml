@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- analisis-de-impacto
+enunciado:
+  es: '"Queremos volver a vender en 4 horas". ¿Qué medida del análisis de impacto es?'
+  en: '"We want to be selling again in 4 hours". Which impact analysis measure is it?'
+opciones:
+- texto:
+    es: RTO
+    en: RTO
+  correcta: true
+  porque:
+    es: Es el tiempo objetivo para volver.
+    en: It is the target time to return.
+- texto:
+    es: RPO
+    en: RPO
+  porque:
+    es: 'RPO: cuántos datos recientes se pueden perder.'
+    en: 'RPO: how much recent data can be lost.'
+- texto:
+    es: MTD
+    en: MTD
+  porque:
+    es: 'MTD: el máximo que se puede estar parado.'
+    en: 'MTD: the longest it can be down.'
+- texto:
+    es: ROL
+    en: ROL
+  porque:
+    es: 'ROL: el nivel mínimo de servicio al volver.'
+    en: 'ROL: the minimum service level on return.'
+pistas:
+- es: ¿Habla del límite, del objetivo, de los datos o del nivel de servicio?
+  en: Is it about the limit, the target, data or service level?
+explicacion:
+  es: MTD es el límite; RTO, el objetivo de tiempo; RPO, los datos que se pueden perder; ROL, el nivel
+    mínimo. Ver [[analisis-de-impacto|análisis de impacto]].
+  en: MTD is the limit; RTO, the time target; RPO, the data that can be lost; ROL, the minimum level.
+    See [[analisis-de-impacto|impact analysis]].

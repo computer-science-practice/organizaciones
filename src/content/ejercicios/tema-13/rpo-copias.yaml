@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- analisis-de-impacto
+- copia-de-seguridad
+enunciado:
+  es: Una tienda tiene un RPO de 4 horas. ¿Cada cuánto tiene que hacer copias, como mínimo?
+  en: A shop has an RPO of 4 hours. How often must it back up, at least?
+opciones:
+- texto:
+    es: Cada 24 horas
+    en: Every 24 hours
+  porque:
+    es: Podría perder un día entero.
+    en: It could lose a whole day.
+- texto:
+    es: Cada 4 horas
+    en: Every 4 hours
+  correcta: true
+  porque:
+    es: Así nunca pierde más de 4 horas de datos.
+    en: It never loses more than 4 hours of data.
+- texto:
+    es: Cada 8 horas
+    en: Every 8 hours
+  porque:
+    es: Podría perder hasta 8 horas.
+    en: It could lose up to 8 hours.
+- texto:
+    es: Cada 48 horas
+    en: Every 48 hours
+  porque:
+    es: Podría perder dos días.
+    en: It could lose two days.
+pistas:
+- es: El fallo puede ocurrir justo antes de la copia siguiente.
+  en: Failure may occur just before the next backup.
+explicacion:
+  es: El RPO fija la frecuencia de las copias. Ver [[analisis-de-impacto|análisis de impacto]].
+  en: The RPO sets backup frequency. See [[analisis-de-impacto|impact analysis]].

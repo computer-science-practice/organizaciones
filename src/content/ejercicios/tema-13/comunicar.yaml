@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- gestion-de-crisis
+enunciado:
+  es: Un lote de yogures ha enfermado a varias personas y aún no se sabe por qué. ¿Qué conviene decir?
+  en: A batch of yoghurts has made several people ill and the cause is still unknown. What should be said?
+opciones:
+- texto:
+    es: Nada hasta conocer la causa con total seguridad
+    en: Nothing until the cause is known for certain
+  porque:
+    es: Mientras tanto, más gente puede enfermar.
+    en: Meanwhile more people may fall ill.
+- texto:
+    es: Qué se sabe, qué no y qué hacer con el producto
+    en: What is known, what is not and what to do with the product
+  correcta: true
+  porque:
+    es: Es rápido, cierto y útil.
+    en: It is fast, true and useful.
+- texto:
+    es: Que la culpa será seguramente de un proveedor
+    en: That a supplier is probably to blame
+  porque:
+    es: No se sabe y suena a excusa.
+    en: It is not known and sounds like an excuse.
+- texto:
+    es: Que el producto es seguro, para evitar la alarma
+    en: That the product is safe, to avoid alarm
+  porque:
+    es: Es falso y hunde la confianza.
+    en: It is false and destroys trust.
+pistas:
+- es: Lo primero son las personas.
+  en: People come first.
+explicacion:
+  es: En una crisis se habla pronto, con la verdad y con una sola voz. Ver [[gestion-de-crisis|gestión
+    de crisis]].
+  en: In a crisis, speak early, truthfully and with one voice. See [[gestion-de-crisis|crisis management]].

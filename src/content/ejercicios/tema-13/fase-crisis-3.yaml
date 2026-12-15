@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- gestion-de-crisis
+enunciado:
+  es: '"Reunir al comité y retirar el producto de las tiendas". ¿A qué fase de la gestión de una crisis
+    corresponde?'
+  en: '"Convening the committee and withdrawing the product from shops". Which phase of crisis management
+    is it?'
+opciones:
+- texto:
+    es: Prevención
+    en: Prevention
+  porque:
+    es: 'Prevención: evitar que ocurra.'
+    en: 'Prevention: stopping it from happening.'
+- texto:
+    es: Recuperación
+    en: Recovery
+  porque:
+    es: 'Recuperación: volver a la normalidad y aprender.'
+    en: 'Recovery: returning to normal and learning.'
+- texto:
+    es: Preparación
+    en: Preparation
+  porque:
+    es: 'Preparación: estar listos por si ocurre.'
+    en: 'Preparation: being ready in case it happens.'
+- texto:
+    es: Respuesta
+    en: Response
+  correcta: true
+  porque:
+    es: Actúa con la crisis en marcha.
+    en: It acts while the crisis is under way.
+pistas:
+- es: ¿Antes, por si acaso, durante o después?
+  en: Before, just in case, during or after?
+explicacion:
+  es: La [[gestion-de-crisis|gestión de crisis]] tiene prevención, preparación, respuesta y recuperación.
+  en: '[[gestion-de-crisis|Crisis management]] has prevention, preparation, response and recovery.'

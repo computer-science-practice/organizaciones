@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- resiliencia
+enunciado:
+  es: ¿Qué empresa es más resiliente?
+  en: Which business is most resilient?
+opciones:
+- texto:
+    es: La que repite todo igual que antes de cada crisis
+    en: One that does everything as before each crisis
+  porque:
+    es: 'No aprende: volverá a caer en lo mismo.'
+    en: 'It does not learn: it will fall into the same trap.'
+- texto:
+    es: La que tiene un único proveedor muy barato para todo
+    en: One with a single very cheap supplier for everything
+  porque:
+    es: Si ese falla, se para entera.
+    en: If it fails, everything stops.
+- texto:
+    es: La que nunca ha sufrido un problema y no se ha preparado
+    en: One that has never had a problem and is unprepared
+  porque:
+    es: Ha tenido suerte, que no es lo mismo.
+    en: It has been lucky, which is different.
+- texto:
+    es: La que tras una inundación vuelve pronto y mejora lo que falló
+    en: One that returns soon after a flood and fixes what failed
+  correcta: true
+  porque:
+    es: Resiste, se adapta y aprende.
+    en: It withstands, adapts and learns.
+pistas:
+- es: No se trata de no caer nunca.
+  en: It is not about never falling.
+explicacion:
+  es: La [[resiliencia|resiliencia]] es resistir, recuperarse y adaptarse.
+  en: '[[resiliencia|Resilience]] is withstanding, recovering and adapting.'

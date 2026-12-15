@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- plan-de-continuidad
+enunciado:
+  es: El plan de continuidad de una empresa tiene cinco años y nadie lo ha probado. ¿Cuál es el principal
+    problema?
+  en: A business's continuity plan is five years old and nobody has tested it. What is the main problem?
+opciones:
+- texto:
+    es: Que puede no servir cuando haga falta
+    en: That it may not work when needed
+  correcta: true
+  porque:
+    es: Teléfonos, personas y sistemas habrán cambiado.
+    en: Phones, people and systems will have changed.
+- texto:
+    es: Que ya no se puede cambiar lo escrito
+    en: That what is written cannot be changed
+  porque:
+    es: Se puede y se debe actualizar.
+    en: It can and should be updated.
+- texto:
+    es: Que tenerlo aumenta la probabilidad de crisis
+    en: That having it makes a crisis more likely
+  porque:
+    es: El plan no causa crisis.
+    en: A plan does not cause crises.
+- texto:
+    es: Que un plan caduca por ley a los tres años
+    en: That plans expire by law after three years
+  porque:
+    es: No hay una caducidad así.
+    en: There is no such expiry.
+pistas:
+- es: ¿Qué ha cambiado en cinco años?
+  en: What has changed in five years?
+explicacion:
+  es: Un [[plan-de-continuidad|plan de continuidad]] se prueba y se actualiza.
+  en: A [[plan-de-continuidad|continuity plan]] is tested and updated.

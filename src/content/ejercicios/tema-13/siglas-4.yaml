@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- analisis-de-impacto
+enunciado:
+  es: '"Al principio basta con atender a la mitad de los clientes". ¿Qué medida del análisis de impacto
+    es?'
+  en: '"At first, serving half the customers is enough". Which impact analysis measure is it?'
+opciones:
+- texto:
+    es: RTO
+    en: RTO
+  porque:
+    es: 'RTO: en cuánto tiempo se quiere volver.'
+    en: 'RTO: how soon it aims to be back.'
+- texto:
+    es: ROL
+    en: ROL
+  correcta: true
+  porque:
+    es: Es el nivel mínimo con que se vuelve.
+    en: It is the minimum level on return.
+- texto:
+    es: MTD
+    en: MTD
+  porque:
+    es: 'MTD: el máximo que se puede estar parado.'
+    en: 'MTD: the longest it can be down.'
+- texto:
+    es: RPO
+    en: RPO
+  porque:
+    es: 'RPO: cuántos datos recientes se pueden perder.'
+    en: 'RPO: how much recent data can be lost.'
+pistas:
+- es: ¿Habla del límite, del objetivo, de los datos o del nivel de servicio?
+  en: Is it about the limit, the target, data or service level?
+explicacion:
+  es: MTD es el límite; RTO, el objetivo de tiempo; RPO, los datos que se pueden perder; ROL, el nivel
+    mínimo. Ver [[analisis-de-impacto|análisis de impacto]].
+  en: MTD is the limit; RTO, the time target; RPO, the data that can be lost; ROL, the minimum level.
+    See [[analisis-de-impacto|impact analysis]].

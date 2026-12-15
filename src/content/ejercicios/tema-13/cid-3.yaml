@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- seguridad-de-la-informacion
+enunciado:
+  es: 'Ocurre esto: la web de citas médicas está caída todo el día. ¿Qué se ha perdido sobre todo?'
+  en: 'This happens: the medical appointments website is down all day. What has mainly been lost?'
+opciones:
+- texto:
+    es: Integridad
+    en: Integrity
+  porque:
+    es: 'Integridad: nadie los cambia sin permiso.'
+    en: 'Integrity: nobody changes data without permission.'
+- texto:
+    es: Disponibilidad
+    en: Availability
+  correcta: true
+  porque:
+    es: No se puede usar cuando hace falta.
+    en: It cannot be used when needed.
+- texto:
+    es: Confidencialidad
+    en: Confidentiality
+  porque:
+    es: 'Confidencialidad: solo accede quien debe.'
+    en: 'Confidentiality: only the right people have access.'
+- texto:
+    es: Rentabilidad
+    en: Profitability
+  porque:
+    es: No es una de las tres propiedades de la seguridad.
+    en: It is not one of the three security properties.
+pistas:
+- es: ¿Lo ve quien no debe, está cambiado o no se puede usar?
+  en: Is it seen by the wrong people, changed or unusable?
+explicacion:
+  es: La [[seguridad-de-la-informacion|seguridad de la información]] protege confidencialidad, integridad
+    y disponibilidad.
+  en: '[[seguridad-de-la-informacion|Information security]] protects confidentiality, integrity and availability.'

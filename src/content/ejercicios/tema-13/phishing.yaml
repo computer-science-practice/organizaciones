@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- seguridad-de-la-informacion
+enunciado:
+  es: Llega un correo "del banco" que pide confirmar la clave en un enlace antes de una hora. ¿Qué es
+    y qué conviene hacer?
+  en: An email "from the bank" asks you to confirm your password through a link within an hour. What is
+    it and what should you do?
+opciones:
+- texto:
+    es: 'Phishing: no pulsar y entrar por la web de siempre'
+    en: 'Phishing: do not click and use the usual website'
+  correcta: true
+  porque:
+    es: 'Prisa, enlace y clave: son las señales típicas.'
+    en: 'Urgency, a link and a password: the typical signs.'
+- texto:
+    es: 'Un fallo del banco: pulsar el enlace y avisarles'
+    en: 'A bank error: click the link and let them know'
+  porque:
+    es: El enlace lleva a la trampa.
+    en: The link leads to the trap.
+- texto:
+    es: 'Ransomware: pagar el rescate antes de una hora'
+    en: 'Ransomware: pay the ransom within the hour'
+  porque:
+    es: El ransomware cifra los archivos; aquí no hay rescate.
+    en: Ransomware encrypts files; there is no ransom here.
+- texto:
+    es: 'Un aviso real: contestar al correo con la clave'
+    en: 'A real notice: reply to the email with the password'
+  porque:
+    es: Un banco no pide la clave por correo.
+    en: A bank does not ask for your password by email.
+pistas:
+- es: ¿Qué buscan con tanta prisa?
+  en: What are they after in such a hurry?
+explicacion:
+  es: El phishing engaña a personas para robar sus claves. Ver [[seguridad-de-la-informacion|seguridad
+    de la información]].
+  en: Phishing tricks people to steal their passwords. See [[seguridad-de-la-informacion|information security]].

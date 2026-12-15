@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- analisis-de-impacto
+enunciado:
+  es: La web de una tienda tiene un RTO de 3 horas, pero necesita una base de datos con un RTO de 10.
+    ¿Qué pasa?
+  en: A shop's website has an RTO of 3 hours but needs a database with an RTO of 10. What happens?
+opciones:
+- texto:
+    es: 'La web tardará 13 horas: los dos plazos se suman siempre'
+    en: 'The website will take 13 hours: the two always add up'
+  porque:
+    es: Se pueden recuperar a la vez.
+    en: They can be recovered at the same time.
+- texto:
+    es: Basta con subir a 10 horas el MTD de la base de datos
+    en: Raising the database's MTD to 10 hours is enough
+  porque:
+    es: El MTD lo marca el negocio, no se elige.
+    en: MTD is set by the business, not chosen.
+- texto:
+    es: 'No pasa nada: cada sistema se recupera por su cuenta'
+    en: 'Nothing: each system recovers on its own'
+  porque:
+    es: La web depende de la base.
+    en: The website depends on the database.
+- texto:
+    es: 'La web no volverá en 3 horas: hay que bajar el de la base'
+    en: 'The website will not be back in 3 hours: lower the database''s'
+  correcta: true
+  porque:
+    es: Un proceso no vuelve antes que aquello de lo que depende.
+    en: A process cannot return before what it depends on.
+pistas:
+- es: ¿Puede funcionar la web sin la base?
+  en: Can the website run without the database?
+explicacion:
+  es: Hay que mirar las dependencias al fijar los plazos. Ver [[analisis-de-impacto|análisis de impacto]].
+  en: Dependencies must be considered when setting deadlines. See [[analisis-de-impacto|impact analysis]].

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- analisis-de-impacto
+enunciado:
+  es: '"Como mucho podemos perder los pedidos de la última hora". ¿Qué medida del análisis de impacto
+    es?'
+  en: '"At most we can lose the last hour''s orders". Which impact analysis measure is it?'
+opciones:
+- texto:
+    es: MTD
+    en: MTD
+  porque:
+    es: 'MTD: el máximo que se puede estar parado.'
+    en: 'MTD: the longest it can be down.'
+- texto:
+    es: RPO
+    en: RPO
+  correcta: true
+  porque:
+    es: Habla de datos perdidos.
+    en: It is about lost data.
+- texto:
+    es: RTO
+    en: RTO
+  porque:
+    es: 'RTO: en cuánto tiempo se quiere volver.'
+    en: 'RTO: how soon it aims to be back.'
+- texto:
+    es: ROL
+    en: ROL
+  porque:
+    es: 'ROL: el nivel mínimo de servicio al volver.'
+    en: 'ROL: the minimum service level on return.'
+pistas:
+- es: ¿Habla del límite, del objetivo, de los datos o del nivel de servicio?
+  en: Is it about the limit, the target, data or service level?
+explicacion:
+  es: MTD es el límite; RTO, el objetivo de tiempo; RPO, los datos que se pueden perder; ROL, el nivel
+    mínimo. Ver [[analisis-de-impacto|análisis de impacto]].
+  en: MTD is the limit; RTO, the time target; RPO, the data that can be lost; ROL, the minimum level.
+    See [[analisis-de-impacto|impact analysis]].

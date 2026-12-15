@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- copia-de-seguridad
+enunciado:
+  es: ¿Verdadero o falso? Si las copias se hacen cada noche sin dar error, no hace falta probar a recuperarlas.
+  en: True or false? If backups run every night with no errors, there is no need to test recovery.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: ¿Cuándo quieres descubrir que una copia no vale?
+  en: When do you want to find out a backup is useless?
+explicacion:
+  es: 'Falso. Una [[copia-de-seguridad|copia]] que nunca se ha recuperado puede no servir: hay que probarla.'
+  en: 'False. A [[copia-de-seguridad|backup]] that was never restored may not work: it must be tested.'

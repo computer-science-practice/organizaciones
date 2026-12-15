@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- riesgo
+enunciado:
+  es: La probabilidad de que falle una cámara frigorífica este año es del $5\ \%$ y el fallo costaría
+    $60\,000$ €. ¿Qué pérdida esperada tiene este riesgo?
+  en: The probability of a cold store failing this year is $5\ \%$, and failure would cost €$60\,000$.
+    What is the expected loss of this risk?
+opciones:
+- texto:
+    es: $3000$ euros
+    en: $3000$ euros
+  correcta: true
+  porque:
+    es: 0,05 · 60 000.
+    en: 0,05 · 60 000.
+- texto:
+    es: $30\,000$ euros
+    en: $30\,000$ euros
+  porque:
+    es: Se ha usado un 50 %.
+    en: 50% was used.
+- texto:
+    es: $57\,000$ euros
+    en: $57\,000$ euros
+  porque:
+    es: Se ha restado en vez de multiplicar.
+    en: It was subtracted instead of multiplied.
+- texto:
+    es: $60\,000$ euros
+    en: $60\,000$ euros
+  porque:
+    es: 'Es el impacto: falta la probabilidad.'
+    en: 'That is the impact: probability is missing.'
+pistas:
+- es: Probabilidad por impacto.
+  en: Probability times impact.
+explicacion:
+  es: 'El [[riesgo|riesgo]] se mide con la probabilidad por el impacto: 3000 € al año.'
+  en: '[[riesgo|Risk]] is measured as probability times impact: €3000 a year.'

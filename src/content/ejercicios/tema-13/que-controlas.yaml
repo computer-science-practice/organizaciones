@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- activo-amenaza-y-vulnerabilidad
+enunciado:
+  es: ¿Sobre qué puede actuar casi siempre una empresa para bajar un riesgo?
+  en: What can a business almost always act on to lower a risk?
+opciones:
+- texto:
+    es: Sobre las amenazas de fuera
+    en: On outside threats
+  porque:
+    es: No puede impedir que haya tormentas o ladrones.
+    en: It cannot stop storms or thieves from existing.
+- texto:
+    es: Sobre sus vulnerabilidades
+    en: On its vulnerabilities
+  correcta: true
+  porque:
+    es: Son debilidades propias y se pueden corregir.
+    en: They are its own weaknesses and can be fixed.
+- texto:
+    es: Sobre los daños ya ocurridos
+    en: On harm already done
+  porque:
+    es: Eso ya no es un riesgo.
+    en: That is no longer a risk.
+- texto:
+    es: Sobre el valor de sus activos
+    en: On the value of its assets
+  porque:
+    es: Tener menos valor no es protegerse.
+    en: Being worth less is not protection.
+pistas:
+- es: ¿Qué depende de ella misma?
+  en: What depends on the business itself?
+explicacion:
+  es: Las amenazas suelen venir de fuera; las [[activo-amenaza-y-vulnerabilidad|vulnerabilidades]] son
+    propias.
+  en: Threats usually come from outside; [[activo-amenaza-y-vulnerabilidad|vulnerabilities]] are internal.

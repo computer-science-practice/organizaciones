@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- tratamiento-del-riesgo
+- riesgo
+enunciado:
+  es: Un robo tiene una probabilidad anual del $20\ \%$ y costaría $50\,000$ €. Una alarma baja la probabilidad
+    al $4\ \%$. ¿Qué pérdida esperada queda al año, sin contar la alarma?
+  en: A theft has an annual probability of $20\ \%$ and would cost €$50\,000$. An alarm lowers the probability
+    to $4\ \%$. What expected yearly loss remains, not counting the alarm?
+opciones:
+- texto:
+    es: $2000$ euros
+    en: $2000$ euros
+  correcta: true
+  porque:
+    es: 0,04 · 50 000.
+    en: 0,04 · 50 000.
+- texto:
+    es: $8000$ euros
+    en: $8000$ euros
+  porque:
+    es: Es lo que se ahorra, no lo que queda.
+    en: That is what is saved, not what remains.
+- texto:
+    es: $10\,000$ euros
+    en: $10\,000$ euros
+  porque:
+    es: Es la pérdida antes de poner la alarma.
+    en: That is the loss before the alarm.
+- texto:
+    es: $12\,000$ euros
+    en: $12\,000$ euros
+  porque:
+    es: Se han sumado las dos probabilidades.
+    en: The two probabilities were added.
+pistas:
+- es: Usa la probabilidad que queda.
+  en: Use the remaining probability.
+explicacion:
+  es: 'Lo que queda tras la medida es el riesgo residual: 2000 € al año. Ver [[tratamiento-del-riesgo|tratamiento
+    del riesgo]].'
+  en: 'What remains after the measure is the residual risk: €2000 a year. See [[tratamiento-del-riesgo|risk
+    treatment]].'

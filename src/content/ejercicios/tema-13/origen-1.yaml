@@ -1,0 +1,45 @@
+tipo: test
+dificultad: baja
+conceptos:
+- riesgo
+enunciado:
+  es: Puede ocurrir que un río cercano inunda el almacén. ¿Qué tipo de riesgo es sobre todo?
+  en: It may happen that a nearby river floods the warehouse. What type of risk is it mainly?
+opciones:
+- texto:
+    es: Financiero
+    en: Financial
+  porque:
+    es: El financiero tiene que ver con el dinero.
+    en: Financial risk has to do with money.
+- texto:
+    es: Legal
+    en: Legal
+  porque:
+    es: El legal viene de incumplir normas.
+    en: Legal risk comes from breaking rules.
+- texto:
+    es: Natural
+    en: Natural
+  correcta: true
+  porque:
+    es: Es un fenómeno natural.
+    en: It is a natural event.
+- texto:
+    es: Tecnológico
+    en: Technological
+  porque:
+    es: El tecnológico viene de los sistemas.
+    en: Technological risk comes from systems.
+- texto:
+    es: Operativo
+    en: Operational
+  porque:
+    es: El operativo viene de fallos en el trabajo diario.
+    en: Operational risk comes from failures in daily work.
+pistas:
+- es: ¿De dónde viene el problema?
+  en: Where does the problem come from?
+explicacion:
+  es: Clasificar los [[riesgo|riesgos]] por su origen ayuda a no olvidar ninguno.
+  en: Classifying [[riesgo|risks]] by origin helps not to miss any.

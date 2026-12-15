@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tratamiento-del-riesgo
+- riesgo
+enunciado:
+  es: Una avería tiene una probabilidad anual del $30\ \%$ y cuesta $40\,000$ €. Un mantenimiento de $5000$
+    € al año baja la probabilidad al $10\ \%$. ¿Cuánto gana al año la empresa, de media, si lo contrata?
+  en: A breakdown has an annual probability of $30\ \%$ and costs €$40\,000$. Maintenance at €$5000$ a
+    year lowers the probability to $10\ \%$. On average, how much does the business gain per year by taking
+    it?
+opciones:
+- texto:
+    es: $3000$ euros
+    en: $3000$ euros
+  correcta: true
+  porque:
+    es: 12 000 − 4000 − 5000.
+    en: 12 000 − 4000 − 5000.
+- texto:
+    es: $7000$ euros
+    en: $7000$ euros
+  porque:
+    es: Falta restar el riesgo que queda.
+    en: The remaining risk must be subtracted.
+- texto:
+    es: $8000$ euros
+    en: $8000$ euros
+  porque:
+    es: Falta restar el coste del mantenimiento.
+    en: The maintenance cost must be subtracted.
+- texto:
+    es: $13\,000$ euros
+    en: $13\,000$ euros
+  porque:
+    es: El coste del mantenimiento se resta, no se suma.
+    en: The maintenance cost is subtracted, not added.
+pistas:
+- es: Compara lo que baja la pérdida esperada con lo que cuesta la medida.
+  en: Compare the drop in expected loss with the cost of the measure.
+explicacion:
+  es: 'La pérdida esperada baja 8000 € y la medida cuesta 5000 €: compensa. Ver [[tratamiento-del-riesgo|tratamiento
+    del riesgo]].'
+  en: 'Expected loss falls by €8000 and the measure costs €5000: it pays off. See [[tratamiento-del-riesgo|risk
+    treatment]].'

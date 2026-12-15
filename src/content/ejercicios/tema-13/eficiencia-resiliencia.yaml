@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- resiliencia
+- tratamiento-del-riesgo
+enunciado:
+  es: Una fábrica trabaja sin existencias y con un solo proveedor porque es lo más barato. ¿Qué medida
+    aumenta su resiliencia, aunque cueste algo más?
+  en: A factory works with no stock and a single supplier because it is cheapest. Which measure increases
+    its resilience, even if it costs a little more?
+opciones:
+- texto:
+    es: Pedirle entregas todavía más ajustadas
+    en: Asking it for even tighter deliveries
+  porque:
+    es: Cualquier retraso la pararía antes.
+    en: Any delay would stop it sooner.
+- texto:
+    es: Negociar un precio más bajo con el de siempre
+    en: Negotiating a lower price with the usual one
+  porque:
+    es: Ahorra, pero sigue dependiendo de uno.
+    en: It saves but still depends on one.
+- texto:
+    es: Firmar con él un contrato mucho más largo
+    en: Signing a much longer contract with it
+  porque:
+    es: Un contrato no evita que se incendie su nave.
+    en: A contract does not stop its plant from burning down.
+- texto:
+    es: Tener un segundo proveedor y una pequeña reserva
+    en: Having a second supplier and a small reserve
+  correcta: true
+  porque:
+    es: Puede seguir si falla uno.
+    en: It can carry on if one fails.
+pistas:
+- es: ¿Qué pasa si ese proveedor cierra mañana?
+  en: What if that supplier closes tomorrow?
+explicacion:
+  es: 'La [[resiliencia|resiliencia]] suele costar algo de eficiencia: las alternativas se pagan.'
+  en: '[[resiliencia|Resilience]] usually costs some efficiency: alternatives must be paid for.'

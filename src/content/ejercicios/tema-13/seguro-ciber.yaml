@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tratamiento-del-riesgo
+enunciado:
+  es: Una clínica contrata un seguro contra ciberataques y deja de hacer copias de seguridad. ¿Qué error
+    comete?
+  en: A clinic takes out cyberattack insurance and stops making backups. What mistake is it making?
+opciones:
+- texto:
+    es: El seguro obliga a aceptar todos los riesgos
+    en: Insurance forces it to accept every risk
+  porque:
+    es: Se pueden combinar varias respuestas.
+    en: Several responses can be combined.
+- texto:
+    es: El seguro aumenta la probabilidad de un ataque
+    en: Insurance increases the probability of an attack
+  porque:
+    es: La probabilidad no cambia por tenerlo.
+    en: Having it does not change the probability.
+- texto:
+    es: El seguro paga dinero, pero no devuelve los datos
+    en: Insurance pays money but does not bring data back
+  correcta: true
+  porque:
+    es: Transferir el coste no elimina el resto del daño.
+    en: Transferring the cost does not remove the other harm.
+- texto:
+    es: El seguro solo sirve si antes se evita el riesgo
+    en: Insurance only works if the risk is avoided first
+  porque:
+    es: Si se evita del todo, no hace falta seguro.
+    en: If fully avoided, no insurance is needed.
+pistas:
+- es: ¿Qué cubre un seguro y qué no?
+  en: What does insurance cover and what not?
+explicacion:
+  es: 'Se suelen combinar varias respuestas: reducir y, además, transferir. Ver [[tratamiento-del-riesgo|tratamiento
+    del riesgo]].'
+  en: 'Responses are usually combined: reduce and also transfer. See [[tratamiento-del-riesgo|risk treatment]].'

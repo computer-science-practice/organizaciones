@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tratamiento-del-riesgo
+enunciado:
+  es: Una empresa instala detectores de humo y extintores. ¿Qué hace con el riesgo?
+  en: A business installs smoke detectors and extinguishers. What is it doing with the risk?
+opciones:
+- texto:
+    es: Evitar
+    en: Avoid
+  porque:
+    es: Evitar es dejar la actividad que lo causa.
+    en: Avoiding is giving up the activity that causes it.
+- texto:
+    es: Transferir
+    en: Transfer
+  porque:
+    es: Transferir es que otro asuma el coste.
+    en: Transferring is having someone else bear the cost.
+- texto:
+    es: Reducir
+    en: Reduce
+  correcta: true
+  porque:
+    es: Baja el impacto.
+    en: It lowers the impact.
+- texto:
+    es: Aceptar
+    en: Accept
+  porque:
+    es: Aceptar es asumirlo a sabiendas.
+    en: Accepting is knowingly taking it on.
+pistas:
+- es: ¿Lo elimina, lo baja, lo pasa a otro o lo asume?
+  en: Does it remove it, lower it, pass it on or take it on?
+explicacion:
+  es: Las cuatro respuestas son evitar, reducir, transferir y aceptar. Ver [[tratamiento-del-riesgo|tratamiento
+    del riesgo]].
+  en: The four responses are avoid, reduce, transfer and accept. See [[tratamiento-del-riesgo|risk treatment]].

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- activo-amenaza-y-vulnerabilidad
+enunciado:
+  es: Al estudiar un posible ataque a una tienda en línea, ¿qué es que todos compartan la clave "1234"?
+  en: When studying a possible attack on an online shop, what is everyone sharing the password "1234"?
+opciones:
+- texto:
+    es: Activo
+    en: Asset
+  porque:
+    es: 'Activo: lo que tiene valor.'
+    en: 'Asset: what has value.'
+- texto:
+    es: Amenaza
+    en: Threat
+  porque:
+    es: 'Amenaza: lo que puede causar el daño.'
+    en: 'Threat: what may cause harm.'
+- texto:
+    es: Impacto
+    en: Impact
+  porque:
+    es: 'Impacto: el daño que produce.'
+    en: 'Impact: the harm it causes.'
+- texto:
+    es: Vulnerabilidad
+    en: Vulnerability
+  correcta: true
+  porque:
+    es: Es una debilidad propia.
+    en: It is an internal weakness.
+pistas:
+- es: ¿Es lo valioso, lo que ataca, la debilidad o el daño?
+  en: Is it what is valuable, what attacks, the weakness or the harm?
+explicacion:
+  es: Hay riesgo cuando una amenaza puede aprovechar una vulnerabilidad. Ver [[activo-amenaza-y-vulnerabilidad|activo,
+    amenaza y vulnerabilidad]].
+  en: There is risk when a threat can exploit a vulnerability. See [[activo-amenaza-y-vulnerabilidad|asset,
+    threat and vulnerability]].
