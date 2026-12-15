@@ -1,0 +1,14 @@
+nombre: { es: "Tasa interna de rentabilidad (TIR)", en: "Internal rate of return (IRR)" }
+tipo: metodo
+definicion:
+  es: 'La rentabilidad anual que da una inversión: la tasa de descuento con la que su VAN vale cero. Se acepta la inversión si la TIR supera la tasa mínima que exige la empresa, normalmente lo que le cuesta el dinero.'
+  en: 'The annual return an investment gives: the discount rate at which its NPV is zero. The investment is accepted if the IRR exceeds the minimum rate the business requires, usually what money costs it.'
+formula: '$0 = -A + \dfrac{F_1}{1 + \text{TIR}} + \dfrac{F_2}{(1 + \text{TIR})^2} + \cdots + \dfrac{F_n}{(1 + \text{TIR})^n}$'
+ejemplo:
+  es: 'Invertir $1000$ € para cobrar $1210$ € a los dos años: $(1 + \text{TIR})^2 = 1{,}21$, así que $\text{TIR} = 10\ \%$.'
+  en: 'Investing $1000$ € to receive $1210$ € after two years: $(1 + \text{IRR})^2 = 1{,}21$, so $\text{IRR} = 10\ \%$.'
+alias: { es: ["TIR", "tasa interna de retorno", "tipo de rendimiento interno"], en: ["IRR", "TIR", "internal rate of return"] }
+relacionados: [valor-actual-neto, valor-del-dinero-en-el-tiempo]
+errores:
+  - es: 'Elegir siempre el proyecto de mayor TIR: es un porcentaje y no dice cuánto dinero se gana. Un proyecto pequeño puede tener una TIR altísima y un VAN muy bajo.'
+    en: 'Always choosing the project with the highest IRR: it is a percentage and does not say how much money is earned. A small project may have a very high IRR and a very low NPV.'

@@ -1,0 +1,14 @@
+nombre: { es: "Índice de rentabilidad", en: "Profitability index" }
+tipo: metodo
+definicion:
+  es: 'El VAN que se obtiene por cada euro invertido. Sirve para ordenar proyectos de tamaños distintos cuando no hay dinero para hacerlos todos.'
+  en: 'The NPV obtained for each euro invested. It is used to rank projects of different sizes when there is not enough money to do them all.'
+formula: '$\text{IR} = \dfrac{\text{VAN}}{\text{desembolso inicial}}$'
+ejemplo:
+  es: 'Un VAN de $1500$ € con una inversión de $20\,000$ € da un índice de $0{,}075$: $7{,}5$ céntimos por euro invertido.'
+  en: 'An NPV of $1500$ € on an investment of $20\,000$ € gives an index of $0{,}075$: $7{,}5$ cents per euro invested.'
+alias: { es: ["IR", "índice de rentabilidad neto", "índice de rentabilidad bruto"], en: ["PI", "net profitability index", "gross profitability index"] }
+relacionados: [valor-actual-neto, tasa-interna-de-rentabilidad]
+errores:
+  - es: 'Mezclar las dos versiones: la neta divide el VAN y se acepta si es mayor que $0$; la bruta divide los flujos actualizados y se acepta si es mayor que $1$.'
+    en: 'Mixing the two versions: the net one divides the NPV and is accepted if greater than $0$; the gross one divides the discounted cash flows and is accepted if greater than $1$.'

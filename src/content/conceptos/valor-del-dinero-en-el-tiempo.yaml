@@ -1,0 +1,16 @@
+nombre: { es: "Valor del dinero en el tiempo", en: "Time value of money" }
+tipo: regla
+definicion:
+  es: 'Un euro de hoy vale más que un euro de mañana, porque el de hoy se puede invertir y crecer. Para comparar cantidades de fechas distintas, se llevan todas al presente: se actualizan o descuentan, dividiendo entre $(1 + k)$ una vez por cada año, donde $k$ es la tasa de descuento.'
+  en: 'A euro today is worth more than a euro tomorrow, because today''s can be invested and grow. To compare amounts from different dates, they are all brought to the present: they are discounted, dividing by $(1 + k)$ once for each year, where $k$ is the discount rate.'
+formula: '$V_0 = \dfrac{V_n}{(1 + k)^n}$'
+ejemplo:
+  es: 'Con una tasa del $10\ \%$, cobrar $1210$ € dentro de dos años equivale a tener hoy $\dfrac{1210}{1{,}1^2} = 1000$ €.'
+  en: 'At a rate of $10\ \%$, receiving $1210$ € in two years is equivalent to having $\dfrac{1210}{1{,}1^2} = 1000$ € today.'
+alias: { es: ["actualizar", "actualización", "descontar", "tasa de descuento", "tasa de actualización", "valor actual", "coste del capital", "interés compuesto"], en: ["discounting", "discount rate", "present value", "cost of capital", "compound interest"] }
+relacionados: [valor-actual-neto, flujo-de-caja]
+errores:
+  - es: 'Sumar cantidades de años distintos sin actualizarlas, como si un euro valiera lo mismo en cualquier momento.'
+    en: 'Adding amounts from different years without discounting them, as if a euro were worth the same at any time.'
+  - es: 'Escribir la tasa como $10$ en vez de $0{,}1$ en la fórmula.'
+    en: 'Writing the rate as $10$ instead of $0{,}1$ in the formula.'

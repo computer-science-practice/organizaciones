@@ -1,0 +1,13 @@
+nombre: { es: "Inversión", en: "Investment" }
+tipo: definicion
+definicion:
+  es: 'Gastar dinero hoy para conseguir más dinero en el futuro. Se renuncia a algo seguro y presente, el desembolso inicial, a cambio de cobros futuros que no son del todo seguros.'
+  en: 'Spending money today to obtain more money in the future. Something certain and present, the initial outlay, is given up in exchange for future receipts that are not entirely certain.'
+ejemplo:
+  es: 'Una tienda compra un horno por $20\,000$ € porque espera ganar con él $6000$ € más cada año durante cinco años.'
+  en: 'A shop buys an oven for $20\,000$ € because it expects to earn $6000$ € more each year with it for five years.'
+alias: { es: ["inversiones", "desembolso inicial", "inversión de renovación", "inversión de expansión", "inversión estratégica", "proyecto de inversión"], en: ["investments", "initial outlay", "replacement investment", "expansion investment", "strategic investment", "investment project"] }
+relacionados: [flujo-de-caja, fuentes-de-financiacion]
+errores:
+  - es: 'Llamar inversión a cualquier gasto: la factura de la luz es un gasto del día a día; una inversión da resultados durante varios años.'
+    en: 'Calling any expense an investment: the electricity bill is a day-to-day expense; an investment gives results over several years.'

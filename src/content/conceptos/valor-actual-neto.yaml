@@ -1,0 +1,16 @@
+nombre: { es: "Valor actual neto (VAN)", en: "Net present value (NPV)" }
+tipo: metodo
+definicion:
+  es: 'Lo que gana una inversión en euros de hoy: la suma de sus flujos de caja actualizados menos el desembolso inicial. Si es positivo, la inversión conviene, porque rinde más que la tasa de descuento; si es negativo, no. Entre varias, se prefiere la de mayor VAN.'
+  en: 'What an investment gains in today''s euros: the sum of its discounted cash flows minus the initial outlay. If positive, the investment is worthwhile, because it yields more than the discount rate; if negative, it is not. Among several, the one with the highest NPV is preferred.'
+formula: '$\text{VAN} = -A + \dfrac{F_1}{1 + k} + \dfrac{F_2}{(1 + k)^2} + \cdots + \dfrac{F_n}{(1 + k)^n}$'
+ejemplo:
+  es: 'Invertir $10\,000$ € para cobrar $5500$ € el primer año y $6050$ € el segundo, con $k = 10\ \%$: $\text{VAN} = -10\,000 + 5000 + 5000 = 0$ €. Rinde justo el $10\ \%$.'
+  en: 'Investing $10\,000$ € to receive $5500$ € in the first year and $6050$ € in the second, with $k = 10\ \%$: $\text{NPV} = -10\,000 + 5000 + 5000 = 0$ €. It yields exactly $10\ \%$.'
+alias: { es: ["VAN", "valor actual neto", "valor capital", "métodos dinámicos"], en: ["NPV", "VAN", "net present value", "dynamic methods"] }
+relacionados: [valor-del-dinero-en-el-tiempo, tasa-interna-de-rentabilidad, flujo-de-caja]
+errores:
+  - es: 'Actualizar el desembolso inicial: se paga hoy, así que no se divide entre nada.'
+    en: 'Discounting the initial outlay: it is paid today, so it is not divided by anything.'
+  - es: 'Pensar que un VAN de cero significa no ganar nada: significa ganar justo la tasa de descuento.'
+    en: 'Thinking that an NPV of zero means earning nothing: it means earning exactly the discount rate.'

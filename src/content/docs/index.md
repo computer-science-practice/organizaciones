@@ -34,7 +34,7 @@ Los temas se publican uno a uno, por bloques.
 
 6. [Patrimonio y cuentas anuales](temario/tema-6/) · [resumen](resumen/tema-6/)
 7. [Análisis financiero](temario/tema-7/) · [resumen](resumen/tema-7/)
-8. Análisis de inversiones
+8. [Análisis de inversiones](temario/tema-8/) · [resumen](resumen/tema-8/)
 9. La economía y la empresa
 
 ### Responsabilidad y emprendimiento

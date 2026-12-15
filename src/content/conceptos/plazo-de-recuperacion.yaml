@@ -1,0 +1,14 @@
+nombre: { es: "Plazo de recuperación", en: "Payback period" }
+tipo: metodo
+definicion:
+  es: 'El tiempo que tarda una inversión en devolver el dinero puesto. Se suman los flujos de caja año a año hasta igualar el desembolso inicial. Entre varias inversiones, este método prefiere la de plazo más corto.'
+  en: 'The time an investment takes to return the money put in. Cash flows are added up year by year until they equal the initial outlay. Among several investments, this method prefers the one with the shortest period.'
+formula: '$\text{Con flujos iguales: } \text{plazo} = \dfrac{\text{desembolso inicial}}{\text{flujo de caja anual}}$'
+ejemplo:
+  es: 'Una inversión de $20\,000$ € que da $5000$ € al año se recupera en $4$ años.'
+  en: 'An investment of $20\,000$ € that gives $5000$ € a year is recovered in $4$ years.'
+alias: { es: ["payback", "pay-back", "plazo de retorno", "periodo de recuperación"], en: ["payback", "pay-back period", "recovery period"] }
+relacionados: [inversion, flujo-de-caja, valor-actual-neto]
+errores:
+  - es: 'Olvidar lo que el método no ve: no cuenta los flujos posteriores a la recuperación ni que el dinero de mañana vale menos que el de hoy.'
+    en: 'Forgetting what the method does not see: it ignores the cash flows after recovery and the fact that tomorrow''s money is worth less than today''s.'

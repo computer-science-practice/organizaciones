@@ -1,0 +1,14 @@
+nombre: { es: "Tasa de rentabilidad contable y tasa de ahorro de costes", en: "Accounting rate of return and cost saving rate" }
+tipo: metodo
+definicion:
+  es: 'Dos porcentajes sencillos para valorar una inversión. La tasa de rentabilidad contable divide el beneficio medio anual entre lo invertido; la de ahorro de costes divide lo que se ahorra al año entre la inversión neta, y se usa al sustituir un equipo por otro. Se acepta si superan el mínimo que exige la empresa.'
+  en: 'Two simple percentages for assessing an investment. The accounting rate of return divides average annual profit by the amount invested; the cost saving rate divides the annual saving by the net investment, and is used when replacing equipment. The investment is accepted if they exceed the minimum the business requires.'
+formula: '$\text{TRC} = \dfrac{\text{beneficio medio anual}}{\text{inversión}} \cdot 100 \qquad \text{TAC} = \dfrac{\text{ahorro anual de costes}}{\text{inversión neta}} \cdot 100$'
+ejemplo:
+  es: 'Una máquina nueva cuesta $9000$ €, la vieja se vende por $1000$ € y se ahorran $1200$ € al año: $\text{TAC} = \dfrac{1200}{8000} \cdot 100 = 15\ \%$.'
+  en: 'A new machine costs $9000$ €, the old one is sold for $1000$ € and $1200$ € a year is saved: $\text{TAC} = \dfrac{1200}{8000} \cdot 100 = 15\ \%$.'
+alias: { es: ["TRC", "TAC", "tasa de rentabilidad contable", "tasa de ahorro de costes", "métodos estáticos"], en: ["ARR", "accounting rate of return", "cost saving rate", "static methods"] }
+relacionados: [plazo-de-recuperacion, inversion]
+errores:
+  - es: 'Olvidar restar lo que se obtiene al vender el equipo viejo: la inversión neta es lo que cuesta el nuevo menos esa cantidad.'
+    en: 'Forgetting to subtract what is obtained by selling the old equipment: the net investment is the cost of the new one minus that amount.'

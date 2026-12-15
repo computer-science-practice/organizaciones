@@ -1,0 +1,306 @@
+---
+title: 'Tema 8. Análisis de inversiones'
+description: Qué es una inversión, los flujos de caja, el plazo de recuperación, las tasas contables, el valor del dinero en el tiempo, el VAN, la TIR y el índice de rentabilidad, y cómo comparar proyectos.
+sidebar:
+  label: '8. Análisis de inversiones'
+  order: 8
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Cambiar los servidores, desarrollar una aplicación nueva, abrir una oficina: casi nunca hay dinero
+para todo, y hay que elegir. Este tema explica cómo comparar inversiones con números. El ejemplo
+que se usa es una decisión de Nube Clara: tiene $20\,000$ € y dos proyectos posibles.
+
+## Qué es una inversión
+
+<Explica concepto="inversion">
+
+**Invertir** es gastar dinero hoy para conseguir más dinero en el futuro. Se paga un **desembolso
+inicial**, seguro y presente, a cambio de cobros futuros que no son del todo seguros.
+
+Según su objetivo, se distinguen:
+
+| Tipo | Para qué | Ejemplo |
+|---|---|---|
+| **Renovación** | Sustituir lo que se ha gastado | Cambiar un portátil averiado por otro igual |
+| **Modernización** | Hacer lo mismo con menos coste o más calidad | Automatizar las pruebas de una aplicación |
+| **Expansión** | Producir más o vender productos nuevos | Desarrollar una aplicación nueva |
+| **Estratégica** | Reducir riesgos o mejorar a largo plazo | Formación, investigación, seguridad |
+
+También importa cómo se relacionan entre ellas. Dos inversiones pueden ser **independientes** (se
+pueden hacer las dos), **sustitutivas** (o una o la otra: dos programas de facturación) o
+**complementarias** (una necesita a la otra: los servidores y la aplicación que corre en ellos).
+
+</Explica>
+
+## Los flujos de caja
+
+<Explica concepto="flujo-de-caja">
+
+Para valorar una inversión se calcula su **flujo de caja** de cada año: los cobros que produce menos
+los pagos que exige.
+
+$$
+F_t = \text{cobros}_t - \text{pagos}_t
+$$
+
+Se usan cobros y pagos, no ingresos y gastos, porque lo que cuenta es cuándo hay dinero de verdad.
+Si solo se conoce el beneficio, se le suma la amortización, que se restó sin ser un pago:
+
+$$
+\text{flujo de caja} \approx \text{beneficio neto} + \text{amortización}
+$$
+
+Una inversión se resume en una línea: el desembolso inicial $A$, con signo menos, y los flujos de
+cada año.
+
+**Ejemplo.** Los dos proyectos de Nube Clara, en euros:
+
+| Proyecto | Año 0 | Año 1 | Año 2 | Año 3 |
+|---|---:|---:|---:|---:|
+| **A.** Adaptar su aplicación para restaurantes | −20 000 | 12 000 | 9 000 | 3 000 |
+| **B.** Crear una aplicación nueva de reservas | −20 000 | 4 000 | 9 000 | 14 000 |
+
+El proyecto A da dinero pronto, pero se agota. El B tarda en arrancar y acaba dando más.
+
+</Explica>
+
+## Los métodos estáticos
+
+Los métodos **estáticos** son los más sencillos: no tienen en cuenta **cuándo** llega cada euro.
+Sirven para una primera criba o para inversiones pequeñas.
+
+<Explica concepto="plazo-de-recuperacion">
+
+### El plazo de recuperación
+
+El **plazo de recuperación** (en inglés, *payback*) es el tiempo que se tarda en recuperar lo
+invertido. Si todos los flujos son iguales:
+
+$$
+\text{plazo} = \frac{\text{desembolso inicial}}{\text{flujo de caja anual}}
+$$
+
+Si son distintos, se van sumando hasta llegar al desembolso.
+
+**Ejemplo.** En Nube Clara:
+
+- **Proyecto A:** tras el primer año quedan por recuperar $20\,000 - 12\,000 = 8000$ €. El segundo año
+  entran $9000$ €, así que hace falta $\dfrac{8000}{9000} \approx 0{,}89$ de ese año. Plazo:
+  $1{,}89$ años.
+- **Proyecto B:** tras dos años se han recuperado $4000 + 9000 = 13\,000$ € y faltan $7000$ €. El
+  tercer año entran $14\,000$ €: hace falta $\dfrac{7000}{14\,000} = 0{,}5$. Plazo: $2{,}5$ años.
+
+Según este método, **A es mejor**. Pero tiene dos defectos: no mira lo que pasa **después** de
+recuperar el dinero (el tercer año, B da $14\,000$ € y A solo $3000$ €) y trata igual un euro del
+primer año que uno del tercero.
+
+</Explica>
+
+<Explica concepto="tasas-contables-de-inversion">
+
+### Las tasas contables
+
+La **tasa de rentabilidad contable** (TRC) compara el beneficio medio de cada año con lo invertido.
+La **tasa de ahorro de costes** (TAC) se usa cuando la inversión no trae más ventas, sino menos
+gastos, como al sustituir un equipo:
+
+$$
+\text{TRC} = \frac{\text{beneficio medio anual}}{\text{inversión}} \cdot 100 \qquad
+\text{TAC} = \frac{\text{ahorro anual de costes}}{\text{inversión neta}} \cdot 100
+$$
+
+La **inversión neta** es lo que cuesta el equipo nuevo menos lo que se obtiene por el viejo. Las dos
+tasas se comparan con el mínimo que exige la empresa.
+
+**Ejemplo.** Nube Clara estudia cambiar su sistema de copias de seguridad. El nuevo cuesta $4500$ €
+y el viejo se puede vender por $500$ €. Los costes anuales bajarían de $2100$ € a $1500$ €:
+
+$$
+\text{TAC} = \frac{2100 - 1500}{4500 - 500} \cdot 100 = \frac{600}{4000} \cdot 100 = 15\ \%
+$$
+
+Si la empresa exige al menos un $12\ \%$, se acepta.
+
+</Explica>
+
+## El valor del dinero en el tiempo
+
+<Explica concepto="valor-del-dinero-en-el-tiempo">
+
+¿Prefieres $1000$ € hoy o dentro de un año? Hoy, y no solo por impaciencia: los de hoy se pueden
+invertir. Al $10\ \%$, en un año serían $1100$ €, y en dos, $1000 \cdot 1{,}1^2 = 1210$ €. En general:
+
+$$
+V_n = V_0 \cdot (1 + k)^n
+$$
+
+Al revés, para saber cuánto vale hoy una cantidad futura, se divide. Es **actualizar** o
+**descontar**:
+
+$$
+V_0 = \frac{V_n}{(1 + k)^n}
+$$
+
+**Ejemplo.** Con $k = 10\ \%$, cobrar $1210$ € dentro de dos años equivale a tener hoy
+$\dfrac{1210}{1{,}1^2} = 1000$ €.
+
+La **tasa de descuento** $k$ es lo mínimo que la empresa exige a su dinero. Suele tomarse de lo que
+le cuesta conseguirlo (los intereses de un préstamo, lo que esperan los socios) o de lo que ganaría
+con otra inversión parecida. Cuanto más arriesgado es el proyecto, más alta se pone.
+
+</Explica>
+
+## El valor actual neto (VAN)
+
+<Explica concepto="valor-actual-neto">
+
+El **valor actual neto** lleva todos los flujos al presente, los suma y resta el desembolso inicial:
+
+$$
+\text{VAN} = -A + \frac{F_1}{1 + k} + \frac{F_2}{(1 + k)^2} + \cdots + \frac{F_n}{(1 + k)^n}
+$$
+
+Es lo que gana la inversión, en euros de hoy, por encima de la tasa exigida:
+
+- $\text{VAN} > 0$: se acepta. Rinde más que $k$.
+- $\text{VAN} = 0$: es indiferente. Rinde justo $k$.
+- $\text{VAN} < 0$: se rechaza. Rinde menos que $k$.
+
+Entre varios proyectos, se prefiere el de **mayor VAN**.
+
+**Ejemplo.** Nube Clara exige un $10\ \%$:
+
+$$
+\text{VAN}_A = -20\,000 + \frac{12\,000}{1{,}1} + \frac{9000}{1{,}1^2} + \frac{3000}{1{,}1^3}
+$$
+
+$$
+= -20\,000 + 10\,909{,}09 + 7438{,}02 + 2253{,}94 = 601{,}05 \text{ €}
+$$
+
+$$
+\text{VAN}_B = -20\,000 + \frac{4000}{1{,}1} + \frac{9000}{1{,}1^2} + \frac{14\,000}{1{,}1^3}
+$$
+
+$$
+= -20\,000 + 3636{,}36 + 7438{,}02 + 10\,518{,}41 = 1592{,}79 \text{ €}
+$$
+
+Los dos convienen, pero **B es mejor**: lo contrario de lo que decía el plazo de recuperación, que no
+miraba los $14\,000$ € del tercer año.
+
+El VAN depende de $k$: cuanto más alta es la tasa, menos valen los cobros lejanos y más baja el VAN.
+Con $k = 13\ \%$, el proyecto A tendría un VAN de $-253{,}06$ € y ya no interesaría.
+
+</Explica>
+
+## La tasa interna de rentabilidad (TIR)
+
+<Explica concepto="tasa-interna-de-rentabilidad">
+
+El VAN da euros; la **tasa interna de rentabilidad** da un porcentaje: la rentabilidad anual del
+proyecto. Es la tasa con la que el VAN vale exactamente **cero**:
+
+$$
+0 = -A + \frac{F_1}{1 + \text{TIR}} + \frac{F_2}{(1 + \text{TIR})^2} + \cdots + \frac{F_n}{(1 + \text{TIR})^n}
+$$
+
+Se acepta si $\text{TIR} > k$ y se rechaza si $\text{TIR} < k$.
+
+**Con uno o dos años se puede despejar.** Por ejemplo, se invierten $10\,000$ € y se cobran
+$6000$ € el primer año y $7200$ € el segundo. Con $x = 1 + \text{TIR}$:
+
+$$
+-10\,000 + \frac{6000}{x} + \frac{7200}{x^2} = 0 \;\Rightarrow\; 10\,000x^2 - 6000x - 7200 = 0
+$$
+
+$$
+x = \frac{6000 \pm \sqrt{6000^2 + 4 \cdot 10\,000 \cdot 7200}}{2 \cdot 10\,000} = \frac{6000 \pm 18\,000}{20\,000}
+$$
+
+La solución positiva es $x = 1{,}2$, así que $\text{TIR} = 20\ \%$.
+
+**Con más años se busca por tanteo**, o con una hoja de cálculo (función `TIR`). Se prueba una tasa:
+si el VAN sale positivo, se sube; si sale negativo, se baja.
+
+**Ejemplo.** Los VAN de los dos proyectos con varias tasas, en euros:
+
+| Tasa | $10\ \%$ | $12\ \%$ | $13\ \%$ | $14\ \%$ |
+|---|---:|---:|---:|---:|
+| **VAN de A** | 601,05 | 24,37 | −253,06 | −523,56 |
+| **VAN de B** | 1 592,79 | 711,10 | 290,85 | −116,42 |
+
+El VAN de A cambia de signo entre el $12\ \%$ y el $13\ \%$: su TIR es del $12{,}09\ \%$. El de B,
+entre el $13\ \%$ y el $14\ \%$: su TIR es del $13{,}71\ \%$. Las dos superan el $10\ \%$ exigido, y
+la de B es mayor.
+
+</Explica>
+
+## Cómo comparar proyectos
+
+Los métodos de este tema, aplicados a Nube Clara:
+
+| Método | Proyecto A | Proyecto B | Prefiere |
+|---|---:|---:|---|
+| Plazo de recuperación | 1,89 años | 2,5 años | A |
+| VAN al $10\ \%$ | 601,05 € | 1 592,79 € | B |
+| TIR | 12,09 % | 13,71 % | B |
+
+Aquí VAN y TIR coinciden, pero no siempre ocurre. Con $k = 10\ \%$, compara estos dos proyectos de
+un año:
+
+| Proyecto | Inversión | Cobro al año | VAN | TIR |
+|---|---:|---:|---:|---:|
+| Pequeño | 1 000 € | 1 500 € | 363,64 € | 50 % |
+| Grande | 10 000 € | 12 500 € | 1 363,64 € | 25 % |
+
+El pequeño rinde más por cada euro; el grande deja más dinero. Si hay que elegir **uno** y hay dinero
+para cualquiera de los dos, manda el **VAN**: el objetivo es ganar más euros, no un porcentaje más
+alto.
+
+<Explica concepto="indice-de-rentabilidad">
+
+### El índice de rentabilidad
+
+Cuando **no hay dinero para todos** los proyectos buenos, interesa saber cuál aprovecha mejor cada
+euro. El **índice de rentabilidad** es el VAN por euro invertido:
+
+$$
+\text{IR} = \frac{\text{VAN}}{\text{desembolso inicial}}
+$$
+
+**Ejemplo.** El proyecto B de Nube Clara tiene un índice de $\dfrac{1592{,}79}{20\,000} \approx 0{,}08$:
+gana $8$ céntimos de hoy por cada euro. El A, $\dfrac{601{,}05}{20\,000} \approx 0{,}03$.
+
+Se ordenan los proyectos de mayor a menor índice y se hacen hasta agotar el presupuesto. Algunos
+manuales usan la versión **bruta**, $\dfrac{\text{VAN} + A}{A}$, que siempre vale uno más: en ella, el
+límite para aceptar es $1$ en lugar de $0$.
+
+</Explica>
+
+### Lo que los números no dicen
+
+Estos métodos ayudan a decidir, pero no deciden solos:
+
+- **Los flujos son previsiones.** Conviene repetir el cálculo con un caso malo y uno bueno. Si el VAN
+  solo es positivo en el caso bueno, el proyecto es arriesgado.
+- **No todo se mide en euros**: la imagen de la empresa, lo que aprende el equipo o cumplir una ley
+  también cuentan.
+- **La liquidez manda.** Un proyecto con un VAN excelente no sirve si la empresa se queda sin dinero
+  antes de que empiece a dar frutos. Ahí el plazo de recuperación vuelve a ser útil.
+
+## Para practicar
+
+- Una inversión de $30\,000$ € da $8000$ € al año durante $5$ años. ¿Cuál es su plazo de
+  recuperación?
+- Calcula el VAN, con $k = 8\ \%$, de invertir $12\,000$ € para cobrar $5000$ € al año durante tres
+  años. ¿Conviene?
+- Calcula la TIR de invertir $5000$ € hoy para cobrar $6050$ € dentro de dos años.
+- Un proyecto tiene una TIR del $9\ \%$ y la empresa exige un $11\ \%$. ¿Su VAN, calculado al
+  $11\ \%$, es positivo o negativo? Responde sin hacer cuentas.
+- Una empresa tiene $50\,000$ € y tres proyectos independientes: uno de $30\,000$ € con un VAN de
+  $6000$ €, otro de $20\,000$ € con un VAN de $5000$ € y otro de $30\,000$ € con un VAN de $3000$ €.
+  ¿Cuáles elige?
+- ¿Por qué el plazo de recuperación puede llevar a elegir el peor proyecto?

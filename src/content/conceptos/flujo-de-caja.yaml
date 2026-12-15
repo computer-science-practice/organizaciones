@@ -1,0 +1,14 @@
+nombre: { es: "Flujo de caja", en: "Cash flow" }
+tipo: definicion
+definicion:
+  es: 'El dinero que entra menos el que sale en un periodo. En una inversión, el flujo de caja de cada año son los cobros que produce menos los pagos que exige.'
+  en: 'The money that comes in minus the money that goes out over a period. In an investment, each year''s cash flow is the receipts it produces minus the payments it requires.'
+formula: '$F_t = \text{cobros}_t - \text{pagos}_t$'
+ejemplo:
+  es: 'Una aplicación que cobra $15\,000$ € al año en suscripciones y cuesta $6000$ € al año en servidores y soporte tiene un flujo de caja anual de $9000$ €.'
+  en: 'An app that takes in $15\,000$ € a year in subscriptions and costs $6000$ € a year in servers and support has an annual cash flow of $9000$ €.'
+alias: { es: ["flujos de caja", "cash flow", "flujo neto", "cuasirrenta"], en: ["cash flows", "net cash flow"] }
+relacionados: [inversion, presupuesto-de-tesoreria, amortizacion]
+errores:
+  - es: 'Usar el beneficio en lugar del flujo de caja: el beneficio resta la amortización, que no es un pago. Para pasar de uno a otro, se le suma.'
+    en: 'Using profit instead of cash flow: profit subtracts depreciation, which is not a payment. To go from one to the other, it is added back.'

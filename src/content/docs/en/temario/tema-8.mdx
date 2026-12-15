@@ -1,0 +1,309 @@
+---
+title: 'Topic 8. Investment appraisal'
+description: What an investment is, cash flows, the payback period, accounting rates, the time value of money, NPV, IRR and the profitability index, and how to compare projects.
+sidebar:
+  label: '8. Investment appraisal'
+  order: 8
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Replacing the servers, developing a new app, opening an office: there is hardly ever money for
+everything, and a choice has to be made. This topic explains how to compare investments with
+numbers. The example used is a decision Nube Clara has to make: it has $20\,000$ € and two possible
+projects.
+
+## What an investment is
+
+<Explica concepto="inversion">
+
+**Investing** is spending money today to obtain more money in the future. An **initial outlay**,
+certain and present, is paid in exchange for future receipts that are not entirely certain.
+
+By purpose, we distinguish:
+
+| Type | What for | Example |
+|---|---|---|
+| **Replacement** | Replacing what has worn out | Swapping a broken laptop for the same model |
+| **Modernisation** | Doing the same at lower cost or higher quality | Automating an app's tests |
+| **Expansion** | Producing more or selling new products | Developing a new app |
+| **Strategic** | Reducing risk or improving in the long term | Training, research, security |
+
+How they relate to each other matters too. Two investments can be **independent** (both can be
+done), **mutually exclusive** (one or the other: two invoicing programs) or **complementary** (one
+needs the other: the servers and the app that runs on them).
+
+</Explica>
+
+## Cash flows
+
+<Explica concepto="flujo-de-caja">
+
+To assess an investment, its **cash flow** for each year is calculated: the receipts it produces
+minus the payments it requires.
+
+$$
+F_t = \text{receipts}_t - \text{payments}_t
+$$
+
+Receipts and payments are used, not income and expenses, because what counts is when there really is
+money. If only the profit is known, depreciation is added back, since it was subtracted without being
+a payment:
+
+$$
+\text{cash flow} \approx \text{net profit} + \text{depreciation}
+$$
+
+An investment is summed up in one line: the initial outlay $A$, with a minus sign, and the cash flows
+of each year.
+
+**Example.** Nube Clara's two projects, in euros:
+
+| Project | Year 0 | Year 1 | Year 2 | Year 3 |
+|---|---:|---:|---:|---:|
+| **A.** Adapt its app for restaurants | −20 000 | 12 000 | 9 000 | 3 000 |
+| **B.** Create a new booking app | −20 000 | 4 000 | 9 000 | 14 000 |
+
+Project A brings in money early but runs dry. B takes time to get going and ends up giving more.
+
+</Explica>
+
+## Static methods
+
+**Static** methods are the simplest: they do not take into account **when** each euro arrives. They
+are useful for a first screening or for small investments.
+
+<Explica concepto="plazo-de-recuperacion">
+
+### The payback period
+
+The **payback period** is the time it takes to recover what was invested. If all the cash flows are
+equal:
+
+$$
+\text{payback} = \frac{\text{initial outlay}}{\text{annual cash flow}}
+$$
+
+If they differ, they are added up until the outlay is reached.
+
+**Example.** At Nube Clara:
+
+- **Project A:** after the first year there is $20\,000 - 12\,000 = 8000$ € left to recover. In the
+  second year $9000$ € comes in, so $\dfrac{8000}{9000} \approx 0{,}89$ of that year is needed.
+  Payback: $1{,}89$ years.
+- **Project B:** after two years $4000 + 9000 = 13\,000$ € has been recovered and $7000$ € is
+  missing. In the third year $14\,000$ € comes in: $\dfrac{7000}{14\,000} = 0{,}5$ is needed.
+  Payback: $2{,}5$ years.
+
+According to this method, **A is better**. But it has two flaws: it does not look at what happens
+**after** the money is recovered (in the third year B gives $14\,000$ € and A only $3000$ €), and it
+treats a euro from the first year the same as one from the third.
+
+</Explica>
+
+<Explica concepto="tasas-contables-de-inversion">
+
+### Accounting rates
+
+The **accounting rate of return** (in Spain, TRC) compares the average annual profit with the amount
+invested. The **cost saving rate** (TAC) is used when the investment does not bring more sales but
+lower expenses, as when replacing equipment:
+
+$$
+\text{TRC} = \frac{\text{average annual profit}}{\text{investment}} \cdot 100 \qquad
+\text{TAC} = \frac{\text{annual cost saving}}{\text{net investment}} \cdot 100
+$$
+
+The **net investment** is the cost of the new equipment minus what is obtained for the old one. Both
+rates are compared with the minimum the business requires.
+
+**Example.** Nube Clara considers replacing its backup system. The new one costs $4500$ € and the old
+one can be sold for $500$ €. Annual costs would fall from $2100$ € to $1500$ €:
+
+$$
+\text{TAC} = \frac{2100 - 1500}{4500 - 500} \cdot 100 = \frac{600}{4000} \cdot 100 = 15\ \%
+$$
+
+If the business requires at least $12\ \%$, it is accepted.
+
+</Explica>
+
+## The time value of money
+
+<Explica concepto="valor-del-dinero-en-el-tiempo">
+
+Would you rather have $1000$ € today or in a year? Today, and not only out of impatience: today's
+money can be invested. At $10\ \%$, in one year it would be $1100$ €, and in two,
+$1000 \cdot 1{,}1^2 = 1210$ €. In general:
+
+$$
+V_n = V_0 \cdot (1 + k)^n
+$$
+
+The other way round, to find out what a future amount is worth today, you divide. This is
+**discounting**:
+
+$$
+V_0 = \frac{V_n}{(1 + k)^n}
+$$
+
+**Example.** With $k = 10\ \%$, receiving $1210$ € in two years is equivalent to having
+$\dfrac{1210}{1{,}1^2} = 1000$ € today.
+
+The **discount rate** $k$ is the minimum the business demands of its money. It is usually based on
+what it costs to obtain it (the interest on a loan, what the partners expect) or on what it would
+earn with a similar investment. The riskier the project, the higher it is set.
+
+</Explica>
+
+## Net present value (NPV)
+
+<Explica concepto="valor-actual-neto">
+
+**Net present value** (in Spain, VAN) brings all the cash flows to the present, adds them up and
+subtracts the initial outlay:
+
+$$
+\text{NPV} = -A + \frac{F_1}{1 + k} + \frac{F_2}{(1 + k)^2} + \cdots + \frac{F_n}{(1 + k)^n}
+$$
+
+It is what the investment gains, in today's euros, above the required rate:
+
+- $\text{NPV} > 0$: accept. It yields more than $k$.
+- $\text{NPV} = 0$: indifferent. It yields exactly $k$.
+- $\text{NPV} < 0$: reject. It yields less than $k$.
+
+Among several projects, the one with the **highest NPV** is preferred.
+
+**Example.** Nube Clara requires $10\ \%$:
+
+$$
+\text{NPV}_A = -20\,000 + \frac{12\,000}{1{,}1} + \frac{9000}{1{,}1^2} + \frac{3000}{1{,}1^3}
+$$
+
+$$
+= -20\,000 + 10\,909{,}09 + 7438{,}02 + 2253{,}94 = 601{,}05 \text{ €}
+$$
+
+$$
+\text{NPV}_B = -20\,000 + \frac{4000}{1{,}1} + \frac{9000}{1{,}1^2} + \frac{14\,000}{1{,}1^3}
+$$
+
+$$
+= -20\,000 + 3636{,}36 + 7438{,}02 + 10\,518{,}41 = 1592{,}79 \text{ €}
+$$
+
+Both are worthwhile, but **B is better**: the opposite of what the payback period said, as it did not
+look at the $14\,000$ € of the third year.
+
+NPV depends on $k$: the higher the rate, the less distant receipts are worth and the lower the NPV.
+With $k = 13\ \%$, project A would have an NPV of $-253{,}06$ € and would no longer be worthwhile.
+
+</Explica>
+
+## The internal rate of return (IRR)
+
+<Explica concepto="tasa-interna-de-rentabilidad">
+
+NPV gives euros; the **internal rate of return** (in Spain, TIR) gives a percentage: the project's
+annual return. It is the rate at which NPV is exactly **zero**:
+
+$$
+0 = -A + \frac{F_1}{1 + \text{IRR}} + \frac{F_2}{(1 + \text{IRR})^2} + \cdots + \frac{F_n}{(1 + \text{IRR})^n}
+$$
+
+Accept if $\text{IRR} > k$ and reject if $\text{IRR} < k$.
+
+**With one or two years it can be solved directly.** For example, $10\,000$ € is invested and
+$6000$ € is received in the first year and $7200$ € in the second. With $x = 1 + \text{IRR}$:
+
+$$
+-10\,000 + \frac{6000}{x} + \frac{7200}{x^2} = 0 \;\Rightarrow\; 10\,000x^2 - 6000x - 7200 = 0
+$$
+
+$$
+x = \frac{6000 \pm \sqrt{6000^2 + 4 \cdot 10\,000 \cdot 7200}}{2 \cdot 10\,000} = \frac{6000 \pm 18\,000}{20\,000}
+$$
+
+The positive solution is $x = 1{,}2$, so $\text{IRR} = 20\ \%$.
+
+**With more years it is found by trial and error**, or with a spreadsheet (the `IRR` function). Try a
+rate: if NPV comes out positive, raise it; if negative, lower it.
+
+**Example.** The NPVs of the two projects at several rates, in euros:
+
+| Rate | $10\ \%$ | $12\ \%$ | $13\ \%$ | $14\ \%$ |
+|---|---:|---:|---:|---:|
+| **NPV of A** | 601,05 | 24,37 | −253,06 | −523,56 |
+| **NPV of B** | 1 592,79 | 711,10 | 290,85 | −116,42 |
+
+The NPV of A changes sign between $12\ \%$ and $13\ \%$: its IRR is $12{,}09\ \%$. That of B, between
+$13\ \%$ and $14\ \%$: its IRR is $13{,}71\ \%$. Both exceed the required $10\ \%$, and B's is higher.
+
+</Explica>
+
+## How to compare projects
+
+The methods of this topic, applied to Nube Clara:
+
+| Method | Project A | Project B | Prefers |
+|---|---:|---:|---|
+| Payback period | 1,89 years | 2,5 years | A |
+| NPV at $10\ \%$ | 601,05 € | 1 592,79 € | B |
+| IRR | 12,09 % | 13,71 % | B |
+
+Here NPV and IRR agree, but that is not always the case. With $k = 10\ \%$, compare these two
+one-year projects:
+
+| Project | Investment | Receipt after a year | NPV | IRR |
+|---|---:|---:|---:|---:|
+| Small | 1 000 € | 1 500 € | 363,64 € | 50 % |
+| Large | 10 000 € | 12 500 € | 1 363,64 € | 25 % |
+
+The small one yields more per euro; the large one leaves more money. If **one** has to be chosen and
+there is money for either of them, **NPV** rules: the aim is to earn more euros, not a higher
+percentage.
+
+<Explica concepto="indice-de-rentabilidad">
+
+### The profitability index
+
+When **there is not enough money for all** the good projects, what matters is which one makes the most
+of each euro. The **profitability index** is the NPV per euro invested:
+
+$$
+\text{PI} = \frac{\text{NPV}}{\text{initial outlay}}
+$$
+
+**Example.** Nube Clara's project B has an index of $\dfrac{1592{,}79}{20\,000} \approx 0{,}08$: it
+gains $8$ of today's cents per euro. A, $\dfrac{601{,}05}{20\,000} \approx 0{,}03$.
+
+Projects are ranked from highest to lowest index and carried out until the budget runs out. Some
+textbooks use the **gross** version, $\dfrac{\text{NPV} + A}{A}$, which is always one more: with it, the
+limit for accepting is $1$ instead of $0$.
+
+</Explica>
+
+### What the numbers do not say
+
+These methods help to decide, but they do not decide on their own:
+
+- **Cash flows are forecasts.** It is worth repeating the calculation with a bad case and a good one.
+  If NPV is positive only in the good case, the project is risky.
+- **Not everything is measured in euros**: the business's image, what the team learns or complying
+  with a law also count.
+- **Liquidity rules.** A project with an excellent NPV is no use if the business runs out of money
+  before it starts to bear fruit. That is where the payback period becomes useful again.
+
+## Practice
+
+- An investment of $30\,000$ € gives $8000$ € a year for $5$ years. What is its payback period?
+- Calculate the NPV, with $k = 8\ \%$, of investing $12\,000$ € to receive $5000$ € a year for three
+  years. Is it worthwhile?
+- Calculate the IRR of investing $5000$ € today to receive $6050$ € in two years.
+- A project has an IRR of $9\ \%$ and the business requires $11\ \%$. Is its NPV, calculated at
+  $11\ \%$, positive or negative? Answer without doing any calculations.
+- A business has $50\,000$ € and three independent projects: one of $30\,000$ € with an NPV of
+  $6000$ €, another of $20\,000$ € with an NPV of $5000$ € and another of $30\,000$ € with an NPV of
+  $3000$ €. Which does it choose?
+- Why can the payback period lead to choosing the worst project?
