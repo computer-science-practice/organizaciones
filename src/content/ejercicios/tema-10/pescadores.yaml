@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dialogo-con-los-grupos-de-interes
+enunciado:
+  es: Una fábrica verterá agua caliente a un río. Aguas abajo hay unos pescadores sin ningún poder, que
+    aún no saben nada y por eso no muestran interés. El mapa de poder e interés dice "seguir de lejos".
+    ¿Qué añade la responsabilidad social?
+  en: A factory will discharge warm water into a river. Downstream there are some fishermen with no power,
+    who know nothing yet and so show no interest. The power and interest map says "monitor from a distance".
+    What does social responsibility add?
+opciones:
+- texto:
+    es: Que hay que avisarlos y escucharlos, porque les afecta mucho
+    en: That they must be told and listened to, because it affects them greatly
+  correcta: true
+  porque:
+    es: El mapa olvida a quien sufre las consecuencias sin tener poder.
+    en: The map forgets those who suffer the consequences without having power.
+- texto:
+    es: 'Nada: si no tienen poder, no son un grupo de interés'
+    en: 'Nothing: if they have no power, they are not stakeholders'
+  porque:
+    es: También lo es quien se ve afectado.
+    en: Anyone affected is a stakeholder too.
+- texto:
+    es: Que conviene esperar a que protesten para hablar con ellos
+    en: That it is best to wait for them to protest before talking to them
+  porque:
+    es: Su falta de interés viene de que nadie les ha informado.
+    en: Their lack of interest comes from nobody having informed them.
+- texto:
+    es: Que el mapa está mal hecho, porque tienen mucho poder
+    en: That the map is wrong, because they have a lot of power
+  porque:
+    es: 'No lo tienen: ese es justo el riesgo del mapa.'
+    en: 'They do not: that is precisely the risk of the map.'
+pistas:
+- es: Hay una tercera pregunta, además del poder y el interés.
+  en: There is a third question, besides power and interest.
+explicacion:
+  es: El mapa ayuda a ordenar el [[dialogo-con-los-grupos-de-interes|diálogo]], pero la responsabilidad
+    social obliga a mirar también cuánto le afecta a cada uno.
+  en: The map helps to organise [[dialogo-con-los-grupos-de-interes|dialogue]], but social responsibility
+    also requires looking at how much each group is affected.

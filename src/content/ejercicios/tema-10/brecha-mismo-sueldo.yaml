@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- brecha-salarial
+enunciado:
+  es: En una empresa, todo el equipo técnico cobra $20$ € por hora y todo el administrativo, $12$ €. Hay
+    $8$ hombres y $2$ mujeres técnicos, y $2$ hombres y $8$ mujeres administrativos, con la misma jornada.
+    ¿Cuál es la brecha salarial?
+  en: In a company, the whole technical team earns €$20$ an hour and the whole administrative team, €$12$.
+    There are $8$ men and $2$ women in the technical team, and $2$ men and $8$ women in the administrative
+    team, all with the same hours. What is the gender pay gap?
+opciones:
+- texto:
+    es: $0{,}0$ por ciento
+    en: $0{,}0$ per cent
+  porque:
+    es: En cada puesto se paga igual, pero la brecha compara las medias de todos.
+    en: Each job pays the same, but the gap compares the averages for everyone.
+- texto:
+    es: $26{,}1$ por ciento
+    en: $26{,}1$ per cent
+  correcta: true
+  porque:
+    es: Los hombres cobran de media 18,40 € y las mujeres, 13,60 €.
+    en: Men earn €18.40 on average and women, €13.60.
+- texto:
+    es: $35{,}3$ por ciento
+    en: $35{,}3$ per cent
+  porque:
+    es: Divide entre el salario de las mujeres.
+    en: It divides by the women's wage.
+- texto:
+    es: $40{,}0$ por ciento
+    en: $40{,}0$ per cent
+  porque:
+    es: Compara los sueldos de los dos equipos, no los de hombres y mujeres.
+    en: It compares the pay of the two teams, not that of men and women.
+pistas:
+- es: Calcula primero el salario medio de los diez hombres y el de las diez mujeres.
+  en: First work out the average wage of the ten men and of the ten women.
+explicacion:
+  es: 'Hombres: $\frac{8 \cdot 20 + 2 \cdot 12}{10} = 18{,}4$ €. Mujeres: $\frac{2 \cdot 20 + 8 \cdot
+    12}{10} = 13{,}6$ €. [[brecha-salarial|Brecha]]: $\frac{4{,}8}{18{,}4} \cdot 100 \approx 26{,}1\ \%$.
+    Nadie cobra distinto en el mismo puesto: la causa es la segregación.'
+  en: 'Men: $\frac{8 \cdot 20 + 2 \cdot 12}{10} =$ €$18{,}4$. Women: $\frac{2 \cdot 20 + 8 \cdot 12}{10}
+    =$ €$13{,}6$. [[brecha-salarial|Gap]]: $\frac{4{,}8}{18{,}4} \cdot 100 \approx 26{,}1\ \%$. Nobody
+    is paid differently in the same job: the cause is segregation.'

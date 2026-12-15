@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ecoetiquetas
+enunciado:
+  es: Una botella de un solo uso anuncia "tapón $100\ \%$ reciclable" y no dice que la botella no se puede
+    reciclar. El dato del tapón es cierto. ¿Qué se puede decir?
+  en: A single-use bottle advertises a "$100\ \%$ recyclable cap" and does not say that the bottle cannot
+    be recycled. The claim about the cap is true. What can be said?
+opciones:
+- texto:
+    es: Es una etiqueta de tipo III, porque da una cifra
+    en: It is a type III label, because it gives a figure
+  porque:
+    es: Las de tipo III dan cifras de impacto verificadas.
+    en: Type III labels give verified impact figures.
+- texto:
+    es: Es una etiqueta de tipo I y también ecopostureo
+    en: It is a type I label and also greenwashing
+  porque:
+    es: Las de tipo I las da un organismo independiente.
+    en: Type I labels are awarded by an independent body.
+- texto:
+    es: Es una etiqueta de tipo II y, como es cierta, correcta
+    en: It is a type II label and, being true, it is fine
+  porque:
+    es: Un dato cierto también puede engañar si oculta lo principal.
+    en: A true fact can also mislead if it hides the main point.
+- texto:
+    es: Es una etiqueta de tipo II y también ecopostureo
+    en: It is a type II label and also greenwashing
+  correcta: true
+  porque:
+    es: Lo dice el fabricante, y presume de un detalle callando lo importante.
+    en: The manufacturer says it, and boasts of a detail while keeping quiet about what matters.
+pistas:
+- es: 'Hay dos preguntas: quién habla y qué calla.'
+  en: 'There are two questions: who is speaking and what is left unsaid.'
+explicacion:
+  es: 'Que una [[ecoetiquetas|ecoetiqueta]] diga la verdad no basta: también importa si da una idea correcta
+    del producto entero.'
+  en: 'It is not enough for an [[ecoetiquetas|ecolabel]] to tell the truth: it also matters whether it
+    gives a fair idea of the whole product.'

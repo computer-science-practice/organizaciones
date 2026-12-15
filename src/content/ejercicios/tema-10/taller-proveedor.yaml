@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- marcos-de-responsabilidad-social
+- responsabilidad-social
+enunciado:
+  es: 'Se descubre que un proveedor de una marca hace trabajar a menores. La marca responde: "No son empleados
+    nuestros". Según los principios rectores de Naciones Unidas, ¿qué debería hacer?'
+  en: 'It is discovered that a supplier of a brand uses child labour. The brand replies: "They are not
+    our employees". According to the United Nations Guiding Principles, what should it do?'
+opciones:
+- texto:
+    es: Cambiar de proveedor sin decirlo para evitar el escándalo
+    en: Switch supplier quietly to avoid the scandal
+  porque:
+    es: Protege la imagen, pero deja a las víctimas sin reparación.
+    en: It protects the image, but leaves the victims without a remedy.
+- texto:
+    es: Donar dinero a una escuela y mantener igual el contrato
+    en: Donate money to a school and keep the contract as it is
+  porque:
+    es: 'Es acción social: no toca el problema que su negocio contribuye a crear.'
+    en: 'That is charity: it does not address the problem its business helps to create.'
+- texto:
+    es: Nada, porque proteger a los menores le toca solo al Estado
+    en: Nothing, because protecting children is only up to the State
+  porque:
+    es: El Estado protege, pero la empresa tiene su propia obligación de respetar.
+    en: The State protects, but the company has its own duty to respect.
+- texto:
+    es: Actuar ante el proveedor y ayudar a reparar el daño causado
+    en: Act with regard to the supplier and help repair the harm done
+  correcta: true
+  porque:
+    es: La empresa respeta los derechos también en su cadena, y las víctimas tienen derecho a reparación.
+    en: The company respects rights along its chain too, and victims are entitled to a remedy.
+pistas:
+- es: 'Recuerda los tres verbos: proteger, respetar, reparar.'
+  en: 'Remember the three verbs: protect, respect, remedy.'
+explicacion:
+  es: Los principios rectores son uno de los [[marcos-de-responsabilidad-social|marcos internacionales]].
+    La [[responsabilidad-social|responsabilidad social]] llega a toda la cadena de proveedores.
+  en: The Guiding Principles are one of the [[marcos-de-responsabilidad-social|international frameworks]].
+    [[responsabilidad-social|Social responsibility]] extends along the whole supply chain.

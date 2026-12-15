@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dialogo-con-los-grupos-de-interes
+enunciado:
+  es: 'Una empresa firma la compra de un terreno para una planta de residuos y después pasa una encuesta
+    a los vecinos: "¿Le parece bien?". El enfado es enorme. ¿Cuál fue el error principal?'
+  en: 'A company signs the purchase of a site for a waste plant and then surveys the residents: "Do you
+    agree?". There is huge anger. What was the main mistake?'
+opciones:
+- texto:
+    es: Usar una encuesta, que solo sirve para informar
+    en: Using a survey, which only serves to inform
+  porque:
+    es: Una encuesta es una herramienta para consultar.
+    en: A survey is a tool for consulting.
+- texto:
+    es: No haber esperado a que la planta estuviera en marcha
+    en: Not waiting until the plant was running
+  porque:
+    es: Entonces habría sido aún más tarde.
+    en: That would have been even later.
+- texto:
+    es: Hablar con los vecinos, que no son grupo de interés
+    en: Talking to the residents, who are not stakeholders
+  porque:
+    es: 'Lo son: les afecta directamente.'
+    en: 'They are: it affects them directly.'
+- texto:
+    es: Preguntar cuando ya no se podía cambiar nada
+    en: Asking when nothing could be changed any more
+  correcta: true
+  porque:
+    es: Crea la expectativa de que su opinión cuenta, y ya no cuenta.
+    en: It creates the expectation that their opinion counts, and it no longer does.
+pistas:
+- es: Mira el orden de los hechos.
+  en: Look at the order of events.
+explicacion:
+  es: En el [[dialogo-con-los-grupos-de-interes|diálogo]] hay que planificar para qué se pregunta y prever
+    el riesgo de crear expectativas que no se podrán cumplir.
+  en: In [[dialogo-con-los-grupos-de-interes|dialogue]], the purpose of asking must be planned, and the
+    risk of creating expectations that cannot be met must be foreseen.

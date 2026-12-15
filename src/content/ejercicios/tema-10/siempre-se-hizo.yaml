@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- etica-en-las-organizaciones
+enunciado:
+  es: 'En una oficina se dejan las fotocopias de los carnés de los clientes en una bandeja a la vista.
+    Alguien lo critica y le contestan: "Siempre se ha hecho así". ¿Qué vale ese argumento?'
+  en: 'In an office, photocopies of customers'' identity cards are left in a tray in plain sight. Someone
+    objects and is told: "It has always been done this way". What is that argument worth?'
+opciones:
+- texto:
+    es: 'Nada: es una costumbre, no una razón ética ni legal'
+    en: 'Nothing: it is a custom, not an ethical or legal reason'
+  correcta: true
+  porque:
+    es: Hay que preguntar a quién afecta y si respeta sus derechos.
+    en: The questions are who it affects and whether it respects their rights.
+- texto:
+    es: Es suficiente mientras los clientes no se quejen
+    en: It is enough as long as customers do not complain
+  porque:
+    es: Quizá ni sepan que sus copias están a la vista.
+    en: They may not even know their copies are in plain sight.
+- texto:
+    es: Es una razón ética, porque el grupo lo ha aceptado
+    en: It is an ethical reason, because the group has accepted it
+  porque:
+    es: La ética exige razonar, no repetir.
+    en: Ethics requires reasoning, not repetition.
+- texto:
+    es: Es una razón legal, porque nadie lo ha denunciado
+    en: It is a legal reason, because nobody has reported it
+  porque:
+    es: Que no haya denuncias no lo hace legal.
+    en: The absence of reports does not make it legal.
+pistas:
+- es: Distingue ley, ética y costumbre.
+  en: Tell law, ethics and custom apart.
+explicacion:
+  es: La costumbre es lo que se hace siempre; la [[etica-en-las-organizaciones|ética]] pregunta si está
+    bien.
+  en: Custom is what is always done; [[etica-en-las-organizaciones|ethics]] asks whether it is right.

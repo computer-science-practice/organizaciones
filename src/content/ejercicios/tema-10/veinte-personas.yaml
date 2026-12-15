@@ -1,0 +1,50 @@
+tipo: test
+dificultad: alta
+conceptos:
+- plan-de-igualdad
+- brecha-salarial
+- codigo-etico
+enunciado:
+  es: Una empresa española tiene $20$ personas en plantilla. ¿Qué está obligada a tener?
+  en: A Spanish company has $20$ employees. What is it required to have?
+opciones:
+- texto:
+    es: Un registro de los salarios medios de mujeres y hombres
+    en: A register of the average pay of women and men
+  correcta: true
+  porque:
+    es: Es obligatorio para todas las empresas.
+    en: It is compulsory for all companies.
+- texto:
+    es: Un sistema de gestión ambiental con auditoría EMAS
+    en: An environmental management system with an EMAS audit
+  porque:
+    es: Es voluntario para cualquier tamaño.
+    en: It is voluntary for any size.
+- texto:
+    es: Un protocolo contra el acoso sexual y por razón de sexo
+    en: A protocol against sexual and gender-based harassment
+  correcta: true
+  porque:
+    es: También es obligatorio en todas.
+    en: It is also compulsory for all of them.
+- texto:
+    es: Un canal de denuncias con protección a quien avisa
+    en: A whistleblowing channel protecting those who report
+  porque:
+    es: Se exige a partir de 50 personas.
+    en: It is required from 50 people.
+- texto:
+    es: Un plan de igualdad negociado y registrado
+    en: A negotiated and registered equality plan
+  porque:
+    es: Lo es desde 50 personas; antes puede hacerlo si quiere.
+    en: It is compulsory from 50 people; below that, it is optional.
+pistas:
+- es: Separa lo que es para todas, lo que empieza en 50 personas y lo voluntario.
+  en: Separate what applies to all, what starts at 50 people and what is voluntary.
+explicacion:
+  es: El [[plan-de-igualdad|plan de igualdad]] y el canal de denuncias se exigen desde $50$ personas.
+    El registro salarial y el protocolo contra el acoso, siempre.
+  en: The [[plan-de-igualdad|equality plan]] and the whistleblowing channel are required from $50$ people.
+    The pay register and the harassment protocol, always.

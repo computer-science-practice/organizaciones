@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- analisis-del-ciclo-de-vida
+enunciado:
+  es: 'Una marca presume de que su secadora nueva emite la mitad al usarla: $30$ kg de CO₂ al año en vez
+    de $60$. Fabricarla emite $300$ kg, y fabricar la antigua, $100$. Si cada una dura $5$ años, ¿qué
+    dice el análisis del ciclo de vida?'
+  en: 'A brand boasts that its new dryer emits half as much in use: $30$ kg of CO₂ a year instead of $60$.
+    Making it emits $300$ kg, and making the old one, $100$. If each lasts $5$ years, what does the life
+    cycle assessment say?'
+opciones:
+- texto:
+    es: La nueva emite en total $50$ kg más
+    en: The new one emits $50$ kg more in total
+  correcta: true
+  porque:
+    es: 300 + 150 = 450 kg, frente a 100 + 300 = 400 kg.
+    en: 300 + 150 = 450 kg, against 100 + 300 = 400 kg.
+- texto:
+    es: La nueva emite en total la mitad
+    en: The new one emits half as much in total
+  porque:
+    es: La mitad es solo en la etapa de uso.
+    en: It is half only in the use stage.
+- texto:
+    es: La nueva emite en total $150$ kg menos
+    en: The new one emits $150$ kg less in total
+  porque:
+    es: Cuenta solo el uso.
+    en: That counts only use.
+- texto:
+    es: La nueva emite en total $200$ kg más
+    en: The new one emits $200$ kg more in total
+  porque:
+    es: Cuenta solo la fabricación.
+    en: That counts only manufacturing.
+pistas:
+- es: Suma todas las etapas de cada una antes de comparar.
+  en: Add up all the stages of each one before comparing.
+explicacion:
+  es: El [[analisis-del-ciclo-de-vida|análisis del ciclo de vida]] evita arreglar una etapa empeorando
+    otra. Aquí la nueva solo empezaría a compensar si durase casi siete años.
+  en: '[[analisis-del-ciclo-de-vida|Life cycle assessment]] avoids fixing one stage by making another
+    worse. Here the new one would only start to pay off if it lasted almost seven years.'

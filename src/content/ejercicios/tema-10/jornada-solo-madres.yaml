@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- plan-de-igualdad
+- techo-de-cristal
+enunciado:
+  es: Una empresa ofrece reducir la jornada por cuidados. Solo la piden madres, y ninguna ha vuelto a
+    ascender. ¿Qué medida ataca mejor el problema?
+  en: A company offers shorter hours for caring duties. Only mothers ask for it, and none has been promoted
+    since. Which measure best tackles the problem?
+opciones:
+- texto:
+    es: Retirar la medida, para que todos trabajen las mismas horas
+    en: Withdrawing the measure, so that everyone works the same hours
+  porque:
+    es: Las madres tendrían aún más difícil seguir trabajando.
+    en: Mothers would find it even harder to keep working.
+- texto:
+    es: Ofrecerla solo a las madres, porque son quienes la necesitan
+    en: Offering it only to mothers, because they are the ones who need it
+  porque:
+    es: Refuerza la idea de que cuidar es cosa de mujeres.
+    en: It reinforces the idea that caring is a job for women.
+- texto:
+    es: Ascender a una madre al azar, para que los datos mejoren
+    en: Promoting one mother at random, so that the figures improve
+  porque:
+    es: Cambia un dato, no la causa.
+    en: It changes a figure, not the cause.
+- texto:
+    es: Animar a los padres a usarla y no penalizarla en los ascensos
+    en: Encouraging fathers to use it and not penalising it in promotions
+  correcta: true
+  porque:
+    es: Reparte los cuidados y quita el castigo a quien los asume.
+    en: It shares out caring and removes the penalty for those who take it on.
+pistas:
+- es: 'La conciliación es para todos, y hay además un segundo problema: los ascensos.'
+  en: 'Work-life balance is for everyone, and there is also a second problem: promotions.'
+explicacion:
+  es: Si solo las mujeres usan las medidas de conciliación, un [[plan-de-igualdad|plan de igualdad]] puede
+    reforzar el [[techo-de-cristal|techo de cristal]] que quería romper.
+  en: If only women use work-life balance measures, an [[plan-de-igualdad|equality plan]] can reinforce
+    the [[techo-de-cristal|glass ceiling]] it was meant to break.

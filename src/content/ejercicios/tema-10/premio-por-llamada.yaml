@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- etica-en-las-organizaciones
+enunciado:
+  es: Un centro de atención premia a quien atiende más llamadas por hora. Algunos empleados cuelgan a
+    los clientes con problemas largos. La empresa les da un curso de ética y todo sigue igual. ¿Qué habría
+    que cambiar?
+  en: A call centre rewards those who handle the most calls per hour. Some employees hang up on customers
+    with long problems. The company gives them an ethics course and nothing changes. What should be changed?
+opciones:
+- texto:
+    es: 'Nada: los clientes con problemas largos salen caros'
+    en: 'Nothing: customers with long problems are expensive'
+  porque:
+    es: Son los que más necesitan el servicio que han pagado.
+    en: They are the ones who most need the service they have paid for.
+- texto:
+    es: 'Lo que se premia: contar problemas resueltos, no llamadas'
+    en: 'What is rewarded: counting solved problems, not calls'
+  correcta: true
+  porque:
+    es: El objetivo mal puesto empuja a actuar mal, aunque la gente sepa lo que es justo.
+    en: The badly set target pushes people to act wrongly, even though they know what is fair.
+- texto:
+    es: 'A los empleados: contratar a personas más honradas'
+    en: 'The employees: hiring more honest people'
+  porque:
+    es: Con el mismo premio, los nuevos acabarían igual.
+    en: With the same reward, the new ones would end up the same.
+- texto:
+    es: 'El curso: repetirlo todos los meses hasta que funcione'
+    en: 'The course: repeating it every month until it works'
+  porque:
+    es: El problema no es que no sepan lo que está bien.
+    en: The problem is not that they do not know what is right.
+pistas:
+- es: ¿Qué gana quien cuelga?
+  en: What does the person who hangs up gain?
+explicacion:
+  es: 'No basta con buenas personas: la [[etica-en-las-organizaciones|ética]] de una organización depende
+    también de qué premia.'
+  en: 'Good people are not enough: the [[etica-en-las-organizaciones|ethics]] of an organisation also
+    depend on what it rewards.'

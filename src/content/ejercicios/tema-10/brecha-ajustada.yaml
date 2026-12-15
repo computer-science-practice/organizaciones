@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- brecha-salarial
+enunciado:
+  es: Una empresa tiene una brecha salarial del $18\ \%$ y, al comparar puestos y jornadas parecidos,
+    queda en un $3\ \%$. ¿Qué lectura es correcta?
+  en: A company has a pay gap of $18\ \%$ and, when similar jobs and working hours are compared, it falls
+    to $3\ \%$. Which reading is correct?
+opciones:
+- texto:
+    es: Casi todo se debe al reparto de puestos y jornadas, y el $3\ \%$ hay que justificarlo
+    en: Most of it is due to how jobs and hours are distributed, and the $3\ \%$ needs justifying
+  correcta: true
+  porque:
+    es: La brecha ajustada es lo que esas diferencias no explican.
+    en: The adjusted gap is what those differences do not explain.
+- texto:
+    es: No hay ningún problema, porque lo que importa es solo la brecha ajustada
+    en: There is no problem, because only the adjusted gap matters
+  porque:
+    es: Que ellas estén en los puestos peor pagados también es una desigualdad.
+    en: The fact that women are in the worst-paid jobs is also an inequality.
+- texto:
+    es: A cada mujer se le paga un $18\ \%$ menos que a un hombre de su mismo puesto
+    en: Each woman is paid $18\ \%$ less than a man in the same job
+  porque:
+    es: El 18 % compara las medias de toda la empresa.
+    en: The 18% compares the averages for the whole company.
+- texto:
+    es: Los dos datos se contradicen, así que uno de los cálculos tiene que estar mal
+    en: The two figures contradict each other, so one calculation must be wrong
+  porque:
+    es: 'Miden cosas distintas: una compara todo; la otra, lo parecido.'
+    en: 'They measure different things: one compares everything; the other, like with like.'
+pistas:
+- es: ¿Qué se ha quitado de la comparación al pasar del primer dato al segundo?
+  en: What has been removed from the comparison between the first figure and the second?
+explicacion:
+  es: La [[brecha-salarial|brecha]] total señala la segregación; la ajustada, lo que cuesta más justificar.
+    Hacen falta las dos.
+  en: The total [[brecha-salarial|gap]] points to segregation; the adjusted one, to what is hardest to
+    justify. Both are needed.
