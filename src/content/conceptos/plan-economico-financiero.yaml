@@ -1,0 +1,13 @@
+nombre: { es: "Plan económico-financiero", en: "Financial plan" }
+tipo: metodo
+definicion:
+  es: 'La parte del plan de negocio que traduce todo a números: cuánto dinero hace falta para empezar, de dónde saldrá, qué ingresos y gastos se esperan y si habrá dinero cada mes. Suele cubrir tres años.'
+  en: 'The part of the business plan that turns everything into figures: how much money is needed to start, where it will come from, what income and expenses are expected and whether there will be money each month. It usually covers three years.'
+ejemplo:
+  es: 'Hacen falta $30\,000$ €: los socios ponen $18\,000$ € y piden un préstamo de $12\,000$ €.'
+  en: '$30\,000$ € is needed: the partners put in $18\,000$ € and take out a loan of $12\,000$ €.'
+alias: { es: ["plan financiero", "plan de inversión inicial", "cuentas previsionales", "balance previsional", "cuenta de resultados previsional"], en: ["economic and financial plan", "initial investment plan", "forecast accounts", "forecast balance sheet", "forecast income statement"] }
+relacionados: [plan-de-negocio, punto-muerto, presupuesto-de-tesoreria, fuentes-de-financiacion]
+errores:
+  - es: 'Contar solo las compras del primer día y olvidar el dinero para aguantar los primeros meses, cuando se gasta más de lo que se cobra.'
+    en: 'Counting only the first day''s purchases and forgetting the money needed to hold out for the first months, when more is spent than received.'

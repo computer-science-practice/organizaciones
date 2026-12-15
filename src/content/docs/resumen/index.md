@@ -26,7 +26,7 @@ Versión condensada de cada tema, pensada para repasar.
 ## Responsabilidad y emprendimiento
 
 10. [Ética y responsabilidad social](tema-10/)
-11. Crear una empresa
+11. [Crear una empresa](tema-11/)
 
 ## Datos y riesgos
 

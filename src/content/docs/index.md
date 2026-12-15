@@ -40,7 +40,7 @@ Los temas se publican uno a uno, por bloques.
 ### Responsabilidad y emprendimiento
 
 10. [Ética y responsabilidad social](temario/tema-10/) · [resumen](resumen/tema-10/)
-11. Crear una empresa
+11. [Crear una empresa](temario/tema-11/) · [resumen](resumen/tema-11/)
 
 ### Datos y riesgos
 

@@ -1,0 +1,13 @@
+nombre: { es: "Idea de negocio", en: "Business idea" }
+tipo: definicion
+definicion:
+  es: 'La respuesta a tres preguntas: qué problema se resuelve, a quién y por qué elegirían esta solución y no otra. Lo que hace valiosa la solución para el cliente se llama propuesta de valor.'
+  en: 'The answer to three questions: what problem is solved, for whom and why they would choose this solution rather than another. What makes the solution valuable to the customer is called the value proposition.'
+ejemplo:
+  es: 'Reparar bicicletas a domicilio, para quien va al trabajo en bici y no tiene tiempo de llevarla al taller: la arreglan en la puerta de su oficina.'
+  en: 'Repairing bicycles at the customer''s door, for people who cycle to work and have no time to take the bike to the workshop: it is fixed outside their office.'
+alias: { es: ["propuesta de valor", "oportunidad de negocio", "modelo de negocio", "nicho de mercado"], en: ["value proposition", "business opportunity", "business model", "market niche"] }
+relacionados: [persona-emprendedora, validacion-de-la-idea, plan-de-negocio]
+errores:
+  - es: 'Confundir una buena idea con una oportunidad: solo lo es si hay bastante gente dispuesta a pagar por ella.'
+    en: 'Confusing a good idea with an opportunity: it is one only if there are enough people willing to pay for it.'

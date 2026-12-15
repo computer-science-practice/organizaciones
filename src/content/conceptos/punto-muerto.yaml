@@ -1,0 +1,14 @@
+nombre: { es: "Punto muerto", en: "Break-even point" }
+tipo: metodo
+definicion:
+  es: 'La cantidad que hay que vender para no ganar ni perder: los ingresos cubren justo los costes fijos (no dependen de lo que se vende) y los variables (crecen con cada unidad). Por debajo hay pérdidas; por encima, beneficios.'
+  en: 'The quantity that must be sold to neither gain nor lose: income exactly covers fixed costs (which do not depend on how much is sold) and variable costs (which grow with each unit). Below it there are losses; above it, profits.'
+formula: '$Q^* = \dfrac{\text{costes fijos}}{\text{precio} - \text{coste variable unitario}}$'
+ejemplo:
+  es: 'Con $36\,000$ € de costes fijos al año, un precio de $50$ € y un coste variable de $14$ € por reparación, el punto muerto es $\dfrac{36\,000}{50 - 14} = 1000$ reparaciones.'
+  en: 'With $36\,000$ € of fixed costs a year, a price of $50$ € and a variable cost of $14$ € per repair, the break-even point is $\dfrac{36\,000}{50 - 14} = 1000$ repairs.'
+alias: { es: ["umbral de rentabilidad", "punto de equilibrio", "costes fijos", "costes variables", "margen de contribución", "margen unitario"], en: ["break-even", "fixed costs", "variable costs", "contribution margin", "unit margin"] }
+relacionados: [plan-economico-financiero, cuenta-de-perdidas-y-ganancias]
+errores:
+  - es: 'Dividir los costes fijos entre el precio: cada venta también trae su coste variable, así que solo ayuda lo que queda al restarlo.'
+    en: 'Dividing fixed costs by the price: each sale also brings its variable cost, so only what is left after subtracting it helps.'

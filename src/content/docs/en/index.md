@@ -41,7 +41,7 @@ Topics are published one at a time, block by block.
 ### Responsibility and entrepreneurship
 
 10. [Ethics and social responsibility](temario/tema-10/) · [summary](resumen/tema-10/)
-11. Starting a business
+11. [Starting a business](temario/tema-11/) · [summary](resumen/tema-11/)
 
 ### Data and risk
 

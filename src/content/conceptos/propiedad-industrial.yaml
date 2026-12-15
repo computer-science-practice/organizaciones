@@ -1,0 +1,15 @@
+nombre: { es: "Propiedad industrial", en: "Industrial property" }
+tipo: definicion
+definicion:
+  es: 'Los derechos exclusivos sobre inventos, diseños y signos que distinguen a una empresa. Se consiguen registrándolos: la patente protege un invento $20$ años; el modelo de utilidad, una mejora práctica, $10$; el diseño industrial, el aspecto de un producto, hasta $25$; la marca, $10$ años renovables sin límite.'
+  en: 'Exclusive rights over inventions, designs and signs that distinguish a business. They are obtained by registering them: a patent protects an invention for $20$ years; a utility model, a practical improvement, for $10$; an industrial design, a product''s appearance, for up to $25$; a trade mark, for $10$ years, renewable without limit.'
+ejemplo:
+  es: 'Un candado con un cierre nuevo: el mecanismo se patenta, su forma se registra como diseño y su nombre, como marca.'
+  en: 'A padlock with a new lock: the mechanism is patented, its shape is registered as a design and its name, as a trade mark.'
+alias: { es: ["patente", "modelo de utilidad", "diseño industrial", "marca", "nombre comercial", "registro de marcas", "OEPM"], en: ["patent", "utility model", "industrial design", "trade mark", "trademark", "trade name", "OEPM"] }
+relacionados: [propiedad-intelectual, idea-de-negocio]
+errores:
+  - es: 'Enseñar el invento antes de pedir la patente: deja de ser nuevo y ya no se puede patentar.'
+    en: 'Showing the invention before applying for the patent: it is no longer new and can no longer be patented.'
+  - es: 'Creer que una idea se puede registrar: se protege el invento, el diseño o la marca, no la idea suelta.'
+    en: 'Believing that an idea can be registered: what is protected is the invention, the design or the trade mark, not the bare idea.'

@@ -1,0 +1,13 @@
+nombre: { es: "Trámites de constitución", en: "Setting-up formalities" }
+tipo: metodo
+definicion:
+  es: 'Los pasos legales para que una empresa exista y pueda trabajar. Para una sociedad limitada en España: reservar el nombre, redactar los estatutos, firmar la escritura ante notario, inscribirla en el Registro Mercantil y darse de alta en Hacienda y en la Seguridad Social. Para trabajar como autónomo bastan las dos altas.'
+  en: 'The legal steps for a business to exist and be able to operate. For a limited company in Spain: reserving the name, drafting the articles of association, signing the deed before a notary, entering it in the commercial register and registering with the tax office and Social Security. To work as self-employed, the last two registrations are enough.'
+ejemplo:
+  es: 'Dos socios crean su sociedad limitada por internet desde un punto de atención al emprendedor, con un único formulario, y solo van en persona al notario.'
+  en: 'Two partners set up their limited company online through an entrepreneur service point, with a single form, and only go in person to the notary.'
+alias: { es: ["constituir una empresa", "estatutos", "escritura pública", "Registro Mercantil", "alta en Hacienda", "licencia de actividad", "ventanilla única"], en: ["incorporation", "articles of association", "public deed", "commercial register", "tax registration", "activity licence", "one-stop shop"] }
+relacionados: [forma-juridica, sociedad-limitada, autonomo]
+errores:
+  - es: 'Empezar a vender antes de inscribir la sociedad sin saber que, mientras tanto, los socios responden de las deudas.'
+    en: 'Starting to sell before registering the company without knowing that, in the meantime, the partners are liable for the debts.'

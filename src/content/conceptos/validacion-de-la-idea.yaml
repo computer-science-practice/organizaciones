@@ -1,0 +1,13 @@
+nombre: { es: "Validación de la idea", en: "Idea validation" }
+tipo: metodo
+definicion:
+  es: 'Comprobar con clientes reales, gastando poco, que el problema existe y que pagarían por la solución. Se hace hablando con ellos, estudiando el mercado y probando un producto mínimo viable: la versión más sencilla que permite aprender.'
+  en: 'Checking with real customers, at little cost, that the problem exists and that they would pay for the solution. It is done by talking to them, studying the market and testing a minimum viable product: the simplest version that allows learning.'
+ejemplo:
+  es: 'Antes de programar la aplicación, los socios ofrecen las reparaciones por teléfono durante un mes en un solo barrio y cuentan cuántos encargos llegan.'
+  en: 'Before programming the app, the partners offer repairs by phone for a month in a single neighbourhood and count how many orders come in.'
+alias: { es: ["producto mínimo viable", "PMV", "estudio de mercado", "encuesta de mercado", "lean startup", "pivotar"], en: ["minimum viable product", "MVP", "market research", "market survey", "lean startup", "pivot"] }
+relacionados: [idea-de-negocio, marketing, plan-de-negocio]
+errores:
+  - es: 'Preguntar "¿te gusta mi idea?": casi todo el mundo dice que sí. Vale más saber qué hace hoy la gente con ese problema y cuánto le cuesta.'
+    en: 'Asking "do you like my idea?": almost everyone says yes. It is more useful to know what people do about the problem today and what it costs them.'

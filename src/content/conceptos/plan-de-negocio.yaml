@@ -1,0 +1,13 @@
+nombre: { es: "Plan de negocio", en: "Business plan" }
+tipo: metodo
+definicion:
+  es: 'El documento que describe un negocio y comprueba si es viable: qué ofrece, a quién, frente a qué competencia, cómo va a producir y vender, con qué equipo, con qué forma jurídica y con qué números. Sirve a los promotores para decidir y a terceros para confiar en el proyecto.'
+  en: 'The document that describes a business and checks whether it is viable: what it offers, to whom, against what competition, how it will produce and sell, with what team, what legal form and what figures. It helps the promoters to decide and third parties to trust the project.'
+ejemplo:
+  es: 'Al hacer el plan, dos socios ven que necesitarían $1000$ reparaciones al año para no perder dinero y que en su barrio solo hay demanda para $600$. Cambian el proyecto antes de gastar nada.'
+  en: 'While writing the plan, two partners see that they would need $1000$ repairs a year to avoid losing money and that their neighbourhood has demand for only $600$. They change the project before spending anything.'
+alias: { es: ["plan de empresa", "business plan", "resumen ejecutivo", "plan de marketing", "plan de operaciones", "viabilidad"], en: ["company plan", "executive summary", "marketing plan", "operations plan", "viability"] }
+relacionados: [idea-de-negocio, analisis-dafo, plan-economico-financiero]
+errores:
+  - es: 'Escribirlo solo para el banco y guardarlo en un cajón: se compara con la realidad cada pocos meses y se corrige.'
+    en: 'Writing it only for the bank and putting it in a drawer: it is compared with reality every few months and corrected.'

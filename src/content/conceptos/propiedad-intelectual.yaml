@@ -1,0 +1,15 @@
+nombre: { es: "Propiedad intelectual", en: "Copyright" }
+tipo: definicion
+definicion:
+  es: 'Los derechos de quien crea una obra literaria, artística o científica, incluidos los programas de ordenador. Nacen al crear la obra, sin registrarla, y tienen dos partes: los morales, como que se reconozca la autoría, que no se pueden vender, y los de explotación, que sí.'
+  en: 'The rights of whoever creates a literary, artistic or scientific work, including computer programs. They arise when the work is created, without registering it, and have two parts: moral rights, such as being recognised as the author, which cannot be sold, and exploitation rights, which can.'
+ejemplo:
+  es: 'El código de una aplicación está protegido desde que se escribe. Quien lo copie sin licencia infringe la ley; quien programe otra aplicación que haga lo mismo, en principio, no.'
+  en: 'An app''s code is protected from the moment it is written. Anyone who copies it without a licence breaks the law; anyone who programs another app that does the same, in principle, does not.'
+alias: { es: ["derechos de autor", "copyright", "derechos morales", "derechos de explotación", "licencia de software", "software libre"], en: ["authors' rights", "intellectual property", "moral rights", "exploitation rights", "software licence", "free software"] }
+relacionados: [propiedad-industrial]
+errores:
+  - es: 'Pensar que lo que está en internet se puede usar libremente: si no dice su licencia, todos los derechos están reservados.'
+    en: 'Thinking that what is on the internet can be used freely: if no licence is stated, all rights are reserved.'
+  - es: 'Creer que el código que se escribe en el trabajo es de quien lo escribe: salvo pacto en contra, los derechos de explotación son de la empresa.'
+    en: 'Believing that code written at work belongs to whoever writes it: unless agreed otherwise, the exploitation rights belong to the business.'

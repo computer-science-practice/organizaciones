@@ -1,0 +1,13 @@
+nombre: { es: "Franquicia", en: "Franchise" }
+tipo: definicion
+definicion:
+  es: 'El contrato por el que una empresa (franquiciador) deja a otra (franquiciado) usar su marca y su forma de trabajar a cambio de dinero: casi siempre una cantidad al entrar, el canon, y un porcentaje periódico de las ventas, el royalty.'
+  en: 'The contract by which one business (the franchisor) lets another (the franchisee) use its brand and way of working in exchange for money: almost always an amount on joining, the entry fee, and a regular percentage of sales, the royalty.'
+ejemplo:
+  es: 'Una persona abre una academia de idiomas con una marca conocida: paga $15\,000$ € de canon y un $5\ \%$ de lo que vende cada mes.'
+  en: 'Someone opens a language school with a well-known brand: they pay a $15\,000$ € entry fee and $5\ \%$ of what they sell each month.'
+alias: { es: ["franquiciador", "franquiciado", "canon de entrada", "royalty", "saber hacer", "know-how"], en: ["franchisor", "franchisee", "entry fee", "royalty", "know-how"] }
+relacionados: [idea-de-negocio, propiedad-industrial]
+errores:
+  - es: 'Pensar que el franquiciado es un empleado o una sucursal: es una empresa independiente, que pone su dinero y asume sus pérdidas.'
+    en: 'Thinking that the franchisee is an employee or a branch: it is an independent business that puts in its own money and bears its own losses.'

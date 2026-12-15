@@ -1,0 +1,13 @@
+nombre: { es: "Persona emprendedora", en: "Entrepreneur" }
+tipo: definicion
+definicion:
+  es: 'Quien detecta una oportunidad, reúne los medios necesarios y asume el riesgo de ponerla en marcha, normalmente creando una empresa. También se puede emprender dentro de una organización que ya existe: es el intraemprendimiento.'
+  en: 'Someone who spots an opportunity, gathers the means needed and takes the risk of getting it going, usually by creating a business. It can also be done within an existing organisation: this is intrapreneurship.'
+ejemplo:
+  es: 'Una programadora deja su trabajo para montar con un socio un servicio de copias de seguridad para clínicas. Un compañero propone y dirige un producto nuevo sin irse de la empresa: es intraemprendedor.'
+  en: 'A programmer leaves her job to set up a backup service for clinics with a partner. A colleague proposes and leads a new product without leaving the business: he is an intrapreneur.'
+alias: { es: ["emprendedor", "emprendedora", "emprendimiento", "equipo emprendedor", "intraemprendimiento", "startup", "empresa emergente"], en: ["founder", "entrepreneurship", "founding team", "intrapreneurship", "start-up"] }
+relacionados: [idea-de-negocio, liderazgo]
+errores:
+  - es: 'Creer que se nace emprendedor: casi todo lo que hace falta se aprende o lo aporta otra persona del equipo.'
+    en: 'Believing that entrepreneurs are born: almost everything needed can be learnt or provided by someone else on the team.'
