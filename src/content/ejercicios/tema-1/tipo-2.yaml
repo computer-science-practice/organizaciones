@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-organizacion
+enunciado:
+  es: ¿Qué tipo de organización es un ayuntamiento?
+  en: What type of organisation is a city council?
+opciones:
+- texto:
+    es: Empresa privada
+    en: Private business
+  porque:
+    es: Una empresa privada es de particulares y reparte beneficios.
+    en: A private business belongs to private owners and distributes profits.
+- texto:
+    es: Empresa pública
+    en: State-owned business
+  porque:
+    es: Una empresa pública es del Estado u otra administración y vende lo que produce.
+    en: A state-owned business belongs to a public authority and sells what it produces.
+- texto:
+    es: Organización sin ánimo de lucro
+    en: Non-profit organisation
+  porque:
+    es: Una organización sin ánimo de lucro es privada y no reparte excedentes.
+    en: A non-profit is private and does not distribute surpluses.
+- texto:
+    es: Administración pública
+    en: Public administration
+  correcta: true
+  porque:
+    es: Presta servicios a la ciudadanía y se financia sobre todo con impuestos.
+    en: It serves citizens and is funded mainly by taxes.
+pistas:
+- es: 'Hazte dos preguntas: ¿de quién es? y ¿reparte beneficios?'
+  en: 'Ask two questions: who owns it? and does it distribute profits?'
+explicacion:
+  es: Los [[tipos-de-organizacion|tipos de organización]] salen de cruzar la titularidad (pública o privada)
+    con el fin (con o sin ánimo de lucro).
+  en: The [[tipos-de-organizacion|types of organisation]] come from crossing ownership (public or private)
+    with purpose (for profit or not).

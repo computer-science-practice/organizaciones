@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-organizacion
+enunciado:
+  es: ¿Qué tipo de organización es una fundación que concede becas con lo que recauda?
+  en: What type of organisation is a foundation that awards grants with what it raises?
+opciones:
+- texto:
+    es: Empresa pública
+    en: State-owned business
+  porque:
+    es: Una empresa pública es del Estado u otra administración y vende lo que produce.
+    en: A state-owned business belongs to a public authority and sells what it produces.
+- texto:
+    es: Empresa privada
+    en: Private business
+  porque:
+    es: Una empresa privada es de particulares y reparte beneficios.
+    en: A private business belongs to private owners and distributes profits.
+- texto:
+    es: Organización sin ánimo de lucro
+    en: Non-profit organisation
+  correcta: true
+  porque:
+    es: Es privada y dedica sus fondos a un fin social.
+    en: It is private and devotes its funds to a social purpose.
+- texto:
+    es: Administración pública
+    en: Public administration
+  porque:
+    es: Una administración pública presta servicios de interés general con impuestos.
+    en: A public administration provides services of general interest, funded by taxes.
+pistas:
+- es: 'Hazte dos preguntas: ¿de quién es? y ¿reparte beneficios?'
+  en: 'Ask two questions: who owns it? and does it distribute profits?'
+explicacion:
+  es: Los [[tipos-de-organizacion|tipos de organización]] salen de cruzar la titularidad (pública o privada)
+    con el fin (con o sin ánimo de lucro).
+  en: The [[tipos-de-organizacion|types of organisation]] come from crossing ownership (public or private)
+    with purpose (for profit or not).

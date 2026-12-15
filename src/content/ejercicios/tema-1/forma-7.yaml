@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- forma-juridica
+enunciado:
+  es: '"Se puede constituir con un solo euro de capital". ¿De qué forma jurídica se habla?'
+  en: '"It can be set up with just one euro of capital". Which legal form is this?'
+opciones:
+- texto:
+    es: Cooperativa
+    en: Cooperative
+  porque:
+    es: En la cooperativa cada socio tiene un voto.
+    en: In a cooperative each member has one vote.
+- texto:
+    es: Sociedad limitada
+    en: Private limited company (SL)
+  correcta: true
+  porque:
+    es: Desde 2022, con cautelas hasta llegar a 3000 €.
+    en: Since 2022, with safeguards until it reaches €3000.
+- texto:
+    es: Autónomo
+    en: Self-employed
+  porque:
+    es: El autónomo trabaja sin crear sociedad, sin capital mínimo y con responsabilidad ilimitada.
+    en: A self-employed person works without creating a company, with no minimum capital and unlimited
+      liability.
+- texto:
+    es: Sociedad anónima
+    en: Public limited company (SA)
+  porque:
+    es: La SA divide su capital en acciones y pide 60 000 € de capital.
+    en: An SA divides its capital into shares and requires €60 000 of capital.
+pistas:
+- es: Repasa quién responde, cómo se vota, cuánto capital pide y cómo se vende la parte.
+  en: Go over who is liable, how votes work, how much capital is required and how a stake is sold.
+explicacion:
+  es: Cada [[forma-juridica|forma jurídica]] combina de una manera la responsabilidad, el capital, los
+    votos y los impuestos.
+  en: Each [[forma-juridica|legal form]] combines liability, capital, votes and taxes in its own way.

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- clasificacion-de-empresas
+enunciado:
+  es: Una conservera tiene $120$ personas en plantilla, factura $30$ M€ al año y su balance es de $25$
+    M€. ¿Qué tamaño tiene según el criterio europeo?
+  en: A canning firm has $120$ employees, a yearly turnover of €$30$M and a balance sheet of €$25$M. What
+    size is it under the European criterion?
+opciones:
+- texto:
+    es: Grande
+    en: Large
+  porque:
+    es: Solo es grande la que no cabe en ninguno de los tres tamaños anteriores.
+    en: Only a business that fits none of the three smaller sizes is large.
+- texto:
+    es: Pequeña
+    en: Small
+  porque:
+    es: 'El límite es: menos de 50 personas y hasta 10 M€.'
+    en: 'The limit is: fewer than 50 people and up to €10M.'
+- texto:
+    es: Microempresa
+    en: Micro-enterprise
+  porque:
+    es: 'El límite es: menos de 10 personas y hasta 2 M€.'
+    en: 'The limit is: fewer than 10 people and up to €2M.'
+- texto:
+    es: Mediana
+    en: Medium-sized
+  correcta: true
+  porque:
+    es: Entre 50 y 250 personas y dentro del límite de 50 M€.
+    en: Between 50 and 250 people and within the €50M limit.
+pistas:
+- es: Mira primero la plantilla; después, si cumple al menos uno de los dos límites de dinero.
+  en: Look at the staff first; then check whether it meets at least one of the two money limits.
+explicacion:
+  es: 'El tamaño depende de la plantilla y, además, de la facturación o el balance: basta con no pasarse
+    en uno de los dos. Ver [[clasificacion-de-empresas|clasificación de empresas]].'
+  en: 'Size depends on staff and also on turnover or balance sheet: staying within one of the two is enough.
+    See [[clasificacion-de-empresas|classification of businesses]].'

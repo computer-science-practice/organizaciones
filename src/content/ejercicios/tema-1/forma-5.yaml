@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- forma-juridica
+enunciado:
+  es: '"Necesita al menos tres socios". ¿De qué forma jurídica se habla?'
+  en: '"It needs at least three members". Which legal form is this?'
+opciones:
+- texto:
+    es: Sociedad anónima
+    en: Public limited company (SA)
+  porque:
+    es: La SA divide su capital en acciones y pide 60 000 € de capital.
+    en: An SA divides its capital into shares and requires €60 000 of capital.
+- texto:
+    es: Cooperativa
+    en: Cooperative
+  correcta: true
+  porque:
+    es: La ley estatal de cooperativas pide tres; SL y SA se pueden crear con uno.
+    en: Spanish national law requires three; an SL or SA can be created with one.
+- texto:
+    es: Autónomo
+    en: Self-employed
+  porque:
+    es: El autónomo trabaja sin crear sociedad, sin capital mínimo y con responsabilidad ilimitada.
+    en: A self-employed person works without creating a company, with no minimum capital and unlimited
+      liability.
+- texto:
+    es: Sociedad limitada
+    en: Private limited company (SL)
+  porque:
+    es: La SL divide su capital en participaciones, que no se venden libremente.
+    en: An SL divides its capital into holdings that cannot be sold freely.
+pistas:
+- es: Repasa quién responde, cómo se vota, cuánto capital pide y cómo se vende la parte.
+  en: Go over who is liable, how votes work, how much capital is required and how a stake is sold.
+explicacion:
+  es: Cada [[forma-juridica|forma jurídica]] combina de una manera la responsabilidad, el capital, los
+    votos y los impuestos.
+  en: Each [[forma-juridica|legal form]] combines liability, capital, votes and taxes in its own way.

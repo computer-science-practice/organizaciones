@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sociedad-limitada
+enunciado:
+  es: Una SL se creó con $500$ € de capital y se liquida sin poder pagar $10\,000$ € de deudas. ¿Cuánto
+    pueden tener que poner los socios?
+  en: An SL was set up with €$500$ of capital and is wound up unable to pay debts of €$10\,000$. How much
+    may the partners have to put in?
+opciones:
+- texto:
+    es: $0$ euros
+    en: $0$ euros
+  porque:
+    es: Sería así si el capital llegara a 3000 €.
+    en: That would be so if the capital reached €3000.
+- texto:
+    es: $500$ euros
+    en: $500$ euros
+  porque:
+    es: Eso ya lo aportaron al crearla.
+    en: They already contributed that at the start.
+- texto:
+    es: $2500$ euros
+    en: $2500$ euros
+  correcta: true
+  porque:
+    es: '3000 − 500: lo que falta hasta los 3000 €.'
+    en: '3000 − 500: what is missing to reach €3000.'
+- texto:
+    es: $10\,000$ euros
+    en: $10\,000$ euros
+  porque:
+    es: Responder de toda la deuda sería responsabilidad ilimitada.
+    en: Being liable for the whole debt would be unlimited liability.
+pistas:
+- es: Con menos de 3000 € de capital hay una cautela especial.
+  en: With less than €3000 of capital there is a special safeguard.
+explicacion:
+  es: 'Mientras el capital de la [[sociedad-limitada|SL]] no llegue a 3000 €, si se liquida sin poder
+    pagar, los socios responden de la diferencia: 3000 − 500 = 2500 €.'
+  en: 'While the capital of an [[sociedad-limitada|SL]] is below €3000, if it is wound up unable to pay,
+    the partners are liable for the difference: 3000 − 500 = €2500.'

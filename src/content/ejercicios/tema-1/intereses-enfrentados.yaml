@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- grupos-de-interes
+enunciado:
+  es: Una fábrica quiere añadir un turno de noche para atender más pedidos. ¿Entre qué dos grupos es más
+    directo el conflicto?
+  en: A factory wants to add a night shift to meet more orders. Between which two groups is the conflict
+    most direct?
+opciones:
+- texto:
+    es: Los proveedores y los clientes
+    en: The suppliers and the customers
+  porque:
+    es: A los proveedores también les conviene que se produzca más.
+    en: Suppliers also benefit from more production.
+- texto:
+    es: Los propietarios y el vecindario
+    en: The owners and the neighbours
+  correcta: true
+  porque:
+    es: Unos ganan más; los otros soportan el ruido nocturno.
+    en: Some earn more; the others put up with noise at night.
+- texto:
+    es: Los propietarios y los clientes
+    en: The owners and the customers
+  porque:
+    es: 'Los dos salen ganando: se venden y se reciben más pedidos.'
+    en: 'Both gain: more orders are sold and received.'
+- texto:
+    es: El banco y los propietarios
+    en: The bank and the owners
+  porque:
+    es: Al banco le interesa que el negocio vaya bien para cobrar.
+    en: The bank wants the business to do well so it gets repaid.
+pistas:
+- es: ¿A quién beneficia el turno de noche y a quién le quita algo?
+  en: Who benefits from the night shift and who loses something?
+explicacion:
+  es: 'Los intereses de los [[grupos-de-interes|grupos de interés]] a menudo chocan: aquí, la rentabilidad
+    con el descanso de la comunidad.'
+  en: '[[grupos-de-interes|Stakeholders'']] interests often clash: here, profitability against the community''s
+    rest.'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- grupos-de-interes
+enunciado:
+  es: Una pyme propone repartir todo el beneficio entre sus socios. ¿Qué grupo tiene un motivo claro para
+    preocuparse?
+  en: A small business proposes to distribute all its profit among its partners. Which group has a clear
+    reason to worry?
+opciones:
+- texto:
+    es: El banco que le concedió un préstamo
+    en: The bank that granted it a loan
+  correcta: true
+  porque:
+    es: Si sale el dinero, es más difícil que le devuelvan lo prestado.
+    en: If the money leaves, it is harder to be repaid.
+- texto:
+    es: Los socios que reciben el reparto
+    en: The partners receiving the distribution
+  porque:
+    es: Son quienes lo cobran.
+    en: They are the ones being paid.
+- texto:
+    es: Los competidores de su mismo sector
+    en: The competitors in its sector
+  porque:
+    es: Que la pyme se quede con menos dinero no les perjudica.
+    en: The business having less money does not harm them.
+- texto:
+    es: La administración que cobra el impuesto
+    en: The tax authority
+  porque:
+    es: El impuesto sobre el beneficio se paga igualmente.
+    en: The tax on profit is paid anyway.
+pistas:
+- es: ¿Quién necesita que quede dinero en la empresa?
+  en: Who needs money to stay in the business?
+explicacion:
+  es: Los financiadores esperan que se les devuelva lo prestado, y eso exige que la empresa conserve recursos.
+    Son un [[grupos-de-interes|grupo de interés]] externo.
+  en: Lenders expect to be repaid, which requires the business to keep resources. They are an external
+    [[grupos-de-interes|stakeholder]].

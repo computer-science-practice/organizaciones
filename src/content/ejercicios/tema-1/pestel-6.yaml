@@ -1,0 +1,53 @@
+tipo: test
+dificultad: baja
+conceptos:
+- entorno-de-la-organizacion
+enunciado:
+  es: '"Se extienden las impresoras 3D baratas". ¿Qué tipo de factor es en un análisis PESTEL?'
+  en: '"Cheap 3D printers become widespread". What type of factor is this in a PESTEL analysis?'
+opciones:
+- texto:
+    es: Legal
+    en: Legal
+  porque:
+    es: Los factores legales son las leyes que hay que cumplir.
+    en: Legal factors are the laws that must be obeyed.
+- texto:
+    es: Económico
+    en: Economic
+  porque:
+    es: Los factores económicos son el crecimiento, la inflación o los tipos de interés.
+    en: Economic factors are growth, inflation or interest rates.
+- texto:
+    es: Ecológico
+    en: Environmental
+  porque:
+    es: Los factores ecológicos son el clima, los recursos y los residuos.
+    en: Environmental factors are climate, resources and waste.
+- texto:
+    es: Político
+    en: Political
+  porque:
+    es: 'Los factores políticos vienen de los gobiernos: estabilidad, subvenciones.'
+    en: 'Political factors come from governments: stability, subsidies.'
+- texto:
+    es: Tecnológico
+    en: Technological
+  correcta: true
+  porque:
+    es: Es una herramienta nueva.
+    en: It is a new tool.
+- texto:
+    es: Social
+    en: Social
+  porque:
+    es: Los factores sociales son la población, los hábitos y los valores.
+    en: Social factors are population, habits and values.
+pistas:
+- es: ¿Habla de dinero, de personas, de leyes, de herramientas, de la naturaleza o de gobiernos?
+  en: Is it about money, people, laws, tools, nature or governments?
+explicacion:
+  es: 'El análisis PESTEL repasa el [[entorno-de-la-organizacion|entorno general]]: factores políticos,
+    económicos, sociales, tecnológicos, ecológicos y legales.'
+  en: 'A PESTEL analysis reviews the [[entorno-de-la-organizacion|general environment]]: political, economic,
+    social, technological, environmental and legal factors.'

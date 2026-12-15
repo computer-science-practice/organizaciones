@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- clasificacion-de-empresas
+enunciado:
+  es: ¿A qué sector pertenece una empresa de mensajería?
+  en: Which sector does a courier company belong to?
+opciones:
+- texto:
+    es: Terciario
+    en: Tertiary
+  correcta: true
+  porque:
+    es: El transporte es un servicio.
+    en: Transport is a service.
+- texto:
+    es: Primario
+    en: Primary
+  porque:
+    es: El primario obtiene recursos de la naturaleza.
+    en: The primary sector obtains natural resources.
+- texto:
+    es: Secundario
+    en: Secondary
+  porque:
+    es: 'El secundario transforma recursos: industria, construcción, energía.'
+    en: 'The secondary sector transforms resources: industry, construction, energy.'
+pistas:
+- es: ¿Saca algo de la naturaleza, lo transforma o presta un servicio?
+  en: Does it take something from nature, transform it or provide a service?
+explicacion:
+  es: 'El sector depende de lo que hace la empresa, no del producto que toca: obtener, transformar o prestar
+    un servicio. Ver [[clasificacion-de-empresas|clasificación de empresas]].'
+  en: 'The sector depends on what the business does, not on the product it handles: obtaining, transforming
+    or providing a service. See [[clasificacion-de-empresas|classification of businesses]].'

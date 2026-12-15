@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- clasificacion-de-empresas
+enunciado:
+  es: ¿A qué sector pertenece una tienda que vende fruta?
+  en: Which sector does a shop that sells fruit belong to?
+opciones:
+- texto:
+    es: Secundario
+    en: Secondary
+  porque:
+    es: 'El secundario transforma recursos: industria, construcción, energía.'
+    en: 'The secondary sector transforms resources: industry, construction, energy.'
+- texto:
+    es: Terciario
+    en: Tertiary
+  correcta: true
+  porque:
+    es: El comercio es un servicio, aunque venda productos del campo.
+    en: Retail is a service, even if it sells farm produce.
+- texto:
+    es: Primario
+    en: Primary
+  porque:
+    es: El primario obtiene recursos de la naturaleza.
+    en: The primary sector obtains natural resources.
+pistas:
+- es: ¿Saca algo de la naturaleza, lo transforma o presta un servicio?
+  en: Does it take something from nature, transform it or provide a service?
+explicacion:
+  es: 'El sector depende de lo que hace la empresa, no del producto que toca: obtener, transformar o prestar
+    un servicio. Ver [[clasificacion-de-empresas|clasificación de empresas]].'
+  en: 'The sector depends on what the business does, not on the product it handles: obtaining, transforming
+    or providing a service. See [[clasificacion-de-empresas|classification of businesses]].'

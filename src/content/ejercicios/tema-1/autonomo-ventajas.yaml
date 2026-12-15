@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- autonomo
+enunciado:
+  es: ¿Cuáles son ventajas de trabajar como autónomo frente a crear una sociedad?
+  en: Which are advantages of being self-employed over creating a company?
+opciones:
+- texto:
+    es: Los trámites son más rápidos
+    en: The paperwork is quicker
+  correcta: true
+  porque:
+    es: No hay que constituir ninguna sociedad.
+    en: No company has to be set up.
+- texto:
+    es: No hace falta un capital mínimo
+    en: No minimum capital is needed
+  correcta: true
+  porque:
+    es: Se empieza con lo que se tenga.
+    en: You start with whatever you have.
+- texto:
+    es: El beneficio no paga impuestos
+    en: Profit is not taxed
+  porque:
+    es: Tributa en el IRPF.
+    en: It is taxed under personal income tax.
+- texto:
+    es: El patrimonio personal queda protegido
+    en: Personal assets are protected
+  porque:
+    es: 'Al contrario: la responsabilidad es ilimitada.'
+    en: 'On the contrary: liability is unlimited.'
+pistas:
+- es: Piensa en lo que se ahorra al no crear una sociedad… y en lo que se pierde.
+  en: Think about what you save by not creating a company… and what you lose.
+explicacion:
+  es: El [[autonomo|autónomo]] gana sencillez, pero responde con su patrimonio personal.
+  en: A [[autonomo|self-employed person]] gains simplicity but is liable with their personal assets.

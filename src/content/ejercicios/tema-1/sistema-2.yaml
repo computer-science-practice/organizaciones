@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- organizacion
+enunciado:
+  es: Si se mira la organización como un sistema abierto, ¿qué es el amasado y el horneado en una panadería?
+  en: Seen as an open system, what is kneading and baking in a bakery for the organisation?
+opciones:
+- texto:
+    es: Entrada
+    en: Input
+  porque:
+    es: Una entrada llega de fuera y todavía no se ha transformado.
+    en: An input comes from outside and has not been transformed yet.
+- texto:
+    es: Salida
+    en: Output
+  porque:
+    es: Una salida es lo que la organización entrega al exterior, aunque no lo busque.
+    en: An output is what the organisation releases to the outside, even unintentionally.
+- texto:
+    es: Transformación
+    en: Transformation
+  correcta: true
+  porque:
+    es: Es el trabajo que convierte la harina en pan.
+    en: It is the work that turns flour into bread.
+- texto:
+    es: Retroalimentación
+    en: Feedback
+  porque:
+    es: La retroalimentación es información sobre el resultado que sirve para corregir.
+    en: Feedback is information about the result that is used to correct course.
+pistas:
+- es: ¿Llega de fuera, ocurre dentro, sale o informa sobre el resultado?
+  en: Does it come in, happen inside, go out, or report on the result?
+explicacion:
+  es: Como sistema abierto, la [[organizacion|organización]] recibe entradas, las transforma, devuelve
+    salidas y se corrige con la retroalimentación.
+  en: As an open system, the [[organizacion|organisation]] receives inputs, transforms them, releases
+    outputs and corrects itself through feedback.

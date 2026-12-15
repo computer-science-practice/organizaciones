@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- entorno-de-la-organizacion
+enunciado:
+  es: Un sector en el que cada pocos meses cambian la tecnología y los gustos de los clientes tiene un
+    entorno…
+  en: A sector in which technology and customer tastes change every few months has an environment that
+    is…
+opciones:
+- texto:
+    es: estable, y pide organizaciones flexibles
+    en: stable, and calls for flexible organisations
+  porque:
+    es: Estable es el que apenas cambia.
+    en: A stable one hardly changes.
+- texto:
+    es: estable, y pide organizaciones rígidas
+    en: stable, and calls for rigid organisations
+  porque:
+    es: 'No es estable: cambia cada pocos meses.'
+    en: 'It is not stable: it changes every few months.'
+- texto:
+    es: dinámico, y pide organizaciones rígidas
+    en: dynamic, and calls for rigid organisations
+  porque:
+    es: Con rigidez no se llega a tiempo a los cambios.
+    en: Rigidity means reacting to changes too late.
+- texto:
+    es: dinámico, y pide organizaciones flexibles
+    en: dynamic, and calls for flexible organisations
+  correcta: true
+  porque:
+    es: 'Cambia deprisa: hay que poder adaptarse.'
+    en: 'It changes quickly: you have to be able to adapt.'
+pistas:
+- es: ¿Qué necesita una organización cuando todo cambia a su alrededor?
+  en: What does an organisation need when everything around it changes?
+explicacion:
+  es: Cuanto más cambia el [[entorno-de-la-organizacion|entorno]], más flexible tiene que ser la organización.
+  en: The more the [[entorno-de-la-organizacion|environment]] changes, the more flexible the organisation
+    must be.

@@ -1,0 +1,47 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grupos-de-interes
+enunciado:
+  es: ¿Cuáles de estos grupos de interés de un gimnasio son internos?
+  en: Which of these stakeholders of a gym are internal?
+opciones:
+- texto:
+    es: El banco que le prestó el dinero
+    en: The bank that lent it money
+  porque:
+    es: 'Lo financia desde fuera: grupo externo.'
+    en: 'It finances it from outside: an external group.'
+- texto:
+    es: El ayuntamiento que da la licencia
+    en: The council that grants the licence
+  porque:
+    es: Las administraciones son externas.
+    en: Public authorities are external.
+- texto:
+    es: Las personas que pagan la cuota
+    en: The people who pay the membership fee
+  porque:
+    es: 'Son clientes: un grupo externo.'
+    en: 'They are customers: an external group.'
+- texto:
+    es: El equipo de monitores contratados
+    en: The team of employed instructors
+  correcta: true
+  porque:
+    es: La plantilla es un grupo interno.
+    en: Staff are an internal group.
+- texto:
+    es: Las socias que lo fundaron y son sus dueñas
+    en: The partners who founded and own it
+  correcta: true
+  porque:
+    es: Los propietarios son un grupo interno.
+    en: Owners are an internal group.
+pistas:
+- es: ¿Quién forma parte de la organización y quién se relaciona con ella desde fuera?
+  en: Who is part of the organisation and who deals with it from outside?
+explicacion:
+  es: Los [[grupos-de-interes|grupos de interés]] internos son los propietarios y la plantilla; los demás
+    son externos.
+  en: The internal [[grupos-de-interes|stakeholders]] are the owners and the staff; the rest are external.

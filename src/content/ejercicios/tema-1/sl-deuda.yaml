@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- sociedad-limitada
+enunciado:
+  es: Cuatro socios crean una SL con $8000$ € a partes iguales. El negocio cierra con $50\,000$ € de deudas
+    y $5000$ € en bienes. Si no hay avales ni mala gestión, ¿cuánto pierde cada socio de su patrimonio
+    personal, además de lo aportado?
+  en: Four partners set up an SL with €$8000$ in equal parts. The business closes with debts of €$50\,000$
+    and assets of €$5000$. With no personal guarantees or mismanagement, how much does each partner lose
+    from their personal assets, beyond what they contributed?
+opciones:
+- texto:
+    es: $0$ euros
+    en: $0$ euros
+  correcta: true
+  porque:
+    es: Solo pierden los 2000 € que aportó cada uno.
+    en: They only lose the €2000 each contributed.
+- texto:
+    es: $2000$ euros
+    en: $2000$ euros
+  porque:
+    es: 'Eso es lo que ya aportaron: no pierden otra vez la misma cantidad.'
+    en: 'That is what they already contributed: they do not lose the same amount again.'
+- texto:
+    es: $11\,250$ euros
+    en: $11\,250$ euros
+  porque:
+    es: Sería repartirse los 45 000 € que faltan, como con responsabilidad ilimitada.
+    en: That would be sharing the missing €45 000, as with unlimited liability.
+- texto:
+    es: $12\,500$ euros
+    en: $12\,500$ euros
+  porque:
+    es: Sería repartirse toda la deuda.
+    en: That would be sharing the whole debt.
+pistas:
+- es: '¿Quién debe el dinero: los socios o la sociedad?'
+  en: 'Who owes the money: the partners or the company?'
+explicacion:
+  es: La deuda es de la [[sociedad-limitada|sociedad limitada]]. Responde con sus bienes y los socios
+    solo pierden lo aportado; como el capital pasa de 3000 €, tampoco tienen que completar nada.
+  en: The debt belongs to the [[sociedad-limitada|limited company]]. It is liable with its assets and
+    the partners only lose what they contributed; as the capital exceeds €3000, there is nothing to top
+    up either.

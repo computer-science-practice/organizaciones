@@ -1,0 +1,49 @@
+tipo: test
+dificultad: media
+conceptos:
+- entorno-de-la-organizacion
+enunciado:
+  es: Estos hechos afectan a una autoescuela. ¿Cuáles pertenecen a su entorno específico?
+  en: These events affect a driving school. Which belong to its specific environment?
+opciones:
+- texto:
+    es: Sube el salario mínimo en todo el país
+    en: The minimum wage rises across the country
+  porque:
+    es: 'Afecta a todas las empresas del territorio: entorno general.'
+    en: 'It affects every business in the territory: general environment.'
+- texto:
+    es: El organismo de tráfico cambia sus exámenes
+    en: The traffic authority changes its tests
+  correcta: true
+  porque:
+    es: 'Es el organismo que regula su sector: entorno específico.'
+    en: 'It is the body that regulates its sector: specific environment.'
+- texto:
+    es: Abre otra autoescuela en la misma calle
+    en: Another driving school opens on the same street
+  correcta: true
+  porque:
+    es: 'Es un competidor del sector: entorno específico.'
+    en: 'It is a competitor in the sector: specific environment.'
+- texto:
+    es: El proveedor de los coches acorta el plazo de pago
+    en: The car supplier shortens its payment terms
+  correcta: true
+  porque:
+    es: 'Es un proveedor suyo: entorno específico.'
+    en: 'It is one of its suppliers: specific environment.'
+- texto:
+    es: Crece la inflación
+    en: Inflation rises
+  porque:
+    es: 'Afecta a toda la economía: entorno general.'
+    en: 'It affects the whole economy: general environment.'
+pistas:
+- es: ¿Le pasa a todas las empresas del país o solo a las de su sector?
+  en: Does it happen to every business in the country or only to those in its sector?
+explicacion:
+  es: 'El [[entorno-de-la-organizacion|entorno]] general afecta a todas las organizaciones del territorio;
+    el específico es el de su sector: clientes, proveedores, competidores, sustitutos y reguladores.'
+  en: 'The general [[entorno-de-la-organizacion|environment]] affects every organisation in the territory;
+    the specific one is that of its sector: customers, suppliers, competitors, substitutes and regulators.'

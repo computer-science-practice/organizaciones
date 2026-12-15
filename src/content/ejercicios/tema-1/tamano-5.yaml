@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- clasificacion-de-empresas
+enunciado:
+  es: Una empresa de limpieza tiene $300$ personas en plantilla, factura $20$ M€ al año y su balance es
+    de $15$ M€. ¿Qué tamaño tiene según el criterio europeo?
+  en: A cleaning company has $300$ employees, a yearly turnover of €$20$M and a balance sheet of €$15$M.
+    What size is it under the European criterion?
+opciones:
+- texto:
+    es: Grande
+    en: Large
+  correcta: true
+  porque:
+    es: Con 250 personas o más ya es grande, facture lo que facture.
+    en: With 250 people or more it is large, whatever its turnover.
+- texto:
+    es: Pequeña
+    en: Small
+  porque:
+    es: 'El límite es: menos de 50 personas y hasta 10 M€.'
+    en: 'The limit is: fewer than 50 people and up to €10M.'
+- texto:
+    es: Microempresa
+    en: Micro-enterprise
+  porque:
+    es: 'El límite es: menos de 10 personas y hasta 2 M€.'
+    en: 'The limit is: fewer than 10 people and up to €2M.'
+- texto:
+    es: Mediana
+    en: Medium-sized
+  porque:
+    es: 'El límite es: menos de 250 personas y hasta 50 M€ de facturación o 43 M€ de balance.'
+    en: 'The limit is: fewer than 250 people and up to €50M turnover or €43M balance sheet.'
+pistas:
+- es: Mira primero la plantilla; después, si cumple al menos uno de los dos límites de dinero.
+  en: Look at the staff first; then check whether it meets at least one of the two money limits.
+explicacion:
+  es: 'El tamaño depende de la plantilla y, además, de la facturación o el balance: basta con no pasarse
+    en uno de los dos. Ver [[clasificacion-de-empresas|clasificación de empresas]].'
+  en: 'Size depends on staff and also on turnover or balance sheet: staying within one of the two is enough.
+    See [[clasificacion-de-empresas|classification of businesses]].'

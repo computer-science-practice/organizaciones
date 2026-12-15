@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grupos-de-interes
+enunciado:
+  es: ¿Qué grupo de interés espera ante todo poder formarse y ascender?
+  en: Which stakeholder group mainly expects being able to train and be promoted?
+opciones:
+- texto:
+    es: Los proveedores
+    en: The suppliers
+  porque:
+    es: Los proveedores esperan pedidos regulares y cobrar a tiempo.
+    en: Suppliers expect regular orders and to be paid on time.
+- texto:
+    es: Los propietarios
+    en: The owners
+  porque:
+    es: Los propietarios esperan sobre todo rentabilidad.
+    en: Owners mainly expect a return.
+- texto:
+    es: La plantilla
+    en: The staff
+  correcta: true
+  porque:
+    es: Es el desarrollo profesional de quien trabaja allí.
+    en: It is the professional development of those who work there.
+- texto:
+    es: La comunidad
+    en: The community
+  porque:
+    es: La comunidad espera empleo y que no se contamine.
+    en: The community expects jobs and no pollution.
+pistas:
+- es: 'Ponte en el lugar de cada grupo: ¿qué le da la empresa?'
+  en: 'Put yourself in each group''s place: what does the business give them?'
+explicacion:
+  es: Cada [[grupos-de-interes|grupo de interés]] espera algo distinto de la organización, y dirigir es
+    en parte equilibrarlo.
+  en: Each [[grupos-de-interes|stakeholder group]] expects something different from the organisation,
+    and managing is partly a matter of balancing them.

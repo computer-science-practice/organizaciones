@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- forma-juridica
+enunciado:
+  es: Dos amigas quieren lanzar una aplicación. Tienen $4000$ €, no quieren arriesgar sus ahorros personales
+    y quieren decidir quién entra en la empresa. ¿Qué forma les encaja mejor?
+  en: Two friends want to launch an app. They have €$4000$, do not want to risk their personal savings
+    and want to decide who joins the business. Which form suits them best?
+opciones:
+- texto:
+    es: Cooperativa
+    en: Cooperative
+  porque:
+    es: La ley estatal pide al menos tres socios.
+    en: Spanish national law requires at least three members.
+- texto:
+    es: Sociedad limitada
+    en: Private limited company (SL)
+  correcta: true
+  porque:
+    es: Responden solo con lo aportado, les llega el capital y controlan quién entra.
+    en: They only risk what they contribute, they have enough capital and control who joins.
+- texto:
+    es: Comunidad de bienes
+    en: Joint ownership
+  porque:
+    es: La responsabilidad sería ilimitada.
+    en: Liability would be unlimited.
+- texto:
+    es: Sociedad anónima
+    en: Public limited company (SA)
+  porque:
+    es: Pide 60 000 € de capital y las acciones se venden libremente.
+    en: It requires €60 000 and shares are sold freely.
+pistas:
+- es: Descarta una a una con las tres condiciones.
+  en: Rule them out one by one using the three conditions.
+explicacion:
+  es: 'La [[sociedad-limitada|sociedad limitada]] cumple las tres condiciones: riesgo limitado, poco capital
+    y venta restringida.'
+  en: 'The [[sociedad-limitada|private limited company]] meets all three conditions: limited risk, little
+    capital and restricted sales.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- forma-juridica
+enunciado:
+  es: ¿Qué significa que los socios tengan responsabilidad limitada?
+  en: What does it mean for partners to have limited liability?
+opciones:
+- texto:
+    es: Que la sociedad solo puede endeudarse hasta un tope
+    en: That the company can only borrow up to a ceiling
+  porque:
+    es: No limita las deudas, sino quién responde de ellas.
+    en: It does not limit the debts, but who is liable for them.
+- texto:
+    es: Que solo arriesgan lo que aportaron a la sociedad
+    en: That they only risk what they contributed to the company
+  correcta: true
+  porque:
+    es: Su patrimonio personal queda a salvo de las deudas.
+    en: Their personal assets are safe from the debts.
+- texto:
+    es: Que la sociedad no tiene que pagar sus deudas
+    en: That the company does not have to pay its debts
+  porque:
+    es: La sociedad responde con todo lo que tiene.
+    en: The company is liable with everything it owns.
+- texto:
+    es: Que solo responden de los errores que cometan
+    en: That they only answer for their own mistakes
+  porque:
+    es: Se trata de las deudas de la sociedad, no de los errores.
+    en: It is about the company's debts, not mistakes.
+pistas:
+- es: Piensa en qué pasa con la casa de un socio si la empresa quiebra.
+  en: Think about what happens to a partner's home if the business goes bankrupt.
+explicacion:
+  es: Con [[forma-juridica|responsabilidad limitada]], la sociedad responde con todos sus bienes, y los
+    socios solo pierden lo aportado.
+  en: With [[forma-juridica|limited liability]], the company is liable with all its assets, and partners
+    only lose what they contributed.

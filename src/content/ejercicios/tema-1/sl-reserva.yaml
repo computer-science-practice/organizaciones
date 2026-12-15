@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sociedad-limitada
+enunciado:
+  es: Una SL con $1000$ € de capital gana $6000$ €. ¿Cuánto tiene que guardar como mínimo como reserva?
+  en: An SL with €$1000$ of capital makes a profit of €$6000$. What is the minimum it must set aside as
+    a reserve?
+opciones:
+- texto:
+    es: $200$ euros
+    en: $200$ euros
+  porque:
+    es: Es el 20 % del capital, y el porcentaje va sobre el beneficio.
+    en: That is 20% of the capital, and the percentage applies to the profit.
+- texto:
+    es: $1200$ euros
+    en: $1200$ euros
+  correcta: true
+  porque:
+    es: El 20 % de 6000 €.
+    en: 20% of €6000.
+- texto:
+    es: $2000$ euros
+    en: $2000$ euros
+  porque:
+    es: Es lo que falta hasta 3000 €, pero la norma fija un porcentaje del beneficio.
+    en: That is what is missing to reach €3000, but the rule sets a percentage of the profit.
+- texto:
+    es: $4800$ euros
+    en: $4800$ euros
+  porque:
+    es: 'Es el 80 %: lo que podría quedar después de la reserva.'
+    en: 'That is 80%: what could be left after the reserve.'
+pistas:
+- es: ¿Sobre qué cantidad se calcula el porcentaje?
+  en: Which amount is the percentage applied to?
+explicacion:
+  es: 'Con menos de 3000 € de capital, la [[sociedad-limitada|SL]] guarda al menos el 20 % del beneficio:
+    0,20 · 6000 = 1200 €.'
+  en: 'With less than €3000 of capital, the [[sociedad-limitada|SL]] sets aside at least 20% of the profit:
+    0,20 · 6000 = €1200.'

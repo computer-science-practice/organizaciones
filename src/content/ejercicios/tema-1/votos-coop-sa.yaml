@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cooperativa
+- sociedad-anonima
+enunciado:
+  es: Cinco personas aportan $60$, $10$, $10$, $10$ y $10$ miles de euros. Quien puso $60$ quiere aprobar
+    una propuesta y los demás se oponen. ¿Qué pasa en una SA y en una cooperativa?
+  en: Five people contribute €$60$, $10$, $10$, $10$ and $10$ thousand. The one who put in $60$ wants
+    to pass a proposal and the others oppose it. What happens in an SA and in a cooperative?
+opciones:
+- texto:
+    es: Se aprueba en la SA y se rechaza en la cooperativa
+    en: It passes in the SA and is rejected in the cooperative
+  correcta: true
+  porque:
+    es: En la SA pesa el 60 % del capital; en la cooperativa pierde por 1 a 4.
+    en: In the SA 60% of the capital counts; in the cooperative it loses 1 to 4.
+- texto:
+    es: Se rechaza en la SA y se aprueba en la cooperativa
+    en: It is rejected in the SA and passes in the cooperative
+  porque:
+    es: 'Es justo al revés: en la cooperativa se vota por persona.'
+    en: 'It is the other way round: in a cooperative votes are per person.'
+- texto:
+    es: Se rechaza en las dos, por ser cuatro contra uno
+    en: It is rejected in both, since it is four against one
+  porque:
+    es: En la SA cada acción es un voto, no cada persona.
+    en: In an SA each share is a vote, not each person.
+- texto:
+    es: Se aprueba en las dos, por tener más capital
+    en: It passes in both, because of the larger capital
+  porque:
+    es: En la cooperativa el capital no da más votos.
+    en: In a cooperative, capital does not give more votes.
+pistas:
+- es: ¿Se vota por persona o por capital?
+  en: Are votes per person or per capital?
+explicacion:
+  es: En la [[sociedad-anonima|SA]] vota el capital (60 frente a 40); en la [[cooperativa|cooperativa]],
+    las personas (1 frente a 4).
+  en: In an [[sociedad-anonima|SA]] capital votes (60 against 40); in a [[cooperativa|cooperative]], people
+    do (1 against 4).

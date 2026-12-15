@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-organizacion
+enunciado:
+  es: Un servicio municipal de aguas y la oficina del padrón son los dos del ayuntamiento. El primero
+    cobra el agua según el consumo y se mantiene con eso; la segunda atiende gratis. ¿Cómo se clasifican?
+  en: A municipal water service and the residents' registry both belong to the council. The first charges
+    for water by usage and lives on that; the second is free. How are they classified?
+opciones:
+- texto:
+    es: Empresa privada el primero, administración la segunda
+    en: The first a private business, the second public administration
+  porque:
+    es: 'Que cobre no lo hace privado: sigue siendo del ayuntamiento.'
+    en: 'Charging does not make it private: it still belongs to the council.'
+- texto:
+    es: Sin ánimo de lucro el primero, empresa pública la segunda
+    en: The first a non-profit, the second a state-owned business
+  porque:
+    es: El tercer sector es de titularidad privada.
+    en: The third sector is privately owned.
+- texto:
+    es: Administración pública los dos, por ser municipales
+    en: Both public administration, since they are municipal
+  porque:
+    es: La titularidad coincide, pero la forma de funcionar no.
+    en: Ownership is the same, but the way they work is not.
+- texto:
+    es: Empresa pública el primero, administración la segunda
+    en: The first a state-owned business, the second public administration
+  correcta: true
+  porque:
+    es: Los dos son públicos, pero solo el primero funciona vendiendo.
+    en: Both are public, but only the first works by selling.
+pistas:
+- es: Los dos tienen el mismo dueño. ¿En qué se diferencian?
+  en: Both have the same owner. What sets them apart?
+explicacion:
+  es: La empresa pública es de titularidad pública pero vende lo que produce; la administración presta
+    servicios que se pagan sobre todo con impuestos. Ver [[tipos-de-organizacion|tipos de organización]].
+  en: A state-owned business is publicly owned but sells what it produces; public administration provides
+    services paid for mainly by taxes. See [[tipos-de-organizacion|types of organisation]].

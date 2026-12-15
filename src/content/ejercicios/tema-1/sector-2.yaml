@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- clasificacion-de-empresas
+enunciado:
+  es: ¿A qué sector pertenece una constructora de viviendas?
+  en: Which sector does a house builder belong to?
+opciones:
+- texto:
+    es: Terciario
+    en: Tertiary
+  porque:
+    es: El terciario presta servicios.
+    en: The tertiary sector provides services.
+- texto:
+    es: Secundario
+    en: Secondary
+  correcta: true
+  porque:
+    es: La construcción es una actividad de transformación.
+    en: Construction is a transforming activity.
+- texto:
+    es: Primario
+    en: Primary
+  porque:
+    es: El primario obtiene recursos de la naturaleza.
+    en: The primary sector obtains natural resources.
+pistas:
+- es: ¿Saca algo de la naturaleza, lo transforma o presta un servicio?
+  en: Does it take something from nature, transform it or provide a service?
+explicacion:
+  es: 'El sector depende de lo que hace la empresa, no del producto que toca: obtener, transformar o prestar
+    un servicio. Ver [[clasificacion-de-empresas|clasificación de empresas]].'
+  en: 'The sector depends on what the business does, not on the product it handles: obtaining, transforming
+    or providing a service. See [[clasificacion-de-empresas|classification of businesses]].'

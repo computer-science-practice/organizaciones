@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- organizacion
+enunciado:
+  es: ¿Qué convierte a un grupo de personas en una organización?
+  en: What turns a group of people into an organisation?
+opciones:
+- texto:
+    es: Están inscritas en un registro oficial
+    en: They are listed in an official register
+  porque:
+    es: El registro es un trámite, no lo que la define.
+    en: Registration is paperwork, not what defines it.
+- texto:
+    es: Comparten el mismo edificio o lugar de trabajo
+    en: They share the same building or workplace
+  porque:
+    es: En un vagón de metro también comparten lugar y no son una organización.
+    en: People in an underground carriage share a place too, and are not an organisation.
+- texto:
+    es: Venden algo para obtener un beneficio económico
+    en: They sell something to make a profit
+  porque:
+    es: Eso describe a una empresa; una ONG también es una organización.
+    en: That describes a business; an NGO is an organisation too.
+- texto:
+    es: Coordinan su trabajo para lograr unos objetivos comunes
+    en: They coordinate their work to achieve common goals
+  correcta: true
+  porque:
+    es: Personas, recursos y una forma de coordinarse hacia un mismo fin.
+    en: People, resources and a way of coordinating towards the same end.
+pistas:
+- es: Piensa en algo que tengan en común un hospital, un club y una tienda.
+  en: Think of something a hospital, a club and a shop have in common.
+explicacion:
+  es: Una [[organizacion|organización]] reúne personas y recursos y los coordina para conseguir objetivos
+    comunes, busque o no un beneficio.
+  en: An [[organizacion|organisation]] brings together people and resources and coordinates them to achieve
+    common goals, whether or not it seeks a profit.

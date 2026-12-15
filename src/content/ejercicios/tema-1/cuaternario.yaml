@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- clasificacion-de-empresas
+enunciado:
+  es: Dentro de los servicios, a veces se separa el sector cuaternario. ¿Qué empresa encaja en él?
+  en: Within services, the quaternary sector is sometimes singled out. Which business fits in it?
+opciones:
+- texto:
+    es: Una empresa de autobuses urbanos de la capital
+    en: A city bus company in the capital
+  porque:
+    es: Es un servicio, pero no se basa en el conocimiento.
+    en: It is a service, but not based on knowledge.
+- texto:
+    es: Una fábrica que envasa medicamentos genéricos
+    en: A factory that packages generic medicines
+  porque:
+    es: 'Transforma productos: sector secundario.'
+    en: 'It transforms products: secondary sector.'
+- texto:
+    es: Una mina de la que se extrae litio para baterías
+    en: A mine that extracts lithium for batteries
+  porque:
+    es: 'Obtiene un recurso natural: sector primario.'
+    en: 'It obtains a natural resource: primary sector.'
+- texto:
+    es: Un laboratorio que investiga vacunas por encargo
+    en: A laboratory that researches vaccines on commission
+  correcta: true
+  porque:
+    es: 'Su servicio es conocimiento: investigar.'
+    en: 'Its service is knowledge: research.'
+pistas:
+- es: ¿Cuál vende sobre todo conocimiento?
+  en: Which one mainly sells knowledge?
+explicacion:
+  es: 'El cuaternario agrupa los servicios basados en el conocimiento: investigación, software, consultoría.
+    Ver [[clasificacion-de-empresas|clasificación de empresas]].'
+  en: 'The quaternary sector groups knowledge-based services: research, software, consultancy. See [[clasificacion-de-empresas|classification
+    of businesses]].'

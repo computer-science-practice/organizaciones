@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- organizacion
+enunciado:
+  es: Si se mira la organización como un sistema abierto, ¿qué es las reseñas que dejan los huéspedes
+    de un hotel?
+  en: Seen as an open system, what is the reviews left by hotel guests for the organisation?
+opciones:
+- texto:
+    es: Entrada
+    en: Input
+  porque:
+    es: Una entrada llega de fuera y todavía no se ha transformado.
+    en: An input comes from outside and has not been transformed yet.
+- texto:
+    es: Transformación
+    en: Transformation
+  porque:
+    es: La transformación es el trabajo que convierte las entradas en salidas.
+    en: Transformation is the work that turns inputs into outputs.
+- texto:
+    es: Salida
+    en: Output
+  porque:
+    es: Una salida es lo que la organización entrega al exterior, aunque no lo busque.
+    en: An output is what the organisation releases to the outside, even unintentionally.
+- texto:
+    es: Retroalimentación
+    en: Feedback
+  correcta: true
+  porque:
+    es: Dicen cómo ha ido y permiten corregir.
+    en: They say how things went and make it possible to correct course.
+pistas:
+- es: ¿Llega de fuera, ocurre dentro, sale o informa sobre el resultado?
+  en: Does it come in, happen inside, go out, or report on the result?
+explicacion:
+  es: Como sistema abierto, la [[organizacion|organización]] recibe entradas, las transforma, devuelve
+    salidas y se corrige con la retroalimentación.
+  en: As an open system, the [[organizacion|organisation]] receives inputs, transforms them, releases
+    outputs and corrects itself through feedback.

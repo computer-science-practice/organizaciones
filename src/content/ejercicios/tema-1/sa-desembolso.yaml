@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- sociedad-anonima
+enunciado:
+  es: Se constituye una SA con un capital de $100\,000$ €. ¿Cuánto hay que desembolsar como mínimo al
+    crearla?
+  en: An SA is set up with a capital of €$100\,000$. What is the minimum to be paid in when it is created?
+opciones:
+- texto:
+    es: $15\,000$ euros
+    en: $15\,000$ euros
+  porque:
+    es: Es la cuarta parte del capital mínimo, no del de esta sociedad.
+    en: That is a quarter of the minimum capital, not of this company's.
+- texto:
+    es: $25\,000$ euros
+    en: $25\,000$ euros
+  correcta: true
+  porque:
+    es: La cuarta parte de su capital.
+    en: A quarter of its capital.
+- texto:
+    es: $60\,000$ euros
+    en: $60\,000$ euros
+  porque:
+    es: Es el capital mínimo legal, no lo que hay que desembolsar.
+    en: That is the legal minimum capital, not what must be paid in.
+- texto:
+    es: $100\,000$ euros
+    en: $100\,000$ euros
+  porque:
+    es: No hace falta desembolsarlo todo al principio.
+    en: It does not all have to be paid in at the start.
+pistas:
+- es: Hay que desembolsar una parte del capital de esta sociedad, no del mínimo.
+  en: Part of this company's capital must be paid in, not part of the minimum.
+explicacion:
+  es: 'Al constituir una [[sociedad-anonima|SA]] se desembolsa al menos la cuarta parte del capital: 100 000
+    / 4 = 25 000 €.'
+  en: 'When an [[sociedad-anonima|SA]] is set up, at least a quarter of the capital is paid in: 100 000
+    / 4 = €25 000.'

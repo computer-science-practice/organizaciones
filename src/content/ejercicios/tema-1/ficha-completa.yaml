@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- clasificacion-de-empresas
+enunciado:
+  es: Una fábrica de bicicletas de una familia tiene $70$ personas, factura $15$ M€ y vende en seis comunidades
+    autónomas. ¿Cómo se clasifica?
+  en: A family-owned bicycle factory has $70$ employees, a turnover of €$15$M and sells in six Spanish
+    regions. How is it classified?
+opciones:
+- texto:
+    es: Mixta, mediana, sector secundario, ámbito local
+    en: Mixed ownership, medium-sized, secondary sector, local scope
+  porque:
+    es: No tiene capital público ni vende solo en su localidad.
+    en: It has no public capital and does not sell only locally.
+- texto:
+    es: Privada, mediana, sector secundario, ámbito nacional
+    en: Private, medium-sized, secondary sector, national scope
+  correcta: true
+  porque:
+    es: Es de particulares, pasa de 50 personas, transforma y vende por el país.
+    en: Privately owned, over 50 people, it transforms and sells around the country.
+- texto:
+    es: Privada, pequeña, sector secundario, ámbito nacional
+    en: Private, small, secondary sector, national scope
+  porque:
+    es: Con 70 personas ya no es pequeña.
+    en: With 70 people it is no longer small.
+- texto:
+    es: Privada, mediana, sector terciario, ámbito nacional
+    en: Private, medium-sized, tertiary sector, national scope
+  porque:
+    es: 'Fabricar es transformar: sector secundario.'
+    en: 'Manufacturing means transforming: secondary sector.'
+pistas:
+- es: 'Ve criterio a criterio: dueño, tamaño, actividad y dónde actúa.'
+  en: 'Go criterion by criterion: owner, size, activity and where it operates.'
+explicacion:
+  es: 'Los criterios de [[clasificacion-de-empresas|clasificación]] son independientes: hay que comprobar
+    cada uno con los datos.'
+  en: 'The [[clasificacion-de-empresas|classification]] criteria are independent: check each one against
+    the data.'

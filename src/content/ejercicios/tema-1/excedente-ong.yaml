@@ -1,0 +1,31 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-organizacion
+enunciado:
+  es: ¿Verdadero o falso? Si una ONG termina el año con más ingresos que gastos, deja de ser una organización
+    sin ánimo de lucro.
+  en: True or false? If an NGO ends the year with more income than expenses, it stops being a non-profit
+    organisation.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: ¿Qué significa exactamente "sin ánimo de lucro"?
+  en: What exactly does "non-profit" mean?
+explicacion:
+  es: 'Falso. Una [[tipos-de-organizacion|organización sin ánimo de lucro]] puede tener excedentes; lo
+    que no puede es repartirlos: los reinvierte en su fin.'
+  en: 'False. A [[tipos-de-organizacion|non-profit]] may have surpluses; what it cannot do is distribute
+    them: it reinvests them in its purpose.'

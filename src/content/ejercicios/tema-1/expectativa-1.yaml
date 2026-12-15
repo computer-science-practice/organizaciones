@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grupos-de-interes
+enunciado:
+  es: ¿Qué grupo de interés espera ante todo que las facturas se paguen en la fecha acordada?
+  en: Which stakeholder group mainly expects that invoices are paid on the agreed date?
+opciones:
+- texto:
+    es: Los proveedores
+    en: The suppliers
+  correcta: true
+  porque:
+    es: Quien vende a la empresa quiere cobrar a tiempo.
+    en: Whoever sells to the business wants to be paid on time.
+- texto:
+    es: La comunidad
+    en: The community
+  porque:
+    es: La comunidad espera empleo y que no se contamine.
+    en: The community expects jobs and no pollution.
+- texto:
+    es: Los propietarios
+    en: The owners
+  porque:
+    es: Los propietarios esperan sobre todo rentabilidad.
+    en: Owners mainly expect a return.
+- texto:
+    es: La plantilla
+    en: The staff
+  porque:
+    es: La plantilla espera salario justo, estabilidad y desarrollo.
+    en: Staff expect fair pay, stability and development.
+pistas:
+- es: 'Ponte en el lugar de cada grupo: ¿qué le da la empresa?'
+  en: 'Put yourself in each group''s place: what does the business give them?'
+explicacion:
+  es: Cada [[grupos-de-interes|grupo de interés]] espera algo distinto de la organización, y dirigir es
+    en parte equilibrarlo.
+  en: Each [[grupos-de-interes|stakeholder group]] expects something different from the organisation,
+    and managing is partly a matter of balancing them.
