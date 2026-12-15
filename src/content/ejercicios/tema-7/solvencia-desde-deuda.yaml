@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ratios-de-endeudamiento
+enunciado:
+  es: Una empresa tiene un ratio de endeudamiento de $0{,}4$. Sin más datos, ¿cuál es su ratio de solvencia?
+  en: A company has a debt ratio of $0{,}4$. With no other data, what is its solvency ratio?
+opciones:
+- texto:
+    es: $0{,}60$ en tanto por uno
+    en: $0{,}60$ as a ratio
+  porque:
+    es: Es la parte del activo que pagan los socios.
+    en: That is the share of assets funded by the partners.
+- texto:
+    es: $1{,}50$ en tanto por uno
+    en: $1{,}50$ as a ratio
+  porque:
+    es: Es el patrimonio neto entre las deudas.
+    en: That is equity over debts.
+- texto:
+    es: $1{,}67$ en tanto por uno
+    en: $1{,}67$ as a ratio
+  porque:
+    es: Es el activo entre el patrimonio neto, no entre las deudas.
+    en: That is assets over equity, not over debts.
+- texto:
+    es: $2{,}50$ en tanto por uno
+    en: $2{,}50$ as a ratio
+  correcta: true
+  porque:
+    es: Un ratio es el otro dado la vuelta.
+    en: One ratio is the other turned upside down.
+pistas:
+- es: Inventa un activo de 100 y calcula.
+  en: Make up assets of 100 and calculate.
+explicacion:
+  es: 'Con un activo de $100$, debe $40$: $\frac{100}{40} = 2{,}5$. Como patrimonio neto y pasivo suman
+    el activo, la solvencia es la inversa del [[ratios-de-endeudamiento|endeudamiento]].'
+  en: 'With assets of $100$, it owes $40$: $\frac{100}{40} = 2{,}5$. As equity and liabilities add up
+    to assets, solvency is the inverse of the [[ratios-de-endeudamiento|debt ratio]].'

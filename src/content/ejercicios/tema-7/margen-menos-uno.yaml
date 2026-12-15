@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- rentabilidad-de-las-ventas
+- rentabilidad-economica
+enunciado:
+  es: Dos empresas tienen una rentabilidad económica del $12\ \%$. A gana un margen del $2\ \%$ y rota
+    $6$ veces; B, un $12\ \%$ y rota $1$. Si el margen de las dos baja un punto, ¿qué ocurre?
+  en: Two companies have a return on assets of $12\ \%$. A has a margin of $2\ \%$ and an asset turnover
+    of $6$; B, $12\ \%$ and a turnover of $1$. If both margins fall by one point, what happens?
+opciones:
+- texto:
+    es: Las dos bajan al $6\ \%$
+    en: Both fall to $6\ \%$
+  porque:
+    es: 'B solo rota una vez: pierde un punto.'
+    en: 'B only turns over once: it loses one point.'
+- texto:
+    es: Las dos bajan al $11\ \%$
+    en: Both fall to $11\ \%$
+  porque:
+    es: En A el punto se multiplica por la rotación.
+    en: In A the point is multiplied by turnover.
+- texto:
+    es: A baja al $11\ \%$ y B, al $6\ \%$
+    en: A falls to $11\ \%$ and B to $6\ \%$
+  porque:
+    es: 'Está al revés: la que más rota es A.'
+    en: 'It is the wrong way round: A is the one with the higher turnover.'
+- texto:
+    es: A baja al $6\ \%$ y B, al $11\ \%$
+    en: A falls to $6\ \%$ and B to $11\ \%$
+  correcta: true
+  porque:
+    es: 'A multiplica ese punto por seis vueltas: con márgenes pequeños, cada punto pesa mucho.'
+    en: 'A multiplies that point by six turns: with small margins, each point matters a lot.'
+pistas:
+- es: La rentabilidad económica es margen por rotación.
+  en: Return on assets is margin times turnover.
+explicacion:
+  es: 'A: $1\ \% \cdot 6 = 6\ \%$. B: $11\ \% \cdot 1 = 11\ \%$. Quien vive de vender mucho con poco [[rentabilidad-de-las-ventas|margen]]
+    es muy sensible a una bajada de precios.'
+  en: 'A: $1\ \% \cdot 6 = 6\ \%$. B: $11\ \% \cdot 1 = 11\ \%$. A company that lives on high sales and
+    a low [[rentabilidad-de-las-ventas|margin]] is very sensitive to price cuts.'

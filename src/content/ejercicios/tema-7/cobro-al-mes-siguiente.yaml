@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- presupuesto-de-tesoreria
+enunciado:
+  es: Una empresa empieza abril con $5000$ €. Vende $18\,000$ € en marzo, $20\,000$ € en abril y $24\,000$
+    € en mayo, y cobra todo al mes siguiente de vender. Paga $19\,000$ € en abril y $22\,000$ € en mayo.
+    ¿Cuánto dinero tiene al acabar mayo?
+  en: A company starts April with €$5000$. It sells €$18\,000$ in March, €$20\,000$ in April and €$24\,000$
+    in May, and collects everything the month after the sale. It pays €$19\,000$ in April and €$22\,000$
+    in May. How much money does it have at the end of May?
+opciones:
+- texto:
+    es: $2000$ euros
+    en: $2000$ euros
+  correcta: true
+  porque:
+    es: Abril acaba con 4000 € y mayo cobra las ventas de abril.
+    en: April ends with €4000, and in May the April sales are collected.
+- texto:
+    es: $3000$ euros
+    en: $3000$ euros
+  porque:
+    es: Empieza mayo con el saldo inicial de abril.
+    en: That starts May with the opening balance for April.
+- texto:
+    es: $4000$ euros
+    en: $4000$ euros
+  porque:
+    es: Es el saldo de abril.
+    en: That is the April balance.
+- texto:
+    es: $8000$ euros
+    en: $8000$ euros
+  porque:
+    es: Cobra cada venta en su propio mes.
+    en: That collects each sale in its own month.
+pistas:
+- es: 'Haz una línea por mes: ¿de qué ventas es el dinero que entra?'
+  en: 'Write one line per month: which sales does the incoming money come from?'
+explicacion:
+  es: 'Abril: $5000 + 18\,000 - 19\,000 = 4000$ €. Mayo: $4000 + 20\,000 - 22\,000 = 2000$ €. En el [[presupuesto-de-tesoreria|presupuesto
+    de tesorería]] una venta cuenta cuando se cobra.'
+  en: 'April: $5000 + 18\,000 - 19\,000 =$ €$4000$. May: $4000 + 20\,000 - 22\,000 =$ €$2000$. In the
+    [[presupuesto-de-tesoreria|cash budget]], a sale counts when it is collected.'

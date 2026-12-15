@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ratios-de-endeudamiento
+- ratios-de-liquidez
+- rentabilidad-financiera
+enunciado:
+  es: En un año, una empresa pasa de una ROE del $8\ \%$ a una del $16\ \%$, de un endeudamiento de $0{,}45$
+    a uno de $0{,}7$ y de una liquidez de $1{,}8$ a una de $1{,}1$. ¿Cuál es la mejor lectura?
+  en: In one year, a company goes from an ROE of $8\ \%$ to $16\ \%$, from a debt ratio of $0{,}45$ to
+    $0{,}7$ and from a current ratio of $1{,}8$ to $1{,}1$. What is the best reading?
+opciones:
+- texto:
+    es: Va mejor en todo, porque la rentabilidad de los socios se ha doblado
+    en: It is doing better in everything, because its partners' return has doubled
+  porque:
+    es: Los otros dos ratios han empeorado.
+    en: The other two ratios have worsened.
+- texto:
+    es: Está en quiebra, porque el endeudamiento supera el valor de $0{,}6$
+    en: It is bankrupt, because its debt ratio is above $0{,}6$
+  porque:
+    es: Es una deuda excesiva, pero el patrimonio neto sigue siendo positivo.
+    en: That is excessive debt, but equity is still positive.
+- texto:
+    es: Rinde más a sus socios, pero debe mucho y tiene poco margen para pagar
+    en: It earns more for its partners, but owes a lot and has little room to pay
+  correcta: true
+  porque:
+    es: La rentabilidad ha subido a la vez que el riesgo.
+    en: Profitability has risen along with risk.
+- texto:
+    es: Va peor en todo, porque ahora tiene más deudas que hace un año
+    en: It is doing worse in everything, because it has more debt than a year ago
+  porque:
+    es: El dinero de los socios rinde el doble.
+    en: The partners' money earns twice as much.
+pistas:
+- es: 'Los ratios se leen juntos: ¿qué ha podido hacer subir la ROE?'
+  en: 'Ratios are read together: what may have made ROE rise?'
+explicacion:
+  es: Una rentabilidad que sube mientras la liquidez cae avisa de que la empresa crece más deprisa de
+    lo que puede pagar. Con más [[ratios-de-endeudamiento|deuda]], el apalancamiento también puede volverse
+    en contra.
+  en: Profitability that rises while liquidity falls warns that the company is growing faster than it
+    can pay for. With more [[ratios-de-endeudamiento|debt]], leverage can also turn against it.

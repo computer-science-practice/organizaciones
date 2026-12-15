@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- fondo-de-maniobra
+- situaciones-patrimoniales
+enunciado:
+  es: Una empresa tiene un activo corriente de $36\,000$ € y un pasivo corriente de $40\,000$ €. Quiere
+    un fondo de maniobra de $10\,000$ € solo renegociando deudas. ¿Cuánto tiene que pasar de corto a largo
+    plazo?
+  en: A company has current assets of €$36\,000$ and current liabilities of €$40\,000$. It wants working
+    capital of €$10\,000$ just by renegotiating debts. How much must it move from short to long term?
+opciones:
+- texto:
+    es: $4000$ euros
+    en: $4000$ euros
+  porque:
+    es: Solo llevaría el fondo de maniobra a cero.
+    en: That would only bring working capital to zero.
+- texto:
+    es: $6000$ euros
+    en: $6000$ euros
+  porque:
+    es: Resta los 4000 € que faltan, cuando hay que sumarlos.
+    en: That subtracts the €4000 shortfall, when it has to be added.
+- texto:
+    es: $10\,000$ euros
+    en: $10\,000$ euros
+  porque:
+    es: Es el objetivo, pero se parte de un fondo negativo.
+    en: That is the target, but the starting point is negative working capital.
+- texto:
+    es: $14\,000$ euros
+    en: $14\,000$ euros
+  correcta: true
+  porque:
+    es: El pasivo corriente tiene que quedar en 26 000 €.
+    en: Current liabilities have to come down to €26 000.
+pistas:
+- es: Parte del fondo de maniobra actual, que no es cero.
+  en: Start from the current working capital, which is not zero.
+explicacion:
+  es: 'El fondo actual es $36\,000 - 40\,000 = -4000$ €. Para llegar a $10\,000$ € hay que pasar a largo
+    plazo $14\,000$ €: $36\,000 - 26\,000 = 10\,000$. La deuda total no cambia; lo que mejora es el [[fondo-de-maniobra|fondo
+    de maniobra]].'
+  en: 'Current working capital is $36\,000 - 40\,000 =$ −€$4000$. To reach €$10\,000$, €$14\,000$ has
+    to move to long term: $36\,000 - 26\,000 = 10\,000$. Total debt does not change; what improves is
+    [[fondo-de-maniobra|working capital]].'

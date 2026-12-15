@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ratios-de-liquidez
+enunciado:
+  es: Un cliente paga a una empresa una factura que tenía pendiente desde hace un mes. ¿Qué ratios cambian?
+  en: A customer pays a company an invoice that had been outstanding for a month. Which ratios change?
+opciones:
+- texto:
+    es: Solo sube el de disponibilidad
+    en: Only the cash ratio rises
+  correcta: true
+  porque:
+    es: 'El dinero pasa de realizable a disponible: el activo corriente total es el mismo.'
+    en: 'The money moves from receivables to cash: total current assets are the same.'
+- texto:
+    es: No cambia ninguno de los tres
+    en: None of the three changes
+  porque:
+    es: El disponible ha subido, y hay un ratio que solo mira eso.
+    en: Cash has risen, and one ratio looks only at that.
+- texto:
+    es: Suben el de liquidez y el de tesorería
+    en: The current ratio and the acid test rise
+  porque:
+    es: 'Los dos incluyen el realizable: lo que sale de un lado entra en el otro.'
+    en: 'Both include receivables: what leaves one side enters the other.'
+- texto:
+    es: Suben los tres ratios de liquidez
+    en: All three liquidity ratios rise
+  porque:
+    es: El de liquidez y el de tesorería ya contaban esa factura.
+    en: The current ratio and the acid test already counted that invoice.
+pistas:
+- es: ¿De qué grupo sale el dinero y en cuál entra?
+  en: Which group does the money leave and which does it enter?
+explicacion:
+  es: Los tres [[ratios-de-liquidez|ratios de liquidez]] se diferencian en qué parte del activo corriente
+    cuentan. Cobrar solo cambia el más exigente.
+  en: The three [[ratios-de-liquidez|liquidity ratios]] differ in which part of current assets they count.
+    Collecting only changes the strictest one.

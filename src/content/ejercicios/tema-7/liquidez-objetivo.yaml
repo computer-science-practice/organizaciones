@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ratios-de-liquidez
+enunciado:
+  es: Una empresa tiene un activo corriente de $30\,000$ € y un pasivo corriente de $25\,000$ €. ¿Cuánto
+    dinero tienen que aportar los socios al banco de la empresa para que su ratio de liquidez llegue a
+    $1{,}5$?
+  en: A company has current assets of €$30\,000$ and current liabilities of €$25\,000$. How much money
+    must the partners pay into the company's bank account for its current ratio to reach $1{,}5$?
+opciones:
+- texto:
+    es: $5000$ euros
+    en: $5000$ euros
+  porque:
+    es: Es el fondo de maniobra de hoy.
+    en: That is the working capital today.
+- texto:
+    es: $7500$ euros
+    en: $7500$ euros
+  correcta: true
+  porque:
+    es: Hacen falta 37 500 € de activo corriente y ya hay 30 000 €.
+    en: Current assets of €37 500 are needed and there are already €30 000.
+- texto:
+    es: $12\,500$ euros
+    en: $12\,500$ euros
+  porque:
+    es: 'Es la mitad del pasivo corriente: olvida que el activo ya supera al pasivo.'
+    en: 'That is half of current liabilities: it forgets that assets already exceed liabilities.'
+- texto:
+    es: $37\,500$ euros
+    en: $37\,500$ euros
+  porque:
+    es: Es el activo corriente que hace falta en total.
+    en: That is the total current assets needed.
+pistas:
+- es: ¿Qué activo corriente daría ese ratio con las mismas deudas?
+  en: What current assets would give that ratio with the same debts?
+explicacion:
+  es: '$1{,}5 \cdot 25\,000 = 37\,500$ €, y faltan $37\,500 - 30\,000 = 7500$ €. Una aportación de los
+    socios sube el activo corriente sin añadir deudas: por eso mejora la [[ratios-de-liquidez|liquidez]].'
+  en: '$1{,}5 \cdot 25\,000 =$ €$37\,500$, so $37\,500 - 30\,000 =$ €$7500$ is missing. A contribution
+    from the partners raises current assets without adding debts: that is why [[ratios-de-liquidez|liquidity]]
+    improves.'

@@ -16,8 +16,8 @@ opciones:
     es: Baja el banco y baja la deuda, los dos en 3000 €.
     en: Both the bank balance and the debt fall by €3000.
 - texto:
-    es: Baja 3000 €, porque sale dinero del banco
-    en: It falls by €3000, because money leaves the bank
+    es: Baja 3000 €, porque sale ese dinero del banco de la empresa
+    en: It falls by €3000, because that money leaves the company bank account
   porque:
     es: También desaparece una deuda de 3000 €.
     en: A debt of €3000 disappears too.
