@@ -16,8 +16,7 @@ Website: https://computer-science-practice.github.io/organizaciones/en/
 | Summary | A condensed version of each topic, for revision. |
 | References | Where the material comes from, with the course bibliography. |
 
-Everything is in Spanish and English. Spanish is the reference version. Topics are published
-block by block.
+Everything is in Spanish and English. Spanish is the reference version.
 
 ## Syllabus
 
@@ -25,28 +24,28 @@ Thirteen topics in four blocks:
 
 **The organisation**
 
-1. The organisation and its environment
-2. Objectives and strategy
-3. Management
-4. The areas of a business
-5. Organisational structure
+1. [The organisation and its environment](https://computer-science-practice.github.io/organizaciones/en/temario/tema-1/)
+2. [Objectives and strategy](https://computer-science-practice.github.io/organizaciones/en/temario/tema-2/)
+3. [Management](https://computer-science-practice.github.io/organizaciones/en/temario/tema-3/)
+4. [The areas of a business](https://computer-science-practice.github.io/organizaciones/en/temario/tema-4/)
+5. [Organisational structure](https://computer-science-practice.github.io/organizaciones/en/temario/tema-5/)
 
 **Finance**
 
-6. Assets, liabilities and annual accounts
-7. Financial analysis
-8. Investment appraisal
-9. The economy and the business
+6. [Assets, liabilities and annual accounts](https://computer-science-practice.github.io/organizaciones/en/temario/tema-6/)
+7. [Financial analysis](https://computer-science-practice.github.io/organizaciones/en/temario/tema-7/)
+8. [Investment appraisal](https://computer-science-practice.github.io/organizaciones/en/temario/tema-8/)
+9. [The economy and the business](https://computer-science-practice.github.io/organizaciones/en/temario/tema-9/)
 
 **Responsibility and entrepreneurship**
 
-10. Ethics and social responsibility
-11. Starting a business
+10. [Ethics and social responsibility](https://computer-science-practice.github.io/organizaciones/en/temario/tema-10/)
+11. [Starting a business](https://computer-science-practice.github.io/organizaciones/en/temario/tema-11/)
 
 **Data and risk**
 
-12. Data in the organisation
-13. Risk and continuity
+12. [Data in the organisation](https://computer-science-practice.github.io/organizaciones/en/temario/tema-12/)
+13. [Risk and continuity](https://computer-science-practice.github.io/organizaciones/en/temario/tema-13/)
 
 ## Structure
 

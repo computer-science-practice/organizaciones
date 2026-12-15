@@ -16,8 +16,7 @@ Web: https://computer-science-practice.github.io/organizaciones/
 | Resumen | Versión condensada de cada tema, para repasar. |
 | Referencias | De dónde sale el material, con la bibliografía de la asignatura. |
 
-Todo está en español y en inglés. El español es la versión de referencia. Los temas se publican
-por bloques.
+Todo está en español y en inglés. El español es la versión de referencia.
 
 ## Temario
 
@@ -25,28 +24,28 @@ Trece temas en cuatro bloques:
 
 **La organización**
 
-1. La organización y su entorno
-2. Objetivos y estrategia
-3. La dirección
-4. Las áreas de la empresa
-5. Estructura organizativa
+1. [La organización y su entorno](https://computer-science-practice.github.io/organizaciones/temario/tema-1/)
+2. [Objetivos y estrategia](https://computer-science-practice.github.io/organizaciones/temario/tema-2/)
+3. [La dirección](https://computer-science-practice.github.io/organizaciones/temario/tema-3/)
+4. [Las áreas de la empresa](https://computer-science-practice.github.io/organizaciones/temario/tema-4/)
+5. [Estructura organizativa](https://computer-science-practice.github.io/organizaciones/temario/tema-5/)
 
 **Finanzas**
 
-6. Patrimonio y cuentas anuales
-7. Análisis financiero
-8. Análisis de inversiones
-9. La economía y la empresa
+6. [Patrimonio y cuentas anuales](https://computer-science-practice.github.io/organizaciones/temario/tema-6/)
+7. [Análisis financiero](https://computer-science-practice.github.io/organizaciones/temario/tema-7/)
+8. [Análisis de inversiones](https://computer-science-practice.github.io/organizaciones/temario/tema-8/)
+9. [La economía y la empresa](https://computer-science-practice.github.io/organizaciones/temario/tema-9/)
 
 **Responsabilidad y emprendimiento**
 
-10. Ética y responsabilidad social
-11. Crear una empresa
+10. [Ética y responsabilidad social](https://computer-science-practice.github.io/organizaciones/temario/tema-10/)
+11. [Crear una empresa](https://computer-science-practice.github.io/organizaciones/temario/tema-11/)
 
 **Datos y riesgos**
 
-12. Los datos en la organización
-13. Riesgos y continuidad
+12. [Los datos en la organización](https://computer-science-practice.github.io/organizaciones/temario/tema-12/)
+13. [Riesgos y continuidad](https://computer-science-practice.github.io/organizaciones/temario/tema-13/)
 
 ## Estructura
 

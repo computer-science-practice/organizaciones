@@ -18,8 +18,6 @@ responsabilidades tiene con la sociedad y cómo gestiona sus datos y sus riesgos
 - **Resumen**: cada tema en una página, para repasar.
 - **[Referencias](referencias/)**: de dónde sale el material, con la bibliografía de la asignatura.
 
-Los temas se publican uno a uno, por bloques.
-
 ## Los temas
 
 ### La organización

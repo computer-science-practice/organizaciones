@@ -19,8 +19,6 @@ its data and its risks.
 - **Summary**: each topic on one page, for revision.
 - **[References](referencias/)**: where the material comes from, with the subject's bibliography.
 
-Topics are published one at a time, block by block.
-
 ## The topics
 
 ### The organisation
