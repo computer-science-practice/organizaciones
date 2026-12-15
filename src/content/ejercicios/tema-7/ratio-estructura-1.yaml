@@ -23,7 +23,7 @@ opciones:
     es: $0{,}25$ en tanto por uno
     en: $0{,}25$ as a ratio
   porque:
-    es: Faltan el resto de deudas a corto plazo.
+    es: Falta el resto de deudas a corto plazo.
     en: The other short-term debts are missing.
 - texto:
     es: $0{,}40$ en tanto por uno

@@ -31,8 +31,8 @@ opciones:
     es: Equilibrio normal
     en: Normal balance
   porque:
-    es: En el equilibrio normal el fondo de maniobra es positivo.
-    en: Under normal balance working capital is positive.
+    es: En el equilibrio normal hay deudas y el fondo de maniobra es positivo.
+    en: Under normal balance there are debts and working capital is positive.
 pistas:
 - es: Compara primero todo lo que tiene con todo lo que debe; después, solo lo de corto plazo.
   en: First compare everything it has with everything it owes; then only the short-term part.
