@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sociedad-anonima
+enunciado:
+  es: Se constituye una SA con un capital de $200\,000$ € y solo se desembolsa el mínimo legal. Una socia
+    suscribe el $10\ \%$ de las acciones. ¿Cuánto pone ese día?
+  en: A public limited company (SA) is set up with a capital of €$200\,000$ and only the legal minimum
+    is paid in. One shareholder takes $10\ \%$ of the shares. How much does she pay that day?
+opciones:
+- texto:
+    es: $5000$ euros
+    en: $5000$ euros
+  correcta: true
+  porque:
+    es: Se desembolsa la cuarta parte y ella pone el diez por ciento.
+    en: A quarter is paid in, and she puts up ten per cent of it.
+- texto:
+    es: $6000$ euros
+    en: $6000$ euros
+  porque:
+    es: Es el diez por ciento del capital mínimo, no del de esta sociedad.
+    en: That is ten per cent of the minimum capital, not of the capital of this company.
+- texto:
+    es: $20\,000$ euros
+    en: $20\,000$ euros
+  porque:
+    es: Es su parte del capital entero, sin contar que solo se desembolsa la cuarta parte.
+    en: That is her share of the whole capital, ignoring that only a quarter is paid in.
+- texto:
+    es: $50\,000$ euros
+    en: $50\,000$ euros
+  porque:
+    es: Es lo que desembolsan entre todos.
+    en: That is what all of them pay in together.
+pistas:
+- es: 'Hay dos porcentajes: el del desembolso y el de la socia.'
+  en: 'There are two percentages: the one paid in and the one she holds.'
+explicacion:
+  es: 'Al constituir una [[sociedad-anonima|SA]] hay que desembolsar al menos la cuarta parte: $200\,000
+    \cdot 0{,}25 = 50\,000$ €. El $10\ \%$ son $5000$ €.'
+  en: 'When a [[sociedad-anonima|public limited company]] is set up, at least a quarter must be paid in:
+    $200\,000 \cdot 0{,}25 =$ €$50\,000$. $10\ \%$ of that is €$5000$.'

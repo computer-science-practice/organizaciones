@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-organizacion
+enunciado:
+  es: Un ayuntamiento encarga por concesión la limpieza de las calles a una compañía de dos hermanas,
+    que reparten entre ellas el beneficio. ¿Qué tipo de organización es esa compañía?
+  en: A town council awards the street-cleaning concession to a company owned by two sisters, who share
+    the profit between them. What type of organisation is that company?
+opciones:
+- texto:
+    es: Una entidad del tercer sector
+    en: A third-sector body
+  porque:
+    es: El tercer sector no reparte los beneficios.
+    en: The third sector does not share out profits.
+- texto:
+    es: Una empresa privada
+    en: A private company
+  correcta: true
+  porque:
+    es: Es de dos particulares y busca un beneficio para repartirlo; el servicio público solo lo gestiona.
+    en: It belongs to two individuals and seeks a profit to share out; it merely manages the public service.
+- texto:
+    es: Una administración pública
+    en: A public administration
+  porque:
+    es: La administración es el ayuntamiento, que encarga el servicio.
+    en: The public administration is the council, which commissions the service.
+- texto:
+    es: Una empresa pública
+    en: A state-owned company
+  porque:
+    es: Lo sería si su dueño fuera el ayuntamiento.
+    en: It would be if the council owned it.
+pistas:
+- es: No mires qué servicio presta, sino de quién es y para qué existe.
+  en: Do not look at the service it provides, but at who owns it and why it exists.
+explicacion:
+  es: El [[tipos-de-organizacion|tipo de organización]] depende de la titularidad y del fin. Prestar un
+    servicio público por concesión no cambia ninguna de las dos cosas.
+  en: The [[tipos-de-organizacion|type of organisation]] depends on ownership and purpose. Providing a
+    public service under a concession changes neither.

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- organizacion
+enunciado:
+  es: Un hotel compra buenos colchones, forma a su personal y aloja a miles de personas. Las quejas por
+    el ruido se archivan sin leer y cada año vuelve menos gente. Como sistema abierto, ¿qué le falla?
+  en: A hotel buys good mattresses, trains its staff and accommodates thousands of people. Complaints
+    about noise are filed without being read, and fewer people return each year. As an open system, what
+    is failing?
+opciones:
+- texto:
+    es: 'La retroalimentación: la recibe, pero no la usa'
+    en: 'Feedback: it is received but not used'
+  correcta: true
+  porque:
+    es: Las quejas servirían para corregir el rumbo, y nadie las lee.
+    en: The complaints would help to correct its course, and nobody reads them.
+- texto:
+    es: 'Las salidas: no presta ningún servicio al exterior'
+    en: 'Outputs: it provides no service to the outside'
+  porque:
+    es: 'Aloja a miles de personas: salidas hay.'
+    en: 'It accommodates thousands of people: there are outputs.'
+- texto:
+    es: 'Las entradas: los recursos que compra son malos'
+    en: 'Inputs: the resources it buys are poor'
+  porque:
+    es: Los colchones son buenos y el personal está formado.
+    en: The mattresses are good and the staff are trained.
+- texto:
+    es: 'El entorno: no tiene ninguna relación con él'
+    en: 'The environment: it has no relationship with it'
+  porque:
+    es: 'Compra, aloja y recibe quejas: la relación existe.'
+    en: 'It buys, accommodates and receives complaints: the relationship exists.'
+pistas:
+- es: 'Sigue el recorrido: entra, se transforma, sale… ¿y después?'
+  en: 'Follow the path: in, transformed, out… and then?'
+explicacion:
+  es: Una [[organizacion|organización]] corrige el rumbo con lo que le llega de fuera. Recoger las quejas
+    sin leerlas rompe ese circuito.
+  en: An [[organizacion|organisation]] corrects its course using what comes back from outside. Collecting
+    complaints without reading them breaks that loop.

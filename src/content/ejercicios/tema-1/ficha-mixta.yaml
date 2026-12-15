@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- clasificacion-de-empresas
+enunciado:
+  es: Una consultora que desarrolla software tiene $300$ personas y oficinas en cuatro países. El $60\
+    \%$ de su capital es del Estado y el resto, de un banco privado. ¿Qué ficha es correcta?
+  en: A consultancy that develops software has $300$ people and offices in four countries. The State owns
+    $60\ \%$ of its capital and a private bank owns the rest. Which description is correct?
+opciones:
+- texto:
+    es: Pública, grande, del sector cuaternario y multinacional
+    en: State-owned, large, quaternary sector and multinational
+  porque:
+    es: 'Hay un socio privado: la titularidad es mixta.'
+    en: 'There is a private shareholder: ownership is mixed.'
+- texto:
+    es: Mixta, grande, del sector secundario y multinacional
+    en: Mixed ownership, large, secondary sector and multinational
+  porque:
+    es: Desarrollar software es un servicio, no una industria.
+    en: Developing software is a service, not manufacturing.
+- texto:
+    es: Mixta, mediana, del sector cuaternario y nacional
+    en: Mixed ownership, medium-sized, quaternary sector and national
+  porque:
+    es: Con 300 personas es grande, y trabaja en cuatro países.
+    en: With 300 people it is large, and it works in four countries.
+- texto:
+    es: Mixta, grande, del sector cuaternario y multinacional
+    en: Mixed ownership, large, quaternary sector and multinational
+  correcta: true
+  porque:
+    es: Tiene dueños públicos y privados, 250 personas o más, vive del conocimiento y actúa en varios
+      países.
+    en: It has public and private owners, 250 people or more, lives off knowledge and operates in several
+      countries.
+pistas:
+- es: Comprueba los cuatro criterios uno a uno.
+  en: Check the four criteria one by one.
+explicacion:
+  es: Una misma empresa se [[clasificacion-de-empresas|clasifica]] a la vez por titularidad, tamaño, sector
+    y ámbito.
+  en: The same company is [[clasificacion-de-empresas|classified]] at once by ownership, size, sector
+    and geographical scope.

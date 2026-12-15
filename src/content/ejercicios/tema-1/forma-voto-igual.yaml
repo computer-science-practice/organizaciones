@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- forma-juridica
+- cooperativa
+enunciado:
+  es: Cinco cocineras quieren abrir un comedor. Una puede aportar mucho más dinero que las demás, pero
+    todas quieren mandar lo mismo y ninguna quiere arriesgar su casa. ¿Qué forma jurídica encaja mejor?
+  en: Five cooks want to open a dining hall. One can contribute much more money than the others, but they
+    all want an equal say and none wants to risk her home. Which legal form fits best?
+opciones:
+- texto:
+    es: Una sociedad anónima
+    en: A public limited company (SA)
+  porque:
+    es: Se vota según las acciones y exige un capital de 60 000 €.
+    en: Votes depend on shares, and it requires a capital of €60 000.
+- texto:
+    es: Una sociedad limitada
+    en: A private limited company (SL)
+  porque:
+    es: 'Protege sus casas, pero se vota según las participaciones: mandaría más quien más pone.'
+    en: 'It protects their homes, but votes depend on shares: whoever puts in most would have more say.'
+- texto:
+    es: Una comunidad de bienes
+    en: A joint ownership arrangement (comunidad de bienes)
+  porque:
+    es: 'La responsabilidad es ilimitada: sus casas estarían en juego.'
+    en: 'Liability is unlimited: their homes would be at stake.'
+- texto:
+    es: Una cooperativa
+    en: A cooperative
+  correcta: true
+  porque:
+    es: Cada socia tiene un voto, ponga lo que ponga, y responde solo con lo aportado.
+    en: Each member has one vote, whatever she puts in, and is liable only for her contribution.
+pistas:
+- es: 'Hay dos condiciones: cómo se vota y con qué se responde.'
+  en: 'There are two conditions: how votes work and what they are liable with.'
+explicacion:
+  es: La [[cooperativa|cooperativa]] es la única de las cuatro que une un voto por persona y responsabilidad
+    limitada.
+  en: The [[cooperativa|cooperative]] is the only one of the four that combines one vote per person with
+    limited liability.

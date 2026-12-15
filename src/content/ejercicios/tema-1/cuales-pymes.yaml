@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- clasificacion-de-empresas
+enunciado:
+  es: ¿Cuáles de estas empresas son pymes según el criterio europeo?
+  en: Which of these companies are SMEs under the European criteria?
+opciones:
+- texto:
+    es: $90$ personas, $48$ M€ de ventas y $60$ M€ de balance
+    en: $90$ people, sales of €$48$ million and a balance sheet of €$60$ million
+  correcta: true
+  porque:
+    es: 'El balance es alto, pero sus ventas no pasan de 50 M€: es mediana.'
+    en: 'Its balance sheet is high, but sales are under €50 million: it is medium-sized.'
+- texto:
+    es: $100$ personas, $55$ M€ de ventas y $50$ M€ de balance
+    en: $100$ people, sales of €$55$ million and a balance sheet of €$50$ million
+  porque:
+    es: 'Supera los dos límites de dinero: es grande.'
+    en: 'It exceeds both money limits: it is large.'
+- texto:
+    es: $240$ personas, $70$ M€ de ventas y $40$ M€ de balance
+    en: $240$ people, sales of €$70$ million and a balance sheet of €$40$ million
+  correcta: true
+  porque:
+    es: 'Vende demasiado, pero su balance no pasa de 43 M€: es mediana.'
+    en: 'Its sales are too high, but its balance sheet is under €43 million: it is medium-sized.'
+- texto:
+    es: $260$ personas, $5$ M€ de ventas y $3$ M€ de balance
+    en: $260$ people, sales of €$5$ million and a balance sheet of €$3$ million
+  porque:
+    es: Con 250 personas o más ya no es pyme, venda lo que venda.
+    en: With 250 people or more it is no longer an SME, whatever its sales.
+pistas:
+- es: Comprueba primero la plantilla y después si cumple al menos una de las dos cifras de dinero.
+  en: Check staff first, and then whether it meets at least one of the two money figures.
+explicacion:
+  es: Una pyme tiene menos de $250$ personas y, además, hasta $50$ M€ de facturación o hasta $43$ M€ de
+    balance.
+  en: An SME has fewer than $250$ people and, in addition, a turnover of up to €$50$ million or a balance
+    sheet of up to €$43$ million.

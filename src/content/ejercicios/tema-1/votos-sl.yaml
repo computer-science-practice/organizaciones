@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sociedad-limitada
+enunciado:
+  es: En una SL, Ana tiene el $45\ \%$ de las participaciones; Beto, el $30\ \%$, y Cruz, el $25\ \%$.
+    Las propuestas se aprueban con más de la mitad de los votos. ¿Qué afirmación es cierta?
+  en: In a limited company (SL), Ana holds $45\ \%$ of the shares; Beto, $30\ \%$; and Cruz, $25\ \%$.
+    Proposals are passed with more than half of the votes. Which statement is true?
+opciones:
+- texto:
+    es: Cruz no puede influir en ninguna votación
+    en: Cruz cannot influence any vote
+  porque:
+    es: Su 25 % da la mayoría tanto a Ana como a Beto.
+    en: His 25% gives a majority to either Ana or Beto.
+- texto:
+    es: Beto y Cruz, si se ponen de acuerdo, ganan a Ana
+    en: Beto and Cruz, if they agree, outvote Ana
+  correcta: true
+  porque:
+    es: Suman el 55 % de los votos.
+    en: Together they have 55% of the votes.
+- texto:
+    es: Cada uno tiene un voto y basta con que lo apoyen dos
+    en: Each has one vote, and two in favour are enough
+  porque:
+    es: Eso sería una cooperativa; aquí se vota según las participaciones.
+    en: That would be a cooperative; here votes depend on shares.
+- texto:
+    es: Ana decide sola, porque es quien más tiene
+    en: Ana decides alone, because she holds the most
+  porque:
+    es: Es la mayor socia, pero con un 45 % no llega a la mitad.
+    en: She is the largest partner, but 45% is not half.
+pistas:
+- es: Suma los porcentajes por parejas.
+  en: Add up the percentages in pairs.
+explicacion:
+  es: En la junta de una [[sociedad-limitada|SL]] cada socio vota según sus participaciones. Nadie llega
+    solo a la mitad, y cualquier pareja la supera.
+  en: At the general meeting of an [[sociedad-limitada|SL]], each partner votes according to their shares.
+    Nobody reaches half alone, and any pair exceeds it.

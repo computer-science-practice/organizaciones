@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- autonomo
+- sociedad-limitada
+enunciado:
+  es: Un carpintero autónomo cierra con $30\,000$ € de deudas. El taller vale $8000$ € y él tiene $40\,000$
+    € de ahorros. ¿Cuánto más pierde de sus ahorros que si hubiera tenido una SL con $3000$ € de capital
+    ya aportado?
+  en: A self-employed carpenter closes with debts of €$30\,000$. The workshop is worth €$8000$ and he
+    has €$40\,000$ in savings. How much more of his savings does he lose than if he had had a limited
+    company (SL) with €$3000$ of capital already paid in?
+opciones:
+- texto:
+    es: $19\,000$ euros
+    en: $19\,000$ euros
+  porque:
+    es: 'Los 3000 € de la SL ya estarían aportados: no se restan de los ahorros que tiene hoy.'
+    en: 'The €3000 of the SL would already be paid in: they are not subtracted from the savings he has
+      today.'
+- texto:
+    es: $22\,000$ euros
+    en: $22\,000$ euros
+  correcta: true
+  porque:
+    es: Como autónomo paga con sus ahorros lo que el taller no cubre; con la SL no pondría nada más.
+    en: Being self-employed, he pays from his savings what the workshop does not cover; with the SL he
+      would add nothing more.
+- texto:
+    es: $30\,000$ euros
+    en: $30\,000$ euros
+  porque:
+    es: Primero se paga con lo que vale el taller.
+    en: The value of the workshop is used first.
+- texto:
+    es: $40\,000$ euros
+    en: $40\,000$ euros
+  porque:
+    es: Responde con todo, pero solo hasta cubrir la deuda.
+    en: He is liable with everything, but only up to the amount owed.
+pistas:
+- es: Calcula qué deuda queda sin cubrir y quién la paga en cada caso.
+  en: Work out how much debt is left uncovered and who pays it in each case.
+explicacion:
+  es: Quedan $30\,000 - 8000 = 22\,000$ € sin cubrir. El [[autonomo|autónomo]] los paga con su patrimonio;
+    en una [[sociedad-limitada|SL]] los socios solo arriesgan lo aportado.
+  en: €$22\,000$ ($30\,000 - 8000$) is left uncovered. A [[autonomo|self-employed person]] pays it with
+    personal assets; in a [[sociedad-limitada|limited company]] the partners only risk what they put in.

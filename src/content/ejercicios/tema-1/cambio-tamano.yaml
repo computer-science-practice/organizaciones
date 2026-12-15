@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- clasificacion-de-empresas
+enunciado:
+  es: Una empresa tiene $46$ personas, factura $9$ M€ y su balance es de $12$ M€. Es pequeña según el
+    criterio europeo. ¿Qué cambio, por sí solo, la convierte en mediana?
+  en: A company has $46$ people, a turnover of €$9$ million and a balance sheet of €$12$ million. It is
+    small under the European criteria. Which change, on its own, makes it medium-sized?
+opciones:
+- texto:
+    es: Duplicar el balance, hasta los $24$ M€
+    en: Doubling the balance sheet, to €$24$ million
+  porque:
+    es: Le basta con cumplir la facturación o el balance, y la facturación sigue por debajo de 10 M€.
+    en: Meeting either turnover or balance sheet is enough, and turnover is still below €10 million.
+- texto:
+    es: Contratar a cinco personas más
+    en: Hiring five more people
+  correcta: true
+  porque:
+    es: Con 51 personas supera el límite de plantilla, que hay que cumplir siempre.
+    en: With 51 people it exceeds the staff limit, which must always be met.
+- texto:
+    es: Facturar un millón de euros más
+    en: Increasing turnover by one million euros
+  porque:
+    es: Llegaría a 10 M€, justo el límite de la pequeña.
+    en: It would reach €10 million, exactly the limit for a small company.
+- texto:
+    es: Quedarse con solo nueve personas
+    en: Going down to only nine people
+  porque:
+    es: Tampoco sería micro, porque factura más de 2 M€; seguiría siendo pequeña.
+    en: It would not be micro either, as turnover is above €2 million; it would still be small.
+pistas:
+- es: La plantilla se cumple siempre; de las otras dos cifras, basta una.
+  en: The staff limit must always be met; of the other two figures, one is enough.
+explicacion:
+  es: Para ser pequeña hay que tener menos de $50$ personas **y** facturar hasta $10$ M€ **o** tener un
+    balance de hasta $10$ M€. Es la [[clasificacion-de-empresas|clasificación]] por tamaño.
+  en: To be small, a company needs fewer than $50$ people **and** a turnover of up to €$10$ million **or**
+    a balance sheet of up to €$10$ million. This is the [[clasificacion-de-empresas|classification]] by
+    size.
