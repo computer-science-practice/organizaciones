@@ -3,10 +3,10 @@ dificultad: baja
 conceptos:
 - plan-de-igualdad
 enunciado:
-  es: ¿A qué ámbito del plan de igualdad pertenece a igual mérito, promocionar a la persona del sexo menos
-    representado?
-  en: Which area of the equality plan does with equal merit, promoting the person of the less represented
-    sex belong to?
+  es: '¿A qué ámbito del plan de igualdad pertenece esta medida: a igual mérito, promocionar a la persona
+    del sexo menos representado?'
+  en: 'Which area of the equality plan does this measure belong to: with equal merit, promoting the person
+    of the less represented sex?'
 opciones:
 - texto:
     es: Conciliación

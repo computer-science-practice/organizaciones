@@ -3,8 +3,9 @@ dificultad: baja
 conceptos:
 - plan-de-igualdad
 enunciado:
-  es: ¿A qué ámbito del plan de igualdad pertenece valorar todos los puestos con los mismos criterios?
-  en: Which area of the equality plan does assessing all jobs with the same criteria belong to?
+  es: '¿A qué ámbito del plan de igualdad pertenece esta medida: valorar todos los puestos con los mismos
+    criterios?'
+  en: 'Which area of the equality plan does this measure belong to: assessing all jobs with the same criteria?'
 opciones:
 - texto:
     es: Ascensos

@@ -3,8 +3,10 @@ dificultad: baja
 conceptos:
 - plan-de-igualdad
 enunciado:
-  es: ¿A qué ámbito del plan de igualdad pertenece un protocolo para denunciar y tratar casos?
-  en: Which area of the equality plan does a protocol for reporting and handling cases belong to?
+  es: '¿A qué ámbito del plan de igualdad pertenece esta medida: un protocolo para denunciar y tratar
+    casos?'
+  en: 'Which area of the equality plan does this measure belong to: a protocol for reporting and handling
+    cases?'
 opciones:
 - texto:
     es: Selección
