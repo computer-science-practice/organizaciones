@@ -10,8 +10,8 @@ enunciado:
     has to comply with the GDPR. Is it right?
 opciones:
 - texto:
-    es: 'No: son datos con seudónimo y siguen siendo personales'
-    en: 'No: the data is pseudonymised and still personal'
+    es: 'No: con un seudónimo siguen siendo personales'
+    en: 'No: with a pseudonym it is still personal'
   correcta: true
   porque:
     es: Con la tabla se vuelve a saber quién es cada cual.

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- inteligencia-de-negocio
+enunciado:
+  es: Un servicio técnico solo mide las llamadas atendidas por hora. El indicador mejora cada mes, pero
+    cada vez renuevan menos clientes. ¿Qué indicador añadirías para descubrir el problema?
+  en: A technical service only measures calls handled per hour. The indicator improves every month, but
+    fewer and fewer customers renew. Which indicator would you add to uncover the problem?
+opciones:
+- texto:
+    es: Los minutos que dura de media cada llamada atendida
+    en: The average length in minutes of each call handled
+  porque:
+    es: 'Repite lo que ya se mide: rapidez.'
+    en: 'It repeats what is already measured: speed.'
+- texto:
+    es: El número de empleados que hay en cada turno
+    en: The number of employees on each shift
+  porque:
+    es: Es un recurso, no un resultado.
+    en: It is a resource, not a result.
+- texto:
+    es: El porcentaje de averías resueltas en la primera llamada
+    en: The percentage of faults solved on the first call
+  correcta: true
+  porque:
+    es: Dice si la rapidez sirve de algo al cliente.
+    en: It shows whether the speed is of any use to the customer.
+- texto:
+    es: El número de llamadas que entran cada hora del día
+    en: The number of calls received each hour of the day
+  porque:
+    es: Mide el trabajo que llega, no si se resuelve.
+    en: It measures incoming work, not whether it is solved.
+pistas:
+- es: ¿Qué quiere el cliente cuando llama?
+  en: What does the customer want when calling?
+explicacion:
+  es: Un indicador mal elegido mejora mientras el negocio empeora. En la [[inteligencia-de-negocio|inteligencia
+    de negocio]], los indicadores salen de los objetivos y se combinan varios puntos de vista.
+  en: A badly chosen indicator improves while the business gets worse. In [[inteligencia-de-negocio|business
+    intelligence]], indicators come from goals and several points of view are combined.

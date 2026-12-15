@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- analitica-de-datos
+enunciado:
+  es: 'Una empresa de reparto recibe cuatro frases: "Conviene contratar a dos personas el sábado", "El
+    mes pasado hubo $300$ retrasos", "El sábado habrá el doble de pedidos", "Los retrasos se deben a la
+    lluvia". ¿De qué tipo de analítica es cada una, en ese orden?'
+  en: 'A delivery company receives four statements: "It would be best to hire two people on Saturday",
+    "There were $300$ delays last month", "There will be twice as many orders on Saturday", "The delays
+    are due to rain". Which type of analytics is each one, in that order?'
+opciones:
+- texto:
+    es: Prescriptiva, descriptiva, predictiva y diagnóstica
+    en: Prescriptive, descriptive, predictive and diagnostic
+  correcta: true
+  porque:
+    es: Qué hacer, qué pasó, qué pasará y por qué pasó.
+    en: What to do, what happened, what will happen and why it happened.
+- texto:
+    es: Predictiva, descriptiva, prescriptiva y diagnóstica
+    en: Predictive, descriptive, prescriptive and diagnostic
+  porque:
+    es: Recomendar es prescribir; anunciar el doble de pedidos, predecir.
+    en: Recommending is prescribing; announcing twice the orders, predicting.
+- texto:
+    es: Prescriptiva, diagnóstica, predictiva y descriptiva
+    en: Prescriptive, diagnostic, predictive and descriptive
+  porque:
+    es: Contar los retrasos es describir; dar la causa, diagnosticar.
+    en: Counting delays is describing; giving the cause, diagnosing.
+- texto:
+    es: Descriptiva, diagnóstica, predictiva y prescriptiva
+    en: Descriptive, diagnostic, predictive and prescriptive
+  porque:
+    es: Ese es el orden de los escalones, no el de las frases.
+    en: That is the order of the steps, not of the statements.
+pistas:
+- es: 'Para cada frase: ¿dice qué pasó, por qué, qué pasará o qué hacer?'
+  en: 'For each statement: does it say what happened, why, what will happen or what to do?'
+explicacion:
+  es: Los cuatro tipos de [[analitica-de-datos|analítica]] responden a preguntas distintas, y cada uno
+    se apoya en el anterior.
+  en: The four types of [[analitica-de-datos|analytics]] answer different questions, and each one builds
+    on the previous one.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- big-data
+enunciado:
+  es: Una panadería con $300$ clientes quiere saber qué panes se venden mejor cada día y le ofrecen un
+    sistema de datos masivos muy caro. ¿Qué le conviene?
+  en: A bakery with $300$ customers wants to know which breads sell best each day, and is offered a very
+    expensive big data system. What suits it best?
+opciones:
+- texto:
+    es: El sistema, porque sus datos llegan a mucha velocidad
+    en: The system, because its data arrive at high speed
+  porque:
+    es: Unas cuantas ventas por hora no son un problema de velocidad.
+    en: A few sales per hour are not a velocity problem.
+- texto:
+    es: No medir nada, porque es un negocio demasiado pequeño
+    en: Measuring nothing, because the business is too small
+  porque:
+    es: Es pequeño, pero su pregunta se contesta con datos que ya tiene.
+    en: It is small, but its question can be answered with data it already has.
+- texto:
+    es: Una hoja de cálculo bien llevada con las ventas de la caja
+    en: A well-kept spreadsheet with the sales from the till
+  correcta: true
+  porque:
+    es: Son pocos datos, en tablas y con una pregunta clara.
+    en: There are few data, in tables and with a clear question.
+- texto:
+    es: El sistema, porque con más datos siempre se decide mejor
+    en: The system, because more data always means better decisions
+  porque:
+    es: Los datos de más también retrasan las decisiones.
+    en: Too much data also delays decisions.
+pistas:
+- es: Repasa las cinco uves con este negocio.
+  en: Go through the five Vs with this business.
+explicacion:
+  es: Los [[big-data|datos masivos]] sirven cuando las herramientas habituales no pueden con ellos. Muchas
+    empresas no los necesitan.
+  en: '[[big-data|Big data]] is useful when ordinary tools cannot cope. Many companies do not need it.'

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- proteccion-de-datos
+- datos-personales
+enunciado:
+  es: Un gimnasio pide a sus socios un cuestionario de salud para preparar sus ejercicios. Después lo
+    usa para venderles suplementos según su enfermedad. ¿Qué necesitaba para hacerlo?
+  en: A gym asks its members for a health questionnaire to prepare their exercises. It then uses it to
+    sell them supplements according to their illness. What did it need in order to do so?
+opciones:
+- texto:
+    es: Un consentimiento expreso para ese uso
+    en: Explicit consent for that use
+  correcta: true
+  porque:
+    es: Es otra finalidad y, además, datos de categoría especial.
+    en: It is a different purpose and, moreover, special category data.
+- texto:
+    es: Avisar en la web después de la campaña
+    en: A notice on the website after the campaign
+  porque:
+    es: Hay que informar y pedir permiso antes.
+    en: It must inform and ask permission beforehand.
+- texto:
+    es: Nada, porque los datos ya los tenía
+    en: Nothing, because it already had the data
+  porque:
+    es: Solo los puede usar para lo que se dijo.
+    en: It may only use them for what it said.
+- texto:
+    es: Cambiar los nombres por números de socio
+    en: Replacing the names with membership numbers
+  porque:
+    es: 'Seguirían siendo personales: el gimnasio sabe quién es cada número.'
+    en: 'They would still be personal: the gym knows who each number is.'
+pistas:
+- es: 'Hay dos problemas: el uso y el tipo de dato.'
+  en: 'There are two problems: the use and the type of data.'
+explicacion:
+  es: El principio de finalidad impide reutilizar los datos para otra cosa, y los de salud tienen más
+    [[proteccion-de-datos|protección]].
+  en: The purpose principle prevents data from being reused for something else, and health data have greater
+    [[proteccion-de-datos|protection]].

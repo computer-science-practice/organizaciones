@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- analitica-de-datos
+enunciado:
+  es: Una cadena ve que sus tiendas con más empleados venden más y decide contratar en todas. Alguien
+    avisa de que las tiendas con más empleados son también las más grandes. ¿Cómo se comprueba mejor si
+    contratar aumenta las ventas?
+  en: A chain sees that its shops with more employees sell more and decides to hire in all of them. Someone
+    points out that the shops with more employees are also the largest. What is the best way to check
+    whether hiring increases sales?
+opciones:
+- texto:
+    es: Reunir más años de ventas y empleados de las mismas tiendas
+    en: Gathering more years of sales and staff data from the same shops
+  porque:
+    es: Las grandes seguirían teniendo más de las dos cosas.
+    en: The large ones would still have more of both.
+- texto:
+    es: Contratar en algunas y compararlas con otras del mismo tamaño
+    en: Hiring in some and comparing them with others of the same size
+  correcta: true
+  porque:
+    es: Deja igual el tamaño y cambia solo el número de empleados.
+    en: It keeps size the same and changes only the number of employees.
+- texto:
+    es: Contratar en todas a la vez y ver si suben las ventas de la cadena
+    en: Hiring in all of them at once and seeing whether the chain's sales rise
+  porque:
+    es: Si suben, no se sabría si es por eso o por otra cosa.
+    en: If they rise, it would not be known whether that or something else was the cause.
+- texto:
+    es: Preguntar a los encargados si les vendría bien más personal
+    en: Asking the managers whether they could do with more staff
+  porque:
+    es: Da opiniones, no una prueba de la causa.
+    en: It gives opinions, not proof of the cause.
+pistas:
+- es: Para saber si algo es la causa, cambia solo eso.
+  en: To know whether something is the cause, change only that.
+explicacion:
+  es: Que dos cosas vayan juntas no prueba que una cause la otra. La [[analitica-de-datos|analítica]]
+    fiable deja fijo lo demás y hace una prueba.
+  en: Two things going together does not prove that one causes the other. Reliable [[analitica-de-datos|analytics]]
+    keeps everything else fixed and runs a test.

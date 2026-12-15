@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- proteccion-de-datos
+enunciado:
+  es: 'Un programa deniega un préstamo a Elena sin que lo mire nadie del banco, que solo le dice: "Lo
+    ha decidido el sistema". ¿Qué puede pedir Elena?'
+  en: 'A program refuses Elena a loan without anyone at the bank looking at it, and the bank only tells
+    her: "The system decided". What can Elena ask for?'
+opciones:
+- texto:
+    es: Que una persona revise la decisión
+    en: That a person reviews the decision
+  correcta: true
+  porque:
+    es: Tiene derecho a no quedar sometida a una decisión importante tomada solo por una máquina.
+    en: She is entitled not to be subject to an important decision made solely by a machine.
+- texto:
+    es: Que el banco le dé el préstamo
+    en: That the bank gives her the loan
+  porque:
+    es: Puede exigir una revisión, no un resultado.
+    en: She can demand a review, not an outcome.
+- texto:
+    es: Nada, porque el banco es privado
+    en: Nothing, because the bank is private
+  porque:
+    es: El RGPD obliga también a las empresas.
+    en: The GDPR also binds companies.
+- texto:
+    es: Los datos de los demás solicitantes
+    en: The data of the other applicants
+  porque:
+    es: Son datos personales de otras personas.
+    en: They are other people's personal data.
+pistas:
+- es: ¿Quién ha decidido y cuánto le afecta?
+  en: Who decided, and how much does it affect her?
+explicacion:
+  es: Entre los derechos de la [[proteccion-de-datos|protección de datos]] está no quedar sometido a decisiones
+    importantes tomadas solo por una máquina.
+  en: The rights in [[proteccion-de-datos|data protection]] include not being subject to important decisions
+    made solely by a machine.

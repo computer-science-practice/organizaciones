@@ -12,7 +12,7 @@ opciones:
     en: Value
   porque:
     es: Valor es lo que se gana con ellos.
-    en: Value is what is gained from them.
+    en: Value is what is gained from it.
 - texto:
     es: Veracidad
     en: Veracity
@@ -25,7 +25,7 @@ opciones:
   correcta: true
   porque:
     es: Son datos de tipos distintos.
-    en: They are data of different types.
+    en: It is data of different types.
 - texto:
     es: Volumen
     en: Volume

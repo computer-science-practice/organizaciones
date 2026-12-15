@@ -20,19 +20,19 @@ opciones:
     en: Up to date
   porque:
     es: 'Actuales: llegan a tiempo.'
-    en: 'Up to date: they arrive in time.'
+    en: 'Up to date: it arrives in time.'
 - texto:
     es: Exactos
     en: Accurate
   porque:
     es: 'Exactos: son ciertos.'
-    en: 'Accurate: they are true.'
+    en: 'Accurate: it is true.'
 - texto:
     es: Accesibles
     en: Accessible
   porque:
     es: 'Accesibles: los tiene quien los necesita.'
-    en: 'Accessible: whoever needs them has them.'
+    en: 'Accessible: whoever needs it has it.'
 - texto:
     es: Completos
     en: Complete
@@ -44,10 +44,10 @@ opciones:
     en: Relevant
   porque:
     es: 'Pertinentes: sirven para la decisión.'
-    en: 'Relevant: they are useful for the decision.'
+    en: 'Relevant: it is useful for the decision.'
 pistas:
 - es: ¿Faltan, son falsos, llegan tarde, se contradicen, sobran o no se pueden ver?
-  en: Are they missing, false, late, contradictory, beside the point or out of reach?
+  en: Is it missing, false, late, contradictory, beside the point or out of reach?
 explicacion:
   es: Una decisión no puede ser mejor que los datos en que se apoya. Ver [[calidad-de-los-datos|calidad
     de los datos]].

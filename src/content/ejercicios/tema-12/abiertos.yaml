@@ -33,7 +33,7 @@ opciones:
     en: They can be downloaded, processed and reused.
 pistas:
 - es: Tienen que poder usarse, modificarse y compartirse.
-  en: They must be usable, modifiable and shareable.
+  en: It must be usable, modifiable and shareable.
 explicacion:
   es: Los [[datos-abiertos|datos abiertos]] los puede usar cualquiera, para lo que quiera.
   en: '[[datos-abiertos|Open data]] can be used by anyone for any purpose.'

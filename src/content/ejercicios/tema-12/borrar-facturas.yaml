@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- proteccion-de-datos
+enunciado:
+  es: Una antigua clienta pide a una tienda que borre todos sus datos. La tienda le enviaba ofertas y
+    guarda sus facturas del año pasado, que la ley le obliga a conservar. ¿Qué debe hacer?
+  en: A former customer asks a shop to erase all her data. The shop used to send her offers and keeps
+    her invoices from last year, which the law requires it to retain. What must it do?
+opciones:
+- texto:
+    es: Guardarlo todo, pero cambiar el nombre de la clienta por un código
+    en: Keep everything, but replace the customer's name with a code
+  porque:
+    es: Seguirían siendo datos personales y no atiende la petición.
+    en: They would still be personal data, and it does not meet the request.
+- texto:
+    es: Borrarlo todo, porque el derecho de supresión no tiene límites
+    en: Erase everything, because the right to erasure has no limits
+  porque:
+    es: No puede incumplir otra ley para atender la petición.
+    en: It cannot break another law to meet the request.
+- texto:
+    es: No borrar nada, porque una parte la tiene que guardar por ley
+    en: Erase nothing, because part of it must be kept by law
+  porque:
+    es: Esa obligación solo cubre las facturas.
+    en: That obligation only covers the invoices.
+- texto:
+    es: Borrar lo de las ofertas y guardar las facturas el plazo legal
+    en: Erase the data for offers and keep the invoices for the legal period
+  correcta: true
+  porque:
+    es: Cada uso tiene su razón legal, y la obligación sigue vigente.
+    en: Each use has its own legal basis, and the obligation is still in force.
+pistas:
+- es: ¿Por qué razón legal tiene cada dato?
+  en: On what legal basis does it hold each piece of data?
+explicacion:
+  es: 'Los derechos de la [[proteccion-de-datos|protección de datos]] se aplican uso a uso: sin razón
+    legal para las ofertas, se borran; con obligación legal, las facturas se quedan.'
+  en: '[[proteccion-de-datos|Data protection]] rights apply use by use: with no legal basis for the offers,
+    they are erased; with a legal obligation, the invoices stay.'

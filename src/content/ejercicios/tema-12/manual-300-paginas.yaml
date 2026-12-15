@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- conocimiento-tacito-y-explicito
+enunciado:
+  es: Un taller ha escrito un manual de $300$ páginas con todo lo que sabe su mejor mecánica. Los nuevos
+    lo han leído y aun así no aciertan con las averías raras. ¿Qué falta?
+  en: A garage has written a $300$-page manual with everything its best mechanic knows. The new staff
+    have read it and still cannot solve unusual faults. What is missing?
+opciones:
+- texto:
+    es: Practicar junto a ella, porque parte de lo que sabe no se puede escribir
+    en: Practising alongside her, because part of what she knows cannot be written down
+  correcta: true
+  porque:
+    es: Su ojo para las averías es tácito, y solo se aprende haciéndolo.
+    en: Her eye for faults is tacit, and it is only learned by doing.
+- texto:
+    es: Añadir otras $300$ páginas, para que el manual quede completo del todo
+    en: Adding another $300$ pages, so that the manual is fully complete
+  porque:
+    es: El problema no es la cantidad de texto.
+    en: The problem is not the amount of text.
+- texto:
+    es: Guardar el manual en secreto, para que no lo copien otros talleres
+    en: Keeping the manual secret, so that other garages do not copy it
+  porque:
+    es: Protege lo escrito, pero no enseña a nadie.
+    en: It protects what is written, but teaches nobody.
+- texto:
+    es: Nada, porque todo el conocimiento de la mecánica ya es explícito
+    en: Nothing, because all the mechanic's knowledge is already explicit
+  porque:
+    es: Si lo fuera, bastaría con leerlo.
+    en: If it were, reading it would be enough.
+pistas:
+- es: ¿Se aprende a montar en bici leyendo?
+  en: Can anyone learn to ride a bike by reading?
+explicacion:
+  es: El manual recoge lo explícito; para convertirlo en saber hacer hace falta práctica. El [[conocimiento-tacito-y-explicito|conocimiento
+    tácito]] se transmite trabajando juntos.
+  en: The manual captures what is explicit; practice is needed to turn it into know-how. [[conocimiento-tacito-y-explicito|Tacit
+    knowledge]] is passed on by working together.

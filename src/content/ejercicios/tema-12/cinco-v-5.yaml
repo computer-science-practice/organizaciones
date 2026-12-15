@@ -25,7 +25,7 @@ opciones:
   correcta: true
   porque:
     es: No se saca nada útil de ellos.
-    en: Nothing useful is gained from them.
+    en: Nothing useful is gained from it.
 - texto:
     es: Velocidad
     en: Velocity

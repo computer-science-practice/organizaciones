@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- calidad-de-los-datos
+enunciado:
+  es: Una empresa envía un catálogo a sus $10\,000$ fichas de clientes, a $0{,}50$ € cada uno. El $20\
+    \%$ de las fichas son repetidas y, del resto, el $10\ \%$ tiene mal la dirección. ¿Cuánto cuesta de
+    verdad cada catálogo que llega a un cliente distinto?
+  en: A company sends a catalogue to its $10\,000$ customer records, at €$0{,}50$ each. $20\ \%$ of the
+    records are duplicates and, of the rest, $10\ \%$ have the wrong address. What is the true cost of
+    each catalogue that reaches a different customer?
+opciones:
+- texto:
+    es: $0{,}50$ euros
+    en: $0{,}50$ euros
+  porque:
+    es: Es lo que cuesta enviar cada uno, llegue o no.
+    en: That is the cost of sending each one, whether it arrives or not.
+- texto:
+    es: $0{,}56$ euros
+    en: $0{,}56$ euros
+  porque:
+    es: Solo descuenta las direcciones malas.
+    en: It only discounts the wrong addresses.
+- texto:
+    es: $0{,}63$ euros
+    en: $0{,}63$ euros
+  porque:
+    es: Solo descuenta las fichas repetidas.
+    en: It only discounts the duplicates.
+- texto:
+    es: $0{,}69$ euros
+    en: $0{,}69$ euros
+  correcta: true
+  porque:
+    es: Se gastan 5000 € y llegan 7200 catálogos útiles.
+    en: €5000 is spent and 7200 useful catalogues arrive.
+pistas:
+- es: El segundo porcentaje se aplica a lo que queda tras quitar los repetidos.
+  en: The second percentage applies to what is left after removing duplicates.
+explicacion:
+  es: 'Fichas útiles: $10\,000 \cdot 0{,}8 \cdot 0{,}9 = 7200$. Coste: $\frac{5000}{7200} \approx 0{,}69$
+    €, casi un $40\ \%$ más de lo que parecía. La mala [[calidad-de-los-datos|calidad de los datos]] se
+    paga.'
+  en: 'Useful records: $10\,000 \cdot 0{,}8 \cdot 0{,}9 = 7200$. Cost: $\frac{5000}{7200} \approx$ €$0{,}69$,
+    almost $40\ \%$ more than it seemed. Poor [[calidad-de-los-datos|data quality]] comes at a cost.'

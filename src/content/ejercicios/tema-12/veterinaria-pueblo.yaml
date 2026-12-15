@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- datos-personales
+- datos-abiertos
+enunciado:
+  es: Un ayuntamiento quiere publicar una encuesta sin nombres, con el código postal, la edad y la profesión
+    de cada persona. En uno de sus pueblos solo hay una veterinaria. ¿Qué pasa con esos datos?
+  en: A council wants to publish a survey without names, with each person's postcode, age and occupation.
+    One of its villages has only one vet. What about those data?
+opciones:
+- texto:
+    es: Son seudónimos, porque el ayuntamiento es público
+    en: They are pseudonymous, because the council is a public body
+  porque:
+    es: Seudónimo es cambiar el nombre por un código; no depende de quién los tenga.
+    en: Pseudonymous means replacing the name with a code; it does not depend on who holds them.
+- texto:
+    es: 'Siguen siendo personales: uniendo campos se sabe quién es'
+    en: 'They are still personal: combining fields reveals who it is'
+  correcta: true
+  porque:
+    es: Basta con que alguien pueda identificarla, aunque falte el nombre.
+    en: It is enough that someone can identify her, even without the name.
+- texto:
+    es: Son abiertos, así que ya no se aplica la ley
+    en: They are open, so the law no longer applies
+  porque:
+    es: Antes de abrirlos hay que asegurarse de que no se reconoce a nadie.
+    en: Before opening them, it must be certain that nobody can be recognised.
+- texto:
+    es: 'Son anónimos: en ningún sitio aparece el nombre de nadie'
+    en: 'They are anonymous: nobody''s name appears anywhere'
+  porque:
+    es: El nombre no es la única forma de reconocer a alguien.
+    en: A name is not the only way to recognise someone.
+pistas:
+- es: Intenta averiguar quién contestó.
+  en: Try to work out who answered.
+explicacion:
+  es: Un [[datos-personales|dato personal]] puede identificar a alguien uniendo varios campos. Antes de
+    publicar habría que agrupar edades, zonas o profesiones.
+  en: '[[datos-personales|Personal data]] can identify someone by combining several fields. Before publishing,
+    ages, areas or occupations should be grouped.'

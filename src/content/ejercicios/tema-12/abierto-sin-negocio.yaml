@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- datos-abiertos
+enunciado:
+  es: Una ciudad publica los datos de sus aparcamientos en una tabla CSV completa, gratis y sin registro,
+    pero prohíbe usarlos para ganar dinero. ¿Son datos abiertos?
+  en: A city publishes its car park data in a complete CSV table, free and without registration, but forbids
+    using them to make money. Are they open data?
+opciones:
+- texto:
+    es: 'Sí: cualquier dato que publique una administración es abierto'
+    en: 'Yes: any data published by a public administration are open'
+  porque:
+    es: Depende de las condiciones, no de quién los publica.
+    en: It depends on the conditions, not on who publishes them.
+- texto:
+    es: 'No: una tabla CSV no es un formato que se pueda reutilizar'
+    en: 'No: a CSV table is not a reusable format'
+  porque:
+    es: Es uno de los más fáciles de leer por un programa.
+    en: It is one of the easiest for a program to read.
+- texto:
+    es: 'No: tienen que servir para cualquier uso, también comercial'
+    en: 'No: they must be usable for any purpose, including commercial'
+  correcta: true
+  porque:
+    es: 'Falla la tercera condición: ser para todos.'
+    en: 'The third condition fails: being for everyone.'
+- texto:
+    es: 'Sí: son gratis, están completos y un programa los puede leer'
+    en: 'Yes: they are free, complete and machine-readable'
+  porque:
+    es: Cumple dos condiciones, pero hacen falta las tres.
+    en: They meet two conditions, but all three are needed.
+pistas:
+- es: Repasa las tres condiciones, no solo el precio y el formato.
+  en: Go through the three conditions, not only price and format.
+explicacion:
+  es: Los [[datos-abiertos|datos abiertos]] no excluyen a nadie ni ningún uso. Como mucho pueden pedir
+    que se cite la fuente.
+  en: '[[datos-abiertos|Open data]] exclude nobody and no use. At most, they may require the source to
+    be cited.'

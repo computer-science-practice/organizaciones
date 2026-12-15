@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- proteccion-de-datos
+enunciado:
+  es: Un viernes a las $18{:}00$ una clínica descubre que han robado sus historiales médicos sin cifrar.
+    ¿Qué tiene que hacer?
+  en: On a Friday at $18{:}00$ a clinic discovers that its unencrypted medical records have been stolen.
+    What must it do?
+opciones:
+- texto:
+    es: Avisar a la autoridad en tres días laborables y no decir nada a los pacientes
+    en: Notify the authority within three working days and say nothing to the patients
+  porque:
+    es: El plazo se cuenta en horas, y con datos de salud hay que avisar a los afectados.
+    en: The deadline is counted in hours, and with health data those affected must be told.
+- texto:
+    es: Investigar sin prisa y avisar a todos cuando se sepa quién ha sido
+    en: Investigate without hurry and notify everyone once the culprit is known
+  porque:
+    es: El plazo empieza al descubrirlo, aunque falten datos.
+    en: The deadline starts on discovery, even if facts are missing.
+- texto:
+    es: Avisar solo a los pacientes y, si alguno lo pide, también a la autoridad
+    en: Notify only the patients and, if any of them asks, the authority too
+  porque:
+    es: La autoridad no es opcional.
+    en: Notifying the authority is not optional.
+- texto:
+    es: Avisar a la autoridad antes del lunes a las $18{:}00$ y cuanto antes a los pacientes
+    en: Notify the authority before Monday at $18{:}00$ and the patients as soon as possible
+  correcta: true
+  porque:
+    es: Son 72 horas, también en fin de semana, y el riesgo para las personas es alto.
+    en: That is 72 hours, weekends included, and the risk to people is high.
+pistas:
+- es: El plazo se da en horas. ¿Y qué tipo de datos son?
+  en: The deadline is given in hours. And what kind of data is it?
+explicacion:
+  es: En [[proteccion-de-datos|protección de datos]], las $72$ horas son para avisar a la autoridad. Si
+    el riesgo es alto, como con datos de salud sin cifrar, también hay que avisar a las personas.
+  en: In [[proteccion-de-datos|data protection]], the $72$ hours are for notifying the authority. If the
+    risk is high, as with unencrypted health data, the people must be told too.
