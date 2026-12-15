@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- configuraciones-de-mintzberg
+- estructura-organizativa
+enunciado:
+  es: Un grupo tiene una empresa de yogures, otra de hoteles y otra de seguros. La central quiere controlarlas
+    sin decirles cómo trabajar. ¿Qué mecanismo de coordinación le conviene?
+  en: A group has a yoghurt company, a hotel company and an insurance company. Head office wants to control
+    them without telling them how to work. Which coordination mechanism suits it?
+opciones:
+- texto:
+    es: 'Normalizar los procesos: un mismo manual para las tres'
+    en: 'Standardising processes: the same manual for all three'
+  porque:
+    es: Un manual único no sirve para yogures, hoteles y seguros, y les diría cómo trabajar.
+    en: One manual does not work for yoghurts, hotels and insurance, and would tell them how to work.
+- texto:
+    es: 'Ajuste mutuo: que las tres hablen hasta ponerse de acuerdo'
+    en: 'Mutual adjustment: the three talk until they agree'
+  porque:
+    es: Sus negocios casi no tienen nada que coordinar entre sí.
+    en: Their businesses have almost nothing to coordinate with one another.
+- texto:
+    es: 'Supervisión directa: aprobar cada decisión en la central'
+    en: 'Direct supervision: approving every decision at head office'
+  porque:
+    es: Quitaría a las divisiones su autonomía.
+    en: It would take away the divisions' autonomy.
+- texto:
+    es: 'Normalizar los resultados: fijar qué debe lograr cada una'
+    en: 'Standardising outputs: setting what each one must achieve'
+  correcta: true
+  porque:
+    es: 'Es lo propio de la forma divisional: objetivos comunes de control y libertad en el cómo.'
+    en: 'This is typical of the divisional form: goals for control and freedom over how.'
+pistas:
+- es: La clave está en "sin decirles cómo".
+  en: The key is "without telling them how".
+explicacion:
+  es: En la forma divisional, una de las [[configuraciones-de-mintzberg|configuraciones]], la central
+    coordina fijando resultados a unidades casi independientes.
+  en: In the divisional form, one of the [[configuraciones-de-mintzberg|configurations]], head office
+    coordinates by setting results for almost independent units.

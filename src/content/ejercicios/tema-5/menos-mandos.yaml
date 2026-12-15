@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- centralizacion
+enunciado:
+  es: Una empresa tiene $100$ operarios. Con un tramo de control de $5$ en todos los niveles, hasta llegar
+    a una sola persona, ¿cuántos mandos **más** necesita que con un tramo de $10$?
+  en: A company has $100$ workers. With a span of control of $5$ at every level, up to a single person,
+    how many **more** managers does it need than with a span of $10$?
+opciones:
+- texto:
+    es: $10$ mandos
+    en: $10$ managers
+  porque:
+    es: 'Compara solo el primer nivel: 20 frente a 10.'
+    en: 'That compares only the first level: 20 against 10.'
+- texto:
+    es: $13$ mandos
+    en: $13$ managers
+  porque:
+    es: Se ha olvidado una de las dos personas de arriba.
+    en: One of the two people at the top has been forgotten.
+- texto:
+    es: $14$ mandos
+    en: $14$ managers
+  correcta: true
+  porque:
+    es: Son 25 mandos frente a 11.
+    en: That is 25 managers against 11.
+- texto:
+    es: $25$ mandos
+    en: $25$ managers
+  porque:
+    es: Son todos los mandos del tramo estrecho, sin restar los otros.
+    en: Those are all the managers with the narrow span, without subtracting the others.
+pistas:
+- es: Divide nivel a nivel hasta llegar a uno, en los dos casos.
+  en: Divide level by level until you reach one, in both cases.
+explicacion:
+  es: 'Con tramo $5$: $20 + 4 + 1 = 25$ mandos. Con tramo $10$: $10 + 1 = 11$. La diferencia es $14$.
+    Un tramo estrecho da más control, pero la [[centralizacion|estructura]] es más alta y más cara.'
+  en: 'With a span of $5$: $20 + 4 + 1 = 25$ managers. With a span of $10$: $10 + 1 = 11$. The difference
+    is $14$. A narrow span gives more control, but the [[centralizacion|structure]] is taller and more
+    expensive.'

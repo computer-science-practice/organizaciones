@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estructura-organizativa
+enunciado:
+  es: Cuatro programadoras se coordinaban hablando. Ahora son sesenta, siguen hablando todas con todas
+    y pasan el día en mensajes. ¿Qué cambio encaja mejor?
+  en: Four programmers used to coordinate by talking. Now there are sixty, everyone still talks to everyone,
+    and they spend the day on messages. Which change fits best?
+opciones:
+- texto:
+    es: Formar equipos pequeños, con objetivos y unas normas comunes
+    en: Forming small teams, with goals and some common rules
+  correcta: true
+  porque:
+    es: Deja el ajuste mutuo dentro de cada equipo y coordina los equipos de otra forma.
+    en: Mutual adjustment stays within each team, and teams are coordinated in another way.
+- texto:
+    es: Que una sola jefa dé instrucciones a las sesenta cada mañana
+    en: A single manager giving instructions to all sixty every morning
+  porque:
+    es: Un tramo de sesenta es imposible de atender.
+    en: A span of sixty is impossible to handle.
+- texto:
+    es: Añadir a otras veinte programadoras para repartir los mensajes
+    en: Adding another twenty programmers to share out the messages
+  porque:
+    es: Con más personas hay aún más conversaciones.
+    en: More people means even more conversations.
+- texto:
+    es: Prohibir que hablen entre ellas durante la jornada de trabajo
+    en: Forbidding them to talk to one another during working hours
+  porque:
+    es: Quita la coordinación que hay sin poner otra.
+    en: It removes the existing coordination without replacing it.
+pistas:
+- es: 'Al crecer no se cambia un mecanismo por otro: se añaden.'
+  en: 'As it grows, an organisation does not swap one mechanism for another: it adds them.'
+explicacion:
+  es: Cuanto más se divide el trabajo, más hay que integrarlo. El ajuste mutuo solo funciona en grupos
+    pequeños, y la [[estructura-organizativa|estructura]] tiene que añadir otros mecanismos.
+  en: The more work is divided, the more it has to be integrated. Mutual adjustment only works in small
+    groups, and the [[estructura-organizativa|structure]] has to add other mechanisms.

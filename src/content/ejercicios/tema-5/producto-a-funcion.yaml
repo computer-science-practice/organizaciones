@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- departamentalizacion
+enunciado:
+  es: Una empresa dividida por productos tiene tres equipos de finanzas, uno por línea. Para ahorrar,
+    pasa a dividirse por funciones. ¿Qué gana y qué arriesga?
+  en: A company divided by product has three finance teams, one per line. To save money, it switches to
+    a division by function. What does it gain and what does it risk?
+opciones:
+- texto:
+    es: Se adapta mejor a cada producto, pero duplica los equipos de finanzas
+    en: It adapts better to each product, but duplicates the finance teams
+  porque:
+    es: Eso describe la división que tenía antes.
+    en: That describes the division it had before.
+- texto:
+    es: Deja de duplicar equipos y no pierde nada de lo que ya tenía
+    en: It stops duplicating teams and loses nothing it already had
+  porque:
+    es: 'Todo criterio tiene inconvenientes: aquí, la coordinación.'
+    en: 'Every criterion has drawbacks: here, coordination.'
+- texto:
+    es: Se adapta mejor a cada país, pero los especialistas quedan repartidos
+    en: It adapts better to each country, but specialists are scattered
+  porque:
+    es: No se ha dividido por zonas, y los especialistas se juntan.
+    en: It has not been divided by area, and the specialists come together.
+- texto:
+    es: Deja de duplicar equipos, pero nadie responde de cada producto entero
+    en: It stops duplicating teams, but nobody is responsible for each whole product
+  correcta: true
+  porque:
+    es: Junta a los especialistas y a cambio cuesta más coordinar cada línea.
+    en: It brings specialists together, and in exchange each line is harder to coordinate.
+pistas:
+- es: Compara la ventaja y el inconveniente de cada criterio.
+  en: Compare the advantage and the drawback of each criterion.
+explicacion:
+  es: 'Elegir un criterio de [[departamentalizacion|departamentalización]] es decidir qué problema se
+    prefiere tener: duplicar o coordinar.'
+  en: 'Choosing a criterion for [[departamentalizacion|departmentalisation]] means deciding which problem
+    is preferable: duplicating or coordinating.'

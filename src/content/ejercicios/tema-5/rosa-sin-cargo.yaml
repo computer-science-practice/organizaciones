@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- organigrama
+enunciado:
+  es: En una empresa, todas las dudas técnicas acaban en Rosa, que no tiene ningún cargo. Cuando se va
+    de vacaciones, los proyectos se paran. El organigrama no lo avisaba. ¿Por qué?
+  en: In a company, all technical questions end up with Rosa, who holds no post of authority. When she
+    goes on holiday, projects stop. The organisation chart gave no warning. Why?
+opciones:
+- texto:
+    es: Porque solo muestra la organización informal, no los cargos reales
+    en: Because it only shows the informal organisation, not the real posts
+  porque:
+    es: 'Es al revés: muestra los cargos.'
+    en: 'It is the other way round: it shows the posts.'
+- texto:
+    es: 'Porque está mal hecho: Rosa debería aparecer como directora general'
+    en: 'Because it is wrong: Rosa should appear as general manager'
+  porque:
+    es: Influir no es lo mismo que tener el cargo.
+    en: Having influence is not the same as holding the post.
+- texto:
+    es: Porque los organigramas no dicen quién depende de quién en la empresa
+    en: Because organisation charts do not say who reports to whom
+  porque:
+    es: Eso es justo lo que dicen.
+    en: That is exactly what they say.
+- texto:
+    es: Porque solo dibuja la estructura formal, no la organización informal
+    en: Because it only shows the formal structure, not the informal organisation
+  correcta: true
+  porque:
+    es: Quién consulta a quién no aparece en las cajas ni en las líneas.
+    en: Who asks whom does not appear in the boxes or the lines.
+pistas:
+- es: ¿Qué representan las líneas de un organigrama?
+  en: What do the lines of an organisation chart represent?
+explicacion:
+  es: El [[organigrama|organigrama]] no enseña la organización informal, que a veces es la que sostiene
+    el trabajo.
+  en: The [[organigrama|organisation chart]] does not show the informal organisation, which is sometimes
+    what keeps the work going.

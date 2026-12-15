@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- centralizacion
+enunciado:
+  es: Una cadena de tiendas quiere la misma imagen en todas, pero en la costa piden bañadores y en la
+    montaña, abrigos. ¿Cómo conviene repartir las decisiones?
+  en: A chain of shops wants the same image everywhere, but on the coast customers want swimwear and in
+    the mountains, coats. How should decisions be shared out?
+opciones:
+- texto:
+    es: La central decide la marca y cada tienda, su surtido
+    en: Head office decides on the brand and each shop on its range
+  correcta: true
+  porque:
+    es: Centraliza lo que debe ser igual y acerca al cliente lo que cambia.
+    en: It centralises what must be the same and brings what varies closer to the customer.
+- texto:
+    es: Cada tienda decide su surtido y también su propia marca
+    en: Each shop decides on its range and also its own brand
+  porque:
+    es: Se pierde la imagen común que se quiere.
+    en: The common image that is wanted is lost.
+- texto:
+    es: La central decide la marca y también el surtido de cada tienda
+    en: Head office decides on the brand and also each shop's range
+  porque:
+    es: Habrá abrigos en la playa, o decisiones muy lentas.
+    en: There will be coats at the beach, or very slow decisions.
+- texto:
+    es: La central decide el surtido y cada tienda, su propia marca
+    en: Head office decides on the range and each shop on its own brand
+  porque:
+    es: Es justo lo contrario de lo que hace falta.
+    en: That is exactly the opposite of what is needed.
+pistas:
+- es: No hay que decidir todo en el mismo sitio.
+  en: Not everything has to be decided in the same place.
+explicacion:
+  es: '[[centralizacion|Centralizar]] y descentralizar no son todo o nada: se elige decisión a decisión,
+    según quién tiene mejor información y qué debe ser coherente.'
+  en: '[[centralizacion|Centralising]] and decentralising are not all or nothing: the choice is made decision
+    by decision, depending on who has better information and what must be consistent.'

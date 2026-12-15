@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- configuraciones-de-mintzberg
+enunciado:
+  es: Una marca de ropa en red solo diseña. Su único fabricante cierra y pasa tres meses sin nada que
+    vender. ¿Qué cambio reduce ese riesgo sin abandonar la organización en red?
+  en: A networked clothing brand only designs. Its only manufacturer closes, and the brand spends three
+    months with nothing to sell. Which change reduces that risk without giving up the network organisation?
+opciones:
+- texto:
+    es: Trabajar con varios fabricantes independientes
+    en: Working with several independent manufacturers
+  correcta: true
+  porque:
+    es: Sigue encargando la producción, pero no depende de uno solo.
+    en: It still outsources production, but does not depend on just one.
+- texto:
+    es: Diseñar el doble de prendas cada temporada
+    en: Designing twice as many garments each season
+  porque:
+    es: Sin fabricante, tampoco se venderían.
+    en: Without a manufacturer, they would not be sold either.
+- texto:
+    es: Comprar una fábrica y contratar a sus operarios
+    en: Buying a factory and hiring its workers
+  porque:
+    es: Reduce la dependencia, pero deja de ser una red en esa parte.
+    en: It reduces dependence, but that part stops being a network.
+- texto:
+    es: Encargar también el diseño a otra empresa
+    en: Outsourcing the design to another company too
+  porque:
+    es: Aumenta la dependencia de terceros.
+    en: It increases dependence on third parties.
+pistas:
+- es: El enunciado pone dos condiciones.
+  en: The question sets two conditions.
+explicacion:
+  es: La organización en red, una de las formas que acompañan a las [[configuraciones-de-mintzberg|configuraciones]],
+    gana flexibilidad a cambio de depender de otros. Repartir esa dependencia la hace más segura.
+  en: The network organisation, one of the forms seen alongside the [[configuraciones-de-mintzberg|configurations]],
+    gains flexibility in exchange for depending on others. Spreading that dependence makes it safer.

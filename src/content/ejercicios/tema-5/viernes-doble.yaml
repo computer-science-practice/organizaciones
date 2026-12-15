@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estructura-matricial
+enunciado:
+  es: Luis trabaja en una empresa matricial. La jefa del proyecto le pide entregar el viernes y el jefe
+    de su área lo apunta a un curso ese mismo día. ¿Qué habría evitado mejor el choque sin renunciar a
+    la estructura?
+  en: Luis works in a matrix company. The project manager asks him to deliver on Friday, and the head
+    of his area enrols him on a course that same day. What would best have avoided the clash without giving
+    up the structure?
+opciones:
+- texto:
+    es: Dejar solo a la jefa del proyecto y quitar los jefes de área
+    en: Keeping only the project manager and removing the area heads
+  porque:
+    es: Entonces ya no sería matricial.
+    en: Then it would no longer be a matrix.
+- texto:
+    es: Que Luis decida cada vez a cuál de los dos prefiere obedecer
+    en: Luis deciding each time which of the two he prefers to obey
+  porque:
+    es: Carga sobre él un problema de la organización.
+    en: It puts a problem of the organisation on his shoulders.
+- texto:
+    es: Prohibir que las personas del proyecto hagan cursos de formación
+    en: Forbidding people on the project from taking training courses
+  porque:
+    es: Cuidar la formación es justo el papel del jefe de área.
+    en: Looking after training is precisely the role of the area head.
+- texto:
+    es: Acordar antes qué decide cada jefe y cómo resuelven los choques
+    en: Agreeing in advance what each boss decides and how clashes are solved
+  correcta: true
+  porque:
+    es: La matriz funciona cuando ese reparto está claro.
+    en: The matrix works when that split is clear.
+pistas:
+- es: El problema no es tener dos jefes, sino…
+  en: The problem is not having two bosses, but…
+explicacion:
+  es: La [[estructura-matricial|estructura matricial]] rompe la unidad de mando a propósito. A cambio,
+    exige acordar quién decide qué.
+  en: The [[estructura-matricial|matrix structure]] breaks unity of command on purpose. In exchange, it
+    requires agreement on who decides what.

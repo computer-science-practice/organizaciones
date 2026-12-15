@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- organizacion-por-proyectos
+enunciado:
+  es: En un estudio todos los encargos son proyectos. Mandan los jefes de área y cada proyecto se retrasa
+    porque quien lo coordina no puede asignar a nadie. ¿Qué cambio ataca la causa?
+  en: In a studio all the work comes as projects. Area heads are in charge, and every project is late
+    because its coordinator cannot assign anyone. Which change tackles the cause?
+opciones:
+- texto:
+    es: Dar a los jefes de proyecto autoridad sobre su equipo
+    en: Giving project managers authority over their team
+  correcta: true
+  porque:
+    es: Si todo son proyectos, conviene una organización basada en ellos.
+    en: If everything is a project, a project-based organisation is suitable.
+- texto:
+    es: Alargar los plazos de todos los proyectos nuevos
+    en: Extending the deadlines of all new projects
+  porque:
+    es: 'Esconde el problema: seguirá sin poder asignar a nadie.'
+    en: 'It hides the problem: the coordinator will still be unable to assign anyone.'
+- texto:
+    es: Dar a los jefes de área más autoridad de la que tienen
+    en: Giving area heads more authority than they have
+  porque:
+    es: Es la causa del retraso, no la solución.
+    en: That is the cause of the delay, not the solution.
+- texto:
+    es: Tratar los proyectos como operaciones de cada día
+    en: Treating the projects as day-to-day operations
+  porque:
+    es: 'Son trabajos únicos y temporales: no se repiten.'
+    en: 'They are one-off, temporary jobs: they are not repeated.'
+pistas:
+- es: ¿Qué papel tiene quien coordina en una organización funcional?
+  en: What role does the coordinator have in a functional organisation?
+explicacion:
+  es: En la [[organizacion-por-proyectos|organización por proyectos]], la autoridad de quien los dirige
+    tiene que ir acorde con lo que pesan en la empresa.
+  en: In [[organizacion-por-proyectos|project organisation]], the project manager's authority must match
+    the weight projects have in the company.

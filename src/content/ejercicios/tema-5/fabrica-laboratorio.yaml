@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- factores-de-contingencia
+enunciado:
+  es: Una empresa tiene una fábrica que repite lo mismo desde hace diez años y un laboratorio que inventa
+    productos en un campo que cambia cada mes. ¿Qué estructura conviene?
+  en: A company has a factory that has been repeating the same thing for ten years and a laboratory that
+    invents products in a field that changes every month. Which structure is suitable?
+opciones:
+- texto:
+    es: Equipos flexibles en las dos, porque son más modernos
+    en: Flexible teams in both, because they are more modern
+  porque:
+    es: En una tarea repetida, las normas son más eficientes.
+    en: For a repetitive task, rules are more efficient.
+- texto:
+    es: Normas en la fábrica y equipos flexibles en el laboratorio
+    en: Rules in the factory and flexible teams in the laboratory
+  correcta: true
+  porque:
+    es: Cada parte tiene una tecnología y un entorno distintos.
+    en: Each part has a different technology and environment.
+- texto:
+    es: Equipos flexibles en la fábrica y normas en el laboratorio
+    en: Flexible teams in the factory and rules in the laboratory
+  porque:
+    es: Está al revés.
+    en: It is the wrong way round.
+- texto:
+    es: Normas detalladas en las dos, para que haya igualdad
+    en: Detailed rules in both, for the sake of equality
+  porque:
+    es: En el laboratorio frenarían el trabajo.
+    en: In the laboratory they would slow the work down.
+pistas:
+- es: Aplica los factores a cada parte por separado.
+  en: Apply the factors to each part separately.
+explicacion:
+  es: Según los [[factores-de-contingencia|factores de contingencia]] no hay una estructura mejor en general,
+    y dentro de una misma empresa pueden convivir varias.
+  en: According to [[factores-de-contingencia|contingency factors]], no structure is best in general,
+    and several can coexist within the same company.

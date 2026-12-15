@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- configuraciones-de-mintzberg
+- factores-de-contingencia
+enunciado:
+  es: Una empresa de envío de paquetes pasa de $8$ a $600$ personas en un mercado estable y con tareas
+    muy repetidas. Todo sigue pasando por la fundadora, que no da abasto. ¿Hacia qué configuración debería
+    ir y cómo se coordinaría?
+  en: A parcel delivery company grows from $8$ to $600$ people in a stable market with very repetitive
+    tasks. Everything still goes through the founder, who cannot cope. Which configuration should it move
+    towards, and how would it be coordinated?
+opciones:
+- texto:
+    es: Adhocracia, con equipos que se hablan entre ellos
+    en: Adhocracy, with teams that talk to one another
+  porque:
+    es: Encaja con entornos cambiantes y trabajo innovador, no con tareas repetidas.
+    en: It suits changing environments and innovative work, not repetitive tasks.
+- texto:
+    es: Burocracia maquinal, con normas para cada tarea
+    en: Machine bureaucracy, with rules for each task
+  correcta: true
+  porque:
+    es: 'Gran tamaño, entorno estable y tareas rutinarias: las normas sustituyen a la supervisión de una
+      persona.'
+    en: 'Large size, a stable environment and routine tasks: rules replace supervision by one person.'
+- texto:
+    es: Estructura simple, con más horas de la fundadora
+    en: Simple structure, with longer hours from the founder
+  porque:
+    es: 'Ese es el problema: con 600 personas no puede pasar todo por ella.'
+    en: 'That is the problem: with 600 people, not everything can go through her.'
+- texto:
+    es: Burocracia profesional, con expertos autónomos
+    en: Professional bureaucracy, with autonomous experts
+  porque:
+    es: El reparto de paquetes no necesita años de formación.
+    en: Parcel delivery does not require years of training.
+pistas:
+- es: 'Mira tres cosas: el tamaño, el entorno y el tipo de tarea.'
+  en: 'Look at three things: size, environment and type of task.'
+explicacion:
+  es: 'Los [[factores-de-contingencia|factores de contingencia]] orientan la elección: grande, estable
+    y rutinario lleva a la burocracia maquinal de las [[configuraciones-de-mintzberg|configuraciones de
+    Mintzberg]].'
+  en: '[[factores-de-contingencia|Contingency factors]] guide the choice: large, stable and routine leads
+    to the machine bureaucracy among [[configuraciones-de-mintzberg|Mintzberg''s configurations]].'

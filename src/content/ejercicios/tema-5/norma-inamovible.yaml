@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- organizacion-por-proyectos
+enunciado:
+  es: El equipo de un parque eólico lleva meses intentando que se cambie la ley de ruidos y no ha hablado
+    con los dueños del terreno, que piden más dinero. ¿Qué error comete con las partes interesadas?
+  en: The team of a wind farm has spent months trying to get the noise law changed and has not spoken
+    to the landowners, who are asking for more money. What mistake is it making with its stakeholders?
+opciones:
+- texto:
+    es: Intenta influir en quien no puede y descuida a quien sí puede
+    en: It tries to influence those it cannot and neglects those it can
+  correcta: true
+  porque:
+    es: La ley se tiene en cuenta; con los dueños se negocia.
+    en: The law has to be taken into account; with the landowners it can negotiate.
+- texto:
+    es: Cumple la ley antes de saber si el proyecto es rentable
+    en: It complies with the law before knowing whether the project is profitable
+  porque:
+    es: La ley hay que cumplirla siempre.
+    en: The law must always be obeyed.
+- texto:
+    es: Intenta controlar a su propio equipo en vez de dejarlo libre
+    en: It tries to control its own team instead of leaving it free
+  porque:
+    es: El equipo sí se controla, y no es el problema del caso.
+    en: The team is controlled, and that is not the problem here.
+- texto:
+    es: Tiene en cuenta a los dueños, que no son parte interesada
+    en: It takes the landowners into account, although they are not stakeholders
+  porque:
+    es: Lo son, y además no les ha hecho caso.
+    en: They are, and it has actually ignored them.
+pistas:
+- es: 'Coloca a cada uno en su grupo: se controla, se puede influir o solo se tiene en cuenta.'
+  en: 'Put each one in its group: controlled, can be influenced or only taken into account.'
+explicacion:
+  es: Separar las partes interesadas por lo que se puede hacer con ellas sirve para poner el esfuerzo
+    donde cambia algo, también en la [[organizacion-por-proyectos|organización por proyectos]].
+  en: Sorting stakeholders by what can be done with them helps to put effort where it makes a difference,
+    also in [[organizacion-por-proyectos|project organisation]].
