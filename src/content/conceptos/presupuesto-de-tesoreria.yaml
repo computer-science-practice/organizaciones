@@ -1,0 +1,16 @@
+nombre: { es: "Presupuesto de tesorería", en: "Cash budget" }
+tipo: metodo
+definicion:
+  es: 'La previsión de los cobros y pagos de los próximos meses, para saber cuánto dinero habrá al final de cada uno. Permite ver con tiempo cuándo faltará dinero y buscar una solución antes de que ocurra.'
+  en: 'The forecast of receipts and payments for the coming months, to know how much money there will be at the end of each one. It shows in good time when money will run short, so that a solution can be found before it happens.'
+formula: '$\text{Saldo final} = \text{saldo inicial} + \text{cobros} - \text{pagos}$'
+ejemplo:
+  es: 'Un mes empieza con $3000$ €, se cobran $11\,000$ € y se pagan $12\,000$ €: el saldo final es de $2000$ €, que es el saldo inicial del mes siguiente.'
+  en: 'A month starts with $3000$ €, $11\,000$ € is received and $12\,000$ € is paid: the closing balance is $2000$ €, which is the opening balance of the next month.'
+alias: { es: ["previsión de tesorería", "plan de tesorería", "cobros", "pagos", "flujo neto de caja", "saldo de tesorería"], en: ["cash flow forecast", "cash plan", "receipts", "payments", "net cash flow", "cash balance"] }
+relacionados: [cuenta-de-perdidas-y-ganancias, instrumentos-de-financiacion, funcion-financiera]
+errores:
+  - es: 'Incluir la amortización: es un gasto, pero no un pago, así que no aparece.'
+    en: 'Including depreciation: it is an expense but not a payment, so it does not appear.'
+  - es: 'Anotar una venta en el mes en que se hace y no en el que se cobra.'
+    en: 'Recording a sale in the month it is made rather than the month it is paid.'

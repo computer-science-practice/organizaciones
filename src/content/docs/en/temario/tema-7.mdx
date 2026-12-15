@@ -1,0 +1,297 @@
+---
+title: 'Topic 7. Financial analysis'
+description: Working capital, financial positions, liquidity, solvency and debt ratios, return on assets, on equity and on sales, and the cash budget.
+sidebar:
+  label: '7. Financial analysis'
+  order: 7
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Topic 6 explained how a business's accounts are built. This one teaches you to read them. There are
+three questions: can it pay what it owes?, does it earn enough? and will it have money next month?
+A business may answer yes to one and no to another: some profitable businesses close because they
+run out of money in the bank.
+
+We continue with the example of Nube Clara, SL. These are the figures from its
+[[balance|balance sheet]] and [[cuenta-de-perdidas-y-ganancias|income statement]] that will be
+used, in euros:
+
+| Balance sheet | Amount | Income statement | Amount |
+|---|---:|---|---:|
+| Non-current assets | 48 000 | Sales | 150 000 |
+| Inventories | 2 000 | EBIT | 7 000 |
+| Receivables (customers) | 14 000 | Financial expenses | 1 000 |
+| Cash (bank) | 6 000 | Net profit | 4 500 |
+| **Total assets** | **70 000** | | |
+| Equity | 42 000 | | |
+| Non-current liabilities | 16 000 | | |
+| Current liabilities | 12 000 | | |
+
+## Working capital
+
+<Explica concepto="fondo-de-maniobra">
+
+**Working capital** is what is left of current assets after covering short-term debts:
+
+$$
+\text{WC} = \text{current assets} - \text{current liabilities}
+$$
+
+As both sides of the balance sheet add up to the same amount, it can also be calculated from the
+long-term items:
+
+$$
+\text{WC} = (\text{equity} + \text{non-current liabilities}) - \text{non-current assets}
+$$
+
+**Example.** Nube Clara has current assets of $2000 + 14\,000 + 6000 = 22\,000$ € and current
+liabilities of $12\,000$ €:
+
+$$
+\text{WC} = 22\,000 - 12\,000 = 10\,000 \text{ €}
+$$
+
+The other formula gives the same: $(42\,000 + 16\,000) - 48\,000 = 10\,000$ €.
+
+The second formula explains what it means: long-term money pays for all the non-current assets and
+there is still $10\,000$ € left for day-to-day needs. It is the rule of topic 6, what lasts long is
+financed long term, turned into a number.
+
+In general it should be **positive**. There are exceptions: a supermarket is paid on the spot and
+pays its suppliers months later, so it can live with negative working capital.
+
+</Explica>
+
+## Financial positions
+
+<Explica concepto="situaciones-patrimoniales">
+
+Depending on the relationship between what it has and what it owes, a business can be in four
+positions:
+
+| Position | How to recognise it | What it means |
+|---|---|---|
+| **Total stability** | No liabilities: everything is equity | No risk, but opportunities to grow may be wasted |
+| **Normal equilibrium** | Positive working capital | It can meet its payments |
+| **Short-term imbalance** | Negative working capital, with positive equity | It has enough assets, but may not have the money in time |
+| **Long-term imbalance** | Negative equity: it owes more than it has | It could not pay even by selling everything |
+
+In Spain the two imbalances used to be called **suspension of payments** (*suspensión de pagos*)
+and **bankruptcy** (*quiebra*), and the names are still used. Today Spanish law has a single
+procedure for a business that cannot pay, **insolvency proceedings** (*concurso de acreedores*): a
+judge steps in to agree how creditors will be paid or, if there is no way out, to wind up the
+business.
+
+**How to get out of a short-term imbalance:** renegotiate debts so that they move from short to long
+term, ask the partners for a capital increase, get customers to pay sooner, reduce inventories or
+sell assets that are not used.
+
+</Explica>
+
+## Liquidity ratios
+
+A **ratio** is a quotient between two amounts in the accounts. It makes it possible to compare
+businesses of different sizes, or the same business in different years, which cannot be done with
+isolated amounts: working capital of $10\,000$ € is a lot for a small business and nothing for a
+large one.
+
+<Explica concepto="ratios-de-liquidez">
+
+**Liquidity ratios** answer whether the business can pay what falls due within a year. All three
+divide by current liabilities (CL) and each is stricter:
+
+| Ratio | Formula | Guide value |
+|---|---|---|
+| **Current ratio** | $\dfrac{\text{current assets}}{\text{CL}}$ | Between $1{,}5$ and $2$ |
+| **Quick ratio** (acid test) | $\dfrac{\text{receivables} + \text{cash}}{\text{CL}}$ | Close to $1$ |
+| **Cash ratio** | $\dfrac{\text{cash}}{\text{CL}}$ | Between $0{,}2$ and $0{,}5$ |
+
+- The **current ratio** is working capital in the form of a quotient: it is above $1$ exactly when
+  working capital is positive.
+- The **quick ratio** leaves out inventories, because they have to be sold first.
+- The **cash ratio** counts only the money already in the till or the bank.
+
+**Example.** For Nube Clara:
+
+$$
+\text{Current} = \frac{22\,000}{12\,000} \approx 1{,}83 \qquad
+\text{Quick} = \frac{14\,000 + 6000}{12\,000} \approx 1{,}67 \qquad
+\text{Cash} = \frac{6000}{12\,000} = 0{,}5
+$$
+
+The current ratio is good. The quick ratio is higher than usual: a lot of money is waiting to be
+collected, and it may be worth getting customers to pay sooner.
+
+Guide values change with the sector and with the textbook consulted: they serve to spot cases worth
+looking at, not to give a pass or a fail. A ratio that is **too high** is not good either: it means
+idle money that could be earning a return.
+
+</Explica>
+
+## Solvency and debt ratios
+
+<Explica concepto="ratios-de-endeudamiento">
+
+These ratios look at **all** the debts, not only the short-term ones:
+
+| Ratio | Formula | How to read it |
+|---|---|---|
+| **Solvency** | $\dfrac{\text{assets}}{\text{total liabilities}}$ | Below $1$, it owes more than it has |
+| **Debt ratio** | $\dfrac{\text{total liabilities}}{\text{equity} + \text{total liabilities}}$ | Between $0{,}4$ and $0{,}6$ is usually reasonable; above that, excessive debt |
+| **Debt structure** | $\dfrac{\text{current liabilities}}{\text{total liabilities}}$ | The lower the better: there is more time to pay |
+
+Here, total liabilities are the sum of non-current and current liabilities, that is, all the
+debts.
+
+**Example.** Nube Clara owes $16\,000 + 12\,000 = 28\,000$ €:
+
+$$
+\text{Solvency} = \frac{70\,000}{28\,000} = 2{,}5 \qquad
+\text{Debt ratio} = \frac{28\,000}{70\,000} = 0{,}4 \qquad
+\text{Structure} = \frac{12\,000}{28\,000} \approx 0{,}43
+$$
+
+It has $2{,}50$ € of assets for every euro it owes, and $40\ \%$ of its financing is borrowed.
+
+**Solvency** and **liquidity** are not the same. A business that owns a building may be very solvent
+and not have the money to pay this month's wages.
+
+</Explica>
+
+## Profitability
+
+Is a profit of $4500$ € a lot or a little? It depends on how much was invested to obtain it.
+**Profitability** compares the result with the resources used, as a percentage.
+
+<Explica concepto="rentabilidad-economica">
+
+### Return on assets
+
+**Return on assets** or **ROA** measures what the business itself yields, without looking at where
+the money came from. That is why it uses EBIT, the result before subtracting interest:
+
+$$
+\text{ROA} = \frac{\text{EBIT}}{\text{assets}} \cdot 100
+$$
+
+**Example.** Nube Clara: $\dfrac{7000}{70\,000} \cdot 100 = 10\ \%$. Every $100$ € invested in the
+business produces $10$ € a year.
+
+</Explica>
+
+<Explica concepto="rentabilidad-financiera">
+
+### Return on equity
+
+**Return on equity** or **ROE** measures what the partners' money yields. It uses net profit, which
+is what is left for them:
+
+$$
+\text{ROE} = \frac{\text{net profit}}{\text{equity}} \cdot 100
+$$
+
+**Example.** Nube Clara: $\dfrac{4500}{42\,000} \cdot 100 \approx 10{,}71\ \%$. The partners compare it with
+what they would earn elsewhere: if a risk-free investment gives $3\ \%$, it is worthwhile; if it
+gave $11\ \%$, it would not be.
+
+**The effect of debt.** If Nube Clara had no debts, the partners would have put in the whole
+$70\,000$ €. There would be no interest, and net profit would be $7000 \cdot 0{,}75 = 5250$ €: more
+money, but an ROE of only $\dfrac{5250}{70\,000} \cdot 100 = 7{,}5\ \%$. When the business yields more
+than the interest costs, borrowing raises the partners' return. This is called **financial
+leverage**, and it works both ways: if the business yields less than the interest, debt lowers it.
+
+</Explica>
+
+<Explica concepto="rentabilidad-de-las-ventas">
+
+### Return on sales
+
+**Return on sales** or **margin** says how much is left out of every $100$ € sold:
+
+$$
+\text{ROS} = \frac{\text{EBIT}}{\text{sales}} \cdot 100
+$$
+
+**Example.** Nube Clara: $\dfrac{7000}{150\,000} \cdot 100 \approx 4{,}67\ \%$.
+
+Margin explains where return on assets comes from. The latter is the margin times **asset
+turnover**, the number of times sales cover the assets:
+
+$$
+\frac{\text{EBIT}}{\text{assets}} = \frac{\text{EBIT}}{\text{sales}} \cdot \frac{\text{sales}}{\text{assets}}
+$$
+
+There are two ways of making money: high margin and low turnover (a jeweller's) or low margin and
+high turnover (a supermarket).
+
+</Explica>
+
+### How to interpret them
+
+A number on its own says little. Ratios and returns are compared:
+
+1. **With previous years** of the same business: is it improving or getting worse?
+2. **With other businesses in the sector**: a $4\ \%$ margin is normal for a food shop and low for a
+   software business.
+3. **With each other**: high profitability with very low liquidity warns that the business is
+   growing faster than it can pay for.
+
+## The cash budget
+
+<Explica concepto="presupuesto-de-tesoreria">
+
+Ratios look at the past. The **cash budget** looks ahead: it records the **receipts** and
+**payments** expected over the coming months and calculates the money there will be at the end of
+each one.
+
+$$
+\text{Closing balance} = \text{opening balance} + \underbrace{\text{receipts} - \text{payments}}_{\text{net cash flow}}
+$$
+
+One month's closing balance is the next month's opening balance. Only money that really comes in and
+goes out counts: a sale is recorded **when it is paid**, and depreciation does not appear, because
+it is not a payment.
+
+**Example.** Nube Clara prepares the second quarter. It starts April with $3000$ € and collects half
+of each sale in the month and the other half the following month. Sales are:
+
+| March | April | May | June |
+|---:|---:|---:|---:|
+| 12 000 | 10 000 | 14 000 | 16 000 |
+
+In May it plans to buy a piece of equipment for $3000$ € in cash. The budget, in euros:
+
+| | April | May | June |
+|---|---:|---:|---:|
+| **Opening balance** | **3 000** | **2 000** | **−500** |
+| Receipts from the month's sales | 5 000 | 7 000 | 8 000 |
+| Receipts from the previous month's sales | 6 000 | 5 000 | 7 000 |
+| **Total receipts** | **11 000** | **12 000** | **15 000** |
+| Purchases | 2 000 | 1 500 | 2 000 |
+| Staff | 8 000 | 8 000 | 8 000 |
+| Other payments | 2 000 | 2 000 | 2 000 |
+| New equipment | 0 | 3 000 | 0 |
+| **Total payments** | **12 000** | **14 500** | **12 000** |
+| **Net cash flow** | **−1 000** | **−2 500** | **3 000** |
+| **Closing balance** | **2 000** | **−500** | **2 500** |
+
+In May it will be $500$ € short. As this is known in April, there is time to choose: buy the
+equipment in June, use the credit line for a month or ask a customer to pay sooner. The cheapest
+option is to postpone the purchase: May would end with $2500$ €, and so would June.
+
+</Explica>
+
+## Practice
+
+- A business has current assets of $45\,000$ €, current liabilities of $60\,000$ € and equity of
+  $80\,000$ €. What is its working capital? What position is it in?
+- With inventories of $12\,000$ €, customers owing $9000$ €, $3000$ € in the bank and current
+  liabilities of $15\,000$ €, calculate the three liquidity ratios and interpret them.
+- A business has assets of $200\,000$ € and a debt ratio of $0{,}7$. How much does it owe? What is
+  its solvency ratio?
+- Calculate the ROA, ROE and return on sales of a business with assets of $250\,000$ €, equity of
+  $100\,000$ €, sales of $400\,000$ €, EBIT of $30\,000$ € and net profit of $18\,000$ €.
+- Redo Nube Clara's budget assuming that all customers pay the month after the sale. In which months
+  would money run short?
+- How can a business make a profit and be unable to pay its wages?

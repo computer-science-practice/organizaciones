@@ -1,0 +1,13 @@
+nombre: { es: "Situaciones patrimoniales", en: "Financial positions" }
+tipo: definicion
+definicion:
+  es: 'Los estados en que puede estar una empresa según su balance: estabilidad total (no tiene deudas), equilibrio normal (fondo de maniobra positivo), desequilibrio a corto plazo (el activo corriente no cubre el pasivo corriente) y desequilibrio a largo plazo (debe más de lo que tiene: patrimonio neto negativo).'
+  en: 'The states a business can be in according to its balance sheet: total stability (no debts), normal equilibrium (positive working capital), short-term imbalance (current assets do not cover current liabilities) and long-term imbalance (it owes more than it has: negative equity).'
+ejemplo:
+  es: 'Una empresa con $50\,000$ € de activo y $65\,000$ € de deudas tiene un patrimonio neto de $-15\,000$ €: está en desequilibrio a largo plazo, porque ni vendiéndolo todo podría pagar.'
+  en: 'A business with $50\,000$ € of assets and $65\,000$ € of debts has equity of $-15\,000$ €: it is in long-term imbalance, because it could not pay even by selling everything.'
+alias: { es: ["equilibrio financiero", "equilibrio patrimonial", "concurso de acreedores", "suspensión de pagos", "quiebra", "insolvencia", "estabilidad financiera"], en: ["financial equilibrium", "insolvency", "insolvency proceedings", "bankruptcy", "suspension of payments", "financial stability"] }
+relacionados: [fondo-de-maniobra, patrimonio, balance]
+errores:
+  - es: 'Confundir los dos desequilibrios: en el de corto plazo la empresa puede tener bienes de sobra, pero no dinero a tiempo; en el de largo plazo, lo que tiene no alcanza para pagar lo que debe.'
+    en: 'Confusing the two imbalances: in the short-term one the business may have more than enough assets but not the cash in time; in the long-term one, what it has is not enough to pay what it owes.'

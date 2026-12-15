@@ -1,0 +1,14 @@
+nombre: { es: "Rentabilidad financiera", en: "Return on equity" }
+tipo: definicion
+definicion:
+  es: 'Lo que rinde el dinero de los dueños: cuántos euros de beneficio neto genera cada $100$ € de patrimonio neto. Es la que miran los socios para saber si su inversión compensa. Se conoce por sus siglas en inglés, ROE.'
+  en: 'What the owners'' money yields: how many euros of net profit each $100$ € of equity generates. It is the one the partners look at to know whether their investment is worthwhile. Known as ROE.'
+formula: '$\text{ROE} = \dfrac{\text{beneficio neto}}{\text{patrimonio neto}} \cdot 100$'
+ejemplo:
+  es: 'Un beneficio neto de $4500$ € con un patrimonio neto de $42\,000$ € da una rentabilidad financiera del $10{,}71\ \%$.'
+  en: 'Net profit of $4500$ € on equity of $42\,000$ € gives a return on equity of $10{,}71\ \%$.'
+alias: { es: ["ROE", "rentabilidad de los fondos propios", "rentabilidad de los accionistas", "apalancamiento financiero", "apalancamiento"], en: ["ROE", "financial profitability", "shareholders' return", "financial leverage", "leverage"] }
+relacionados: [rentabilidad-economica, rentabilidad-de-las-ventas, patrimonio]
+errores:
+  - es: 'Dividir entre el capital: se divide entre todo el patrimonio neto, que incluye también las reservas y el resultado.'
+    en: 'Dividing by the capital: the divisor is the whole equity, which also includes reserves and the result for the year.'

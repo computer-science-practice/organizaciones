@@ -1,0 +1,14 @@
+nombre: { es: "Rentabilidad económica", en: "Return on assets" }
+tipo: definicion
+definicion:
+  es: 'Lo que rinde el activo de la empresa, sin tener en cuenta cómo se ha financiado: cuántos euros de resultado de explotación genera cada $100$ € invertidos en la empresa. Se conoce por sus siglas en inglés, ROA.'
+  en: 'What the business''s assets yield, regardless of how they were financed: how many euros of operating profit each $100$ € invested in the business generates. Known as ROA.'
+formula: '$\text{ROA} = \dfrac{\text{BAII}}{\text{activo}} \cdot 100$'
+ejemplo:
+  es: 'Un BAII de $7000$ € con un activo de $70\,000$ € da una rentabilidad económica del $10\ \%$.'
+  en: 'EBIT of $7000$ € on assets of $70\,000$ € gives a return on assets of $10\ \%$.'
+alias: { es: ["ROA", "rendimiento del activo", "rentabilidad del activo", "rentabilidad"], en: ["ROA", "economic profitability", "profitability"] }
+relacionados: [rentabilidad-financiera, rentabilidad-de-las-ventas, cuenta-de-perdidas-y-ganancias]
+errores:
+  - es: 'Usar el beneficio neto: se usa el BAII, antes de intereses, porque mide el negocio y no su financiación.'
+    en: 'Using net profit: EBIT is used, before interest, because it measures the business and not its financing.'

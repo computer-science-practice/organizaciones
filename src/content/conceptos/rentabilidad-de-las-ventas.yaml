@@ -1,0 +1,14 @@
+nombre: { es: "Rentabilidad de las ventas", en: "Return on sales" }
+tipo: definicion
+definicion:
+  es: 'La parte de las ventas que se convierte en resultado de explotación: cuántos euros quedan de cada $100$ € vendidos. También se llama margen. Se compara con la de otras empresas del mismo sector.'
+  en: 'The share of sales that becomes operating profit: how many euros are left out of each $100$ € sold. Also called margin. It is compared with that of other businesses in the same sector.'
+formula: '$\text{ROS} = \dfrac{\text{BAII}}{\text{ventas}} \cdot 100$'
+ejemplo:
+  es: 'Un BAII de $7000$ € con unas ventas de $150\,000$ € da una rentabilidad de las ventas del $4{,}67\ \%$.'
+  en: 'EBIT of $7000$ € on sales of $150\,000$ € gives a return on sales of $4{,}67\ \%$.'
+alias: { es: ["margen", "margen sobre ventas", "ROS", "rotación del activo", "rotación"], en: ["margin", "operating margin", "ROS", "asset turnover", "turnover"] }
+relacionados: [rentabilidad-economica, rentabilidad-financiera, cuenta-de-perdidas-y-ganancias]
+errores:
+  - es: 'Pensar que un margen bajo significa un mal negocio: un supermercado gana poco con cada venta, pero vende muchísimo con los mismos medios.'
+    en: 'Thinking that a low margin means a bad business: a supermarket earns little on each sale, but sells a huge amount with the same resources.'

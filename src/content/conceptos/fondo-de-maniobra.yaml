@@ -1,0 +1,16 @@
+nombre: { es: "Fondo de maniobra", en: "Working capital" }
+tipo: definicion
+definicion:
+  es: 'La parte del activo corriente que queda después de cubrir las deudas a corto plazo. Es el margen que tiene la empresa para atender sus pagos del próximo año: si es positivo, parte del activo corriente está financiada a largo plazo; si es negativo, parte del activo no corriente se paga con deudas a corto.'
+  en: 'The part of current assets left after covering short-term debts. It is the margin the business has to meet its payments over the next year: if positive, part of the current assets is financed long term; if negative, part of the non-current assets is paid for with short-term debt.'
+formula: '$\text{FM} = \text{activo corriente} - \text{pasivo corriente}$'
+ejemplo:
+  es: 'Con un activo corriente de $22\,000$ € y un pasivo corriente de $12\,000$ €, el fondo de maniobra es de $10\,000$ €.'
+  en: 'With current assets of $22\,000$ € and current liabilities of $12\,000$ €, working capital is $10\,000$ €.'
+alias: { es: ["capital circulante", "capital de trabajo", "fondo de rotación", "FM"], en: ["net working capital", "circulating capital", "NWC"] }
+relacionados: [balance, situaciones-patrimoniales, ratios-de-liquidez]
+errores:
+  - es: 'Pensar que un fondo de maniobra negativo es siempre un problema: un supermercado cobra al momento y paga a sus proveedores meses después, así que puede funcionar con él.'
+    en: 'Thinking that negative working capital is always a problem: a supermarket is paid on the spot and pays its suppliers months later, so it can operate with it.'
+  - es: 'Confundirlo con el dinero del banco: incluye también las existencias y lo que deben los clientes.'
+    en: 'Confusing it with the money in the bank: it also includes inventories and what customers owe.'

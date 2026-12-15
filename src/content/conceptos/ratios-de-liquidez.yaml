@@ -1,0 +1,16 @@
+nombre: { es: "Ratios de liquidez", en: "Liquidity ratios" }
+tipo: metodo
+definicion:
+  es: 'Cocientes que miden si la empresa puede pagar sus deudas a corto plazo. Los tres dividen entre el pasivo corriente y cada uno es más exigente que el anterior: el de liquidez cuenta todo el activo corriente; el de tesorería quita las existencias; el de disponibilidad cuenta solo el dinero.'
+  en: 'Quotients that measure whether the business can pay its short-term debts. All three divide by current liabilities and each is stricter than the one before: the current ratio counts all current assets; the quick ratio leaves out inventories; the cash ratio counts only cash.'
+formula: '$\text{Liquidez} = \dfrac{\text{AC}}{\text{PC}} \qquad \text{Tesorería} = \dfrac{\text{realizable} + \text{disponible}}{\text{PC}} \qquad \text{Disponibilidad} = \dfrac{\text{disponible}}{\text{PC}}$'
+ejemplo:
+  es: 'Con existencias de $2000$ €, clientes por $14\,000$ €, $6000$ € en el banco y un pasivo corriente de $12\,000$ €: liquidez $1{,}83$, tesorería $1{,}67$ y disponibilidad $0{,}5$.'
+  en: 'With inventories of $2000$ €, customers owing $14\,000$ €, $6000$ € in the bank and current liabilities of $12\,000$ €: current ratio $1{,}83$, quick ratio $1{,}67$ and cash ratio $0{,}5$.'
+alias: { es: ["ratio de liquidez", "ratio de tesorería", "ratio de disponibilidad", "prueba ácida", "acid test", "liquidez", "ratios financieros"], en: ["current ratio", "quick ratio", "acid test", "cash ratio", "liquidity", "financial ratios"] }
+relacionados: [fondo-de-maniobra, ratios-de-endeudamiento, balance]
+errores:
+  - es: 'Pensar que cuanto más alto, mejor: un ratio muy alto indica dinero parado que no rinde.'
+    en: 'Thinking that the higher the better: a very high ratio means idle money that earns nothing.'
+  - es: 'Contar las existencias en el ratio de tesorería: se quitan porque primero hay que venderlas.'
+    en: 'Counting inventories in the quick ratio: they are left out because they have to be sold first.'

@@ -1,0 +1,296 @@
+---
+title: 'Tema 7. Análisis financiero'
+description: El fondo de maniobra, las situaciones patrimoniales, los ratios de liquidez, solvencia y endeudamiento, la rentabilidad económica, financiera y de las ventas, y el presupuesto de tesorería.
+sidebar:
+  label: '7. Análisis financiero'
+  order: 7
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+El tema 6 explicó cómo se construyen las cuentas de una empresa. Este enseña a leerlas. Las
+preguntas son tres: ¿puede pagar lo que debe?, ¿gana lo suficiente? y ¿tendrá dinero el mes que
+viene? Una empresa puede responder que sí a una y que no a otra: hay negocios con beneficios que
+cierran porque se quedan sin dinero en el banco.
+
+Se sigue con el ejemplo de Nube Clara, SL. Estos son los datos de su [[balance|balance]] y su
+[[cuenta-de-perdidas-y-ganancias|cuenta de pérdidas y ganancias]] que se usarán, en euros:
+
+| Balance | Importe | Resultados | Importe |
+|---|---:|---|---:|
+| Activo no corriente | 48 000 | Ventas | 150 000 |
+| Existencias | 2 000 | BAII | 7 000 |
+| Realizable (clientes) | 14 000 | Gastos financieros | 1 000 |
+| Disponible (bancos) | 6 000 | Beneficio neto | 4 500 |
+| **Total activo** | **70 000** | | |
+| Patrimonio neto | 42 000 | | |
+| Pasivo no corriente | 16 000 | | |
+| Pasivo corriente | 12 000 | | |
+
+## El fondo de maniobra
+
+<Explica concepto="fondo-de-maniobra">
+
+El **fondo de maniobra** es lo que queda del activo corriente después de cubrir las deudas a corto
+plazo:
+
+$$
+\text{FM} = \text{activo corriente} - \text{pasivo corriente}
+$$
+
+Como los dos lados del balance suman lo mismo, también se puede calcular desde las masas a
+largo plazo:
+
+$$
+\text{FM} = (\text{patrimonio neto} + \text{pasivo no corriente}) - \text{activo no corriente}
+$$
+
+**Ejemplo.** Nube Clara tiene un activo corriente de $2000 + 14\,000 + 6000 = 22\,000$ € y un pasivo
+corriente de $12\,000$ €:
+
+$$
+\text{FM} = 22\,000 - 12\,000 = 10\,000 \text{ €}
+$$
+
+Con la otra fórmula sale lo mismo: $(42\,000 + 16\,000) - 48\,000 = 10\,000$ €.
+
+La segunda fórmula explica qué significa: el dinero a largo plazo paga todo el activo no corriente y
+todavía sobran $10\,000$ € para el día a día. Es la regla del tema 6, lo que dura mucho se financia a
+largo plazo, convertida en un número.
+
+En general interesa que sea **positivo**. Hay excepciones: un supermercado cobra al momento y paga
+a sus proveedores meses después, así que puede vivir con un fondo de maniobra negativo.
+
+</Explica>
+
+## Las situaciones patrimoniales
+
+<Explica concepto="situaciones-patrimoniales">
+
+Según la relación entre lo que tiene y lo que debe, una empresa puede estar en cuatro situaciones:
+
+| Situación | Cómo se reconoce | Qué significa |
+|---|---|---|
+| **Estabilidad total** | No hay pasivo: todo es patrimonio neto | Sin riesgo, pero quizá se desaprovechan oportunidades de crecer |
+| **Equilibrio normal** | Fondo de maniobra positivo | Puede atender sus pagos |
+| **Desequilibrio a corto plazo** | Fondo de maniobra negativo, con patrimonio neto positivo | Tiene bienes suficientes, pero puede no tener dinero a tiempo |
+| **Desequilibrio a largo plazo** | Patrimonio neto negativo: debe más de lo que tiene | No podría pagar ni vendiéndolo todo |
+
+A los dos desequilibrios se les llamaba **suspensión de pagos** y **quiebra**, y los nombres se
+siguen usando. Hoy la ley española tiene un único procedimiento para la empresa que no puede pagar,
+el **concurso de acreedores**: un juez interviene para acordar cómo se paga a los acreedores o, si
+no hay salida, para liquidar la empresa.
+
+**Cómo salir de un desequilibrio a corto plazo:** renegociar deudas para que pasen de corto a
+largo plazo, pedir a los socios una ampliación de capital, cobrar antes a los clientes, reducir
+existencias o vender bienes que no se usan.
+
+</Explica>
+
+## Los ratios de liquidez
+
+Un **ratio** es un cociente entre dos cantidades de las cuentas. Permite comparar empresas de
+distinto tamaño, o la misma empresa en años distintos, cosa que no se puede hacer con cantidades
+sueltas: un fondo de maniobra de $10\,000$ € es mucho para una empresa pequeña y nada para una
+grande.
+
+<Explica concepto="ratios-de-liquidez">
+
+Los **ratios de liquidez** responden a si la empresa puede pagar lo que vence en menos de un año.
+Los tres dividen entre el pasivo corriente (PC) y cada uno es más exigente:
+
+| Ratio | Fórmula | Valor orientativo |
+|---|---|---|
+| **Liquidez** | $\dfrac{\text{activo corriente}}{\text{PC}}$ | Entre $1{,}5$ y $2$ |
+| **Tesorería** (prueba ácida) | $\dfrac{\text{realizable} + \text{disponible}}{\text{PC}}$ | Cerca de $1$ |
+| **Disponibilidad** | $\dfrac{\text{disponible}}{\text{PC}}$ | Entre $0{,}2$ y $0{,}5$ |
+
+- El de **liquidez** es el fondo de maniobra en forma de cociente: vale más de $1$ justo cuando el
+  fondo de maniobra es positivo.
+- El de **tesorería** quita las existencias, porque primero hay que venderlas.
+- El de **disponibilidad** cuenta solo el dinero que ya está en la caja o en el banco.
+
+**Ejemplo.** En Nube Clara:
+
+$$
+\text{Liquidez} = \frac{22\,000}{12\,000} \approx 1{,}83 \qquad
+\text{Tesorería} = \frac{14\,000 + 6000}{12\,000} \approx 1{,}67 \qquad
+\text{Disponibilidad} = \frac{6000}{12\,000} = 0{,}5
+$$
+
+La liquidez es buena. La tesorería es más alta de lo normal: hay mucho dinero pendiente de cobrar,
+y quizá convenga cobrar antes a los clientes.
+
+Los valores orientativos cambian con el sector y con el manual que se consulte: sirven para
+detectar casos que hay que mirar, no para dar un aprobado o un suspenso. Un ratio **demasiado alto**
+tampoco es bueno: indica dinero parado que podría estar rindiendo.
+
+</Explica>
+
+## Los ratios de solvencia y endeudamiento
+
+<Explica concepto="ratios-de-endeudamiento">
+
+Estos ratios miran **todas** las deudas, no solo las de corto plazo:
+
+| Ratio | Fórmula | Cómo se lee |
+|---|---|---|
+| **Solvencia** o garantía | $\dfrac{\text{activo}}{\text{pasivo total}}$ | Por debajo de $1$, debe más de lo que tiene |
+| **Endeudamiento** | $\dfrac{\text{pasivo total}}{\text{patrimonio neto} + \text{pasivo total}}$ | Entre $0{,}4$ y $0{,}6$ suele ser razonable; por encima, deuda excesiva |
+| **Estructura de la deuda** | $\dfrac{\text{pasivo corriente}}{\text{pasivo total}}$ | Cuanto más bajo, mejor: hay más tiempo para pagar |
+
+Aquí, el pasivo total es la suma del pasivo no corriente y el corriente, es decir, todas las
+deudas.
+
+**Ejemplo.** Nube Clara debe $16\,000 + 12\,000 = 28\,000$ €:
+
+$$
+\text{Solvencia} = \frac{70\,000}{28\,000} = 2{,}5 \qquad
+\text{Endeudamiento} = \frac{28\,000}{70\,000} = 0{,}4 \qquad
+\text{Estructura} = \frac{12\,000}{28\,000} \approx 0{,}43
+$$
+
+Tiene $2{,}50$ € de activo por cada euro que debe, y el $40\ \%$ de su financiación es ajena.
+
+**Solvencia** y **liquidez** no son lo mismo. Una empresa dueña de un edificio puede ser muy
+solvente y no tener dinero para pagar las nóminas de este mes.
+
+</Explica>
+
+## La rentabilidad
+
+Un beneficio de $4500$ € ¿es mucho o poco? Depende de cuánto se haya invertido para conseguirlo. La
+**rentabilidad** compara el resultado con los medios empleados, en porcentaje.
+
+<Explica concepto="rentabilidad-economica">
+
+### La rentabilidad económica
+
+La **rentabilidad económica** o **ROA** mide lo que rinde el negocio en sí, sin mirar de dónde
+salió el dinero. Por eso usa el BAII, que es el resultado antes de restar los intereses:
+
+$$
+\text{ROA} = \frac{\text{BAII}}{\text{activo}} \cdot 100
+$$
+
+**Ejemplo.** Nube Clara: $\dfrac{7000}{70\,000} \cdot 100 = 10\ \%$. Cada $100$ € invertidos en la
+empresa producen $10$ € al año.
+
+</Explica>
+
+<Explica concepto="rentabilidad-financiera">
+
+### La rentabilidad financiera
+
+La **rentabilidad financiera** o **ROE** mide lo que rinde el dinero de los socios. Usa el
+beneficio neto, que es lo que queda para ellos:
+
+$$
+\text{ROE} = \frac{\text{beneficio neto}}{\text{patrimonio neto}} \cdot 100
+$$
+
+**Ejemplo.** Nube Clara: $\dfrac{4500}{42\,000} \cdot 100 \approx 10{,}71\ \%$. Los socios la comparan con lo
+que ganarían en otro sitio: si una inversión sin riesgo da un $3\ \%$, compensa; si diera un
+$11\ \%$, no.
+
+**El efecto de la deuda.** Si Nube Clara no tuviera deudas, los socios habrían puesto los
+$70\,000$ €. No habría intereses, y el beneficio neto sería $7000 \cdot 0{,}75 = 5250$ €: más dinero,
+pero una ROE de solo $\dfrac{5250}{70\,000} \cdot 100 = 7{,}5\ \%$. Cuando el negocio rinde más de lo
+que cuestan los intereses, endeudarse sube la rentabilidad de los socios. Se llama
+**apalancamiento financiero**, y funciona en los dos sentidos: si el negocio rinde menos que los
+intereses, la deuda la baja.
+
+</Explica>
+
+<Explica concepto="rentabilidad-de-las-ventas">
+
+### La rentabilidad de las ventas
+
+La **rentabilidad de las ventas** o **margen** dice cuánto queda de cada $100$ € vendidos:
+
+$$
+\text{ROS} = \frac{\text{BAII}}{\text{ventas}} \cdot 100
+$$
+
+**Ejemplo.** Nube Clara: $\dfrac{7000}{150\,000} \cdot 100 \approx 4{,}67\ \%$.
+
+El margen explica de dónde sale la rentabilidad económica. Esta es el margen por la **rotación del
+activo**, las veces que las ventas cubren el activo:
+
+$$
+\frac{\text{BAII}}{\text{activo}} = \frac{\text{BAII}}{\text{ventas}} \cdot \frac{\text{ventas}}{\text{activo}}
+$$
+
+Hay dos maneras de ganar dinero: mucho margen y poca rotación (una joyería) o poco margen y mucha
+rotación (un supermercado).
+
+</Explica>
+
+### Cómo se interpretan
+
+Un número suelto dice poco. Los ratios y las rentabilidades se comparan:
+
+1. **Con los años anteriores** de la misma empresa: ¿mejora o empeora?
+2. **Con otras empresas del sector**: un margen del $4\ \%$ es normal en una tienda de alimentación y
+   bajo en una empresa de software.
+3. **Entre sí**: una rentabilidad alta con una liquidez muy baja avisa de que la empresa crece más
+   deprisa de lo que puede pagar.
+
+## El presupuesto de tesorería
+
+<Explica concepto="presupuesto-de-tesoreria">
+
+Los ratios miran el pasado. El **presupuesto de tesorería** mira adelante: anota los **cobros** y
+**pagos** previstos de los próximos meses y calcula el dinero que habrá al final de cada uno.
+
+$$
+\text{Saldo final} = \text{saldo inicial} + \underbrace{\text{cobros} - \text{pagos}}_{\text{flujo neto de caja}}
+$$
+
+El saldo final de un mes es el saldo inicial del siguiente. Solo cuenta el dinero que entra y sale
+de verdad: una venta se anota **cuando se cobra**, y la amortización no aparece, porque no es un
+pago.
+
+**Ejemplo.** Nube Clara prepara el segundo trimestre. Empieza abril con $3000$ € y cobra la mitad
+de cada venta en el mes y la otra mitad, al mes siguiente. Las ventas son:
+
+| Marzo | Abril | Mayo | Junio |
+|---:|---:|---:|---:|
+| 12 000 | 10 000 | 14 000 | 16 000 |
+
+En mayo piensa comprar un equipo de $3000$ € al contado. El presupuesto, en euros:
+
+| | Abril | Mayo | Junio |
+|---|---:|---:|---:|
+| **Saldo inicial** | **3 000** | **2 000** | **−500** |
+| Cobros de ventas del mes | 5 000 | 7 000 | 8 000 |
+| Cobros de ventas del mes anterior | 6 000 | 5 000 | 7 000 |
+| **Total cobros** | **11 000** | **12 000** | **15 000** |
+| Compras | 2 000 | 1 500 | 2 000 |
+| Personal | 8 000 | 8 000 | 8 000 |
+| Otros pagos | 2 000 | 2 000 | 2 000 |
+| Equipo nuevo | 0 | 3 000 | 0 |
+| **Total pagos** | **12 000** | **14 500** | **12 000** |
+| **Flujo neto de caja** | **−1 000** | **−2 500** | **3 000** |
+| **Saldo final** | **2 000** | **−500** | **2 500** |
+
+En mayo faltarán $500$ €. Como se sabe en abril, hay tiempo de elegir: comprar el equipo en junio,
+usar la póliza de crédito durante un mes o pedir a algún cliente que pague antes. Lo más barato es
+retrasar la compra: mayo acabaría con $2500$ € y junio, también.
+
+</Explica>
+
+## Para practicar
+
+- Una empresa tiene un activo corriente de $45\,000$ €, un pasivo corriente de $60\,000$ € y un
+  patrimonio neto de $80\,000$ €. ¿Cuál es su fondo de maniobra? ¿En qué situación está?
+- Con existencias de $12\,000$ €, clientes por $9000$ €, $3000$ € en bancos y un pasivo corriente de
+  $15\,000$ €, calcula los tres ratios de liquidez e interprétalos.
+- Una empresa tiene un activo de $200\,000$ € y un ratio de endeudamiento de $0{,}7$. ¿Cuánto debe?
+  ¿Cuál es su ratio de solvencia?
+- Calcula la ROA, la ROE y la rentabilidad de las ventas de una empresa con un activo de
+  $250\,000$ €, un patrimonio neto de $100\,000$ €, ventas de $400\,000$ €, un BAII de $30\,000$ €
+  y un beneficio neto de $18\,000$ €.
+- Rehaz el presupuesto de Nube Clara suponiendo que todos los clientes pagan al mes siguiente de la
+  venta. ¿En qué meses faltaría dinero?
+- ¿Cómo puede una empresa tener beneficios y no poder pagar las nóminas?

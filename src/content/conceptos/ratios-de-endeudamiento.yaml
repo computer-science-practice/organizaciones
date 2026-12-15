@@ -1,0 +1,16 @@
+nombre: { es: "Ratios de solvencia y endeudamiento", en: "Solvency and debt ratios" }
+tipo: metodo
+definicion:
+  es: 'Cocientes que miden el peso de las deudas. El de solvencia o garantía compara todo el activo con todas las deudas; el de endeudamiento dice qué parte de la financiación es ajena; el de estructura de la deuda, qué parte de las deudas vence a corto plazo.'
+  en: 'Quotients that measure the weight of debt. The solvency ratio compares total assets with total debts; the debt ratio says what share of the financing is borrowed; the debt structure ratio, what share of the debts falls due in the short term.'
+formula: '$\text{Solvencia} = \dfrac{\text{activo}}{\text{PNC} + \text{PC}} \qquad \text{Endeudamiento} = \dfrac{\text{PNC} + \text{PC}}{\text{PN} + \text{PNC} + \text{PC}} \qquad \text{Estructura} = \dfrac{\text{PC}}{\text{PNC} + \text{PC}}$'
+ejemplo:
+  es: 'Con un activo de $70\,000$ €, un pasivo no corriente de $16\,000$ € y un pasivo corriente de $12\,000$ €: solvencia $2{,}5$, endeudamiento $0{,}4$ y estructura de la deuda $0{,}43$.'
+  en: 'With assets of $70\,000$ €, non-current liabilities of $16\,000$ € and current liabilities of $12\,000$ €: solvency $2{,}5$, debt ratio $0{,}4$ and debt structure $0{,}43$.'
+alias: { es: ["ratio de solvencia", "ratio de garantía", "ratio de endeudamiento", "estructura de la deuda", "calidad de la deuda", "solvencia", "endeudamiento"], en: ["solvency ratio", "debt ratio", "gearing", "debt structure", "debt quality", "solvency", "indebtedness"] }
+relacionados: [ratios-de-liquidez, situaciones-patrimoniales, fuentes-de-financiacion]
+errores:
+  - es: 'Confundir solvencia y liquidez: solvente es quien tiene bienes para responder de todas sus deudas; líquido, quien tiene dinero para pagar las que vencen ya.'
+    en: 'Confusing solvency with liquidity: a solvent business has the assets to answer for all its debts; a liquid one has the money to pay those falling due now.'
+  - es: 'Creer que toda deuda es mala: la deuda barata permite crecer y puede subir la rentabilidad de los socios.'
+    en: 'Believing that all debt is bad: cheap debt allows growth and can raise the partners'' return.'
