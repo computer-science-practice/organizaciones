@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- presupuesto-de-tesoreria
+enunciado:
+  es: ¿Verdadero o falso? El presupuesto de tesorería recoge los ingresos y gastos previstos de los próximos
+    meses.
+  en: True or false? A cash budget covers the expected income and expenses of the coming months.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Fíjate bien en las dos palabras clave.
+  en: Look closely at the two key words.
+explicacion:
+  es: 'Falso. Recoge cobros y pagos: una venta se anota cuando se cobra. Ver [[presupuesto-de-tesoreria|presupuesto
+    de tesorería]].'
+  en: 'False. It covers receipts and payments: a sale is recorded when it is paid. See [[presupuesto-de-tesoreria|cash
+    budget]].'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- presupuesto-de-tesoreria
+enunciado:
+  es: El presupuesto prevé que falten $4000$ € solo en mayo; en junio vuelve a sobrar dinero. ¿Qué solución
+    encaja mejor?
+  en: The budget shows a €$4000$ shortfall in May only; in June there is money to spare again. Which solution
+    fits best?
+opciones:
+- texto:
+    es: Vender el local de la empresa
+    en: Selling the business premises
+  porque:
+    es: Es desproporcionado para un bache de un mes.
+    en: It is out of proportion for a one-month dip.
+- texto:
+    es: Pedir un préstamo a diez años
+    en: Taking a ten-year loan
+  porque:
+    es: Se pagarían intereses durante años por un mes.
+    en: Interest would be paid for years because of one month.
+- texto:
+    es: Usar la póliza de crédito durante un mes
+    en: Using the credit line for a month
+  correcta: true
+  porque:
+    es: Cubre un bache corto y se paga solo por lo usado.
+    en: It covers a short dip and you pay only for what you use.
+- texto:
+    es: No hacer nada, porque en junio sobra
+    en: Doing nothing, since June has a surplus
+  porque:
+    es: En mayo no se podría pagar.
+    en: In May it could not pay.
+pistas:
+- es: ¿Cuánto dura el problema?
+  en: How long does the problem last?
+explicacion:
+  es: Un déficit corto pide una solución a corto plazo. Ver [[presupuesto-de-tesoreria|presupuesto de
+    tesorería]].
+  en: A short shortfall calls for a short-term solution. See [[presupuesto-de-tesoreria|cash budget]].

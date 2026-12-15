@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- fondo-de-maniobra
+enunciado:
+  es: Una empresa tiene un patrimonio neto de $55\,000$ €, un pasivo no corriente de $25\,000$ €, un pasivo
+    corriente de $30\,000$ € y un activo no corriente de $92\,000$ €. ¿Cuál es su fondo de maniobra?
+  en: A business has equity of €$55\,000$, non-current liabilities of €$25\,000$, current liabilities
+    of €$30\,000$ and non-current assets of €$92\,000$. What is its working capital?
+opciones:
+- texto:
+    es: $-37\,000$ euros
+    en: $-37\,000$ euros
+  porque:
+    es: Falta sumar el pasivo no corriente.
+    en: Non-current liabilities are missing.
+- texto:
+    es: $-12\,000$ euros
+    en: $-12\,000$ euros
+  correcta: true
+  porque:
+    es: '($55\,000$ + $25\,000$) − $92\,000$: es negativo.'
+    en: '($55\,000$ + $25\,000$) − $92\,000$: it is negative.'
+- texto:
+    es: $12\,000$ euros
+    en: $12\,000$ euros
+  porque:
+    es: El orden de la resta está al revés.
+    en: The subtraction is the wrong way round.
+- texto:
+    es: $18\,000$ euros
+    en: $18\,000$ euros
+  porque:
+    es: 'Es el activo corriente: falta restar el pasivo corriente.'
+    en: 'Those are current assets: current liabilities must be subtracted.'
+pistas:
+- es: No dan el activo corriente, pero sí las masas a largo plazo.
+  en: Current assets are not given, but the long-term groups are.
+explicacion:
+  es: También vale (patrimonio neto + pasivo no corriente) − activo no corriente = $-12\,000$ €. Ver [[fondo-de-maniobra|fondo
+    de maniobra]].
+  en: (Equity + non-current liabilities) − non-current assets also works = €$-12\,000$. See [[fondo-de-maniobra|working
+    capital]].

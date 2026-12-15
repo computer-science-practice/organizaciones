@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- ratios-de-liquidez
+enunciado:
+  es: Una empresa tiene un ratio de liquidez de $6$. ¿Qué conclusión es razonable?
+  en: A business has a current ratio of $6$. Which conclusion is reasonable?
+opciones:
+- texto:
+    es: Está en la mejor situación posible en todo
+    en: It is in the best possible situation in every way
+  porque:
+    es: Demasiada liquidez baja la rentabilidad.
+    en: Too much liquidity lowers profitability.
+- texto:
+    es: No puede pagar sus deudas a corto plazo
+    en: It cannot pay its short-term debts
+  porque:
+    es: Tiene seis veces lo que vence en un año.
+    en: It has six times what falls due in a year.
+- texto:
+    es: Debe seis veces más de lo que tiene
+    en: It owes six times what it has
+  porque:
+    es: Es al revés, y solo mira el corto plazo.
+    en: It is the reverse, and only looks at the short term.
+- texto:
+    es: Paga sin problemas, pero tiene recursos parados
+    en: It can pay easily, but has idle resources
+  correcta: true
+  porque:
+    es: Ese dinero podría estar rindiendo.
+    en: That money could be earning a return.
+pistas:
+- es: Lo orientativo está entre 1,5 y 2.
+  en: The guideline is between 1,5 and 2.
+explicacion:
+  es: Un [[ratios-de-liquidez|ratio de liquidez]] muy alto no da problemas de pago, pero indica dinero
+    parado.
+  en: A very high [[ratios-de-liquidez|current ratio]] causes no payment problems but shows idle money.

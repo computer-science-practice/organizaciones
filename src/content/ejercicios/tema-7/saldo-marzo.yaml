@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- presupuesto-de-tesoreria
+enunciado:
+  es: 'Saldo inicial de enero: $6200$ €. Cobros: $31\,000$ € en enero, $28\,500$ € en febrero y $34\,000$
+    € en marzo. Pagos: $29\,400$ €, $33\,100$ € y $30\,500$ €. ¿Cuál es el saldo final de marzo?'
+  en: 'Opening balance in January: €$6200$. Receipts: €$31\,000$ in January, €$28\,500$ in February and
+    €$34\,000$ in March. Payments: €$29\,400$, €$33\,100$ and €$30\,500$. What is the closing balance
+    in March?'
+opciones:
+- texto:
+    es: $500$ euros
+    en: $500$ euros
+  porque:
+    es: Falta el saldo inicial de enero.
+    en: January's opening balance is missing.
+- texto:
+    es: $3500$ euros
+    en: $3500$ euros
+  porque:
+    es: Es solo el flujo de marzo.
+    en: That is only March's flow.
+- texto:
+    es: $6700$ euros
+    en: $6700$ euros
+  correcta: true
+  porque:
+    es: Se arrastra el saldo mes a mes.
+    en: The balance is carried month to month.
+- texto:
+    es: $9700$ euros
+    en: $9700$ euros
+  porque:
+    es: Se ha saltado enero y febrero.
+    en: January and February were skipped.
+pistas:
+- es: Calcula cada mes con el saldo del anterior.
+  en: Work out each month from the previous balance.
+explicacion:
+  es: 'Saldos finales: $7800$, $3200$ y $6700$ €. Ver [[presupuesto-de-tesoreria|presupuesto de tesorería]].'
+  en: 'Closing balances: $7800$, $3200$ and €$6700$. See [[presupuesto-de-tesoreria|cash budget]].'

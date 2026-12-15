@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- rentabilidad-de-las-ventas
+enunciado:
+  es: Activo, $90\,000$ €; patrimonio neto, $60\,000$ €; ventas, $120\,000$ €; BAII, $13\,500$ €; beneficio
+    neto, $9000$ €. ¿Cuál es su rentabilidad de las ventas?
+  en: Assets, €$90\,000$; equity, €$60\,000$; sales, €$120\,000$; EBIT, €$13\,500$; net profit, €$9000$.
+    What is its return on sales?
+opciones:
+- texto:
+    es: $10{,}0$ por ciento
+    en: $10{,}0$ per cent
+  porque:
+    es: Mezcla el beneficio neto con el activo.
+    en: It mixes net profit with assets.
+- texto:
+    es: $11{,}2$ por ciento
+    en: $11{,}2$ per cent
+  correcta: true
+  porque:
+    es: BAII / ventas.
+    en: EBIT / sales.
+- texto:
+    es: $15{,}0$ por ciento
+    en: $15{,}0$ per cent
+  porque:
+    es: Es la rentabilidad económica (ROA).
+    en: That is the return on assets (ROA).
+- texto:
+    es: $22{,}5$ por ciento
+    en: $22{,}5$ per cent
+  porque:
+    es: Mezcla el BAII con el patrimonio neto.
+    en: It mixes EBIT with equity.
+pistas:
+- es: '¿Qué rinde: el negocio, el dinero de los socios o cada venta?'
+  en: 'What is earning: the business, the partners'' money or each sale?'
+explicacion:
+  es: '[[rentabilidad-de-las-ventas|Rentabilidad de las ventas]] = BAII / ventas · 100 = $11{,}2$ %.'
+  en: '[[rentabilidad-de-las-ventas|Return on sales]] = EBIT / sales · 100 = $11{,}2$%.'

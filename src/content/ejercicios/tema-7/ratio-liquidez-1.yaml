@@ -1,0 +1,52 @@
+tipo: test
+dificultad: media
+conceptos:
+- ratios-de-liquidez
+enunciado:
+  es: '**Toldos Levante, SL** presenta estos datos a 31 de diciembre: mobiliario, $14\,000$ €; ordenadores,
+    $9000$ €; programas informáticos, $3000$ €; mercancía en el almacén, $18\,000$ €; facturas pendientes
+    de cobrar, $21\,000$ €; cuenta en el banco, $11\,000$ €; préstamo que vence en más de un año, $24\,000$
+    €; cuotas del préstamo que vencen este año, $6000$ €; facturas pendientes de pagar a proveedores,
+    $15\,000$ €; impuestos pendientes de pagar, $4000$ €.
+
+
+    ¿Cuál es su ratio de liquidez?'
+  en: '**Toldos Levante, SL** has these figures at 31 December: furniture, €$14\,000$; computers, €$9000$;
+    software, €$3000$; goods in the warehouse, €$18\,000$; invoices to be collected, €$21\,000$; bank
+    account, €$11\,000$; loan due in more than one year, €$24\,000$; loan instalments due this year, €$6000$;
+    supplier invoices to be paid, €$15\,000$; taxes to be paid, €$4000$.
+
+
+    What is its current ratio?'
+opciones:
+- texto:
+    es: $0{,}50$ en tanto por uno
+    en: $0{,}50$ as a ratio
+  porque:
+    es: La división está al revés.
+    en: The division is the wrong way round.
+- texto:
+    es: $1{,}02$ en tanto por uno
+    en: $1{,}02$ as a ratio
+  porque:
+    es: Se ha dividido entre todas las deudas.
+    en: It was divided by all debts.
+- texto:
+    es: $1{,}28$ en tanto por uno
+    en: $1{,}28$ as a ratio
+  porque:
+    es: 'Es el ratio de tesorería: faltan las existencias.'
+    en: 'That is the quick ratio: inventory is missing.'
+- texto:
+    es: $2{,}00$ en tanto por uno
+    en: $2{,}00$ as a ratio
+  correcta: true
+  porque:
+    es: Es activo corriente / pasivo corriente.
+    en: It is current assets / current liabilities.
+pistas:
+- es: Agrupa primero los datos en masas.
+  en: Group the figures first.
+explicacion:
+  es: Ratio de [[ratios-de-liquidez|liquidez]] = activo corriente / pasivo corriente = $2{,}00$.
+  en: '[[ratios-de-liquidez|Current ratio]] = current assets / current liabilities = $2{,}00$.'

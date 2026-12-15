@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ratios-de-endeudamiento
+enunciado:
+  es: Una empresa tiene un activo de $180\,000$ € y un ratio de endeudamiento de $0{,}65$. ¿Cuánto vale
+    su patrimonio neto?
+  en: A business has assets of €$180\,000$ and a debt ratio of $0{,}65$. What is its equity?
+opciones:
+- texto:
+    es: $54\,000$ euros
+    en: $54\,000$ euros
+  porque:
+    es: Es la diferencia entre la deuda y el patrimonio neto.
+    en: That is the difference between debt and equity.
+- texto:
+    es: $63\,000$ euros
+    en: $63\,000$ euros
+  correcta: true
+  porque:
+    es: El 35 % restante de la financiación es propia.
+    en: The remaining 35% of the financing is its own.
+- texto:
+    es: $96\,923$ euros
+    en: $96\,923$ euros
+  porque:
+    es: Se ha dividido en vez de multiplicar.
+    en: It was divided instead of multiplied.
+- texto:
+    es: $117\,000$ euros
+    en: $117\,000$ euros
+  porque:
+    es: Esas son las deudas.
+    en: Those are the debts.
+pistas:
+- es: El activo es igual a toda la financiación.
+  en: Assets equal all the financing.
+explicacion:
+  es: 'Deudas: $180\,000$ · 0,65 = $117\,000$ €. Patrimonio neto: $63\,000$ €. Ver [[ratios-de-endeudamiento|ratios
+    de endeudamiento]].'
+  en: 'Debts: $180\,000$ · 0,65 = €$117\,000$. Equity: €$63\,000$. See [[ratios-de-endeudamiento|debt
+    ratios]].'

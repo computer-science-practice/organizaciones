@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- fondo-de-maniobra
+enunciado:
+  es: Una empresa paga una factura de $3000$ € a un proveedor con dinero del banco. ¿Qué pasa con su fondo
+    de maniobra?
+  en: A business pays a €$3000$ supplier invoice with money from the bank. What happens to its working
+    capital?
+opciones:
+- texto:
+    es: 'No cambia: bajan igual el activo y el pasivo corriente'
+    en: 'No change: current assets and liabilities fall equally'
+  correcta: true
+  porque:
+    es: Baja el banco y baja la deuda, los dos en 3000 €.
+    en: Both the bank balance and the debt fall by €3000.
+- texto:
+    es: Baja 3000 €, porque sale dinero del banco
+    en: It falls by €3000, because money leaves the bank
+  porque:
+    es: También desaparece una deuda de 3000 €.
+    en: A debt of €3000 disappears too.
+- texto:
+    es: Sube 3000 €, porque la empresa debe menos
+    en: It rises by €3000, because the business owes less
+  porque:
+    es: También tiene 3000 € menos en el banco.
+    en: It also has €3000 less in the bank.
+- texto:
+    es: Se queda en cero, porque ya no hay deuda
+    en: It becomes zero, because there is no debt left
+  porque:
+    es: Solo se ha pagado una factura.
+    en: Only one invoice has been paid.
+pistas:
+- es: Mira qué dos partidas cambian.
+  en: Look at which two items change.
+explicacion:
+  es: 'El pago reduce el disponible y el pasivo corriente en lo mismo: el [[fondo-de-maniobra|fondo de
+    maniobra]] queda igual.'
+  en: 'The payment reduces cash and current liabilities by the same amount: [[fondo-de-maniobra|working
+    capital]] stays the same.'

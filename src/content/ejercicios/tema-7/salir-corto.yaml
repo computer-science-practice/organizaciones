@@ -1,0 +1,49 @@
+tipo: test
+dificultad: media
+conceptos:
+- situaciones-patrimoniales
+enunciado:
+  es: Una empresa está en desequilibrio a corto plazo. ¿Qué medidas lo mejoran?
+  en: A business is in short-term imbalance. Which measures improve it?
+opciones:
+- texto:
+    es: Comprar una máquina al contado
+    en: Buying a machine for cash
+  porque:
+    es: Gasta el dinero que le falta.
+    en: It spends the money it is short of.
+- texto:
+    es: Comprar más mercancía a crédito a 30 días
+    en: Buying more goods on 30-day credit
+  porque:
+    es: Aumenta las deudas a corto plazo.
+    en: It increases short-term debts.
+- texto:
+    es: Pedir a los socios una ampliación de capital
+    en: Asking partners for a capital increase
+  correcta: true
+  porque:
+    es: Entra dinero que no hay que devolver.
+    en: Money comes in that need not be repaid.
+- texto:
+    es: Pasar deudas de corto a largo plazo
+    en: Moving debts from short to long term
+  correcta: true
+  porque:
+    es: Baja el pasivo corriente.
+    en: Current liabilities fall.
+- texto:
+    es: Vender un local que no usa
+    en: Selling premises it does not use
+  correcta: true
+  porque:
+    es: Convierte activo no corriente en dinero.
+    en: It turns non-current assets into cash.
+pistas:
+- es: ¿Cuáles suben el activo corriente o bajan el pasivo corriente?
+  en: Which raise current assets or lower current liabilities?
+explicacion:
+  es: Para salir de un [[situaciones-patrimoniales|desequilibrio a corto plazo]] hay que tener más dinero
+    a corto o menos deuda a corto.
+  en: To leave a [[situaciones-patrimoniales|short-term imbalance]] you need more short-term money or
+    less short-term debt.

@@ -1,0 +1,53 @@
+tipo: test
+dificultad: media
+conceptos:
+- ratios-de-endeudamiento
+enunciado:
+  es: '**Tueste Norte, SL** presenta estos datos a 31 de diciembre: mobiliario, $32\,000$ €; ordenadores,
+    $6000$ €; programas informáticos, $2000$ €; mercancía en el almacén, $24\,000$ €; facturas pendientes
+    de cobrar, $9000$ €; cuenta en el banco, $4000$ €; préstamo que vence en más de un año, $30\,000$
+    €; cuotas del préstamo que vencen este año, $8000$ €; facturas pendientes de pagar a proveedores,
+    $26\,000$ €; impuestos pendientes de pagar, $6000$ €.
+
+
+    ¿Cuál es su ratio de endeudamiento?'
+  en: '**Tueste Norte, SL** has these figures at 31 December: furniture, €$32\,000$; computers, €$6000$;
+    software, €$2000$; goods in the warehouse, €$24\,000$; invoices to be collected, €$9000$; bank account,
+    €$4000$; loan due in more than one year, €$30\,000$; loan instalments due this year, €$8000$; supplier
+    invoices to be paid, €$26\,000$; taxes to be paid, €$6000$.
+
+
+    What is its debt ratio?'
+opciones:
+- texto:
+    es: $0{,}39$ en tanto por uno
+    en: $0{,}39$ as a ratio
+  porque:
+    es: Faltan las deudas a corto plazo.
+    en: Short-term debts are missing.
+- texto:
+    es: $0{,}52$ en tanto por uno
+    en: $0{,}52$ as a ratio
+  porque:
+    es: Faltan las deudas a largo plazo.
+    en: Long-term debts are missing.
+- texto:
+    es: $0{,}91$ en tanto por uno
+    en: $0{,}91$ as a ratio
+  correcta: true
+  porque:
+    es: Es pasivo total / (patrimonio neto + pasivo total).
+    en: It is total liabilities / (equity + total liabilities).
+- texto:
+    es: $10{,}00$ en tanto por uno
+    en: $10{,}00$ as a ratio
+  porque:
+    es: Abajo falta sumar el pasivo.
+    en: Liabilities are missing from the denominator.
+pistas:
+- es: Agrupa primero los datos en masas.
+  en: Group the figures first.
+explicacion:
+  es: Ratio de [[ratios-de-endeudamiento|endeudamiento]] = pasivo total / (patrimonio neto + pasivo total)
+    = $0{,}91$.
+  en: '[[ratios-de-endeudamiento|Debt ratio]] = total liabilities / (equity + total liabilities) = $0{,}91$.'

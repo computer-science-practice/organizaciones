@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- ratios-de-liquidez
+enunciado:
+  es: Ratio de liquidez, $1{,}7$; de tesorería, $0{,}3$. ¿Qué explica la diferencia?
+  en: Current ratio, $1{,}7$; quick ratio, $0{,}3$. What explains the difference?
+opciones:
+- texto:
+    es: Los clientes deben mucho dinero a la empresa
+    en: Customers owe the business a lot
+  porque:
+    es: Lo que deben los clientes cuenta en los dos.
+    en: What customers owe counts in both.
+- texto:
+    es: La empresa tiene demasiada deuda a largo plazo
+    en: The business has too much long-term debt
+  porque:
+    es: Ninguno de los dos mira la deuda a largo plazo.
+    en: Neither looks at long-term debt.
+- texto:
+    es: Hay demasiado dinero parado en el banco
+    en: Too much money is idle in the bank
+  porque:
+    es: Entonces el de tesorería sería alto.
+    en: Then the quick ratio would be high.
+- texto:
+    es: Casi todo el activo corriente son existencias
+    en: Almost all current assets are inventory
+  correcta: true
+  porque:
+    es: Es justo lo que quita el segundo ratio.
+    en: That is exactly what the second ratio leaves out.
+pistas:
+- es: ¿Qué tiene el primero que no tiene el segundo?
+  en: What does the first have that the second does not?
+explicacion:
+  es: El ratio de tesorería quita las existencias, que primero hay que vender. Ver [[ratios-de-liquidez|ratios
+    de liquidez]].
+  en: The quick ratio leaves out inventory, which must be sold first. See [[ratios-de-liquidez|liquidity
+    ratios]].

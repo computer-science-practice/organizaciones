@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- fondo-de-maniobra
+enunciado:
+  es: ¿Por qué un supermercado puede vivir con un fondo de maniobra negativo?
+  en: Why can a supermarket live with negative working capital?
+opciones:
+- texto:
+    es: Porque sus existencias duran más de un año
+    en: Because its inventory lasts more than a year
+  porque:
+    es: Las vende en pocos días.
+    en: It sells it within days.
+- texto:
+    es: Porque sus tiendas valen más que su deuda
+    en: Because its shops are worth more than its debt
+  porque:
+    es: Eso es solvencia; no da dinero este mes.
+    en: That is solvency; it gives no money this month.
+- texto:
+    es: Porque cobra al momento y paga meses después
+    en: Because it is paid at once and pays months later
+  correcta: true
+  porque:
+    es: El dinero llega antes de que venzan las deudas.
+    en: The money arrives before debts fall due.
+- texto:
+    es: Porque no tiene deudas con sus proveedores
+    en: Because it owes nothing to its suppliers
+  porque:
+    es: 'Tiene muchas: por eso es negativo.'
+    en: 'It owes a lot: that is why it is negative.'
+pistas:
+- es: Piensa en cuándo paga el cliente y cuándo se paga al proveedor.
+  en: Think about when customers pay and when suppliers are paid.
+explicacion:
+  es: En general interesa un [[fondo-de-maniobra|fondo de maniobra]] positivo, salvo si se cobra mucho
+    antes de pagar.
+  en: Positive [[fondo-de-maniobra|working capital]] is generally desirable, except when you are paid
+    long before you pay.

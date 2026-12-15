@@ -1,0 +1,44 @@
+tipo: test
+dificultad: baja
+conceptos:
+- presupuesto-de-tesoreria
+enunciado:
+  es: 'Saldo inicial de enero: $6200$ €. Cobros: $31\,000$ € en enero, $28\,500$ € en febrero y $34\,000$
+    € en marzo. Pagos: $29\,400$ €, $33\,100$ € y $30\,500$ €. ¿Cuál es el saldo inicial de febrero?'
+  en: 'Opening balance in January: €$6200$. Receipts: €$31\,000$ in January, €$28\,500$ in February and
+    €$34\,000$ in March. Payments: €$29\,400$, €$33\,100$ and €$30\,500$. What is the opening balance
+    in February?'
+opciones:
+- texto:
+    es: $1600$ euros
+    en: $1600$ euros
+  porque:
+    es: Falta el saldo inicial.
+    en: The opening balance is missing.
+- texto:
+    es: $3200$ euros
+    en: $3200$ euros
+  porque:
+    es: Es el saldo final de febrero.
+    en: That is February's closing balance.
+- texto:
+    es: $6200$ euros
+    en: $6200$ euros
+  porque:
+    es: Es el saldo inicial de enero.
+    en: That is January's opening balance.
+- texto:
+    es: $7800$ euros
+    en: $7800$ euros
+  correcta: true
+  porque:
+    es: $6200$ + $31\,000$ − $29\,400$.
+    en: $6200$ + $31\,000$ − $29\,400$.
+pistas:
+- es: Es lo mismo que el saldo final de enero.
+  en: It is the same as January's closing balance.
+explicacion:
+  es: 'El saldo final de un mes es el inicial del siguiente: $7800$ €. Ver [[presupuesto-de-tesoreria|presupuesto
+    de tesorería]].'
+  en: 'One month''s closing balance is the next one''s opening balance: €$7800$. See [[presupuesto-de-tesoreria|cash
+    budget]].'

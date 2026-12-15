@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- rentabilidad-de-las-ventas
+- rentabilidad-economica
+enunciado:
+  es: Una empresa gana $4$ € de BAII por cada $100$ € vendidos y sus ventas son $3$ veces su activo. ¿Cuál
+    es su rentabilidad económica?
+  en: A business earns €$4$ of EBIT per €$100$ sold, and its sales are $3$ times its assets. What is its
+    return on assets?
+opciones:
+- texto:
+    es: $1{,}3$ por ciento
+    en: $1{,}3$ per cent
+  porque:
+    es: Se ha dividido entre la rotación.
+    en: It was divided by the turnover.
+- texto:
+    es: $4$ por ciento
+    en: $4$ per cent
+  porque:
+    es: Es solo el margen.
+    en: That is only the margin.
+- texto:
+    es: $7$ por ciento
+    en: $7$ per cent
+  porque:
+    es: Se han sumado en vez de multiplicar.
+    en: They were added instead of multiplied.
+- texto:
+    es: $12$ por ciento
+    en: $12$ per cent
+  correcta: true
+  porque:
+    es: 'Margen por rotación: 4 · 3.'
+    en: 'Margin times turnover: 4 · 3.'
+pistas:
+- es: Cada euro de activo produce tres de ventas.
+  en: Each euro of assets produces three of sales.
+explicacion:
+  es: ROA = margen · rotación = 4 % · 3 = 12 %. Ver [[rentabilidad-de-las-ventas|rentabilidad de las ventas]].
+  en: ROA = margin · turnover = 4% · 3 = 12%. See [[rentabilidad-de-las-ventas|return on sales]].

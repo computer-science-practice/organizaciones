@@ -1,0 +1,52 @@
+tipo: test
+dificultad: media
+conceptos:
+- ratios-de-liquidez
+enunciado:
+  es: '**Salas Enigma, SL** presenta estos datos a 31 de diciembre: mobiliario, $41\,000$ €; ordenadores,
+    $8000$ €; programas informáticos, $5000$ €; mercancía en el almacén, $1000$ €; facturas pendientes
+    de cobrar, $3000$ €; cuenta en el banco, $12\,000$ €; préstamo que vence en más de un año, $22\,000$
+    €; cuotas del préstamo que vencen este año, $7000$ €; facturas pendientes de pagar a proveedores,
+    $2000$ €; impuestos pendientes de pagar, $1000$ €.
+
+
+    ¿Cuál es su ratio de disponibilidad?'
+  en: '**Salas Enigma, SL** has these figures at 31 December: furniture, €$41\,000$; computers, €$8000$;
+    software, €$5000$; goods in the warehouse, €$1000$; invoices to be collected, €$3000$; bank account,
+    €$12\,000$; loan due in more than one year, €$22\,000$; loan instalments due this year, €$7000$; supplier
+    invoices to be paid, €$2000$; taxes to be paid, €$1000$.
+
+
+    What is its cash ratio?'
+opciones:
+- texto:
+    es: $0{,}38$ en tanto por uno
+    en: $0{,}38$ as a ratio
+  porque:
+    es: Se ha dividido entre todas las deudas.
+    en: It was divided by all debts.
+- texto:
+    es: $1{,}20$ en tanto por uno
+    en: $1{,}20$ as a ratio
+  correcta: true
+  porque:
+    es: Es disponible / pasivo corriente.
+    en: It is cash / current liabilities.
+- texto:
+    es: $1{,}50$ en tanto por uno
+    en: $1{,}50$ as a ratio
+  porque:
+    es: 'Es el de tesorería: lo que deben los clientes aún no es dinero.'
+    en: 'That is the quick ratio: what customers owe is not cash yet.'
+- texto:
+    es: $1{,}60$ en tanto por uno
+    en: $1{,}60$ as a ratio
+  porque:
+    es: Es el de liquidez.
+    en: That is the current ratio.
+pistas:
+- es: Agrupa primero los datos en masas.
+  en: Group the figures first.
+explicacion:
+  es: Ratio de [[ratios-de-liquidez|disponibilidad]] = disponible / pasivo corriente = $1{,}20$.
+  en: '[[ratios-de-liquidez|Cash ratio]] = cash / current liabilities = $1{,}20$.'

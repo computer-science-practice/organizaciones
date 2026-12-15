@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- rentabilidad-financiera
+enunciado:
+  es: Activo, $250\,000$ €; patrimonio neto, $80\,000$ €; ventas, $500\,000$ €; BAII, $30\,000$ €; beneficio
+    neto, $16\,000$ €. ¿Cuál es su rentabilidad financiera (ROE)?
+  en: Assets, €$250\,000$; equity, €$80\,000$; sales, €$500\,000$; EBIT, €$30\,000$; net profit, €$16\,000$.
+    What is its return on equity (ROE)?
+opciones:
+- texto:
+    es: $6{,}0$ por ciento
+    en: $6{,}0$ per cent
+  porque:
+    es: Es la rentabilidad de las ventas.
+    en: That is the return on sales.
+- texto:
+    es: $6{,}4$ por ciento
+    en: $6{,}4$ per cent
+  porque:
+    es: Mezcla el beneficio neto con el activo.
+    en: It mixes net profit with assets.
+- texto:
+    es: $12{,}0$ por ciento
+    en: $12{,}0$ per cent
+  porque:
+    es: Es la rentabilidad económica (ROA).
+    en: That is the return on assets (ROA).
+- texto:
+    es: $20{,}0$ por ciento
+    en: $20{,}0$ per cent
+  correcta: true
+  porque:
+    es: beneficio neto / patrimonio neto.
+    en: net profit / equity.
+pistas:
+- es: '¿Qué rinde: el negocio, el dinero de los socios o cada venta?'
+  en: 'What is earning: the business, the partners'' money or each sale?'
+explicacion:
+  es: '[[rentabilidad-financiera|Rentabilidad financiera (ROE)]] = beneficio neto / patrimonio neto ·
+    100 = $20{,}0$ %.'
+  en: '[[rentabilidad-financiera|Return on equity (ROE)]] = net profit / equity · 100 = $20{,}0$%.'

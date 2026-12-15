@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- situaciones-patrimoniales
+enunciado:
+  es: ¿Cómo se llama hoy en España el procedimiento para la empresa que no puede pagar sus deudas?
+  en: What is the current Spanish procedure for a business that cannot pay its debts called?
+opciones:
+- texto:
+    es: Suspensión de pagos
+    en: Suspension of payments
+  porque:
+    es: Es el nombre antiguo del desequilibrio a corto plazo.
+    en: That is the old name for short-term imbalance.
+- texto:
+    es: Concurso de acreedores
+    en: Insolvency proceedings (concurso de acreedores)
+  correcta: true
+  porque:
+    es: Es el único procedimiento actual.
+    en: It is the only current procedure.
+- texto:
+    es: Ampliación de capital
+    en: Capital increase
+  porque:
+    es: Es una forma de conseguir dinero de los socios.
+    en: That is a way of raising money from partners.
+- texto:
+    es: Quiebra
+    en: Bankruptcy (quiebra)
+  porque:
+    es: Es el nombre antiguo del desequilibrio a largo plazo.
+    en: That is the old name for long-term imbalance.
+pistas:
+- es: Dos de las opciones son nombres antiguos.
+  en: Two of the options are old names.
+explicacion:
+  es: En el concurso, un juez interviene para acordar los pagos o liquidar la empresa. Ver [[situaciones-patrimoniales|situaciones
+    patrimoniales]].
+  en: In these proceedings a judge steps in to agree payments or wind up the business. See [[situaciones-patrimoniales|financial
+    situations]].

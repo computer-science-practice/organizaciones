@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ratios-de-endeudamiento
+- ratios-de-liquidez
+enunciado:
+  es: Una empresa dueña de un edificio tiene una solvencia de $4$ y una liquidez de $0{,}5$. ¿Qué le pasa?
+  en: A business that owns a building has a solvency of $4$ and a current ratio of $0{,}5$. What is its
+    situation?
+opciones:
+- texto:
+    es: No tiene problemas, porque su solvencia es alta
+    en: It has no problem, since its solvency is high
+  porque:
+    es: Con 0,5 le falta la mitad de lo que vence este año.
+    en: At 0,5 it lacks half of what is due this year.
+- texto:
+    es: Debe más de lo que tiene, pero paga a tiempo
+    en: It owes more than it has but pays on time
+  porque:
+    es: Una solvencia de 4 dice que tiene cuatro veces lo que debe.
+    en: A solvency of 4 says it has four times what it owes.
+- texto:
+    es: Está en desequilibrio a largo plazo
+    en: It is in long-term imbalance
+  porque:
+    es: Su patrimonio neto es positivo.
+    en: Its equity is positive.
+- texto:
+    es: Tiene bienes de sobra, pero puede no pagar a tiempo
+    en: It has ample assets but may not pay on time
+  correcta: true
+  porque:
+    es: El edificio no paga las nóminas de este mes.
+    en: The building does not pay this month's wages.
+pistas:
+- es: Un ratio mira todas las deudas y el otro, solo las de este año.
+  en: One ratio looks at all debts and the other only at this year's.
+explicacion:
+  es: 'Solvencia no es liquidez: se puede tener mucho y no tener dinero a tiempo. Ver [[ratios-de-endeudamiento|ratios
+    de endeudamiento]].'
+  en: 'Solvency is not liquidity: you can own a lot and lack cash on time. See [[ratios-de-endeudamiento|debt
+    ratios]].'

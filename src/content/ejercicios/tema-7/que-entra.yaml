@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- presupuesto-de-tesoreria
+enunciado:
+  es: ¿Qué NO aparece en un presupuesto de tesorería?
+  en: What does NOT appear in a cash budget?
+opciones:
+- texto:
+    es: El pago de las nóminas
+    en: Payment of wages
+  porque:
+    es: Es dinero que sale.
+    en: It is money leaving.
+- texto:
+    es: La amortización de los equipos
+    en: Depreciation of equipment
+  correcta: true
+  porque:
+    es: Es un gasto, pero no sale dinero.
+    en: It is an expense, but no money leaves.
+- texto:
+    es: El cobro de una factura antigua
+    en: Collection of an old invoice
+  porque:
+    es: Es dinero que entra.
+    en: It is money coming in.
+- texto:
+    es: La cuota de un préstamo
+    en: A loan instalment
+  porque:
+    es: Es dinero que sale.
+    en: It is money leaving.
+pistas:
+- es: Solo cuenta el dinero que se mueve.
+  en: Only money that moves counts.
+explicacion:
+  es: El [[presupuesto-de-tesoreria|presupuesto de tesorería]] recoge cobros y pagos, no ingresos y gastos.
+  en: A [[presupuesto-de-tesoreria|cash budget]] covers receipts and payments, not income and expenses.

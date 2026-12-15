@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- presupuesto-de-tesoreria
+enunciado:
+  es: Una empresa vende $20\,000$ € en abril, $26\,000$ € en mayo y $18\,000$ € en junio. Cobra el $40\
+    \%$ en el mes y el resto al mes siguiente. ¿Cuánto cobra en junio?
+  en: A business sells €$20\,000$ in April, €$26\,000$ in May and €$18\,000$ in June. It collects $40\
+    \%$ in the month and the rest the following month. How much does it collect in June?
+opciones:
+- texto:
+    es: $7200$ euros
+    en: $7200$ euros
+  porque:
+    es: Falta lo que quedaba de mayo.
+    en: What was left from May is missing.
+- texto:
+    es: $18\,000$ euros
+    en: $18\,000$ euros
+  porque:
+    es: Son las ventas, no los cobros.
+    en: Those are sales, not receipts.
+- texto:
+    es: $21\,200$ euros
+    en: $21\,200$ euros
+  porque:
+    es: Los porcentajes están cambiados.
+    en: The percentages are swapped.
+- texto:
+    es: $22\,800$ euros
+    en: $22\,800$ euros
+  correcta: true
+  porque:
+    es: $7200$ de junio y $15\,600$ de mayo.
+    en: $7200$ from June and $15\,600$ from May.
+pistas:
+- es: En junio llega dinero de dos meses distintos.
+  en: In June money arrives from two different months.
+explicacion:
+  es: 0,40 · $18\,000$ + 0,60 · $26\,000$ = $22\,800$ €. Ver [[presupuesto-de-tesoreria|presupuesto de
+    tesorería]].
+  en: 0,40 · $18\,000$ + 0,60 · $26\,000$ = €$22\,800$. See [[presupuesto-de-tesoreria|cash budget]].

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- rentabilidad-financiera
+enunciado:
+  es: El negocio de una empresa rinde un $9\ \%$ y puede endeudarse al $5\ \%$. ¿Qué efecto tiene pedir
+    prestado para invertir en el mismo negocio?
+  en: A business yields $9\ \%$ and can borrow at $5\ \%$. What is the effect of borrowing to invest in
+    the same business?
+opciones:
+- texto:
+    es: Baja la rentabilidad de los socios, por los intereses
+    en: The partners' return falls because of the interest
+  porque:
+    es: Eso pasaría si el negocio rindiera menos del 5 %.
+    en: That would happen if the business yielded less than 5%.
+- texto:
+    es: Sube la rentabilidad de los socios, y también el riesgo
+    en: The partners' return rises, and so does the risk
+  correcta: true
+  porque:
+    es: El dinero prestado rinde más de lo que cuesta.
+    en: Borrowed money earns more than it costs.
+- texto:
+    es: No cambia la rentabilidad de los socios ni el riesgo
+    en: Neither the partners' return nor the risk changes
+  porque:
+    es: La diferencia entre el 9 % y el 5 % se la quedan los socios.
+    en: The partners keep the gap between 9% and 5%.
+- texto:
+    es: Sube la rentabilidad de los socios sin ningún riesgo
+    en: The partners' return rises with no risk
+  porque:
+    es: Si el negocio empeora, la deuda la baja.
+    en: If the business worsens, the debt lowers it.
+pistas:
+- es: ¿Qué pasa con la diferencia entre lo que rinde y lo que cuesta?
+  en: What happens to the gap between yield and cost?
+explicacion:
+  es: 'Es el apalancamiento financiero: sube la [[rentabilidad-financiera|rentabilidad financiera]] mientras
+    el negocio rinda más que los intereses.'
+  en: 'This is financial leverage: it raises the [[rentabilidad-financiera|return on equity]] as long
+    as the business yields more than the interest.'

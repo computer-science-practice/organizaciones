@@ -1,0 +1,52 @@
+tipo: test
+dificultad: media
+conceptos:
+- ratios-de-endeudamiento
+enunciado:
+  es: '**Salas Enigma, SL** presenta estos datos a 31 de diciembre: mobiliario, $41\,000$ €; ordenadores,
+    $8000$ €; programas informáticos, $5000$ €; mercancía en el almacén, $1000$ €; facturas pendientes
+    de cobrar, $3000$ €; cuenta en el banco, $12\,000$ €; préstamo que vence en más de un año, $22\,000$
+    €; cuotas del préstamo que vencen este año, $7000$ €; facturas pendientes de pagar a proveedores,
+    $2000$ €; impuestos pendientes de pagar, $1000$ €.
+
+
+    ¿Cuál es su ratio de solvencia?'
+  en: '**Salas Enigma, SL** has these figures at 31 December: furniture, €$41\,000$; computers, €$8000$;
+    software, €$5000$; goods in the warehouse, €$1000$; invoices to be collected, €$3000$; bank account,
+    €$12\,000$; loan due in more than one year, €$22\,000$; loan instalments due this year, €$7000$; supplier
+    invoices to be paid, €$2000$; taxes to be paid, €$1000$.
+
+
+    What is its solvency ratio?'
+opciones:
+- texto:
+    es: $0{,}46$ en tanto por uno
+    en: $0{,}46$ as a ratio
+  porque:
+    es: Es el de endeudamiento.
+    en: That is the debt ratio.
+- texto:
+    es: $1{,}60$ en tanto por uno
+    en: $1{,}60$ as a ratio
+  porque:
+    es: Es el de liquidez.
+    en: That is the current ratio.
+- texto:
+    es: $2{,}19$ en tanto por uno
+    en: $2{,}19$ as a ratio
+  correcta: true
+  porque:
+    es: Es activo / pasivo total.
+    en: It is assets / total liabilities.
+- texto:
+    es: $7{,}00$ en tanto por uno
+    en: $7{,}00$ as a ratio
+  porque:
+    es: Falta la deuda a largo plazo.
+    en: Long-term debt is missing.
+pistas:
+- es: Agrupa primero los datos en masas.
+  en: Group the figures first.
+explicacion:
+  es: Ratio de [[ratios-de-endeudamiento|solvencia]] = activo / pasivo total = $2{,}19$.
+  en: '[[ratios-de-endeudamiento|Solvency ratio]] = assets / total liabilities = $2{,}19$.'

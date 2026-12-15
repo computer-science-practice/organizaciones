@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- situaciones-patrimoniales
+enunciado:
+  es: 'En miles de euros, una empresa tiene: activo no corriente, $70$; activo corriente, $20$; pasivo
+    no corriente, $10$; pasivo corriente, $35$. ¿En qué situación está?'
+  en: 'In thousands of euros, a business has: non-current assets, $70$; current assets, $20$; non-current
+    liabilities, $10$; current liabilities, $35$. What situation is it in?'
+opciones:
+- texto:
+    es: Desequilibrio a corto plazo
+    en: Short-term imbalance
+  correcta: true
+  porque:
+    es: El pasivo corriente (35) supera al activo corriente (20), pero el patrimonio neto es 45.
+    en: Current liabilities (35) exceed current assets (20), but equity is 45.
+- texto:
+    es: Estabilidad total
+    en: Total stability
+  porque:
+    es: En la estabilidad total no hay deudas.
+    en: Under total stability there are no debts.
+- texto:
+    es: Desequilibrio a largo plazo
+    en: Long-term imbalance
+  porque:
+    es: A largo plazo, debe más de lo que tiene.
+    en: 'Long-term: it owes more than it has.'
+- texto:
+    es: Equilibrio normal
+    en: Normal balance
+  porque:
+    es: En el equilibrio normal el fondo de maniobra es positivo.
+    en: Under normal balance working capital is positive.
+pistas:
+- es: Compara primero todo lo que tiene con todo lo que debe; después, solo lo de corto plazo.
+  en: First compare everything it has with everything it owes; then only the short-term part.
+explicacion:
+  es: La [[situaciones-patrimoniales|situación]] depende del signo del fondo de maniobra y del patrimonio
+    neto.
+  en: The [[situaciones-patrimoniales|situation]] depends on the sign of working capital and equity.
