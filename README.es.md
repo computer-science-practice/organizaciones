@@ -14,6 +14,9 @@ Web: https://computer-science-practice.github.io/organizaciones/
 | Temario | Explicación completa de cada tema, con ejemplos propios. |
 | Conceptos | Una ficha por concepto: definiciones, modelos, métodos… |
 | Resumen | Versión condensada de cada tema, para repasar. |
+| Ejercicios | Más de 750 preguntas tipo test de tres niveles, con pistas y la razón de cada opción, y un examen por tema. En los temas de finanzas, muchas son de cálculo. |
+| Examen final | Diez preguntas al azar de los temas que elijas. |
+| Recursos | Libros abiertos, guías, herramientas y datos oficiales. |
 | Referencias | De dónde sale el material, con la bibliografía de la asignatura. |
 
 Todo está en español y en inglés. El español es la versión de referencia.
@@ -53,6 +56,8 @@ Trece temas en cuatro bloques:
 src/content/docs/        ← páginas en español
 src/content/docs/en/     ← las mismas páginas en inglés
 src/content/conceptos/   ← fichas de concepto (una por archivo YAML, en los dos idiomas)
+src/content/ejercicios/  ← preguntas de cada tema (una por archivo YAML, en los dos idiomas)
+src/content/temas/       ← cuántas preguntas de cada nivel salen en la práctica y en el examen
 astro.config.mjs         ← configuración de la asignatura
 ```
 
