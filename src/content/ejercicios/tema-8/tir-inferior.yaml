@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tasa-interna-de-rentabilidad
+enunciado:
+  es: ¿Verdadero o falso? Para aceptar un proyecto, su TIR tiene que ser menor que la tasa que exige la
+    empresa.
+  en: True or false? To accept a project, its IRR must be lower than the rate the business requires.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: ¿Aceptarías algo que rinde menos de lo que pides?
+  en: Would you accept something that yields less than you ask?
+explicacion:
+  es: 'Falso. Tiene que ser mayor: la [[tasa-interna-de-rentabilidad|TIR]] es lo que rinde el proyecto.'
+  en: 'False. It must be higher: the [[tasa-interna-de-rentabilidad|IRR]] is what the project yields.'

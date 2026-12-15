@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- tasa-interna-de-rentabilidad
+- valor-actual-neto
+enunciado:
+  es: Un proyecto tiene una TIR del $9\ \%$ y la empresa exige un $11\ \%$. Sin hacer cuentas, ¿cómo es
+    su VAN al $11\ \%$?
+  en: A project has an IRR of $9\ \%$ and the business requires $11\ \%$. Without calculating, what is
+    its NPV at $11\ \%$?
+opciones:
+- texto:
+    es: 'Cero: es indiferente'
+    en: 'Zero: it is indifferent'
+  porque:
+    es: Vale cero justo al 9 %.
+    en: It is zero exactly at 9%.
+- texto:
+    es: 'Negativo: se rechaza'
+    en: 'Negative: it is rejected'
+  correcta: true
+  porque:
+    es: Rinde menos de lo exigido.
+    en: It yields less than required.
+- texto:
+    es: 'Positivo: se acepta'
+    en: 'Positive: it is accepted'
+  porque:
+    es: Lo sería con una tasa menor que el 9 %.
+    en: It would be at a rate below 9%.
+- texto:
+    es: No se puede saber sin los flujos
+    en: It cannot be known without the flows
+  porque:
+    es: Comparar la TIR con la tasa es suficiente.
+    en: Comparing the IRR with the rate is enough.
+pistas:
+- es: El VAN vale cero al 9 %. ¿Y si se exige más?
+  en: The NPV is zero at 9%. What if more is required?
+explicacion:
+  es: En una inversión normal, si la [[tasa-interna-de-rentabilidad|TIR]] es menor que la tasa exigida,
+    el VAN es negativo.
+  en: In an ordinary investment, if the [[tasa-interna-de-rentabilidad|IRR]] is below the required rate,
+    the NPV is negative.

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- tasas-contables-de-inversion
+enunciado:
+  es: Cambiar una caldera cuesta $9000$ € y la vieja se vende por $1000$ €. El gasto anual baja de $5200$
+    € a $3600$ €. ¿Cuál es la tasa de ahorro de costes?
+  en: Replacing a boiler costs €$9000$ and the old one is sold for €$1000$. Yearly spending falls from
+    €$5200$ to €$3600$. What is the cost-saving rate?
+opciones:
+- texto:
+    es: $16$ por ciento
+    en: $16$ per cent
+  porque:
+    es: La venta de la vieja se resta, no se suma.
+    en: The old one's sale is subtracted, not added.
+- texto:
+    es: $18$ por ciento
+    en: $18$ per cent
+  porque:
+    es: Falta descontar lo que se obtiene por la vieja.
+    en: What is obtained for the old one was not deducted.
+- texto:
+    es: $20$ por ciento
+    en: $20$ per cent
+  correcta: true
+  porque:
+    es: 1600 / 8000.
+    en: 1600 / 8000.
+- texto:
+    es: $45$ por ciento
+    en: $45$ per cent
+  porque:
+    es: Se ha usado el gasto nuevo, no el ahorro.
+    en: The new spending was used, not the saving.
+pistas:
+- es: ¿Cuánto cuesta de verdad el cambio?
+  en: How much does the change really cost?
+explicacion:
+  es: TAC = ahorro / inversión neta = (5200 − 3600) / (9000 − 1000) = 20 %. Ver [[tasas-contables-de-inversion|tasas
+    contables]].
+  en: Cost-saving rate = saving / net investment = (5200 − 3600) / (9000 − 1000) = 20%. See [[tasas-contables-de-inversion|accounting
+    rates]].

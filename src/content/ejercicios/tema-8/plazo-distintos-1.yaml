@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- plazo-de-recuperacion
+enunciado:
+  es: Se invierten $24\,000$ € y los flujos de los cuatro años son $9000$ €, $10\,000$ €, $8000$ € y $6000$
+    €. ¿Cuál es el plazo de recuperación, si el dinero llega repartido durante cada año?
+  en: €$24\,000$ is invested and the flows for the four years are €$9000$, €$10\,000$, €$8000$ and €$6000$.
+    What is the payback period, if money arrives evenly through each year?
+opciones:
+- texto:
+    es: $2{,}00$ años
+    en: $2{,}00$ years
+  porque:
+    es: Al acabar ese año todavía falta dinero.
+    en: Money is still missing at the end of that year.
+- texto:
+    es: $2{,}62$ años
+    en: $2{,}62$ years
+  correcta: true
+  porque:
+    es: Tras 2 años faltan $5000$ € de los $8000$ € del siguiente.
+    en: After 2 years, €$5000$ of the next year's €$8000$ is still needed.
+- texto:
+    es: $2{,}91$ años
+    en: $2{,}91$ years
+  porque:
+    es: Se ha usado el flujo medio, y los flujos son distintos.
+    en: The average flow was used, but the flows differ.
+- texto:
+    es: $3{,}00$ años
+    en: $3{,}00$ years
+  porque:
+    es: No hace falta esperar a que acabe ese año.
+    en: There is no need to wait until that year ends.
+pistas:
+- es: Ve sumando flujos hasta llegar a la inversión.
+  en: Add up the flows until you reach the investment.
+explicacion:
+  es: 'Se suman flujos hasta cubrir $24\,000$ €: $2{,}62$ años. Ver [[plazo-de-recuperacion|plazo de recuperación]].'
+  en: 'Flows are added up until €$24\,000$ is covered: $2{,}62$ years. See [[plazo-de-recuperacion|payback
+    period]].'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- flujo-de-caja
+- amortizacion
+enunciado:
+  es: Una inversión dará un beneficio neto de $7000$ € al año, después de restar $4000$ € de amortización.
+    ¿Cuál es su flujo de caja aproximado?
+  en: An investment will give a net profit of €$7000$ a year, after subtracting €$4000$ of depreciation.
+    What is its approximate cash flow?
+opciones:
+- texto:
+    es: $3000$ euros
+    en: $3000$ euros
+  porque:
+    es: La amortización se suma, porque se restó sin ser un pago.
+    en: Depreciation is added back, because it was subtracted without being a payment.
+- texto:
+    es: $4000$ euros
+    en: $4000$ euros
+  porque:
+    es: Es solo la amortización.
+    en: That is only the depreciation.
+- texto:
+    es: $7000$ euros
+    en: $7000$ euros
+  porque:
+    es: Falta sumar la amortización.
+    en: Depreciation must be added back.
+- texto:
+    es: $11\,000$ euros
+    en: $11\,000$ euros
+  correcta: true
+  porque:
+    es: 7000 + 4000.
+    en: 7000 + 4000.
+pistas:
+- es: En el beneficio se restó algo que no es un pago.
+  en: Something that is not a payment was subtracted from profit.
+explicacion:
+  es: '[[flujo-de-caja|Flujo de caja]] ≈ beneficio neto + amortización.'
+  en: '[[flujo-de-caja|Cash flow]] ≈ net profit + depreciation.'

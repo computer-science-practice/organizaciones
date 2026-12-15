@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- inversion
+enunciado:
+  es: Una carpintería compra un robot que corta igual gastando la mitad de madera. ¿Qué tipo de inversión
+    es?
+  en: A carpentry firm buys a robot that cuts just as much using half the wood. What type of investment
+    is it?
+opciones:
+- texto:
+    es: Renovación
+    en: Replacement
+  porque:
+    es: La renovación sustituye lo gastado por algo igual.
+    en: Replacement swaps what is worn out for something equal.
+- texto:
+    es: Modernización
+    en: Modernisation
+  correcta: true
+  porque:
+    es: Hace lo mismo con menos coste.
+    en: It does the same at lower cost.
+- texto:
+    es: Estratégica
+    en: Strategic
+  porque:
+    es: La estratégica reduce riesgos o mejora a largo plazo.
+    en: A strategic one reduces risks or improves the long term.
+- texto:
+    es: Expansión
+    en: Expansion
+  porque:
+    es: La expansión sirve para producir más o vender productos nuevos.
+    en: Expansion is for producing more or selling new products.
+pistas:
+- es: ¿Para qué se gasta el dinero?
+  en: What is the money spent for?
+explicacion:
+  es: Según su objetivo, una [[inversion|inversión]] es de renovación, modernización, expansión o estratégica.
+  en: By purpose, an [[inversion|investment]] is for replacement, modernisation, expansion or strategic.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- valor-actual-neto
+- plazo-de-recuperacion
+enunciado:
+  es: Dos proyectos cuestan $20\,000$ €. A da $13\,000$ €, $9000$ € y $2000$ €; B da $3000$ €, $8000$
+    € y $16\,000$ €. Con una tasa del $5\ \%$, ¿qué dicen los métodos?
+  en: Two projects cost €$20\,000$. A gives €$13\,000$, €$9000$ and €$2000$; B gives €$3000$, €$8000$
+    and €$16\,000$. At a rate of $5\ \%$, what do the methods say?
+opciones:
+- texto:
+    es: El plazo de recuperación prefiere B y el VAN, A
+    en: Payback prefers B and NPV prefers A
+  porque:
+    es: 'Es al revés: A devuelve el dinero antes.'
+    en: 'It is the reverse: A returns the money sooner.'
+- texto:
+    es: El plazo de recuperación prefiere A y el VAN, B
+    en: Payback prefers A and NPV prefers B
+  correcta: true
+  porque:
+    es: A recupera antes; el VAN de B ($3935$ €) supera al de A ($2272$ €).
+    en: A recovers sooner; B's NPV (€$3935$) exceeds A's (€$2272$).
+- texto:
+    es: Los dos métodos prefieren B, que cobra más
+    en: Both methods prefer B, which is paid more
+  porque:
+    es: El plazo no mira lo que se cobra después.
+    en: Payback ignores what is received afterwards.
+- texto:
+    es: Los dos métodos prefieren A, que cobra antes
+    en: Both methods prefer A, which is paid sooner
+  porque:
+    es: 'El VAN de A es menor: $2272$ €.'
+    en: 'A''s NPV is lower: €$2272$.'
+pistas:
+- es: Calcula cuándo se recupera cada uno y después el VAN.
+  en: Work out when each is recovered and then the NPV.
+explicacion:
+  es: 'Plazos: $1{,}78$ y $2{,}56$ años. [[valor-actual-neto|VAN]]: $2272$ y $3935$ €.'
+  en: 'Payback: $1{,}78$ and $2{,}56$ years. [[valor-actual-neto|NPV]]: $2272$ and €$3935$.'

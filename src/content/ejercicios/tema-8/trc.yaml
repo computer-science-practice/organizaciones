@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tasas-contables-de-inversion
+enunciado:
+  es: Una inversión de $25\,000$ € dará beneficios de $2000$ €, $3000$ € y $4000$ € en sus tres años.
+    ¿Cuál es su tasa de rentabilidad contable?
+  en: An investment of €$25\,000$ will give profits of €$2000$, €$3000$ and €$4000$ in its three years.
+    What is its accounting rate of return?
+opciones:
+- texto:
+    es: $8$ por ciento
+    en: $8$ per cent
+  porque:
+    es: Se ha usado solo el del primer año.
+    en: Only the first year's was used.
+- texto:
+    es: $12$ por ciento
+    en: $12$ per cent
+  correcta: true
+  porque:
+    es: Beneficio medio, 3000 €, entre 25 000 €.
+    en: Average profit, €3000, over €25 000.
+- texto:
+    es: $16$ por ciento
+    en: $16$ per cent
+  porque:
+    es: Se ha usado solo el del último año.
+    en: Only the last year's was used.
+- texto:
+    es: $36$ por ciento
+    en: $36$ per cent
+  porque:
+    es: Se ha usado el beneficio total, no el medio.
+    en: Total profit was used, not the average.
+pistas:
+- es: Hace falta el beneficio medio anual.
+  en: You need the average yearly profit.
+explicacion:
+  es: TRC = beneficio medio / inversión · 100 = 12 %. Ver [[tasas-contables-de-inversion|tasas contables]].
+  en: ARR = average profit / investment · 100 = 12%. See [[tasas-contables-de-inversion|accounting rates]].

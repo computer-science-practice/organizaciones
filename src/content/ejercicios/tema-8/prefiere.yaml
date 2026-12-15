@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- valor-del-dinero-en-el-tiempo
+enunciado:
+  es: 'Con una tasa del $10\ \%$, ¿qué es mejor: $2000$ € hoy o $2300$ € dentro de dos años?'
+  en: 'At a rate of $10\ \%$, which is better: €$2000$ today or €$2300$ in two years?'
+opciones:
+- texto:
+    es: 'Los de dentro de dos años: son 300 € más'
+    en: 'The later ones: they are €300 more'
+  porque:
+    es: Se comparan fechas distintas sin actualizar.
+    en: Different dates are compared without discounting.
+- texto:
+    es: 'Da igual: los dos valen lo mismo hoy'
+    en: 'No difference: both are worth the same today'
+  porque:
+    es: Los 2300 € valen hoy unos 1901 €.
+    en: The €2300 is worth about €1901 today.
+- texto:
+    es: No se puede saber sin conocer la inflación
+    en: It cannot be known without the inflation rate
+  porque:
+    es: Basta con la tasa que se exige.
+    en: The required rate is enough.
+- texto:
+    es: 'Los de hoy: en dos años serían 2420 €'
+    en: 'Today''s: in two years they would be €2420'
+  correcta: true
+  porque:
+    es: 2000 · 1,1² = 2420, más que 2300.
+    en: 2000 · 1,1² = 2420, more than 2300.
+pistas:
+- es: Lleva las dos cantidades a la misma fecha.
+  en: Bring both amounts to the same date.
+explicacion:
+  es: Solo se pueden comparar cantidades de la misma fecha. Ver [[valor-del-dinero-en-el-tiempo|valor
+    del dinero en el tiempo]].
+  en: Only amounts at the same date can be compared. See [[valor-del-dinero-en-el-tiempo|time value of
+    money]].

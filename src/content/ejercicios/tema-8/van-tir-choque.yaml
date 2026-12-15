@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- valor-actual-neto
+- tasa-interna-de-rentabilidad
+enunciado:
+  es: Hay que elegir uno de dos proyectos y hay dinero para cualquiera. El pequeño tiene un VAN de $900$
+    € y una TIR del $30\ \%$; el grande, un VAN de $4000$ € y una TIR del $18\ \%$. La empresa exige un
+    $10\ \%$. ¿Cuál conviene?
+  en: One of two projects must be chosen and there is money for either. The small one has an NPV of €$900$
+    and an IRR of $30\ \%$; the large one, an NPV of €$4000$ and an IRR of $18\ \%$. The business requires
+    $10\ \%$. Which is better?
+opciones:
+- texto:
+    es: 'Ninguno: los dos criterios tendrían que coincidir'
+    en: 'Neither: both criteria should agree'
+  porque:
+    es: Los dos son aceptables; solo hay que elegir.
+    en: Both are acceptable; you just have to choose.
+- texto:
+    es: 'Cualquiera: los dos superan el 10 % exigido'
+    en: 'Either: both exceed the required 10%'
+  porque:
+    es: Los dos se aceptan, pero no dejan lo mismo.
+    en: Both are acceptable, but they do not leave the same.
+- texto:
+    es: 'El pequeño: rinde un porcentaje más alto cada año'
+    en: 'The small one: it yields a higher percentage each year'
+  porque:
+    es: Un porcentaje alto de poco dinero es poco dinero.
+    en: A high percentage of a little money is little money.
+- texto:
+    es: 'El grande: deja más euros por encima de lo exigido'
+    en: 'The large one: it leaves more euros above the requirement'
+  correcta: true
+  porque:
+    es: Si solo cabe uno, manda el VAN.
+    en: If only one is possible, NPV rules.
+pistas:
+- es: ¿El objetivo es ganar más euros o un porcentaje más alto?
+  en: Is the goal more euros or a higher percentage?
+explicacion:
+  es: Con proyectos sustitutivos de distinto tamaño manda el [[valor-actual-neto|VAN]].
+  en: With mutually exclusive projects of different size, [[valor-actual-neto|NPV]] rules.

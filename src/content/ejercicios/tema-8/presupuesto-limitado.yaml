@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- indice-de-rentabilidad
+enunciado:
+  es: 'Hay $50\,000$ € y tres proyectos independientes: P cuesta $30\,000$ € y tiene un VAN de $9000$
+    €; Q, $50\,000$ € y $11\,000$ €; R, $20\,000$ € y $5000$ €. ¿Qué conviene hacer?'
+  en: 'There is €$50\,000$ and three independent projects: P costs €$30\,000$ with an NPV of €$9000$;
+    Q, €$50\,000$ and €$11\,000$; R, €$20\,000$ and €$5000$. What should be done?'
+opciones:
+- texto:
+    es: Hacer Q y R
+    en: Do Q and R
+  porque:
+    es: 'Cuestan 70 000 €: no hay bastante.'
+    en: 'They cost €70 000: not enough money.'
+- texto:
+    es: Hacer solo P
+    en: Do only P
+  porque:
+    es: Sobrarían 20 000 € para R.
+    en: €20 000 would be left for R.
+- texto:
+    es: Hacer solo Q
+    en: Do only Q
+  porque:
+    es: Es el mayor VAN de uno solo, pero P y R juntos dan más.
+    en: It is the largest single NPV, but P and R together give more.
+- texto:
+    es: Hacer P y R
+    en: Do P and R
+  correcta: true
+  porque:
+    es: Suman un VAN de 14 000 € con el mismo dinero.
+    en: Together they give an NPV of €14 000 with the same money.
+pistas:
+- es: Calcula qué da cada euro en cada proyecto.
+  en: Work out what each euro gives in each project.
+explicacion:
+  es: 'Índices: P, 0,30; R, 0,25; Q, 0,22. Con dinero limitado se ordena por [[indice-de-rentabilidad|índice
+    de rentabilidad]].'
+  en: 'Indices: P, 0,30; R, 0,25; Q, 0,22. With limited money, rank by [[indice-de-rentabilidad|profitability
+    index]].'

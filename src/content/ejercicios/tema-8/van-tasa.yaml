@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- valor-actual-neto
+enunciado:
+  es: Si sube la tasa de descuento, ¿qué pasa con el VAN de una inversión normal?
+  en: If the discount rate rises, what happens to the NPV of an ordinary investment?
+opciones:
+- texto:
+    es: Baja, y más cuanto más lejanos son los cobros
+    en: It falls, more so the later the receipts
+  correcta: true
+  porque:
+    es: Los cobros lejanos se dividen más veces.
+    en: Distant receipts are divided more times.
+- texto:
+    es: No cambia, porque los cobros son los mismos
+    en: It does not change, as receipts are the same
+  porque:
+    es: Los cobros no cambian, pero sí su valor de hoy.
+    en: The receipts do not change, but their value today does.
+- texto:
+    es: Sube, porque se exige más al proyecto
+    en: It rises, because more is demanded of the project
+  porque:
+    es: Exigir más hace más difícil que compense.
+    en: Demanding more makes it harder to be worthwhile.
+- texto:
+    es: Baja solo si la inversión inicial es grande
+    en: It falls only if the initial outlay is large
+  porque:
+    es: El desembolso inicial no se descuenta.
+    en: The initial outlay is not discounted.
+pistas:
+- es: La tasa está en el denominador.
+  en: The rate is in the denominator.
+explicacion:
+  es: Cuanto más alta es la tasa, menos valen hoy los cobros futuros y menor es el [[valor-actual-neto|VAN]].
+  en: The higher the rate, the less future receipts are worth today and the lower the [[valor-actual-neto|NPV]].

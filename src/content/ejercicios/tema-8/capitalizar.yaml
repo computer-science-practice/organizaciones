@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- valor-del-dinero-en-el-tiempo
+enunciado:
+  es: Se invierten $5000$ € al $10\ \%$ anual durante tres años, sin retirar los intereses. ¿Cuánto hay
+    al final?
+  en: €$5000$ is invested at $10\ \%$ a year for three years, without withdrawing the interest. How much
+    is there at the end?
+opciones:
+- texto:
+    es: $3757$ euros
+    en: $3757$ euros
+  porque:
+    es: Se ha descontado en vez de capitalizar.
+    en: It was discounted instead of compounded.
+- texto:
+    es: $5500$ euros
+    en: $5500$ euros
+  porque:
+    es: Es solo un año.
+    en: That is only one year.
+- texto:
+    es: $6500$ euros
+    en: $6500$ euros
+  porque:
+    es: Faltan los intereses de los intereses.
+    en: Interest on interest is missing.
+- texto:
+    es: $6655$ euros
+    en: $6655$ euros
+  correcta: true
+  porque:
+    es: 5000 · 1,1 · 1,1 · 1,1.
+    en: 5000 · 1,1 · 1,1 · 1,1.
+pistas:
+- es: El segundo año también rinden los intereses del primero.
+  en: In the second year the first year's interest also earns.
+explicacion:
+  es: Se usa $V_n = V_0 \cdot (1 + k)^n$. Ver [[valor-del-dinero-en-el-tiempo|valor del dinero en el tiempo]].
+  en: Use $V_n = V_0 \cdot (1 + k)^n$. See [[valor-del-dinero-en-el-tiempo|time value of money]].

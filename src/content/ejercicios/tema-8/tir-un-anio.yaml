@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tasa-interna-de-rentabilidad
+enunciado:
+  es: Se invierten $8000$ € y al cabo de un año se cobran $9200$ €. ¿Cuál es la TIR?
+  en: €$8000$ is invested and €$9200$ is received after one year. What is the IRR?
+opciones:
+- texto:
+    es: $12$ por ciento
+    en: $12$ per cent
+  porque:
+    es: La ganancia es de 1200 €, pero sobre 8000 €.
+    en: The gain is €1200, but on €8000.
+- texto:
+    es: $13$ por ciento
+    en: $13$ per cent
+  porque:
+    es: Se ha dividido entre lo cobrado, no entre lo invertido.
+    en: It was divided by what was received, not invested.
+- texto:
+    es: $15$ por ciento
+    en: $15$ per cent
+  correcta: true
+  porque:
+    es: 9200 / 8000 − 1.
+    en: 9200 / 8000 − 1.
+- texto:
+    es: $115$ por ciento
+    en: $115$ per cent
+  porque:
+    es: Falta restar el 100 % de lo invertido.
+    en: The 100% invested must be subtracted.
+pistas:
+- es: ¿Qué porcentaje se gana sobre lo invertido?
+  en: What percentage is earned on the investment?
+explicacion:
+  es: La [[tasa-interna-de-rentabilidad|TIR]] cumple 8000 · (1 + TIR) = 9200.
+  en: The [[tasa-interna-de-rentabilidad|IRR]] satisfies 8000 · (1 + IRR) = 9200.

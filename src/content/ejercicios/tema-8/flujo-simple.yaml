@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- flujo-de-caja
+enunciado:
+  es: Un proyecto dará este año cobros de $42\,000$ € y pagos de $29\,000$ €. Además, se anotarán $5000$
+    € de amortización. ¿Cuál es su flujo de caja?
+  en: A project will bring receipts of €$42\,000$ and payments of €$29\,000$ this year. In addition, €$5000$
+    of depreciation will be recorded. What is its cash flow?
+opciones:
+- texto:
+    es: $8000$ euros
+    en: $8000$ euros
+  porque:
+    es: La amortización no es un pago.
+    en: Depreciation is not a payment.
+- texto:
+    es: $13\,000$ euros
+    en: $13\,000$ euros
+  correcta: true
+  porque:
+    es: La amortización no mueve dinero.
+    en: Depreciation moves no money.
+- texto:
+    es: $18\,000$ euros
+    en: $18\,000$ euros
+  porque:
+    es: Solo se suma cuando se parte del beneficio.
+    en: It is only added when starting from profit.
+- texto:
+    es: $42\,000$ euros
+    en: $42\,000$ euros
+  porque:
+    es: Faltan los pagos.
+    en: Payments are missing.
+pistas:
+- es: ¿Qué cantidades mueven dinero de verdad?
+  en: Which amounts really move money?
+explicacion:
+  es: '[[flujo-de-caja|Flujo de caja]] = cobros − pagos = $13\,000$ €.'
+  en: '[[flujo-de-caja|Cash flow]] = receipts − payments = €$13\,000$.'

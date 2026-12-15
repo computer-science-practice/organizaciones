@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- inversion
+enunciado:
+  es: Una carpintería financia una investigación sobre maderas resistentes al fuego. ¿Qué tipo de inversión
+    es?
+  en: A carpentry firm funds research into fire-resistant wood. What type of investment is it?
+opciones:
+- texto:
+    es: Estratégica
+    en: Strategic
+  correcta: true
+  porque:
+    es: Busca una mejora a largo plazo.
+    en: It seeks a long-term improvement.
+- texto:
+    es: Modernización
+    en: Modernisation
+  porque:
+    es: La modernización hace lo mismo con menos coste o más calidad.
+    en: Modernisation does the same at lower cost or higher quality.
+- texto:
+    es: Expansión
+    en: Expansion
+  porque:
+    es: La expansión sirve para producir más o vender productos nuevos.
+    en: Expansion is for producing more or selling new products.
+- texto:
+    es: Renovación
+    en: Replacement
+  porque:
+    es: La renovación sustituye lo gastado por algo igual.
+    en: Replacement swaps what is worn out for something equal.
+pistas:
+- es: ¿Para qué se gasta el dinero?
+  en: What is the money spent for?
+explicacion:
+  es: Según su objetivo, una [[inversion|inversión]] es de renovación, modernización, expansión o estratégica.
+  en: By purpose, an [[inversion|investment]] is for replacement, modernisation, expansion or strategic.

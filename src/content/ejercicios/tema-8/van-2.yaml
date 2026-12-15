@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- valor-actual-neto
+enunciado:
+  es: Se invierten $30\,000$ € y se cobran $8000$ €, $12\,000$ € y $18\,000$ € en los años siguientes.
+    ¿Cuál es el VAN con una tasa del $6\ \%$?
+  en: €$30\,000$ is invested and €$8000$, €$12\,000$ and €$18\,000$ is received in the following years.
+    What is the NPV at a rate of $6\ \%$?
+opciones:
+- texto:
+    es: $3340$ euros
+    en: $3340$ euros
+  correcta: true
+  porque:
+    es: Cada flujo se divide entre (1 + k) tantas veces como años.
+    en: Each flow is divided by (1 + k) as many times as years.
+- texto:
+    es: $5849$ euros
+    en: $5849$ euros
+  porque:
+    es: Todos los flujos se han descontado un solo año.
+    en: Every flow was discounted by one year only.
+- texto:
+    es: $8000$ euros
+    en: $8000$ euros
+  porque:
+    es: Los flujos se han sumado sin actualizar.
+    en: The flows were added without discounting.
+- texto:
+    es: $33\,340$ euros
+    en: $33\,340$ euros
+  porque:
+    es: Falta restar la inversión inicial.
+    en: The initial outlay must be subtracted.
+pistas:
+- es: Actualiza cada flujo según su año y resta lo invertido.
+  en: Discount each flow by its year and subtract the outlay.
+explicacion:
+  es: La suma de los flujos actualizados es $33\,340$ €; menos $30\,000$ €, el [[valor-actual-neto|VAN]]
+    es de unos $3340$ €.
+  en: The discounted flows add up to €$33\,340$; minus €$30\,000$, the [[valor-actual-neto|NPV]] is about
+    €$3340$.

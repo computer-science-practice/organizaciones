@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- inversion
+enunciado:
+  es: '¿Cómo son entre sí estas dos inversiones: dos modelos de horno para el único hueco libre?'
+  en: 'How do these two investments relate: two oven models for the only free space?'
+opciones:
+- texto:
+    es: Sustitutivas
+    en: Mutually exclusive
+  correcta: true
+  porque:
+    es: Solo cabe uno.
+    en: Only one fits.
+- texto:
+    es: Independientes
+    en: Independent
+  porque:
+    es: Las independientes se pueden hacer las dos.
+    en: Independent ones can both be done.
+- texto:
+    es: Complementarias
+    en: Complementary
+  porque:
+    es: En las complementarias una necesita a la otra.
+    en: With complementary ones, one needs the other.
+pistas:
+- es: ¿Hacer una impide, exige o no afecta a la otra?
+  en: Does doing one prevent, require or not affect the other?
+explicacion:
+  es: Dos [[inversion|inversiones]] pueden ser independientes, sustitutivas o complementarias.
+  en: Two [[inversion|investments]] can be independent, mutually exclusive or complementary.

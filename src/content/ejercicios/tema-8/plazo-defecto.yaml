@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- plazo-de-recuperacion
+enunciado:
+  es: ¿Qué defectos tiene el plazo de recuperación?
+  en: What are the flaws of the payback period?
+opciones:
+- texto:
+    es: Solo se puede usar si todos los flujos son iguales
+    en: It can only be used if all the flows are equal
+  porque:
+    es: Si son distintos, se van sumando.
+    en: If they differ, they are added up.
+- texto:
+    es: No mira lo que se cobra después de recuperar el dinero
+    en: It ignores what is received after the money is recovered
+  correcta: true
+  porque:
+    es: Un proyecto puede dar mucho después y no se nota.
+    en: A project may earn a lot later and it does not show.
+- texto:
+    es: Necesita conocer la tasa de descuento de la empresa
+    en: It needs the business's discount rate
+  porque:
+    es: 'No la usa: es un método estático.'
+    en: 'It does not use it: it is a static method.'
+- texto:
+    es: Trata igual un euro del primer año que uno del último
+    en: It treats a first-year euro like a last-year one
+  correcta: true
+  porque:
+    es: No tiene en cuenta el valor del dinero en el tiempo.
+    en: It ignores the time value of money.
+pistas:
+- es: Piensa en un proyecto que da casi todo al final.
+  en: Think of a project that earns almost everything at the end.
+explicacion:
+  es: El [[plazo-de-recuperacion|plazo de recuperación]] es sencillo, pero puede llevar a elegir el peor
+    proyecto.
+  en: The [[plazo-de-recuperacion|payback period]] is simple but can lead to choosing the worse project.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- tasa-interna-de-rentabilidad
+enunciado:
+  es: El VAN de un proyecto es de $320$ € al $7\ \%$ y de $-150$ € al $8\ \%$. ¿Qué se sabe de su TIR?
+  en: A project's NPV is €$320$ at $7\ \%$ and €$-150$ at $8\ \%$. What is known about its IRR?
+opciones:
+- texto:
+    es: Está entre el 7 % y el 8 %
+    en: It lies between 7% and 8%
+  correcta: true
+  porque:
+    es: Ahí el VAN cambia de signo.
+    en: That is where the NPV changes sign.
+- texto:
+    es: Es del 7,5 % exactamente
+    en: It is exactly 7,5%
+  porque:
+    es: Estaría más cerca del 8 %, pero solo se conoce el intervalo.
+    en: It would be closer to 8%, but only the interval is known.
+- texto:
+    es: Es menor que el 7 %
+    en: It is below 7%
+  porque:
+    es: Al 7 % todavía es positivo.
+    en: At 7% it is still positive.
+- texto:
+    es: Es mayor que el 8 %
+    en: It is above 8%
+  porque:
+    es: Al 8 % el VAN ya es negativo.
+    en: At 8% the NPV is already negative.
+pistas:
+- es: ¿Qué vale el VAN cuando la tasa es la TIR?
+  en: What is the NPV when the rate is the IRR?
+explicacion:
+  es: La [[tasa-interna-de-rentabilidad|TIR]] es la tasa con la que el VAN vale cero.
+  en: The [[tasa-interna-de-rentabilidad|IRR]] is the rate at which the NPV is zero.

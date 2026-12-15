@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- plazo-de-recuperacion
+enunciado:
+  es: Se invierten $36\,000$ € y se recuperan $8000$ € cada año durante siete años. ¿Cuál es el plazo
+    de recuperación?
+  en: €$36\,000$ is invested and €$8000$ is recovered every year for seven years. What is the payback
+    period?
+opciones:
+- texto:
+    es: $0{,}64$ años
+    en: $0{,}64$ years
+  porque:
+    es: Se ha dividido entre la suma de todos los flujos.
+    en: It was divided by the sum of all the flows.
+- texto:
+    es: $4{,}50$ años
+    en: $4{,}50$ years
+  correcta: true
+  porque:
+    es: 36 000 / 8000.
+    en: 36 000 / 8000.
+- texto:
+    es: $5{,}00$ años
+    en: $5{,}00$ years
+  porque:
+    es: Se ha redondeado al año entero.
+    en: It was rounded to a whole year.
+- texto:
+    es: $7{,}00$ años
+    en: $7{,}00$ years
+  porque:
+    es: Es la duración del proyecto.
+    en: That is the length of the project.
+pistas:
+- es: ¿Cuántas veces cabe el flujo anual en la inversión?
+  en: How many times does the yearly flow fit into the investment?
+explicacion:
+  es: '[[plazo-de-recuperacion|Plazo]] = desembolso / flujo anual.'
+  en: '[[plazo-de-recuperacion|Payback]] = outlay / yearly flow.'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- inversion
+enunciado:
+  es: Una carpintería abre un segundo taller para atender más pedidos. ¿Qué tipo de inversión es?
+  en: A carpentry firm opens a second workshop to meet more orders. What type of investment is it?
+opciones:
+- texto:
+    es: Modernización
+    en: Modernisation
+  porque:
+    es: La modernización hace lo mismo con menos coste o más calidad.
+    en: Modernisation does the same at lower cost or higher quality.
+- texto:
+    es: Estratégica
+    en: Strategic
+  porque:
+    es: La estratégica reduce riesgos o mejora a largo plazo.
+    en: A strategic one reduces risks or improves the long term.
+- texto:
+    es: Expansión
+    en: Expansion
+  correcta: true
+  porque:
+    es: Aumenta la capacidad.
+    en: It increases capacity.
+- texto:
+    es: Renovación
+    en: Replacement
+  porque:
+    es: La renovación sustituye lo gastado por algo igual.
+    en: Replacement swaps what is worn out for something equal.
+pistas:
+- es: ¿Para qué se gasta el dinero?
+  en: What is the money spent for?
+explicacion:
+  es: Según su objetivo, una [[inversion|inversión]] es de renovación, modernización, expansión o estratégica.
+  en: By purpose, an [[inversion|investment]] is for replacement, modernisation, expansion or strategic.

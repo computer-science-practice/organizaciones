@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- valor-actual-neto
+enunciado:
+  es: Un proyecto tiene un VAN de $0$ € con la tasa que exige la empresa. ¿Qué significa?
+  en: A project has an NPV of €$0$ at the rate the business requires. What does it mean?
+opciones:
+- texto:
+    es: Que no produce ningún cobro
+    en: That it brings in no money
+  porque:
+    es: Los cobros compensan la inversión.
+    en: The receipts make up for the investment.
+- texto:
+    es: Que su rentabilidad es del 0 %
+    en: That its return is 0%
+  porque:
+    es: Su rentabilidad es igual a la tasa usada.
+    en: Its return equals the rate used.
+- texto:
+    es: Que no se recupera lo invertido
+    en: That the investment is not recovered
+  porque:
+    es: Se recupera y además rinde la tasa exigida.
+    en: It is recovered and also yields the required rate.
+- texto:
+    es: Que rinde justo lo que se exige
+    en: That it yields exactly what is required
+  correcta: true
+  porque:
+    es: Ni gana ni pierde respecto a esa tasa.
+    en: It neither gains nor loses against that rate.
+pistas:
+- es: El VAN mide lo que se gana por encima de la tasa.
+  en: NPV measures what is gained above the rate.
+explicacion:
+  es: Con [[valor-actual-neto|VAN]] positivo se acepta; con cero, es indiferente; con negativo, se rechaza.
+  en: With a positive [[valor-actual-neto|NPV]] accept; at zero, indifferent; negative, reject.

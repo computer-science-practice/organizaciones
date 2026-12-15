@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- inversion
+enunciado:
+  es: '¿Cómo son entre sí estas dos inversiones: un curso de idiomas y pintar la fachada?'
+  en: 'How do these two investments relate: a language course and painting the façade?'
+opciones:
+- texto:
+    es: Sustitutivas
+    en: Mutually exclusive
+  porque:
+    es: Las sustitutivas obligan a elegir una.
+    en: With mutually exclusive ones you must choose.
+- texto:
+    es: Complementarias
+    en: Complementary
+  porque:
+    es: En las complementarias una necesita a la otra.
+    en: With complementary ones, one needs the other.
+- texto:
+    es: Independientes
+    en: Independent
+  correcta: true
+  porque:
+    es: 'No tienen relación: se pueden hacer las dos.'
+    en: 'They are unrelated: both can be done.'
+pistas:
+- es: ¿Hacer una impide, exige o no afecta a la otra?
+  en: Does doing one prevent, require or not affect the other?
+explicacion:
+  es: Dos [[inversion|inversiones]] pueden ser independientes, sustitutivas o complementarias.
+  en: Two [[inversion|investments]] can be independent, mutually exclusive or complementary.

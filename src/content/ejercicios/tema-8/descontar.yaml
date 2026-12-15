@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- valor-del-dinero-en-el-tiempo
+enunciado:
+  es: Con una tasa del $10\ \%$, ¿cuánto vale hoy cobrar $9680$ € dentro de dos años?
+  en: At a rate of $10\ \%$, what is receiving €$9680$ in two years worth today?
+opciones:
+- texto:
+    es: $7744$ euros
+    en: $7744$ euros
+  porque:
+    es: Se ha restado un 20 %, que no es lo mismo que descontar.
+    en: 20% was subtracted, which is not discounting.
+- texto:
+    es: $8000$ euros
+    en: $8000$ euros
+  correcta: true
+  porque:
+    es: 9680 / 1,1².
+    en: 9680 / 1,1².
+- texto:
+    es: $8800$ euros
+    en: $8800$ euros
+  porque:
+    es: Se ha descontado un solo año.
+    en: Only one year was discounted.
+- texto:
+    es: $11\,713$ euros
+    en: $11\,713$ euros
+  porque:
+    es: Se ha multiplicado en vez de dividir.
+    en: It was multiplied instead of divided.
+pistas:
+- es: 'Hay que traer el dinero al presente: ¿se multiplica o se divide?'
+  en: 'Bring the money to the present: multiply or divide?'
+explicacion:
+  es: Descontar es dividir entre $(1 + k)^n$. Ver [[valor-del-dinero-en-el-tiempo|valor del dinero en
+    el tiempo]].
+  en: Discounting means dividing by $(1 + k)^n$. See [[valor-del-dinero-en-el-tiempo|time value of money]].

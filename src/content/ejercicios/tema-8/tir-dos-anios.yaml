@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- tasa-interna-de-rentabilidad
+enunciado:
+  es: Se invierten $10\,000$ € y dentro de dos años se cobran, de una vez, $14\,400$ €. ¿Cuál es la TIR?
+  en: €$10\,000$ is invested and €$14\,400$ is received in a single payment two years later. What is the
+    IRR?
+opciones:
+- texto:
+    es: $12$ por ciento
+    en: $12$ per cent
+  porque:
+    es: Con un 12 % solo se llegaría a 12 544 €.
+    en: At 12% it would only reach €12 544.
+- texto:
+    es: $20$ por ciento
+    en: $20$ per cent
+  correcta: true
+  porque:
+    es: (1 + TIR)² = 1,44.
+    en: (1 + IRR)² = 1,44.
+- texto:
+    es: $22$ por ciento
+    en: $22$ per cent
+  porque:
+    es: Repartir el 44 % a medias olvida los intereses de los intereses.
+    en: Halving 44% ignores interest on interest.
+- texto:
+    es: $44$ por ciento
+    en: $44$ per cent
+  porque:
+    es: Es lo ganado en los dos años juntos.
+    en: That is the gain over both years together.
+pistas:
+- es: Busca un número que multiplicado por sí mismo dé 1,44.
+  en: Find a number that multiplied by itself gives 1,44.
+explicacion:
+  es: De (1 + TIR)² = 1,44 sale 1 + TIR = 1,2. Ver [[tasa-interna-de-rentabilidad|TIR]].
+  en: From (1 + IRR)² = 1,44 we get 1 + IRR = 1,2. See [[tasa-interna-de-rentabilidad|IRR]].

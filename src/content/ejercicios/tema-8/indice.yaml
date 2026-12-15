@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- indice-de-rentabilidad
+enunciado:
+  es: Un proyecto cuesta $40\,000$ € y tiene un VAN de $6000$ €. ¿Cuál es su índice de rentabilidad (VAN
+    por euro invertido)?
+  en: A project costs €$40\,000$ and has an NPV of €$6000$. What is its profitability index (NPV per euro
+    invested)?
+opciones:
+- texto:
+    es: $0{,}15$ en tanto por uno
+    en: $0{,}15$ as a ratio
+  correcta: true
+  porque:
+    es: 6000 / 40 000.
+    en: 6000 / 40 000.
+- texto:
+    es: $0{,}85$ en tanto por uno
+    en: $0{,}85$ as a ratio
+  porque:
+    es: Se ha restado de uno.
+    en: It was subtracted from one.
+- texto:
+    es: $1{,}15$ en tanto por uno
+    en: $1{,}15$ as a ratio
+  porque:
+    es: Es la versión bruta, que suma uno.
+    en: That is the gross version, which adds one.
+- texto:
+    es: $6{,}67$ en tanto por uno
+    en: $6{,}67$ as a ratio
+  porque:
+    es: La división está al revés.
+    en: The division is the wrong way round.
+pistas:
+- es: ¿Cuánto VAN da cada euro?
+  en: How much NPV does each euro give?
+explicacion:
+  es: '[[indice-de-rentabilidad|Índice de rentabilidad]] = VAN / desembolso.'
+  en: '[[indice-de-rentabilidad|Profitability index]] = NPV / outlay.'

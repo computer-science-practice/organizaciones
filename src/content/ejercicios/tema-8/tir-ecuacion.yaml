@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tasa-interna-de-rentabilidad
+enunciado:
+  es: Se invierten $5000$ € y se cobran $2000$ € el primer año y $4200$ € el segundo. ¿Cuál es la TIR,
+    con un decimal?
+  en: €$5000$ is invested; €$2000$ is received the first year and €$4200$ the second. What is the IRR,
+    to one decimal place?
+opciones:
+- texto:
+    es: $12{,}0$ por ciento
+    en: $12{,}0$ per cent
+  porque:
+    es: Es la ganancia total repartida entre dos años.
+    en: That is the total gain split over two years.
+- texto:
+    es: $13{,}8$ por ciento
+    en: $13{,}8$ per cent
+  correcta: true
+  porque:
+    es: Es la solución positiva de la ecuación de segundo grado.
+    en: It is the positive solution of the quadratic equation.
+- texto:
+    es: $20{,}0$ por ciento
+    en: $20{,}0$ per cent
+  porque:
+    es: Con un 20 % el VAN es negativo.
+    en: At 20% the NPV is negative.
+- texto:
+    es: $24{,}0$ por ciento
+    en: $24{,}0$ per cent
+  porque:
+    es: Es la ganancia total sobre lo invertido.
+    en: That is the total gain over the investment.
+pistas:
+- es: Llama x a 1 + TIR y resuelve la ecuación.
+  en: Call 1 + IRR x and solve the equation.
+explicacion:
+  es: $5000x^2 - 2000x - 4200 = 0$ da $x \approx 1{,}138$. Ver [[tasa-interna-de-rentabilidad|TIR]].
+  en: $5000x^2 - 2000x - 4200 = 0$ gives $x \approx 1{,}138$. See [[tasa-interna-de-rentabilidad|IRR]].
