@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- analisis-de-impacto
+enunciado:
+  es: Tras un fallo, una tienda en línea necesita recuperar la base de datos ($3$ horas) y la pasarela
+    de pago ($6$ horas). Se pueden recuperar a la vez. Cuando estén las dos, arrancar la tienda lleva
+    $2$ horas más. ¿Cuál es el menor RTO que puede prometer la tienda?
+  en: After a failure, an online shop needs to recover the database ($3$ hours) and the payment gateway
+    ($6$ hours). They can be recovered at the same time. Once both are ready, starting the shop takes
+    another $2$ hours. What is the lowest RTO the shop can promise?
+opciones:
+- texto:
+    es: $5$ horas
+    en: $5$ hours
+  porque:
+    es: Solo cuenta con la base de datos y el arranque.
+    en: It only counts the database and the start-up.
+- texto:
+    es: $6$ horas
+    en: $6$ hours
+  porque:
+    es: Falta el arranque de la tienda.
+    en: The start-up of the shop is missing.
+- texto:
+    es: $8$ horas
+    en: $8$ hours
+  correcta: true
+  porque:
+    es: Espera a la más lenta, 6 horas, y después arranca en 2.
+    en: It waits for the slower one, 6 hours, and then starts in 2.
+- texto:
+    es: $11$ horas
+    en: $11$ hours
+  porque:
+    es: Suma las tres, pero las dos primeras van a la vez.
+    en: It adds all three, but the first two run at the same time.
+pistas:
+- es: Lo que se hace a la vez dura lo que dura lo más lento.
+  en: Tasks done at the same time take as long as the slowest one.
+explicacion:
+  es: 'En el [[analisis-de-impacto|análisis de impacto]], el RTO de un proceso no puede ser menor que
+    el de aquello de lo que depende: $6 + 2 = 8$ horas.'
+  en: 'In the [[analisis-de-impacto|impact analysis]], the RTO of a process cannot be lower than that
+    of what it depends on: $6 + 2 = 8$ hours.'

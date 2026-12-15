@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- seguridad-de-la-informacion
+- copia-de-seguridad
+enunciado:
+  es: Unos atacantes copian y después cifran los datos de los pacientes de una clínica. Esta recupera
+    todo en dos horas con sus copias. Los atacantes amenazan con publicar los datos. ¿Qué queda sin resolver?
+  en: Attackers copy and then encrypt the patient data of a clinic. It recovers everything in two hours
+    from its backups. The attackers threaten to publish the data. What remains unsolved?
+opciones:
+- texto:
+    es: 'Nada: al recuperar los datos, el incidente está cerrado'
+    en: 'Nothing: once the data are recovered, the incident is closed'
+  porque:
+    es: Hay datos de salud en manos ajenas.
+    en: Health data are in other people's hands.
+- texto:
+    es: 'La confidencialidad: las copias devuelven los datos, no el secreto'
+    en: 'Confidentiality: backups bring back the data, not the secrecy'
+  correcta: true
+  porque:
+    es: Los atacantes ya los tienen, y hay que cumplir las normas de datos personales.
+    en: The attackers already have them, and the rules on personal data must be followed.
+- texto:
+    es: 'La integridad: las copias cambian siempre los datos guardados'
+    en: 'Integrity: backups always change the stored data'
+  porque:
+    es: Una buena copia los devuelve como estaban.
+    en: A good backup returns them as they were.
+- texto:
+    es: 'La disponibilidad: sin pagar el rescate no se puede trabajar'
+    en: 'Availability: work is impossible without paying the ransom'
+  porque:
+    es: 'Ya trabajan: han recuperado todo.'
+    en: 'They are already working: everything has been recovered.'
+pistas:
+- es: Revisa las tres propiedades después de recuperar las copias.
+  en: Check the three properties after restoring the backups.
+explicacion:
+  es: Cada medida protege unas propiedades de la [[seguridad-de-la-informacion|seguridad de la información]].
+    Las copias cuidan la disponibilidad; el cifrado y los permisos, la confidencialidad.
+  en: Each measure protects certain properties of [[seguridad-de-la-informacion|information security]].
+    Backups look after availability; encryption and permissions, confidentiality.

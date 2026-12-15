@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- plan-de-continuidad
+enunciado:
+  es: 'Un plan de continuidad dice: "Si la avería es grave, la gerente activará el plan". Hay una avería,
+    nadie sabe si es grave y la gerente está en un avión. Se pierden cinco horas. ¿Qué hay que corregir
+    en el plan?'
+  en: 'A continuity plan says: "If the fault is serious, the manager will activate the plan". There is
+    a fault, nobody knows whether it is serious and the manager is on a plane. Five hours are lost. What
+    needs correcting in the plan?'
+opciones:
+- texto:
+    es: Escribir con más detalle la historia y los valores de la empresa
+    en: Describing the company's history and values in more detail
+  porque:
+    es: El documento de ese día tiene que ser corto y útil.
+    en: The document used that day must be short and useful.
+- texto:
+    es: Fijar una condición medible y quién sustituye a la gerente
+    en: Setting a measurable condition and who stands in for the manager
+  correcta: true
+  porque:
+    es: '"Más de dos horas parados" no deja dudas, y siempre hay alguien que decide.'
+    en: '"Stopped for more than two hours" leaves no doubt, and there is always someone to decide.'
+- texto:
+    es: Prohibir que la gerente viaje mientras el plan esté en vigor
+    en: Forbidding the manager to travel while the plan is in force
+  porque:
+    es: 'También puede estar enferma: hace falta un sustituto.'
+    en: 'She could also be ill: a stand-in is needed.'
+- texto:
+    es: Quitar la condición, para que el plan se active con cualquier fallo
+    en: Removing the condition, so that the plan is activated by any fault
+  porque:
+    es: Activarlo por cualquier cosa lo haría inútil y muy caro.
+    en: Activating it for anything would make it useless and very expensive.
+pistas:
+- es: Fallan dos de las preguntas que el plan tiene que responder.
+  en: Two of the questions the plan has to answer fail.
+explicacion:
+  es: Un [[plan-de-continuidad|plan de continuidad]] dice cuándo se activa y quién decide, también si
+    falta esa persona. Los simulacros sirven para descubrir estos huecos.
+  en: A [[plan-de-continuidad|continuity plan]] says when it is activated and who decides, even if that
+    person is missing. Drills help to uncover these gaps.

@@ -27,7 +27,7 @@ opciones:
     en: The website depends on the database.
 - texto:
     es: 'La web no volverá en 3 horas: hay que bajar el de la base'
-    en: 'The website will not be back in 3 hours: lower the database''s'
+    en: 'The website will not be back in 3 hours: lower the database''s RTO'
   correcta: true
   porque:
     es: Un proceso no vuelve antes que aquello de lo que depende.

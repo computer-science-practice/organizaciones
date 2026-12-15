@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- copia-de-seguridad
+enunciado:
+  es: Una asesoría guarda sus datos en el servidor, hace una copia en otro disco de la misma oficina y
+    otra en una cinta que está en un cajón. ¿Qué le falta para cumplir la regla 3-2-1?
+  en: A consultancy keeps its data on the server, makes one copy on another disk in the same office and
+    another on a tape kept in a drawer. What is missing to meet the 3-2-1 rule?
+opciones:
+- texto:
+    es: Que todas estén en el mismo tipo de soporte
+    en: That all of them are on the same type of medium
+  porque:
+    es: 'La regla pide lo contrario: dos soportes distintos.'
+    en: 'The rule asks for the opposite: two different media.'
+- texto:
+    es: Una cuarta copia en el mismo servidor
+    en: A fourth copy on the same server
+  porque:
+    es: Ya hay tres contando la original.
+    en: There are already three, counting the original.
+- texto:
+    es: Que una de las copias esté fuera de la oficina
+    en: That one of the copies is outside the office
+  correcta: true
+  porque:
+    es: Un incendio o un robo se llevaría las tres.
+    en: A fire or a burglary would take all three.
+- texto:
+    es: 'Nada: tiene tres copias y dos soportes'
+    en: 'Nothing: it has three copies and two media'
+  porque:
+    es: Cumple el 3 y el 2, pero no el 1.
+    en: It meets the 3 and the 2, but not the 1.
+pistas:
+- es: Comprueba los tres números uno a uno.
+  en: Check the three numbers one by one.
+explicacion:
+  es: La regla 3-2-1 de las [[copia-de-seguridad|copias de seguridad]] pide que una esté en otro lugar,
+    para que un mismo suceso no destruya todas.
+  en: The 3-2-1 rule for [[copia-de-seguridad|backups]] requires one to be elsewhere, so that a single
+    event does not destroy them all.

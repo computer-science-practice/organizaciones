@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tratamiento-del-riesgo
+- riesgo
+enunciado:
+  es: Un riesgo tiene una probabilidad del $0{,}5\ \%$ al año y costaría $200\,000$ €, que la empresa
+    no podría pagar. Eliminarlo cuesta $5000$ € al año; un seguro que cubre ese coste, $1200$ €. ¿Qué
+    conviene?
+  en: A risk has a probability of $0{,}5\ \%$ a year and would cost €$200\,000$, which the company could
+    not pay. Eliminating it costs €$5000$ a year; insurance covering that cost, €$1200$. What is best?
+opciones:
+- texto:
+    es: Aceptarlo, porque casi nunca ocurrirá y el seguro cuesta más que el riesgo
+    en: Accepting it, because it will hardly ever happen and insurance costs more than the risk
+  porque:
+    es: 'Si ocurre no podría pagarlo: no es un riesgo pequeño.'
+    en: 'If it happened, it could not pay: it is not a small risk.'
+- texto:
+    es: Esperar a que ocurra y contratar el seguro justo después
+    en: Waiting for it to happen and taking out the insurance just afterwards
+  porque:
+    es: Un seguro no cubre lo que ya ha pasado.
+    en: Insurance does not cover what has already happened.
+- texto:
+    es: Eliminarlo del todo, porque un riesgo así no se puede tolerar a ningún precio
+    en: Eliminating it completely, because such a risk cannot be tolerated at any price
+  porque:
+    es: Cuesta cinco veces el riesgo y hay una opción más barata que protege igual el dinero.
+    en: It costs five times the risk, and a cheaper option protects the money just as well.
+- texto:
+    es: Transferirlo con el seguro, aunque cueste algo más que el riesgo
+    en: Transferring it with insurance, although it costs a little more than the risk
+  correcta: true
+  porque:
+    es: El riesgo es de 1000 € al año, pero si ocurre, la empresa cierra.
+    en: The risk is €1000 a year, but if it happens, the company closes.
+pistas:
+- es: Calcula el riesgo medio, pero piensa también qué pasa el día que ocurra.
+  en: Work out the average risk, but also think about what happens on the day it occurs.
+explicacion:
+  es: 'El riesgo medio es $0{,}005 \cdot 200\,000 = 1000$ € al año. Lo poco probable y muy caro es el
+    caso típico para [[tratamiento-del-riesgo|transferir]]: se paga un poco cada año para no jugarse la
+    empresa.'
+  en: 'The average risk is $0{,}005 \cdot 200\,000 =$ €$1000$ a year. Unlikely and very expensive is the
+    typical case for [[tratamiento-del-riesgo|transferring]]: a little is paid each year so as not to
+    bet the company.'

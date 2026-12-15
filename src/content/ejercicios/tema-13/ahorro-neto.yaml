@@ -7,8 +7,8 @@ enunciado:
   es: Una avería tiene una probabilidad anual del $30\ \%$ y cuesta $40\,000$ €. Un mantenimiento de $5000$
     € al año baja la probabilidad al $10\ \%$. ¿Cuánto gana al año la empresa, de media, si lo contrata?
   en: A breakdown has an annual probability of $30\ \%$ and costs €$40\,000$. Maintenance at €$5000$ a
-    year lowers the probability to $10\ \%$. On average, how much does the business gain per year by taking
-    it?
+    year lowers the probability to $10\ \%$. On average, how much does the business gain per year by paying
+    for it?
 opciones:
 - texto:
     es: $3000$ euros

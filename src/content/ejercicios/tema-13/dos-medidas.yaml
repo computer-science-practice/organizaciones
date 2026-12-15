@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tratamiento-del-riesgo
+enunciado:
+  es: Un robo tiene un $20\ \%$ de probabilidad al año y costaría $50\,000$ €. La medida A cuesta $3000$
+    € al año y baja la probabilidad al $8\ \%$; la B cuesta $7500$ € y la baja al $1\ \%$. Solo se puede
+    elegir una. ¿Cuál compensa más?
+  en: A robbery has a $20\ \%$ probability per year and would cost €$50\,000$. Measure A costs €$3000$
+    a year and lowers the probability to $8\ \%$; B costs €$7500$ and lowers it to $1\ \%$. Only one can
+    be chosen. Which is more worthwhile?
+opciones:
+- texto:
+    es: 'La A: ahorra $3000$ € netos al año, y la B, $2000$ €'
+    en: 'A: it saves a net €$3000$ a year, and B, €$2000$'
+  correcta: true
+  porque:
+    es: 'A: 6000 − 3000. B: 9500 − 7500.'
+    en: 'A: 6000 − 3000. B: 9500 − 7500.'
+- texto:
+    es: 'La B: es la que deja menos riesgo, y eso es lo que cuenta'
+    en: 'B: it leaves the least risk, and that is what counts'
+  porque:
+    es: También cuenta lo que cuesta dejarlo tan bajo.
+    en: What it costs to bring it that low also counts.
+- texto:
+    es: 'La B: ahorra $9500$ € al año, y la A, solo $6000$ €'
+    en: 'B: it saves €$9500$ a year, and A only €$6000$'
+  porque:
+    es: Falta restar el precio de cada medida.
+    en: The price of each measure has to be subtracted.
+- texto:
+    es: 'Ninguna: las dos cuestan más dinero del que ahorran'
+    en: 'Neither: both cost more money than they save'
+  porque:
+    es: Las dos ahorran más de lo que cuestan.
+    en: Both save more than they cost.
+pistas:
+- es: 'Para cada medida: riesgo que quita menos lo que cuesta.'
+  en: 'For each measure: risk removed minus its cost.'
+explicacion:
+  es: El riesgo inicial es $0{,}2 \cdot 50\,000 = 10\,000$ €. Con A queda en $4000$ € y con B, en $500$
+    €. Al [[tratamiento-del-riesgo|tratar un riesgo]], lo más seguro no siempre es lo que más compensa.
+  en: The initial risk is $0{,}2 \cdot 50\,000 =$ €$10\,000$. With A it falls to €$4000$ and with B, to
+    €$500$. When [[tratamiento-del-riesgo|treating a risk]], the safest option is not always the most
+    worthwhile.

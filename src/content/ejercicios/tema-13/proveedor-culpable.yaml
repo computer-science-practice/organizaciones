@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tratamiento-del-riesgo
+enunciado:
+  es: 'Una empresa encarga a un proveedor guardar los datos de sus clientes. El proveedor los pierde,
+    y ella dice: "El riesgo ya no era nuestro". ¿En qué se equivoca?'
+  en: 'A company hires a supplier to store its customers'' data. The supplier loses them, and the company
+    says: "The risk was no longer ours". What is wrong with that?'
+opciones:
+- texto:
+    es: Aceptó el riesgo, así que no podía contratar a nadie
+    en: It accepted the risk, so it could not hire anyone
+  porque:
+    es: 'No lo aceptó: se lo encargó a otro.'
+    en: 'It did not accept it: it handed it to someone else.'
+- texto:
+    es: 'En nada: al contratar a otro, el riesgo se evita por completo'
+    en: 'Nothing: hiring someone else avoids the risk completely'
+  porque:
+    es: Evitar sería dejar de guardar esos datos.
+    en: Avoiding would mean not storing those data at all.
+- texto:
+    es: Transfirió parte del coste, no la responsabilidad ni la confianza
+    en: It transferred part of the cost, not the responsibility or the trust
+  correcta: true
+  porque:
+    es: Ante la ley y ante sus clientes sigue respondiendo ella.
+    en: Before the law and its customers, it is still the one that answers.
+- texto:
+    es: Un riesgo nunca se puede transferir a otra empresa
+    en: A risk can never be transferred to another company
+  porque:
+    es: 'Sí se puede, en parte: con un seguro o un proveedor.'
+    en: 'It can, in part: with insurance or a supplier.'
+pistas:
+- es: ¿Con quién tienen relación los clientes?
+  en: Who do the customers have a relationship with?
+explicacion:
+  es: '[[tratamiento-del-riesgo|Transferir]] un riesgo reparte su coste. La responsabilidad legal y la
+    reputación se quedan en la empresa, así que hay que elegir bien al proveedor.'
+  en: '[[tratamiento-del-riesgo|Transferring]] a risk shares its cost. Legal responsibility and reputation
+    stay with the company, so the supplier must be chosen carefully.'

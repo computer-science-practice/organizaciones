@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tratamiento-del-riesgo
+- riesgo
+enunciado:
+  es: Un ataque tiene un $10\ \%$ de probabilidad al año y costaría $90\,000$ €. Un sistema de copias
+    de $4000$ € al año no lo evita, pero baja el daño a $20\,000$ €. ¿Cuánto ahorra de media al año, descontado
+    su precio?
+  en: An attack has a $10\ \%$ probability per year and would cost €$90\,000$. A backup system costing
+    €$4000$ a year does not prevent it, but reduces the damage to €$20\,000$. How much does it save per
+    year on average, after its price?
+opciones:
+- texto:
+    es: $3000$ euros
+    en: $3000$ euros
+  correcta: true
+  porque:
+    es: El riesgo baja de 9000 € a 2000 €, y la medida cuesta 4000 €.
+    en: The risk falls from €9000 to €2000, and the measure costs €4000.
+- texto:
+    es: $5000$ euros
+    en: $5000$ euros
+  porque:
+    es: 'Supone que el riesgo queda en cero: aún quedan 2000 €.'
+    en: 'It assumes the risk drops to zero: €2000 still remains.'
+- texto:
+    es: $7000$ euros
+    en: $7000$ euros
+  porque:
+    es: Olvida restar lo que cuesta la medida.
+    en: It forgets to subtract the cost of the measure.
+- texto:
+    es: $66\,000$ euros
+    en: $66\,000$ euros
+  porque:
+    es: Compara los daños sin contar que el ataque es poco probable.
+    en: It compares the damage without considering that the attack is unlikely.
+pistas:
+- es: 'Calcula el riesgo antes y después: aquí cambia el impacto, no la probabilidad.'
+  en: 'Work out the risk before and after: here the impact changes, not the probability.'
+explicacion:
+  es: 'Antes: $0{,}10 \cdot 90\,000 = 9000$ €. Después: $0{,}10 \cdot 20\,000 = 2000$ €. Ahorro: $7000
+    - 4000 = 3000$ €. [[tratamiento-del-riesgo|Reducir]] un riesgo puede ser bajar su probabilidad o su
+    impacto.'
+  en: 'Before: $0{,}10 \cdot 90\,000 =$ €$9000$. After: $0{,}10 \cdot 20\,000 =$ €$2000$. Saving: $7000
+    - 4000 =$ €$3000$. [[tratamiento-del-riesgo|Reducing]] a risk can mean lowering its probability or
+    its impact.'

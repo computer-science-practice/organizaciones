@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- analisis-de-impacto
+enunciado:
+  es: Un sistema tiene un RPO de $8$ horas y un RTO de $8$ horas. La última copia es de las $2{:}00$,
+    falla a las $11{:}00$ y vuelve a funcionar a las $17{:}00$. ¿Qué objetivos se han cumplido?
+  en: A system has an RPO of $8$ hours and an RTO of $8$ hours. The last backup is from $2{:}00$, it fails
+    at $11{:}00$ and is working again at $17{:}00$. Which targets have been met?
+opciones:
+- texto:
+    es: Se han cumplido los dos
+    en: Both have been met
+  porque:
+    es: De las 2:00 a las 11:00 hay 9 horas de datos perdidos.
+    en: From 2:00 to 11:00, 9 hours of data are lost.
+- texto:
+    es: El RPO sí y el RTO no
+    en: The RPO yes and the RTO no
+  porque:
+    es: 'Están cambiados: el RPO mira hacia la última copia.'
+    en: 'They are swapped: the RPO looks back to the last backup.'
+- texto:
+    es: No se ha cumplido ninguno
+    en: Neither has been met
+  porque:
+    es: De las 11:00 a las 17:00 pasan 6 horas, menos que el RTO.
+    en: From 11:00 to 17:00 is 6 hours, less than the RTO.
+- texto:
+    es: El RTO sí y el RPO no
+    en: The RTO yes and the RPO no
+  correcta: true
+  porque:
+    es: Se recupera en 6 horas, pero se pierden los datos de 9.
+    en: It recovers in 6 hours, but 9 hours of data are lost.
+pistas:
+- es: 'Dibuja la línea: última copia, fallo, recuperado.'
+  en: 'Draw the line: last backup, failure, recovered.'
+explicacion:
+  es: En el [[analisis-de-impacto|análisis de impacto]], el RPO se mide del fallo hacia atrás, hasta la
+    última copia ($9$ horas), y el RTO, del fallo hacia delante ($6$ horas).
+  en: In the [[analisis-de-impacto|impact analysis]], the RPO is measured backwards from the failure to
+    the last backup ($9$ hours), and the RTO, forwards from the failure ($6$ hours).

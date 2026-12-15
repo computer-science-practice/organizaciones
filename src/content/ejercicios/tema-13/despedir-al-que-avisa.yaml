@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- gestion-de-crisis
+- seguridad-de-la-informacion
+enunciado:
+  es: Un empleado abre un enlace falso, se da cuenta y avisa a los cinco minutos, lo que evita un desastre.
+    La empresa lo despide "para dar ejemplo". ¿Qué es lo más probable?
+  en: An employee opens a fake link, realises it and reports it within five minutes, which prevents a
+    disaster. The company dismisses him "to set an example". What is most likely?
+opciones:
+- texto:
+    es: Que el próximo que se equivoque lo calle y el daño sea mayor
+    en: The next person to make a mistake keeps quiet, and the damage is greater
+  correcta: true
+  porque:
+    es: Aprenden que avisar sale caro.
+    en: People learn that reporting is costly.
+- texto:
+    es: Que no cambie nada, porque una persona no influye en la seguridad
+    en: Nothing changes, because one person does not affect security
+  porque:
+    es: La mayoría de los incidentes empieza por una persona, y se frena gracias a otra.
+    en: Most incidents start with a person, and are stopped thanks to another.
+- texto:
+    es: Que los ataques bajen, porque el culpable ya no está en la empresa
+    en: Attacks fall, because the culprit has left the company
+  porque:
+    es: Los ataques vienen de fuera, y el empleado ayudó a pararlo.
+    en: Attacks come from outside, and the employee helped to stop this one.
+- texto:
+    es: Que nadie vuelva a equivocarse, porque todos tendrán más cuidado
+    en: Nobody makes a mistake again, because everyone will be more careful
+  porque:
+    es: Los errores humanos no desaparecen por miedo.
+    en: Human error does not disappear through fear.
+pistas:
+- es: ¿Qué ha hecho mal y qué ha hecho bien? ¿Qué se castiga?
+  en: What did he do wrong and what did he do right? What is being punished?
+explicacion:
+  es: Tras una [[gestion-de-crisis|crisis]] se busca qué pasó y qué cambiar, sin culpables. Que nadie
+    tema avisar es una medida de seguridad más.
+  en: After a [[gestion-de-crisis|crisis]], the aim is to find out what happened and what to change, without
+    blame. Nobody being afraid to report is itself a security measure.

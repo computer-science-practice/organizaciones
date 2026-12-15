@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- resiliencia
+enunciado:
+  es: Una revista en papel tiene copias de seguridad, seguros y un plan de continuidad probado. La edad
+    media de sus lectores es de $68$ años y sube cada año. ¿Qué diría un análisis de su resiliencia?
+  en: A print magazine has backups, insurance and a tested continuity plan. The average age of its readers
+    is $68$ and rises every year. What would an analysis of its resilience say?
+opciones:
+- texto:
+    es: Es muy resiliente, porque tiene probados todos sus planes
+    en: It is very resilient, because all its plans are tested
+  porque:
+    es: Los planes cubren golpes repentinos, no que desaparezca su público.
+    en: The plans cover sudden blows, not its audience disappearing.
+- texto:
+    es: No es resiliente, porque gasta dinero en seguros y copias
+    en: It is not resilient, because it spends money on insurance and backups
+  porque:
+    es: 'Eso ayuda: le falta otra cosa.'
+    en: 'That helps: something else is missing.'
+- texto:
+    es: Está preparada para un golpe, pero no para un cambio lento
+    en: It is ready for a sudden blow, but not for a slow change
+  correcta: true
+  porque:
+    es: Perder lectores poco a poco puede hundirla igual que un incendio.
+    en: Losing readers little by little can sink it just as a fire can.
+- texto:
+    es: Solo le falta bajar el RTO de su página web a una hora
+    en: It only needs to lower the RTO of its website to one hour
+  porque:
+    es: Recuperar antes la web no trae lectores nuevos.
+    en: Recovering the website sooner does not bring new readers.
+pistas:
+- es: No todo lo que hunde a una empresa ocurre en un día.
+  en: Not everything that sinks a company happens in a day.
+explicacion:
+  es: La [[resiliencia|resiliencia]] incluye adaptarse a los cambios lentos, y eso no se resuelve con
+    un plan de emergencia, sino con estrategia.
+  en: '[[resiliencia|Resilience]] includes adapting to slow changes, and that is solved not with an emergency
+    plan but with strategy.'
