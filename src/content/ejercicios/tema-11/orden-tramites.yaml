@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tramites-de-constitucion
+enunciado:
+  es: ¿Qué orden es correcto para constituir una sociedad limitada en España?
+  en: Which is the correct order for setting up a limited company (SL) in Spain?
+opciones:
+- texto:
+    es: Reservar el nombre, estatutos, escritura ante notario, inscripción en el Registro
+    en: Reserving the name, articles of association, deed before a notary, entry in the Register
+  correcta: true
+  porque:
+    es: Cada paso necesita el anterior.
+    en: Each step needs the one before.
+- texto:
+    es: Reservar el nombre, inscripción en el Registro, estatutos, escritura ante notario
+    en: Reserving the name, entry in the Register, articles of association, deed before a notary
+  porque:
+    es: Lo que se inscribe es la escritura, así que tiene que existir.
+    en: What is registered is the deed, so it has to exist.
+- texto:
+    es: Escritura ante notario, reservar el nombre, estatutos, inscripción en el Registro
+    en: Deed before a notary, reserving the name, articles of association, entry in the Register
+  porque:
+    es: 'La escritura incluye el nombre y los estatutos: van antes.'
+    en: 'The deed includes the name and the articles: they come first.'
+- texto:
+    es: Estatutos, escritura ante notario, inscripción en el Registro, reservar el nombre
+    en: Articles of association, deed before a notary, entry in the Register, reserving the name
+  porque:
+    es: Si otro ya usa el nombre, habría que rehacerlo todo.
+    en: If someone else already uses the name, everything would have to be redone.
+pistas:
+- es: ¿Qué documento hace falta para dar cada paso?
+  en: Which document is needed for each step?
+explicacion:
+  es: En los [[tramites-de-constitucion|trámites de constitución]], la inscripción en el Registro Mercantil
+    va después de la escritura y es la que da personalidad jurídica a la sociedad.
+  en: In the [[tramites-de-constitucion|incorporation formalities]], entry in the Commercial Register
+    comes after the deed, and it is what gives the company legal personality.

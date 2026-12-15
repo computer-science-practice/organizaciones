@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- franquicia
+enunciado:
+  es: Con una franquicia, un local ganaría $45\,000$ € al año antes de pagar el royalty, que es el $6\
+    \%$ de unas ventas de $200\,000$ €. Con marca propia ganaría $30\,000$ €. El canon de entrada es de
+    $20\,000$ €. ¿En cuántos años se recupera ese canon con lo que la franquicia gana de más?
+  en: With a franchise, a shop would earn €$45\,000$ a year before paying the royalty, which is $6\ \%$
+    of sales of €$200\,000$. With its own brand it would earn €$30\,000$. The entry fee is €$20\,000$.
+    How many years does it take to recover that fee with the extra earned by the franchise?
+opciones:
+- texto:
+    es: $0{,}61$ años
+    en: $0{,}61$ years
+  porque:
+    es: Usa todo lo que gana la franquicia, no lo que gana de más.
+    en: It uses everything the franchise earns, not the extra.
+- texto:
+    es: $1{,}33$ años
+    en: $1{,}33$ years
+  porque:
+    es: Olvida restar el royalty.
+    en: It forgets to subtract the royalty.
+- texto:
+    es: $1{,}67$ años
+    en: $1{,}67$ years
+  porque:
+    es: Divide entre el royalty, que es un pago.
+    en: It divides by the royalty, which is a payment.
+- texto:
+    es: $6{,}67$ años
+    en: $6{,}67$ years
+  correcta: true
+  porque:
+    es: La franquicia gana 3000 € más al año.
+    en: The franchise earns €3000 more a year.
+pistas:
+- es: Calcula primero cuánto gana de más cada año, después del royalty.
+  en: First work out how much extra it earns each year, after the royalty.
+explicacion:
+  es: 'Royalty: $200\,000 \cdot 0{,}06 = 12\,000$ €. Ganancia: $45\,000 - 12\,000 = 33\,000$ €, $3000$
+    € más que con marca propia. Plazo: $\frac{20\,000}{3000} \approx 6{,}67$ años. Una marca conocida
+    también tiene su precio: eso hay que valorar en una [[franquicia|franquicia]].'
+  en: 'Royalty: $200\,000 \cdot 0{,}06 =$ €$12\,000$. Earnings: $45\,000 - 12\,000 =$ €$33\,000$, €$3000$
+    more than with its own brand. Payback: $\frac{20\,000}{3000} \approx 6{,}67$ years. A well-known brand
+    comes at a price: that is what must be weighed up in a [[franquicia|franchise]].'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- validacion-de-la-idea
+enunciado:
+  es: Dos socias preguntan a $100$ personas si usarían su servicio y $90$ dicen que sí. Después les ofrecen
+    pagar una reserva de $5$ € y solo lo hacen $3$. ¿Qué deberían hacer?
+  en: Two partners ask $100$ people whether they would use their service, and $90$ say yes. They then
+    offer them a €$5$ paid reservation, and only $3$ accept. What should they do?
+opciones:
+- texto:
+    es: Abandonar ya, porque una idea buena convence a la primera
+    en: Give up now, because a good idea convinces straight away
+  porque:
+    es: 'Validar sirve para aprender: quizá baste con cambiar algo.'
+    en: 'Validation is for learning: changing something may be enough.'
+- texto:
+    es: Hacer la media de los dos datos para prever los clientes
+    en: Take the average of the two figures to forecast customers
+  porque:
+    es: 'Miden cosas distintas: una opinión y una conducta.'
+    en: 'They measure different things: an opinion and a behaviour.'
+- texto:
+    es: Seguir adelante, porque nueve de cada diez usarían el servicio
+    en: Go ahead, because nine out of ten would use the service
+  porque:
+    es: Eso dicen, pero casi ninguna lo ha confirmado con hechos.
+    en: That is what they say, but hardly any have confirmed it with actions.
+- texto:
+    es: Fiarse más de las reservas y revisar la idea antes de invertir
+    en: Trust the reservations more and review the idea before investing
+  correcta: true
+  porque:
+    es: Decir que sí es gratis; pagar muestra lo que de verdad harían.
+    en: Saying yes is free; paying shows what they would really do.
+pistas:
+- es: ¿Cuál de las dos respuestas le cuesta algo a quien la da?
+  en: Which of the two answers costs something to the person giving it?
+explicacion:
+  es: Al [[validacion-de-la-idea|validar una idea]] cuenta más lo que la gente hace que lo que dice. Con
+    ese dato se decide si seguir, pivotar o dejarlo.
+  en: When [[validacion-de-la-idea|validating an idea]], what people do counts more than what they say.
+    With that, the decision is whether to continue, pivot or stop.

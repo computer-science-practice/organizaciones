@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- propiedad-intelectual
+enunciado:
+  es: Un programador escribió un módulo como parte de su trabajo y no pactó nada especial. Cambia de empresa
+    y quiere reutilizar ese mismo código. ¿Puede?
+  en: A programmer wrote a module as part of his job, with no special agreement. He moves to another company
+    and wants to reuse that same code. Can he?
+opciones:
+- texto:
+    es: 'Sí: un programa de ordenador no se puede proteger de ninguna forma'
+    en: 'Yes: software cannot be protected in any way'
+  porque:
+    es: No se patenta como tal, pero lo protege la propiedad intelectual.
+    en: It is not patentable as such, but copyright protects it.
+- texto:
+    es: 'Sí: lo escribió él, así que todos los derechos son suyos'
+    en: 'Yes: he wrote it, so all the rights are his'
+  porque:
+    es: Al hacerlo como parte de su trabajo, lo explota la empresa.
+    en: As it was written as part of his job, the company exploits it.
+- texto:
+    es: 'No: tampoco podría escribir desde cero otro que haga lo mismo'
+    en: 'No: nor could he write another from scratch that does the same'
+  porque:
+    es: 'Eso sí puede: se protege el código, no lo que hace.'
+    en: 'That he can do: the code is protected, not what it does.'
+- texto:
+    es: 'No: la explotación es de la empresa, aunque la autoría sea suya'
+    en: 'No: the exploitation rights belong to the company, although he is the author'
+  correcta: true
+  porque:
+    es: Los derechos morales no se venden, pero los de explotación los tiene la empresa.
+    en: Moral rights cannot be sold, but the exploitation rights are the company's.
+pistas:
+- es: Separa quién es el autor de quién puede explotar la obra.
+  en: Separate who the author is from who may exploit the work.
+explicacion:
+  es: En la [[propiedad-intelectual|propiedad intelectual]] conviven derechos morales, que son siempre
+    del autor, y de explotación, que aquí son de la empresa.
+  en: '[[propiedad-intelectual|Copyright]] combines moral rights, which always belong to the author, and
+    exploitation rights, which here belong to the company.'

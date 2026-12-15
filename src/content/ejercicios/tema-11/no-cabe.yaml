@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- plan-de-negocio
+enunciado:
+  es: El plan de negocio de una academia prevé vender $3000$ clases al año. En otro apartado dice que
+    habrá una sola profesora, que puede dar $1200$. ¿Qué tiene que hacer quien lo escribe?
+  en: The business plan of an academy forecasts selling $3000$ classes a year. Another section says there
+    will be a single teacher, who can give $1200$. What must the author do?
+opciones:
+- texto:
+    es: Subir las ventas previstas para poder pagar a otra profesora
+    en: Raise forecast sales to be able to pay another teacher
+  porque:
+    es: Aleja aún más las ventas de lo que se puede atender.
+    en: It moves sales even further from what can be served.
+- texto:
+    es: Quitar el dato de la profesora, que no interesa al inversor
+    en: Remove the figure about the teacher, which does not interest the investor
+  porque:
+    es: Esconder el problema no lo resuelve y resta credibilidad.
+    en: Hiding the problem does not solve it and damages credibility.
+- texto:
+    es: Dejarlo así, porque cada apartado se valora por separado
+    en: Leave it as it is, because each section is assessed separately
+  porque:
+    es: Quien lo lea verá que las ventas son imposibles.
+    en: Any reader will see that the sales are impossible.
+- texto:
+    es: 'Cuadrar los apartados: más profesorado y su coste, o menos ventas'
+    en: 'Make the sections match: more teachers and their cost, or fewer sales'
+  correcta: true
+  porque:
+    es: Las ventas, las personas y las cuentas describen el mismo negocio.
+    en: Sales, staff and accounts describe the same business.
+pistas:
+- es: Comprueba si lo que se promete vender se puede producir.
+  en: Check whether what is promised for sale can be produced.
+explicacion:
+  es: 'Los apartados de un [[plan-de-negocio|plan de negocio]] dependen unos de otros: si cambia uno,
+    hay que revisar los demás.'
+  en: 'The sections of a [[plan-de-negocio|business plan]] depend on one another: if one changes, the
+    others must be reviewed.'

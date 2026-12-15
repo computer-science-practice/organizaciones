@@ -5,8 +5,8 @@ conceptos:
 enunciado:
   es: Una app de clases tiene unos costes fijos de $42\,000$ € al año, cobra $60$ € por clase y cada una
     le cuesta $18$ €. ¿Cuántas clases tiene que dar para no perder dinero?
-  en: A tutoring app has fixed costs of €$42\,000$ a year, charges €$60$ per class, and each one costs
-    it €$18$. How many classes must it give to avoid losing money?
+  en: A tutoring app has fixed costs of €$42\,000$ a year, charges €$60$ per class, and spends €$18$ on
+    each one. How many classes must it give to avoid losing money?
 opciones:
 - texto:
     es: $538$ clases

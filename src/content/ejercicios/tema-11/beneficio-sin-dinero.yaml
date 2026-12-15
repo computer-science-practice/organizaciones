@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- plan-economico-financiero
+enunciado:
+  es: Un plan prevé ganar $15\,000$ € el primer año. La inversión inicial solo incluye maquinaria, los
+    clientes pagarán a $90$ días y los sueldos se pagan cada mes. ¿Qué le falta?
+  en: A plan forecasts a profit of €$15\,000$ in the first year. The initial investment only includes
+    machinery, customers will pay after $90$ days and wages are paid every month. What is missing?
+opciones:
+- texto:
+    es: Prever dinero para los primeros meses
+    en: Providing cash for the first months
+  correcta: true
+  porque:
+    es: Se pagan tres meses de sueldos antes de cobrar la primera venta.
+    en: Three months of wages are paid before the first sale is collected.
+- texto:
+    es: Quitar los sueldos de la cuenta de resultados
+    en: Removing the wages from the income statement
+  porque:
+    es: 'Son un gasto real: quitarlos engaña al lector.'
+    en: 'They are a real expense: removing them misleads the reader.'
+- texto:
+    es: Prever un beneficio más alto el primer año
+    en: Forecasting a higher profit in the first year
+  porque:
+    es: El problema no es cuánto gana, sino cuándo cobra.
+    en: The problem is not how much it earns, but when it collects.
+- texto:
+    es: Comprar más maquinaria para vender antes
+    en: Buying more machinery to sell sooner
+  porque:
+    es: Gastaría aún más dinero al principio.
+    en: It would spend even more money at the start.
+pistas:
+- es: ¿Con qué se pagan los sueldos de los tres primeros meses?
+  en: What pays the wages for the first three months?
+explicacion:
+  es: 'Un [[plan-economico-financiero|plan económico-financiero]] necesita las dos cuentas: la de resultados,
+    que dice si se gana, y la tesorería, que dice si se llega a fin de mes.'
+  en: 'A [[plan-economico-financiero|financial plan]] needs both: the income statement, which says whether
+    money is made, and the cash budget, which says whether the company makes it to the end of the month.'

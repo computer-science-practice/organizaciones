@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- punto-muerto
+enunciado:
+  es: Un taller tiene $24\,000$ € de costes fijos al año, vende cada unidad a $40$ € y le cuesta $16$
+    €. ¿Cuántas unidades tiene que vender para que su resultado de explotación sea de $12\,000$ €?
+  en: A workshop has fixed costs of €$24\,000$ a year, sells each unit for €$40$ and each one costs €$16$.
+    How many units must it sell for its operating profit to be €$12\,000$?
+opciones:
+- texto:
+    es: $500$ unidades
+    en: $500$ units
+  porque:
+    es: Solo cuenta el beneficio, sin cubrir antes los costes fijos.
+    en: It only counts the profit, without first covering the fixed costs.
+- texto:
+    es: $900$ unidades
+    en: $900$ units
+  porque:
+    es: Divide entre el precio en lugar de entre el margen.
+    en: It divides by the price instead of by the margin.
+- texto:
+    es: $1000$ unidades
+    en: $1000$ units
+  porque:
+    es: 'Es el punto muerto: con ellas no gana nada.'
+    en: 'That is the break-even point: with those it earns nothing.'
+- texto:
+    es: $1500$ unidades
+    en: $1500$ units
+  correcta: true
+  porque:
+    es: Los márgenes tienen que cubrir los costes fijos y además el beneficio.
+    en: The margins have to cover the fixed costs and the profit as well.
+pistas:
+- es: Trata el beneficio que se busca como un coste fijo más.
+  en: Treat the profit being sought as one more fixed cost.
+explicacion:
+  es: 'Margen: $40 - 16 = 24$ €. Unidades: $\frac{24\,000 + 12\,000}{24} = 1500$. Son las $1000$ del [[punto-muerto|punto
+    muerto]] y $500$ más, que dejan el beneficio.'
+  en: 'Margin: $40 - 16 =$ €$24$. Units: $\frac{24\,000 + 12\,000}{24} = 1500$. That is the $1000$ of
+    the [[punto-muerto|break-even point]] plus $500$ more, which bring in the profit.'

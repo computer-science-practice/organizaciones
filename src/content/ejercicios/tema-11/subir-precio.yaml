@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- punto-muerto
+enunciado:
+  es: Una tienda vende $1400$ unidades a $50$ €; cada una le cuesta $20$ € y tiene $30\,000$ € de costes
+    fijos. Si sube el precio a $60$ €, calcula que venderá $1100$. ¿Le conviene?
+  en: A shop sells $1400$ units at €$50$; it pays €$20$ for each one and has fixed costs of €$30\,000$.
+    If it raises the price to €$60$, it expects to sell $1100$. Is it worthwhile?
+opciones:
+- texto:
+    es: 'Sí: ganaría $14\,000$ € más con el nuevo precio'
+    en: 'Yes: it would earn €$14\,000$ more at the new price'
+  porque:
+    es: Esa es la ganancia total, no lo que gana de más.
+    en: That is the total profit, not the extra.
+- texto:
+    es: 'No: vendería $300$ unidades menos y ganaría menos'
+    en: 'No: it would sell $300$ fewer units and earn less'
+  porque:
+    es: El margen de cada una sube de 30 a 40 €.
+    en: The margin on each rises from €30 to €40.
+- texto:
+    es: 'Sí: ganaría $2000$ € más aunque venda menos'
+    en: 'Yes: it would earn €$2000$ more although it sells less'
+  correcta: true
+  porque:
+    es: Pasa de 12 000 a 14 000 €.
+    en: It goes from €12 000 to €14 000.
+- texto:
+    es: 'No: sus ventas en euros bajarían de $70\,000$ a $66\,000$'
+    en: 'No: its sales in euros would fall from $70\,000$ to $66\,000$'
+  porque:
+    es: Es cierto, pero también gasta 6000 € menos en producto.
+    en: That is true, but it also spends €6000 less on goods.
+pistas:
+- es: Calcula el resultado con cada precio, no las ventas.
+  en: Work out the profit at each price, not the sales.
+explicacion:
+  es: 'A $50$ €: $1400 \cdot 30 - 30\,000 = 12\,000$ €. A $60$ €: $1100 \cdot 40 - 30\,000 = 14\,000$
+    €. Subir el precio también baja el [[punto-muerto|punto muerto]]: de $1000$ a $750$ unidades.'
+  en: 'At €$50$: $1400 \cdot 30 - 30\,000 =$ €$12\,000$. At €$60$: $1100 \cdot 40 - 30\,000 =$ €$14\,000$.
+    Raising the price also lowers the [[punto-muerto|break-even point]]: from $1000$ to $750$ units.'

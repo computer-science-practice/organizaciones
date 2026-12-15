@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- punto-muerto
+enunciado:
+  es: 'Se puede producir de dos maneras: con $20\,000$ € de costes fijos y $30$ € por unidad, o con $50\,000$
+    € fijos y $15$ € por unidad. El precio es de $50$ € en las dos. ¿A partir de cuántas unidades conviene
+    la segunda?'
+  en: 'There are two ways to produce: with fixed costs of €$20\,000$ and €$30$ per unit, or with fixed
+    costs of €$50\,000$ and €$15$ per unit. The price is €$50$ in both. From how many units is the second
+    one better?'
+opciones:
+- texto:
+    es: $600$ unidades
+    en: $600$ units
+  porque:
+    es: Divide la diferencia de costes fijos entre el precio.
+    en: It divides the difference in fixed costs by the price.
+- texto:
+    es: $1000$ unidades
+    en: $1000$ units
+  porque:
+    es: Es el punto muerto de la primera manera.
+    en: That is the break-even point of the first way.
+- texto:
+    es: $1429$ unidades
+    en: $1429$ units
+  porque:
+    es: 'Es el punto muerto de la segunda: deja de perder, pero la primera aún gana más.'
+    en: 'That is the break-even point of the second: it stops losing money, but the first still earns
+      more.'
+- texto:
+    es: $2000$ unidades
+    en: $2000$ units
+  correcta: true
+  porque:
+    es: Los 30 000 € fijos de más se compensan ahorrando 15 € en cada unidad.
+    en: The extra €30 000 of fixed costs is offset by saving €15 on each unit.
+pistas:
+- es: Busca la cantidad con la que las dos ganan lo mismo.
+  en: Look for the quantity at which both earn the same.
+explicacion:
+  es: Ganan lo mismo cuando $20Q - 20\,000 = 35Q - 50\,000$, es decir, con $Q = 2000$ unidades. El [[punto-muerto|punto
+    muerto]] dice cuándo se deja de perder, no cuál de dos opciones gana más.
+  en: They earn the same when $20Q - 20\,000 = 35Q - 50\,000$, that is, with $Q = 2000$ units. The [[punto-muerto|break-even
+    point]] says when losses stop, not which of two options earns more.

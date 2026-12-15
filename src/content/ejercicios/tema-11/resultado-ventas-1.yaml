@@ -5,8 +5,8 @@ conceptos:
 enunciado:
   es: Un taller de cerámica tiene unos costes fijos de $18\,000$ € al año, cobra $35$ € por clase y cada
     una le cuesta $11$ €. ¿Qué resultado de explotación obtiene si da $1000$ clases?
-  en: A pottery workshop has fixed costs of €$18\,000$ a year, charges €$35$ per class, and each one costs
-    it €$11$. What operating profit does it make if it gives $1000$ classes?
+  en: A pottery workshop has fixed costs of €$18\,000$ a year, charges €$35$ per class, and spends €$11$
+    on each one. What operating profit does it make if it gives $1000$ classes?
 opciones:
 - texto:
     es: $6000$ euros

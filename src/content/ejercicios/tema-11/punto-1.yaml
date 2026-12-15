@@ -5,8 +5,8 @@ conceptos:
 enunciado:
   es: Un taller de cerámica tiene unos costes fijos de $18\,000$ € al año, cobra $35$ € por clase y cada
     una le cuesta $11$ €. ¿Cuántas clases tiene que dar para no perder dinero?
-  en: A pottery workshop has fixed costs of €$18\,000$ a year, charges €$35$ per class, and each one costs
-    it €$11$. How many classes must it give to avoid losing money?
+  en: A pottery workshop has fixed costs of €$18\,000$ a year, charges €$35$ per class, and spends €$11$
+    on each one. How many classes must it give to avoid losing money?
 opciones:
 - texto:
     es: $391$ clases

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- propiedad-industrial
+- propiedad-intelectual
+enunciado:
+  es: Una empresa lanza un altavoz con una forma muy original, un programa propio dentro y un nombre inventado.
+    No tiene ningún mecanismo nuevo. ¿Con qué protege cada cosa, en ese orden?
+  en: A company launches a speaker with a very original shape, its own software inside and an invented
+    name. It has no new mechanism. What protects each thing, in that order?
+opciones:
+- texto:
+    es: Patente, propiedad intelectual y marca
+    en: Patent, copyright and trade mark
+  porque:
+    es: 'La forma es estética: no hay ningún invento que patentar.'
+    en: 'The shape is aesthetic: there is no invention to patent.'
+- texto:
+    es: Diseño industrial, patente y marca
+    en: Industrial design, patent and trade mark
+  porque:
+    es: Un programa como tal no se patenta en la Unión Europea.
+    en: Software as such cannot be patented in the European Union.
+- texto:
+    es: Marca, propiedad intelectual y diseño industrial
+    en: Trade mark, copyright and industrial design
+  porque:
+    es: 'Están cambiados: la marca protege el nombre.'
+    en: 'They are swapped: the trade mark protects the name.'
+- texto:
+    es: Diseño industrial, propiedad intelectual y marca
+    en: Industrial design, copyright and trade mark
+  correcta: true
+  porque:
+    es: El aspecto y el nombre se registran; el código está protegido al crearlo.
+    en: The appearance and the name are registered; the code is protected on creation.
+pistas:
+- es: Un mismo producto puede necesitar varios derechos a la vez.
+  en: The same product may need several rights at once.
+explicacion:
+  es: La [[propiedad-industrial|propiedad industrial]] se registra; la [[propiedad-intelectual|intelectual]]
+    nace al crear la obra. Un producto suele combinar las dos.
+  en: '[[propiedad-industrial|Industrial property]] is registered; [[propiedad-intelectual|copyright]]
+    arises on creation. A product usually combines both.'
