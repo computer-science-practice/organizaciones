@@ -187,11 +187,11 @@ sets some times:
 | **ROL** | Recovery operating level | What share must be working to consider it recovered? |
 
 ```
-     last backup          failure             recovered         limit
-─────────┼───────────────────┼───────────────────┼──────────────┼────→ time
-         └───── ≤ RPO ───────┘                   │              │
-                             └────── ≤ RTO ──────┘              │
-                             └──────────────── MTD ─────────────┘
+   last backup      failure       recovered     limit
+───────┼───────────────┼───────────────┼─────────┼──→
+       └─── ≤ RPO ─────┘               │         │
+                       └─── ≤ RTO ─────┘         │
+                       └────────── MTD ──────────┘
 ```
 
 The **RTO must be lower than the MTD**: otherwise, recovery comes too late. The **RPO** says how often backups must be

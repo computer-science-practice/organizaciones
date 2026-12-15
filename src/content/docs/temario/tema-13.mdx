@@ -190,11 +190,11 @@ para cada proceso y fija unos tiempos:
 | **ROL** | Nivel mínimo de recuperación | ¿Qué parte tiene que funcionar para darlo por recuperado? |
 
 ```
-    última copia           fallo             recuperado       límite
-─────────┼───────────────────┼───────────────────┼──────────────┼────→ tiempo
-         └───── ≤ RPO ───────┘                   │              │
-                             └────── ≤ RTO ──────┘              │
-                             └──────────────── MTD ─────────────┘
+  última copia       fallo        recuperado   límite
+───────┼───────────────┼───────────────┼─────────┼──→
+       └─── ≤ RPO ─────┘               │         │
+                       └─── ≤ RTO ─────┘         │
+                       └────────── MTD ──────────┘
 ```
 
 El **RTO tiene que ser menor que el MTD**: si no, la recuperación llega tarde. El **RPO** dice cada cuánto hay
