@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- etica-en-las-organizaciones
+enunciado:
+  es: '"Yo solo preparé la lista; quién la usó no es cosa mía". ¿Qué barrera para actuar bien aparece?'
+  en: '"I only prepared the list; who used it is not my concern". Which barrier to acting well appears
+    here?'
+opciones:
+- texto:
+    es: Silencio del grupo
+    en: Group silence
+  porque:
+    es: Todos lo ven y nadie habla.
+    en: Everyone sees it and nobody speaks.
+- texto:
+    es: Objetivos mal puestos
+    en: Badly set targets
+  porque:
+    es: Lo que se premia empuja a actuar mal.
+    en: What is rewarded pushes people to act badly.
+- texto:
+    es: Responsabilidad repartida
+    en: Diluted responsibility
+  correcta: true
+  porque:
+    es: Cada cual mira su parte.
+    en: Each person looks at their own part.
+- texto:
+    es: Obediencia
+    en: Obedience
+  porque:
+    es: Se hace porque lo manda alguien.
+    en: It is done because someone orders it.
+pistas:
+- es: ¿La excusa es el reparto, el jefe, el premio o el grupo?
+  en: Is the excuse the division of work, the boss, the reward or the group?
+explicacion:
+  es: 'El entorno influye: la [[etica-en-las-organizaciones|ética en las organizaciones]] no depende solo
+    de tener buenas personas.'
+  en: 'Surroundings matter: [[etica-en-las-organizaciones|ethics in organisations]] does not depend only
+    on having good people.'

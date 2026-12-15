@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- responsabilidad-social
+enunciado:
+  es: ¿Verdadero o falso? La responsabilidad social empieza donde acaba lo que exige la ley.
+  en: True or false? Social responsibility begins where legal requirements end.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: ¿Es un mérito cumplir la ley?
+  en: Is obeying the law a merit?
+explicacion:
+  es: Verdadero. Es voluntaria en lo que va más allá de la ley; cumplir la ley se da por hecho. Ver [[responsabilidad-social|responsabilidad
+    social]].
+  en: True. It is voluntary in what goes beyond the law; obeying the law is taken for granted. See [[responsabilidad-social|social
+    responsibility]].

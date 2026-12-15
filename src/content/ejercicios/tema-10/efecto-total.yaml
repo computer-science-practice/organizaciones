@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ecoeficiencia
+enunciado:
+  es: Una empresa consigue que cada lavadora contamine un $40\ \%$ menos, pero vende el doble. ¿Cómo cambia
+    su contaminación total? Da el aumento.
+  en: A business makes each washing machine pollute $40\ \%$ less but sells twice as many. How does its
+    total pollution change? Give the increase.
+opciones:
+- texto:
+    es: $20$ por ciento
+    en: $20$ per cent
+  correcta: true
+  porque:
+    es: 0,60 · 2 = 1,20.
+    en: 0,60 · 2 = 1,20.
+- texto:
+    es: $40$ por ciento
+    en: $40$ per cent
+  porque:
+    es: Es lo que baja cada unidad.
+    en: That is the fall per unit.
+- texto:
+    es: $60$ por ciento
+    en: $60$ per cent
+  porque:
+    es: Se ha restado 40 a 100.
+    en: 40 was subtracted from 100.
+- texto:
+    es: $100$ por ciento
+    en: $100$ per cent
+  porque:
+    es: Es lo que suben las ventas.
+    en: That is the rise in sales.
+pistas:
+- es: Multiplica lo que contamina cada una por el número de unidades.
+  en: Multiply pollution per unit by the number of units.
+explicacion:
+  es: 'La [[ecoeficiencia|ecoeficiencia]] por unidad puede mejorar y el impacto total crecer: 0,60 · 2
+    = 1,20.'
+  en: '[[ecoeficiencia|Eco-efficiency]] per unit can improve while total impact grows: 0,60 · 2 = 1,20.'

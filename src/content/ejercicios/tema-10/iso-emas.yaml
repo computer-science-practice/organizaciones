@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- gestion-ambiental
+enunciado:
+  es: ¿Qué añade EMAS respecto a ISO 14001?
+  en: What does EMAS add to ISO 14001?
+opciones:
+- texto:
+    es: Tener un sistema de gestión que funcione
+    en: Having a working management system
+  porque:
+    es: Lo exigen los dos.
+    en: Both require it.
+- texto:
+    es: Valer en todos los países del mundo
+    en: Being valid in every country
+  porque:
+    es: La internacional es ISO 14001.
+    en: The international one is ISO 14001.
+- texto:
+    es: Garantizar que no se contamina nada
+    en: Guaranteeing zero pollution
+  porque:
+    es: Ninguno lo garantiza.
+    en: Neither guarantees that.
+- texto:
+    es: Publicar una declaración ambiental verificada
+    en: Publishing a verified environmental statement
+  correcta: true
+  porque:
+    es: Obliga a contarlo con datos comprobados.
+    en: It requires reporting with checked data.
+pistas:
+- es: Uno es una norma internacional; el otro, un reglamento europeo.
+  en: One is an international standard; the other, a European regulation.
+explicacion:
+  es: EMAS pide lo mismo y además hacerlo público. Ver [[gestion-ambiental|gestión ambiental]].
+  en: EMAS asks for the same and also for making it public. See [[gestion-ambiental|environmental management]].

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- etica-en-las-organizaciones
+enunciado:
+  es: ¿Qué ventajas prácticas tiene para una empresa actuar de forma ética?
+  en: What practical advantages does a business gain from acting ethically?
+opciones:
+- texto:
+    es: Gana la confianza de clientes y socios
+    en: It earns the trust of customers and partners
+  correcta: true
+  porque:
+    es: La confianza se pierde con un escándalo.
+    en: Trust is lost with a scandal.
+- texto:
+    es: Evita multas y escándalos
+    en: It avoids fines and scandals
+  correcta: true
+  porque:
+    es: Previene conductas que acaban mal.
+    en: It prevents conduct that ends badly.
+- texto:
+    es: Deja de tener que cumplir la ley
+    en: It no longer has to obey the law
+  porque:
+    es: La ley es el mínimo y sigue siendo obligatoria.
+    en: The law is the minimum and still compulsory.
+- texto:
+    es: Atrae y retiene a buenos profesionales
+    en: It attracts and keeps good professionals
+  correcta: true
+  porque:
+    es: Es más fácil querer trabajar ahí.
+    en: People are more willing to work there.
+pistas:
+- es: Solo una de las opciones es imposible.
+  en: Only one option is impossible.
+explicacion:
+  es: La [[etica-en-las-organizaciones|ética]] también compensa, aunque no es la única razón para actuar
+    bien.
+  en: '[[etica-en-las-organizaciones|Ethics]] also pays off, though that is not the only reason to act
+    well.'

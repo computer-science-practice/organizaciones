@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- plan-de-igualdad
+enunciado:
+  es: Una empresa ofrece un curso de liderazgo para mujeres, a las 20:00 y sin subtítulos. No acude ninguna
+    trabajadora sorda ni ninguna madre sola. ¿Qué mirada ha faltado?
+  en: A business offers a leadership course for women at 20:00 with no subtitles. No deaf employee or
+    single mother attends. Which view was missing?
+opciones:
+- texto:
+    es: 'La de acción positiva: el curso debería ser obligatorio'
+    en: 'The positive action one: the course should be compulsory'
+  porque:
+    es: Obligar no quita las barreras.
+    en: Making it compulsory does not remove the barriers.
+- texto:
+    es: 'La interseccional: el sexo se cruza con otras situaciones'
+    en: 'The intersectional one: sex intersects with other situations'
+  correcta: true
+  porque:
+    es: La medida ayuda a unas mujeres y deja fuera a otras.
+    en: The measure helps some women and leaves others out.
+- texto:
+    es: 'La económica: el curso debería costar menos dinero'
+    en: 'The economic one: the course should cost less'
+  porque:
+    es: No se dice que el precio sea el problema.
+    en: Price is not said to be the problem.
+- texto:
+    es: 'La reactiva: solo hacía falta cumplir lo que pide la ley'
+    en: 'The reactive one: only legal compliance was needed'
+  porque:
+    es: Cumplir la ley no resuelve el caso.
+    en: Legal compliance does not solve the case.
+pistas:
+- es: ¿Por qué esas mujeres y no otras?
+  en: Why those women and not others?
+explicacion:
+  es: La mirada interseccional tiene en cuenta que el sexo se cruza con la discapacidad, la edad, el origen…
+    Ver [[plan-de-igualdad|plan de igualdad]].
+  en: An intersectional view recognises that sex intersects with disability, age, origin… See [[plan-de-igualdad|equality
+    plan]].

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- gestion-ambiental
+enunciado:
+  es: Una fábrica cambia sus filtros justo cuando la ley lo exige. ¿Qué postura tiene ante el medio ambiente?
+  en: A factory changes its filters exactly when the law requires it. What stance does it take on the
+    environment?
+opciones:
+- texto:
+    es: Proactiva
+    en: Proactive
+  porque:
+    es: La proactiva se adelanta y lo incluye en su gestión.
+    en: A proactive one anticipates and builds it into its management.
+- texto:
+    es: Indiferente
+    en: Indifferent
+  porque:
+    es: La indiferente no piensa en él.
+    en: An indifferent one does not think about it.
+- texto:
+    es: Negativa
+    en: Negative
+  porque:
+    es: La negativa ve el medio ambiente como un estorbo.
+    en: A negative stance sees the environment as a nuisance.
+- texto:
+    es: Reactiva
+    en: Reactive
+  correcta: true
+  porque:
+    es: Cumple y se queda ahí.
+    en: It complies and stops there.
+pistas:
+- es: ¿Se opone, lo ignora, cumple o se adelanta?
+  en: Does it oppose, ignore, comply or anticipate?
+explicacion:
+  es: La [[gestion-ambiental|gestión ambiental]] ordenada es propia de las empresas proactivas y líderes.
+  en: Systematic [[gestion-ambiental|environmental management]] is typical of proactive and leading businesses.

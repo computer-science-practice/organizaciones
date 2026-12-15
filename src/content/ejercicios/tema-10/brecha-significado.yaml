@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- brecha-salarial
+enunciado:
+  es: Una empresa tiene una brecha salarial del $15\ \%$. ¿Qué demuestra ese dato por sí solo?
+  en: A business has a pay gap of $15\ \%$. What does that figure prove on its own?
+opciones:
+- texto:
+    es: Que las mujeres trabajan menos horas
+    en: That women work fewer hours
+  porque:
+    es: 'Se mide por hora: no depende de cuántas sean.'
+    en: 'It is per hour: it does not depend on how many.'
+- texto:
+    es: Que se paga distinto por el mismo trabajo
+    en: That the same work is paid differently
+  porque:
+    es: Puede ser, pero hay que comparar puestos iguales.
+    en: It may be, but equal jobs must be compared.
+- texto:
+    es: Que no hay mujeres en la dirección
+    en: That there are no women in management
+  porque:
+    es: Puede influir, pero el dato no lo dice.
+    en: It may play a part, but the figure does not say so.
+- texto:
+    es: Que las mujeres cobran de media menos por hora
+    en: That women earn less per hour on average
+  correcta: true
+  porque:
+    es: Es lo único que mide.
+    en: That is all it measures.
+pistas:
+- es: ¿Compara puestos iguales o a todo el mundo?
+  en: Does it compare equal jobs or everyone?
+explicacion:
+  es: La [[brecha-salarial|brecha]] sin ajustar compara medias; para ver si se paga distinto por igual
+    trabajo hace falta la ajustada.
+  en: The unadjusted [[brecha-salarial|gap]] compares averages; to see whether equal work is paid differently
+    you need the adjusted one.

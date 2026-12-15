@@ -1,0 +1,47 @@
+tipo: test
+dificultad: baja
+conceptos:
+- plan-de-igualdad
+enunciado:
+  es: ¿A qué ámbito del plan de igualdad pertenece a igual mérito, promocionar a la persona del sexo menos
+    representado?
+  en: Which area of the equality plan does with equal merit, promoting the person of the less represented
+    sex belong to?
+opciones:
+- texto:
+    es: Conciliación
+    en: Work-life balance
+  porque:
+    es: La conciliación une trabajo y vida personal.
+    en: Work-life balance combines work and personal life.
+- texto:
+    es: Ascensos
+    en: Promotion
+  correcta: true
+  porque:
+    es: Es una acción positiva en la promoción.
+    en: It is positive action in promotion.
+- texto:
+    es: Selección
+    en: Recruitment
+  porque:
+    es: En la selección se elige a quién contratar.
+    en: Recruitment is choosing whom to hire.
+- texto:
+    es: Salarios
+    en: Pay
+  porque:
+    es: En salarios se valora cuánto cobra cada puesto.
+    en: Pay is about what each job earns.
+- texto:
+    es: Prevención del acoso
+    en: Harassment prevention
+  porque:
+    es: La prevención protege frente al acoso.
+    en: Prevention protects against harassment.
+pistas:
+- es: ¿En qué momento de la vida laboral actúa?
+  en: At what point in working life does it act?
+explicacion:
+  es: El [[plan-de-igualdad|plan de igualdad]] ordena las medidas por ámbitos.
+  en: The [[plan-de-igualdad|equality plan]] arranges measures by area.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- brecha-salarial
+enunciado:
+  es: En un hospital las mujeres son el $85\ \%$ de enfermería y auxiliares, y el $15\ \%$ del equipo
+    de informática, que cobra más. ¿Qué causa de la brecha ilustra?
+  en: In a hospital women are $85\ \%$ of nursing and auxiliary staff and $15\ \%$ of the IT team, which
+    is paid more. Which cause of the gap does this illustrate?
+opciones:
+- texto:
+    es: Segregación horizontal
+    en: Horizontal segregation
+  correcta: true
+  porque:
+    es: Se concentran en ocupaciones distintas.
+    en: They are concentrated in different occupations.
+- texto:
+    es: Jornada parcial
+    en: Part-time work
+  porque:
+    es: No se habla de jornadas.
+    en: Nothing is said about hours.
+- texto:
+    es: Techo de cristal
+    en: Glass ceiling
+  porque:
+    es: Frena los ascensos, y aquí se habla de oficios.
+    en: It blocks promotion; this is about occupations.
+- texto:
+    es: Segregación vertical
+    en: Vertical segregation
+  porque:
+    es: Esa trata de los puestos altos.
+    en: That concerns high positions.
+pistas:
+- es: ¿Es una diferencia entre oficios o entre niveles?
+  en: Is it a difference between occupations or levels?
+explicacion:
+  es: 'Horizontal: sectores y puestos distintos. Vertical: pocas arriba. Ver [[brecha-salarial|brecha
+    salarial]].'
+  en: 'Horizontal: different sectors and jobs. Vertical: few at the top. See [[brecha-salarial|pay gap]].'

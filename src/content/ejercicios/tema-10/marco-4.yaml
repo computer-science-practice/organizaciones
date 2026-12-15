@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- marcos-de-responsabilidad-social
+enunciado:
+  es: '"Una guía para cualquier organización que no da ningún certificado". ¿Qué marco internacional es?'
+  en: '"Guidance for any organisation that grants no certificate". Which international framework is this?'
+opciones:
+- texto:
+    es: Objetivos de Desarrollo Sostenible
+    en: Sustainable Development Goals
+  porque:
+    es: Los ODS son 17 objetivos para 2030.
+    en: The SDGs are 17 goals for 2030.
+- texto:
+    es: Pacto Mundial
+    en: Global Compact
+  porque:
+    es: El Pacto Mundial son diez principios que las empresas se comprometen a seguir.
+    en: The Global Compact is ten principles businesses commit to follow.
+- texto:
+    es: ISO 26000
+    en: ISO 26000 standard
+  correcta: true
+  porque:
+    es: Es una guía, no una norma certificable.
+    en: It is guidance, not a certifiable standard.
+- texto:
+    es: Principios rectores
+    en: Guiding Principles
+  porque:
+    es: Los principios rectores tratan de empresas y derechos humanos.
+    en: The Guiding Principles deal with business and human rights.
+pistas:
+- es: Fíjate en los números y en a quién se dirige.
+  en: Look at the numbers and whom it addresses.
+explicacion:
+  es: Los [[marcos-de-responsabilidad-social|marcos internacionales]] dan referencias comunes sobre qué
+    es ser responsable.
+  en: '[[marcos-de-responsabilidad-social|International frameworks]] give common references on what being
+    responsible means.'

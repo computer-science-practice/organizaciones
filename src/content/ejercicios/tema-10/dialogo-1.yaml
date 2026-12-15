@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- dialogo-con-los-grupos-de-interes
+enunciado:
+  es: Un colegio envía a las familias un boletín cada trimestre. ¿Qué nivel de diálogo es?
+  en: A school sends families a newsletter every term. What level of dialogue is this?
+opciones:
+- texto:
+    es: Informar
+    en: Informing
+  correcta: true
+  porque:
+    es: Solo habla el colegio.
+    en: Only the school speaks.
+- texto:
+    es: Implicar
+    en: Involving
+  porque:
+    es: Al implicar se decide juntos.
+    en: When involving, decisions are made together.
+- texto:
+    es: Consultar
+    en: Consulting
+  porque:
+    es: Al consultar, la empresa pregunta y escucha.
+    en: When consulting, the business asks and listens.
+pistas:
+- es: ¿Quién habla y quién decide?
+  en: Who speaks and who decides?
+explicacion:
+  es: 'El [[dialogo-con-los-grupos-de-interes|diálogo]] tiene tres niveles: informar, consultar e implicar.'
+  en: '[[dialogo-con-los-grupos-de-interes|Dialogue]] has three levels: inform, consult and involve.'

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- brecha-salarial
+enunciado:
+  es: En una empresa los hombres cobran de media $20$ € por hora y las mujeres, $17$ €. ¿Cuál es la brecha
+    salarial?
+  en: In a business men earn €$20$ per hour on average and women €$17$. What is the gender pay gap?
+opciones:
+- texto:
+    es: $3{,}0$ por ciento
+    en: $3{,}0$ per cent
+  porque:
+    es: Es la diferencia en euros.
+    en: That is the difference in euros.
+- texto:
+    es: $15{,}0$ por ciento
+    en: $15{,}0$ per cent
+  correcta: true
+  porque:
+    es: (20 − 17) / 20.
+    en: (20 − 17) / 20.
+- texto:
+    es: $17{,}6$ por ciento
+    en: $17{,}6$ per cent
+  porque:
+    es: Se ha dividido entre el salario de las mujeres.
+    en: It was divided by women's pay.
+- texto:
+    es: $85{,}0$ por ciento
+    en: $85{,}0$ per cent
+  porque:
+    es: Es lo que cobran las mujeres respecto a los hombres.
+    en: That is women's pay relative to men's.
+pistas:
+- es: El porcentaje se calcula sobre el salario de los hombres.
+  en: The percentage is based on men's pay.
+explicacion:
+  es: '[[brecha-salarial|Brecha]] = (hombres − mujeres) / hombres · 100 = $15{,}0$ %.'
+  en: '[[brecha-salarial|Gap]] = (men − women) / men · 100 = $15{,}0$%.'

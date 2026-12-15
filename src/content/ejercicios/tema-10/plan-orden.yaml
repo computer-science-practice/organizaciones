@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- plan-de-igualdad
+enunciado:
+  es: Una empresa de $90$ personas copia las medidas de igualdad de otra sin mirar sus propios datos.
+    ¿Qué paso se ha saltado?
+  en: A $90$-person business copies another's equality measures without looking at its own data. Which
+    step has it skipped?
+opciones:
+- texto:
+    es: El diagnóstico
+    en: The diagnosis
+  correcta: true
+  porque:
+    es: Sin datos propios no se sabe qué hay que corregir.
+    en: Without its own data it does not know what to fix.
+- texto:
+    es: 'Ninguno: no está obligada'
+    en: 'None: it is not obliged'
+  porque:
+    es: Con 50 o más personas sí lo está.
+    en: With 50 or more people it is.
+- texto:
+    es: El seguimiento
+    en: The monitoring
+  porque:
+    es: Viene después de aplicar las medidas.
+    en: It comes after applying the measures.
+- texto:
+    es: El registro de marca
+    en: The trademark registration
+  porque:
+    es: No tiene que ver con la igualdad.
+    en: It has nothing to do with equality.
+pistas:
+- es: ¿Cuál es el primer paso?
+  en: What is the first step?
+explicacion:
+  es: El [[plan-de-igualdad|plan de igualdad]] empieza por un diagnóstico y es obligatorio desde 50 personas.
+  en: The [[plan-de-igualdad|equality plan]] starts with a diagnosis and is compulsory from 50 people.

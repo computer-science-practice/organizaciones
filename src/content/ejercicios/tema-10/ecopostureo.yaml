@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- ecoetiquetas
+enunciado:
+  es: ¿Cuáles de estos mensajes son señales de ecopostureo?
+  en: Which of these messages are signs of greenwashing?
+opciones:
+- texto:
+    es: La etiqueta ecológica europea
+    en: The EU Ecolabel
+  porque:
+    es: La da un organismo independiente.
+    en: An independent body grants it.
+- texto:
+    es: Un sello ecológico diseñado por la propia marca
+    en: An eco-seal designed by the brand itself
+  correcta: true
+  porque:
+    es: Parece independiente y no lo es.
+    en: It looks independent and is not.
+- texto:
+    es: '"Emite 4,2 kg de CO₂, dato verificado por un tercero"'
+    en: '"Emits 4,2 kg of CO₂, verified by a third party"'
+  porque:
+    es: Es una cifra concreta y comprobada.
+    en: It is a specific, checked figure.
+- texto:
+    es: '"Producto verde y natural", sin más datos'
+    en: '"Green, natural product", with no more data'
+  correcta: true
+  porque:
+    es: Palabras vagas que no se pueden comprobar.
+    en: Vague words that cannot be checked.
+pistas:
+- es: ¿Cuáles se pueden comprobar?
+  en: Which can be checked?
+explicacion:
+  es: El ecopostureo presenta como ecológico lo que no lo es, con vaguedades o sellos inventados. Ver
+    [[ecoetiquetas|ecoetiquetas]].
+  en: Greenwashing presents as green what is not, with vague words or invented seals. See [[ecoetiquetas|ecolabels]].

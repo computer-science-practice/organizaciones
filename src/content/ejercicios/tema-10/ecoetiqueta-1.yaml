@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ecoetiquetas
+enunciado:
+  es: ¿De qué tipo es la ecoetiqueta de un detergente con la etiqueta ecológica europea?
+  en: What type of ecolabel is on a detergent with the EU Ecolabel?
+opciones:
+- texto:
+    es: Tipo III
+    en: Type III
+  porque:
+    es: La de tipo III da cifras verificadas, sin valorar.
+    en: Type III gives verified figures without judging.
+- texto:
+    es: Tipo II
+    en: Type II
+  porque:
+    es: La de tipo II es una declaración del propio fabricante.
+    en: Type II is the manufacturer's own claim.
+- texto:
+    es: Tipo I
+    en: Type I
+  correcta: true
+  porque:
+    es: La concede un organismo independiente.
+    en: An independent body grants it.
+pistas:
+- es: ¿Quién habla y qué dice?
+  en: Who is speaking and what do they say?
+explicacion:
+  es: 'Las [[ecoetiquetas|ecoetiquetas]] se distinguen por quién habla: un tercero, el fabricante o el
+    fabricante con cifras verificadas.'
+  en: '[[ecoetiquetas|Ecolabels]] differ by who speaks: a third party, the manufacturer or the manufacturer
+    with verified figures.'

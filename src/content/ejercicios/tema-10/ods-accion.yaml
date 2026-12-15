@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- marcos-de-responsabilidad-social
+enunciado:
+  es: Una empresa aplica un plan para que haya las mismas oportunidades de ascenso para mujeres y hombres.
+    ¿A qué ODS contribuye más directamente?
+  en: A business applies a plan to give women and men the same promotion opportunities. Which SDG does
+    it contribute to most directly?
+opciones:
+- texto:
+    es: ODS 12, consumo responsable
+    en: SDG 12, responsible consumption
+  porque:
+    es: No trata de recursos ni de residuos.
+    en: It is not about resources or waste.
+- texto:
+    es: ODS 5, igualdad de género
+    en: SDG 5, gender equality
+  correcta: true
+  porque:
+    es: Es justo su objetivo.
+    en: That is exactly its aim.
+- texto:
+    es: ODS 1, fin de la pobreza
+    en: SDG 1, no poverty
+  porque:
+    es: La medida trata de los ascensos.
+    en: The measure is about promotion.
+- texto:
+    es: ODS 13, acción por el clima
+    en: SDG 13, climate action
+  porque:
+    es: No cambia las emisiones.
+    en: It does not change emissions.
+pistas:
+- es: Busca el objetivo que habla de lo mismo.
+  en: Look for the goal on the same subject.
+explicacion:
+  es: Cada empresa elige los ODS en los que más influye. Ver [[marcos-de-responsabilidad-social|marcos]].
+  en: Each business picks the SDGs it influences most. See [[marcos-de-responsabilidad-social|frameworks]].

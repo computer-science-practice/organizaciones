@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- marcos-de-responsabilidad-social
+enunciado:
+  es: '"Diez principios sobre derechos humanos, trabajo, medio ambiente y corrupción". ¿Qué marco internacional
+    es?'
+  en: '"Ten principles on human rights, labour, environment and corruption". Which international framework
+    is this?'
+opciones:
+- texto:
+    es: Objetivos de Desarrollo Sostenible
+    en: Sustainable Development Goals
+  porque:
+    es: Los ODS son 17 objetivos para 2030.
+    en: The SDGs are 17 goals for 2030.
+- texto:
+    es: Principios rectores
+    en: Guiding Principles
+  porque:
+    es: Los principios rectores tratan de empresas y derechos humanos.
+    en: The Guiding Principles deal with business and human rights.
+- texto:
+    es: Pacto Mundial
+    en: Global Compact
+  correcta: true
+  porque:
+    es: Es una adhesión voluntaria de empresas.
+    en: Businesses join voluntarily.
+- texto:
+    es: ISO 26000
+    en: ISO 26000 standard
+  porque:
+    es: ISO 26000 es una guía que no se certifica.
+    en: ISO 26000 is guidance that is not certified.
+pistas:
+- es: Fíjate en los números y en a quién se dirige.
+  en: Look at the numbers and whom it addresses.
+explicacion:
+  es: Los [[marcos-de-responsabilidad-social|marcos internacionales]] dan referencias comunes sobre qué
+    es ser responsable.
+  en: '[[marcos-de-responsabilidad-social|International frameworks]] give common references on what being
+    responsible means.'

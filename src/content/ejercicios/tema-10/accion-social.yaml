@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- responsabilidad-social
+enunciado:
+  es: Una empresa dona $50\,000$ € a un hospital y paga a su plantilla por debajo del convenio. ¿Qué se
+    puede decir?
+  en: A business donates €$50\,000$ to a hospital and pays its staff below the agreed minimum. What can
+    be said?
+opciones:
+- texto:
+    es: Hace acción social, pero no es responsable
+    en: It does social action but is not responsible
+  correcta: true
+  porque:
+    es: Donar no compensa tratar mal a las personas.
+    en: Donating does not make up for treating people badly.
+- texto:
+    es: No hace acción social, porque busca publicidad
+    en: It does no social action, since it seeks publicity
+  porque:
+    es: Donar es acción social, sea cual sea el motivo.
+    en: Donating is social action, whatever the motive.
+- texto:
+    es: Es responsable, porque ayuda a la sociedad
+    en: It is responsible, because it helps society
+  porque:
+    es: La responsabilidad empieza por la propia gestión.
+    en: Responsibility starts with its own management.
+- texto:
+    es: Es responsable si la donación es voluntaria
+    en: It is responsible if the donation is voluntary
+  porque:
+    es: Voluntaria o no, incumple el convenio.
+    en: Voluntary or not, it breaches the agreement.
+pistas:
+- es: Donar y gestionar bien son cosas distintas.
+  en: Donating and managing well are different things.
+explicacion:
+  es: La acción social es donar; la [[responsabilidad-social|responsabilidad social]] es cómo se gestiona
+    la empresa entera.
+  en: Social action is donating; [[responsabilidad-social|social responsibility]] is how the whole business
+    is managed.

@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- responsabilidad-social
+enunciado:
+  es: ¿A qué dimensión del triple balance pertenece rechazar un contrato conseguido con un soborno?
+  en: Which dimension of the triple bottom line does turning down a contract won through a bribe belong
+    to?
+opciones:
+- texto:
+    es: Social
+    en: Social
+  porque:
+    es: La social es cómo se trata a las personas.
+    en: The social one is how people are treated.
+- texto:
+    es: Ambiental
+    en: Environmental
+  porque:
+    es: La ambiental es qué se deja en el planeta.
+    en: The environmental one is the mark left on the planet.
+- texto:
+    es: Económica
+    en: Economic
+  correcta: true
+  porque:
+    es: No corromper es parte de ganar dinero de forma honrada.
+    en: Not bribing is part of earning money honestly.
+pistas:
+- es: ¿Trata de dinero, de personas o del planeta?
+  en: Is it about money, people or the planet?
+explicacion:
+  es: 'La [[responsabilidad-social|responsabilidad social]] se ordena en tres dimensiones: económica,
+    social y ambiental.'
+  en: '[[responsabilidad-social|Social responsibility]] has three dimensions: economic, social and environmental.'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- etica-en-las-organizaciones
+enunciado:
+  es: '"Cobro comisión por cada seguro, así que no menciono las pegas". ¿Qué barrera para actuar bien
+    aparece?'
+  en: '"I get commission per policy, so I do not mention the drawbacks". Which barrier to acting well
+    appears here?'
+opciones:
+- texto:
+    es: Silencio del grupo
+    en: Group silence
+  porque:
+    es: Todos lo ven y nadie habla.
+    en: Everyone sees it and nobody speaks.
+- texto:
+    es: Responsabilidad repartida
+    en: Diluted responsibility
+  porque:
+    es: Al repartirse el trabajo, nadie se siente responsable.
+    en: When work is divided, nobody feels responsible.
+- texto:
+    es: Obediencia
+    en: Obedience
+  porque:
+    es: Se hace porque lo manda alguien.
+    en: It is done because someone orders it.
+- texto:
+    es: Objetivos mal puestos
+    en: Badly set targets
+  correcta: true
+  porque:
+    es: Se premia vender, no informar.
+    en: Selling is rewarded, not informing.
+pistas:
+- es: ¿La excusa es el reparto, el jefe, el premio o el grupo?
+  en: Is the excuse the division of work, the boss, the reward or the group?
+explicacion:
+  es: 'El entorno influye: la [[etica-en-las-organizaciones|ética en las organizaciones]] no depende solo
+    de tener buenas personas.'
+  en: 'Surroundings matter: [[etica-en-las-organizaciones|ethics in organisations]] does not depend only
+    on having good people.'

@@ -1,0 +1,34 @@
+tipo: test
+dificultad: baja
+conceptos:
+- dialogo-con-los-grupos-de-interes
+enunciado:
+  es: Un colegio forma un comité con familias que decide el horario. ¿Qué nivel de diálogo es?
+  en: A school sets up a committee with families that decides the timetable. What level of dialogue is
+    this?
+opciones:
+- texto:
+    es: Informar
+    en: Informing
+  porque:
+    es: Al informar solo habla la empresa.
+    en: When informing, only the business speaks.
+- texto:
+    es: Consultar
+    en: Consulting
+  porque:
+    es: Al consultar, la empresa pregunta y escucha.
+    en: When consulting, the business asks and listens.
+- texto:
+    es: Implicar
+    en: Involving
+  correcta: true
+  porque:
+    es: La decisión es compartida.
+    en: The decision is shared.
+pistas:
+- es: ¿Quién habla y quién decide?
+  en: Who speaks and who decides?
+explicacion:
+  es: 'El [[dialogo-con-los-grupos-de-interes|diálogo]] tiene tres niveles: informar, consultar e implicar.'
+  en: '[[dialogo-con-los-grupos-de-interes|Dialogue]] has three levels: inform, consult and involve.'

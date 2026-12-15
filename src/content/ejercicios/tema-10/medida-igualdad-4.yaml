@@ -1,0 +1,45 @@
+tipo: test
+dificultad: baja
+conceptos:
+- plan-de-igualdad
+enunciado:
+  es: ¿A qué ámbito del plan de igualdad pertenece valorar todos los puestos con los mismos criterios?
+  en: Which area of the equality plan does assessing all jobs with the same criteria belong to?
+opciones:
+- texto:
+    es: Ascensos
+    en: Promotion
+  porque:
+    es: En los ascensos se decide quién sube.
+    en: Promotion is deciding who moves up.
+- texto:
+    es: Salarios
+    en: Pay
+  correcta: true
+  porque:
+    es: Ayuda a pagar igual por igual valor.
+    en: It helps pay equally for equal value.
+- texto:
+    es: Prevención del acoso
+    en: Harassment prevention
+  porque:
+    es: La prevención protege frente al acoso.
+    en: Prevention protects against harassment.
+- texto:
+    es: Conciliación
+    en: Work-life balance
+  porque:
+    es: La conciliación une trabajo y vida personal.
+    en: Work-life balance combines work and personal life.
+- texto:
+    es: Selección
+    en: Recruitment
+  porque:
+    es: En la selección se elige a quién contratar.
+    en: Recruitment is choosing whom to hire.
+pistas:
+- es: ¿En qué momento de la vida laboral actúa?
+  en: At what point in working life does it act?
+explicacion:
+  es: El [[plan-de-igualdad|plan de igualdad]] ordena las medidas por ámbitos.
+  en: The [[plan-de-igualdad|equality plan]] arranges measures by area.

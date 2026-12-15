@@ -1,0 +1,45 @@
+tipo: test
+dificultad: baja
+conceptos:
+- plan-de-igualdad
+enunciado:
+  es: ¿A qué ámbito del plan de igualdad pertenece horarios flexibles para toda la plantilla?
+  en: Which area of the equality plan does flexible hours for all staff belong to?
+opciones:
+- texto:
+    es: Prevención del acoso
+    en: Harassment prevention
+  porque:
+    es: La prevención protege frente al acoso.
+    en: Prevention protects against harassment.
+- texto:
+    es: Ascensos
+    en: Promotion
+  porque:
+    es: En los ascensos se decide quién sube.
+    en: Promotion is deciding who moves up.
+- texto:
+    es: Conciliación
+    en: Work-life balance
+  correcta: true
+  porque:
+    es: Facilita cuidar sin frenar la carrera.
+    en: It makes caring easier without holding back careers.
+- texto:
+    es: Selección
+    en: Recruitment
+  porque:
+    es: En la selección se elige a quién contratar.
+    en: Recruitment is choosing whom to hire.
+- texto:
+    es: Salarios
+    en: Pay
+  porque:
+    es: En salarios se valora cuánto cobra cada puesto.
+    en: Pay is about what each job earns.
+pistas:
+- es: ¿En qué momento de la vida laboral actúa?
+  en: At what point in working life does it act?
+explicacion:
+  es: El [[plan-de-igualdad|plan de igualdad]] ordena las medidas por ámbitos.
+  en: The [[plan-de-igualdad|equality plan]] arranges measures by area.

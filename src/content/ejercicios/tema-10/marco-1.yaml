@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- marcos-de-responsabilidad-social
+enunciado:
+  es: '"Diecisiete metas para 2030 dirigidas a países, empresas y ciudadanía". ¿Qué marco internacional
+    es?'
+  en: '"Seventeen goals for 2030 aimed at countries, businesses and citizens". Which international framework
+    is this?'
+opciones:
+- texto:
+    es: ISO 26000
+    en: ISO 26000 standard
+  porque:
+    es: ISO 26000 es una guía que no se certifica.
+    en: ISO 26000 is guidance that is not certified.
+- texto:
+    es: Objetivos de Desarrollo Sostenible
+    en: Sustainable Development Goals
+  correcta: true
+  porque:
+    es: Son los ODS.
+    en: Those are the SDGs.
+- texto:
+    es: Pacto Mundial
+    en: Global Compact
+  porque:
+    es: El Pacto Mundial son diez principios que las empresas se comprometen a seguir.
+    en: The Global Compact is ten principles businesses commit to follow.
+- texto:
+    es: Principios rectores
+    en: Guiding Principles
+  porque:
+    es: Los principios rectores tratan de empresas y derechos humanos.
+    en: The Guiding Principles deal with business and human rights.
+pistas:
+- es: Fíjate en los números y en a quién se dirige.
+  en: Look at the numbers and whom it addresses.
+explicacion:
+  es: Los [[marcos-de-responsabilidad-social|marcos internacionales]] dan referencias comunes sobre qué
+    es ser responsable.
+  en: '[[marcos-de-responsabilidad-social|International frameworks]] give common references on what being
+    responsible means.'

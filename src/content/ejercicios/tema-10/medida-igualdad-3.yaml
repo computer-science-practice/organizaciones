@@ -1,0 +1,45 @@
+tipo: test
+dificultad: baja
+conceptos:
+- plan-de-igualdad
+enunciado:
+  es: ¿A qué ámbito del plan de igualdad pertenece un protocolo para denunciar y tratar casos?
+  en: Which area of the equality plan does a protocol for reporting and handling cases belong to?
+opciones:
+- texto:
+    es: Selección
+    en: Recruitment
+  porque:
+    es: En la selección se elige a quién contratar.
+    en: Recruitment is choosing whom to hire.
+- texto:
+    es: Conciliación
+    en: Work-life balance
+  porque:
+    es: La conciliación une trabajo y vida personal.
+    en: Work-life balance combines work and personal life.
+- texto:
+    es: Salarios
+    en: Pay
+  porque:
+    es: En salarios se valora cuánto cobra cada puesto.
+    en: Pay is about what each job earns.
+- texto:
+    es: Prevención del acoso
+    en: Harassment prevention
+  correcta: true
+  porque:
+    es: Es obligatorio en todas las empresas.
+    en: It is compulsory in all businesses.
+- texto:
+    es: Ascensos
+    en: Promotion
+  porque:
+    es: En los ascensos se decide quién sube.
+    en: Promotion is deciding who moves up.
+pistas:
+- es: ¿En qué momento de la vida laboral actúa?
+  en: At what point in working life does it act?
+explicacion:
+  es: El [[plan-de-igualdad|plan de igualdad]] ordena las medidas por ámbitos.
+  en: The [[plan-de-igualdad|equality plan]] arranges measures by area.

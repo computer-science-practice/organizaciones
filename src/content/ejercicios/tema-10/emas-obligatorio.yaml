@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- gestion-ambiental
+enunciado:
+  es: ¿Verdadero o falso? Todas las empresas de la Unión Europea tienen que pasar una auditoría EMAS.
+  en: True or false? Every business in the European Union must pass an EMAS audit.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: ¿Es una ley para todos o un sello al que se apunta quien quiere?
+  en: Is it a law for all or a scheme you join if you want?
+explicacion:
+  es: Falso. EMAS e ISO 14001 son voluntarios. Ver [[gestion-ambiental|gestión ambiental]].
+  en: False. EMAS and ISO 14001 are voluntary. See [[gestion-ambiental|environmental management]].

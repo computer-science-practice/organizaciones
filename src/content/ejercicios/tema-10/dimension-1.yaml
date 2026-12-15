@@ -1,0 +1,34 @@
+tipo: test
+dificultad: baja
+conceptos:
+- responsabilidad-social
+enunciado:
+  es: ¿A qué dimensión del triple balance pertenece pagar a tiempo a los proveedores?
+  en: Which dimension of the triple bottom line does paying suppliers on time belong to?
+opciones:
+- texto:
+    es: Económica
+    en: Economic
+  correcta: true
+  porque:
+    es: Es una gestión honrada del dinero.
+    en: It is honest handling of money.
+- texto:
+    es: Ambiental
+    en: Environmental
+  porque:
+    es: La ambiental es qué se deja en el planeta.
+    en: The environmental one is the mark left on the planet.
+- texto:
+    es: Social
+    en: Social
+  porque:
+    es: La social es cómo se trata a las personas.
+    en: The social one is how people are treated.
+pistas:
+- es: ¿Trata de dinero, de personas o del planeta?
+  en: Is it about money, people or the planet?
+explicacion:
+  es: 'La [[responsabilidad-social|responsabilidad social]] se ordena en tres dimensiones: económica,
+    social y ambiental.'
+  en: '[[responsabilidad-social|Social responsibility]] has three dimensions: economic, social and environmental.'

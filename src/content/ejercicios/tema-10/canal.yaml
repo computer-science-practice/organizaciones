@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- codigo-etico
+enunciado:
+  es: ¿Desde qué tamaño están obligadas las empresas en España a tener un canal de denuncias?
+  en: From what size must businesses in Spain have a whistleblowing channel?
+opciones:
+- texto:
+    es: $10$ personas
+    en: $10$ people
+  porque:
+    es: Es el límite de la microempresa.
+    en: That is the micro-enterprise limit.
+- texto:
+    es: $50$ personas
+    en: $50$ people
+  correcta: true
+  porque:
+    es: Igual que el plan de igualdad.
+    en: The same as the equality plan.
+- texto:
+    es: $250$ personas
+    en: $250$ people
+  porque:
+    es: Es el límite de la mediana empresa.
+    en: That is the medium-sized limit.
+- texto:
+    es: $500$ personas
+    en: $500$ people
+  porque:
+    es: La obligación empieza mucho antes.
+    en: The obligation starts much earlier.
+pistas:
+- es: Coincide con otra obligación de este tema.
+  en: It matches another obligation in this topic.
+explicacion:
+  es: El canal, que protege a quien avisa, es obligatorio desde 50 personas. Ver [[codigo-etico|código
+    ético]].
+  en: The channel, which protects whoever reports, is compulsory from 50 people. See [[codigo-etico|code
+    of ethics]].

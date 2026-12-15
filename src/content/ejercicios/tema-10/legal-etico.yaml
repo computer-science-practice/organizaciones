@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- etica-en-las-organizaciones
+enunciado:
+  es: ¿Verdadero o falso? Si una decisión es legal, también es ética.
+  en: True or false? If a decision is legal, it is also ethical.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Piensa en algo permitido que te parezca injusto.
+  en: Think of something allowed that seems unfair to you.
+explicacion:
+  es: Falso. La ley es el mínimo obligatorio; la [[etica-en-las-organizaciones|ética]] pregunta además
+    si es justo.
+  en: False. The law is the compulsory minimum; [[etica-en-las-organizaciones|ethics]] also asks whether
+    it is fair.

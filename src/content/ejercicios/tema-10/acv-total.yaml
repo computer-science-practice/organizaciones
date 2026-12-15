@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- analisis-del-ciclo-de-vida
+enunciado:
+  es: Fabricar una nevera emite $300$ kg de CO₂; transportarla, $20$ kg; usarla, $60$ kg al año; y reciclarla,
+    $15$ kg. ¿Cuánto emite en toda su vida si dura $10$ años, en kilos?
+  en: Making a fridge emits $300$ kg of CO₂; transporting it, $20$ kg; using it, $60$ kg a year; and recycling
+    it, $15$ kg. How much does it emit over its life if it lasts $10$ years, in kilos?
+opciones:
+- texto:
+    es: $395$ kilos
+    en: $395$ kilos
+  porque:
+    es: El uso se cuenta cada año.
+    en: Use counts every year.
+- texto:
+    es: $600$ kilos
+    en: $600$ kilos
+  porque:
+    es: Es solo el uso.
+    en: That is only use.
+- texto:
+    es: $920$ kilos
+    en: $920$ kilos
+  porque:
+    es: Falta el reciclaje.
+    en: Recycling is missing.
+- texto:
+    es: $935$ kilos
+    en: $935$ kilos
+  correcta: true
+  porque:
+    es: 300 + 20 + 600 + 15.
+    en: 300 + 20 + 600 + 15.
+pistas:
+- es: Solo una etapa se repite cada año.
+  en: Only one stage repeats every year.
+explicacion:
+  es: El [[analisis-del-ciclo-de-vida|análisis del ciclo de vida]] suma todas las etapas, de la cuna a
+    la tumba.
+  en: A [[analisis-del-ciclo-de-vida|life cycle assessment]] adds up every stage, from cradle to grave.

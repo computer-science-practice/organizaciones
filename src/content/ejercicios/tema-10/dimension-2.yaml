@@ -1,0 +1,34 @@
+tipo: test
+dificultad: baja
+conceptos:
+- responsabilidad-social
+enunciado:
+  es: ¿A qué dimensión del triple balance pertenece adaptar la web a personas ciegas?
+  en: Which dimension of the triple bottom line does adapting the website for blind people belong to?
+opciones:
+- texto:
+    es: Económica
+    en: Economic
+  porque:
+    es: La económica es crear valor de forma honrada.
+    en: The economic one is creating value honestly.
+- texto:
+    es: Social
+    en: Social
+  correcta: true
+  porque:
+    es: La accesibilidad trata de las personas.
+    en: Accessibility is about people.
+- texto:
+    es: Ambiental
+    en: Environmental
+  porque:
+    es: La ambiental es qué se deja en el planeta.
+    en: The environmental one is the mark left on the planet.
+pistas:
+- es: ¿Trata de dinero, de personas o del planeta?
+  en: Is it about money, people or the planet?
+explicacion:
+  es: 'La [[responsabilidad-social|responsabilidad social]] se ordena en tres dimensiones: económica,
+    social y ambiental.'
+  en: '[[responsabilidad-social|Social responsibility]] has three dimensions: economic, social and environmental.'

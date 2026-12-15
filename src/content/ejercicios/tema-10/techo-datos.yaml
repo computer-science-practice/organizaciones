@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- techo-de-cristal
+enunciado:
+  es: ¿Qué datos apuntan a un techo de cristal?
+  en: Which data point to a glass ceiling?
+opciones:
+- texto:
+    es: Plantilla, 40 % de mujeres; mandos, 45 %; dirección, 55 %
+    en: Staff, 40% women; middle managers, 45%; top, 55%
+  porque:
+    es: La proporción sube.
+    en: The proportion rises.
+- texto:
+    es: Plantilla, 20 % de mujeres; mandos, 21 %; dirección, 20 %
+    en: Staff, 20% women; middle managers, 21%; top, 20%
+  porque:
+    es: Hay pocas, pero no se frenan al ascender.
+    en: There are few, but they are not held back.
+- texto:
+    es: Plantilla, 50 % de mujeres; mandos, 35 %; dirección, 10 %
+    en: Staff, 50% women; middle managers, 35%; top, 10%
+  correcta: true
+  porque:
+    es: El porcentaje cae al subir.
+    en: The percentage falls going up.
+- texto:
+    es: Plantilla, 50 % de mujeres; mandos, 52 %; dirección, 49 %
+    en: Staff, 50% women; middle managers, 52%; top, 49%
+  porque:
+    es: La proporción se mantiene.
+    en: The proportion holds.
+pistas:
+- es: Compara el porcentaje de cada nivel.
+  en: Compare the percentage at each level.
+explicacion:
+  es: El [[techo-de-cristal|techo de cristal]] no se ve, pero se mide comparando niveles.
+  en: The [[techo-de-cristal|glass ceiling]] is invisible but can be measured by comparing levels.

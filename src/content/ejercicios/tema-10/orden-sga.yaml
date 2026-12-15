@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- gestion-ambiental
+enunciado:
+  es: Un hotel ya ha fijado objetivos, ha formado al personal y ha instalado grifos de bajo consumo. ¿Qué
+    toca ahora en el ciclo de gestión ambiental?
+  en: A hotel has set targets, trained staff and installed low-flow taps. What comes next in the environmental
+    management cycle?
+opciones:
+- texto:
+    es: 'Actuar: cambiar los objetivos sin medir'
+    en: 'Act: change the targets without measuring'
+  porque:
+    es: Antes de corregir hay que medir.
+    en: You must measure before correcting.
+- texto:
+    es: 'Comprobar: medir cuánta agua se ahorra'
+    en: 'Check: measure how much water is saved'
+  correcta: true
+  porque:
+    es: Después de hacer se comprueba.
+    en: After doing comes checking.
+- texto:
+    es: 'Planificar: fijar los objetivos de ahorro'
+    en: 'Plan: set the saving targets'
+  porque:
+    es: Ya lo ha hecho.
+    en: It has already done that.
+- texto:
+    es: 'Hacer: formar al personal en el ahorro'
+    en: 'Do: train staff to save'
+  porque:
+    es: También está hecho.
+    en: That is done too.
+pistas:
+- es: El ciclo es planificar, hacer, comprobar y actuar.
+  en: The cycle is plan, do, check and act.
+explicacion:
+  es: El [[gestion-ambiental|sistema de gestión ambiental]] repite un ciclo de cuatro pasos.
+  en: An [[gestion-ambiental|environmental management system]] repeats a four-step cycle.

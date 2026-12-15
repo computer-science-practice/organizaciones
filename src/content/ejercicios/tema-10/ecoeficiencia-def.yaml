@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ecoeficiencia
+enunciado:
+  es: ¿Qué empresa es más ecoeficiente que el año pasado?
+  en: Which business is more eco-efficient than last year?
+opciones:
+- texto:
+    es: La que hace la mitad de sillas con la mitad de madera
+    en: One making half the chairs with half the wood
+  porque:
+    es: Cada silla gasta lo mismo que antes.
+    en: Each chair uses the same as before.
+- texto:
+    es: La que planta un árbol por cada silla que vende
+    en: One planting a tree for every chair it sells
+  porque:
+    es: 'Es una compensación: cada silla gasta igual.'
+    en: 'That is an offset: each chair uses the same.'
+- texto:
+    es: La que hace las mismas sillas con un 20 % menos de madera
+    en: One making the same chairs with 20% less wood
+  correcta: true
+  porque:
+    es: Lo mismo con menos recursos.
+    en: The same with fewer resources.
+- texto:
+    es: La que hace el doble de sillas con el triple de madera
+    en: One making twice the chairs with three times the wood
+  porque:
+    es: Cada silla gasta más.
+    en: Each chair uses more.
+pistas:
+- es: Calcula la madera por silla.
+  en: Work out the wood per chair.
+explicacion:
+  es: La [[ecoeficiencia|ecoeficiencia]] es producir lo mismo o más con menos recursos y contaminación,
+    no producir menos.
+  en: '[[ecoeficiencia|Eco-efficiency]] is producing the same or more with fewer resources and less pollution,
+    not producing less.'

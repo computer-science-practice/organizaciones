@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- analisis-del-ciclo-de-vida
+enunciado:
+  es: Fabricar la bombilla X emite $2$ kg de CO₂ y usarla, $9$ kg al año. Fabricar la Y emite $20$ kg
+    y usarla, $3$ kg al año. ¿A partir de cuántos años de uso emite menos la Y?
+  en: Making bulb X emits $2$ kg of CO₂ and using it, $9$ kg a year. Making bulb Y emits $20$ kg and using
+    it, $3$ kg a year. After how many years of use does Y emit less?
+opciones:
+- texto:
+    es: $2{,}00$ años
+    en: $2{,}00$ years
+  porque:
+    es: A los dos años, X lleva 20 kg e Y, 26.
+    en: After two years X is at 20 kg and Y at 26.
+- texto:
+    es: $3{,}00$ años
+    en: $3{,}00$ years
+  correcta: true
+  porque:
+    es: Se igualan cuando 2 + 9t = 20 + 3t.
+    en: They are equal when 2 + 9t = 20 + 3t.
+- texto:
+    es: $6{,}00$ años
+    en: $6{,}00$ years
+  porque:
+    es: Es la diferencia de emisiones de cada año.
+    en: That is the yearly difference in emissions.
+- texto:
+    es: $18{,}00$ años
+    en: $18{,}00$ years
+  porque:
+    es: Es la diferencia de fabricación.
+    en: That is the manufacturing difference.
+pistas:
+- es: Iguala las emisiones totales de las dos.
+  en: Set the total emissions equal.
+explicacion:
+  es: 'Y parte con 18 kg más y ahorra 6 al año: 18 / 6 = 3 años. Ver [[analisis-del-ciclo-de-vida|ciclo
+    de vida]].'
+  en: 'Y starts 18 kg higher and saves 6 a year: 18 / 6 = 3 years. See [[analisis-del-ciclo-de-vida|life
+    cycle]].'

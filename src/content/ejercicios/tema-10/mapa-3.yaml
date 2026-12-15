@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- dialogo-con-los-grupos-de-interes
+enunciado:
+  es: Una empresa va a abrir una cantera. Según el mapa de poder e interés, ¿qué conviene hacer con un
+    ministerio que podría parar la obra, pero apenas la conoce?
+  en: A business is opening a quarry. According to the power and interest map, what should be done with
+    a ministry that could stop the work but hardly knows about it?
+opciones:
+- texto:
+    es: Seguir de lejos
+    en: Monitor
+  porque:
+    es: Es para quien tiene poco poder y poco interés.
+    en: That is for low power and low interest.
+- texto:
+    es: Mantener satisfecho
+    en: Keep satisfied
+  correcta: true
+  porque:
+    es: Mucho poder y poco interés.
+    en: High power and low interest.
+- texto:
+    es: Mantener informado
+    en: Keep informed
+  porque:
+    es: Es para quien tiene poco poder y mucho interés.
+    en: That is for low power and high interest.
+- texto:
+    es: Implicar de cerca
+    en: Involve closely
+  porque:
+    es: Es para quien tiene mucho poder y mucho interés.
+    en: That is for high power and high interest.
+pistas:
+- es: 'Responde a dos preguntas: ¿cuánto puede decidir? ¿cuánto le importa?'
+  en: 'Answer two questions: how much can it decide? how much does it care?'
+explicacion:
+  es: El mapa cruza poder e interés, pero la responsabilidad obliga a mirar también a quién le afecta.
+    Ver [[dialogo-con-los-grupos-de-interes|diálogo]].
+  en: The map crosses power and interest, but responsibility also means looking at who is affected. See
+    [[dialogo-con-los-grupos-de-interes|dialogue]].

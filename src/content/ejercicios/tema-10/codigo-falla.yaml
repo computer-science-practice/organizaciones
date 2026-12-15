@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- codigo-etico
+enunciado:
+  es: Una empresa tiene un código ético impecable colgado en la web. Su director acepta regalos que el
+    código prohíbe y no pasa nada. ¿Qué falla?
+  en: A business has a flawless code of ethics on its website. Its director accepts gifts the code forbids
+    and nothing happens. What is failing?
+opciones:
+- texto:
+    es: El tamaño de la empresa, que es pequeña
+    en: The size of the business, which is small
+  porque:
+    es: No se dice, y el ejemplo importa en cualquier tamaño.
+    en: We are not told, and example matters at any size.
+- texto:
+    es: El ejemplo de la dirección y las consecuencias
+    en: Management's example and the consequences
+  correcta: true
+  porque:
+    es: Sin ellos el documento no sirve.
+    en: Without them the document is useless.
+- texto:
+    es: La publicación, porque debería ser secreto
+    en: Its publication, since it should be secret
+  porque:
+    es: 'Publicarlo es bueno: compromete.'
+    en: 'Publishing it is good: it creates commitment.'
+- texto:
+    es: El código, que debería permitir los regalos
+    en: The code, which should allow gifts
+  porque:
+    es: El problema no es lo que dice, sino que no se cumple.
+    en: The problem is not what it says but that it is ignored.
+pistas:
+- es: ¿Qué pensará la plantilla?
+  en: What will the staff think?
+explicacion:
+  es: Un [[codigo-etico|código ético]] necesita ejemplo, formación, un canal de denuncias y consecuencias
+    iguales para todos.
+  en: A [[codigo-etico|code of ethics]] needs example, training, a whistleblowing channel and equal consequences
+    for all.

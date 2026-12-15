@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ecoetiquetas
+enunciado:
+  es: ¿De qué tipo es la ecoetiqueta de una botella que dice "tapón con 30 % de plástico reciclado"?
+  en: What type of ecolabel is on a bottle saying "cap with 30% recycled plastic"?
+opciones:
+- texto:
+    es: Tipo II
+    en: Type II
+  correcta: true
+  porque:
+    es: Lo dice el fabricante sobre una característica.
+    en: The manufacturer claims one feature.
+- texto:
+    es: Tipo III
+    en: Type III
+  porque:
+    es: La de tipo III da cifras verificadas, sin valorar.
+    en: Type III gives verified figures without judging.
+- texto:
+    es: Tipo I
+    en: Type I
+  porque:
+    es: La de tipo I la da un organismo independiente.
+    en: Type I is granted by an independent body.
+pistas:
+- es: ¿Quién habla y qué dice?
+  en: Who is speaking and what do they say?
+explicacion:
+  es: 'Las [[ecoetiquetas|ecoetiquetas]] se distinguen por quién habla: un tercero, el fabricante o el
+    fabricante con cifras verificadas.'
+  en: '[[ecoetiquetas|Ecolabels]] differ by who speaks: a third party, the manufacturer or the manufacturer
+    with verified figures.'

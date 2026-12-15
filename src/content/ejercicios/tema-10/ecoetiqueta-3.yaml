@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ecoetiquetas
+enunciado:
+  es: ¿De qué tipo es la ecoetiqueta de un aislante con una ficha verificada de kilos de CO₂ por metro?
+  en: What type of ecolabel is on insulation with a verified sheet of CO₂ per metre?
+opciones:
+- texto:
+    es: Tipo III
+    en: Type III
+  correcta: true
+  porque:
+    es: Da datos comprobados, sin decir si son buenos.
+    en: It gives checked data without saying whether it is good.
+- texto:
+    es: Tipo I
+    en: Type I
+  porque:
+    es: La de tipo I la da un organismo independiente.
+    en: Type I is granted by an independent body.
+- texto:
+    es: Tipo II
+    en: Type II
+  porque:
+    es: La de tipo II es una declaración del propio fabricante.
+    en: Type II is the manufacturer's own claim.
+pistas:
+- es: ¿Quién habla y qué dice?
+  en: Who is speaking and what do they say?
+explicacion:
+  es: 'Las [[ecoetiquetas|ecoetiquetas]] se distinguen por quién habla: un tercero, el fabricante o el
+    fabricante con cifras verificadas.'
+  en: '[[ecoetiquetas|Ecolabels]] differ by who speaks: a third party, the manufacturer or the manufacturer
+    with verified figures.'

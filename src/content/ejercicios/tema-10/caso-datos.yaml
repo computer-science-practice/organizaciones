@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- etica-en-las-organizaciones
+enunciado:
+  es: Un gimnasio descubre que puede subir la cuota solo a quien, por su historial, casi nunca se queja.
+    Es legal. ¿Qué pregunta del método revela mejor el problema?
+  en: A gym discovers it can raise the fee only for members who, from their history, hardly ever complain.
+    It is legal. Which question in the method best reveals the problem?
+opciones:
+- texto:
+    es: ¿Cuáles son los hechos y las opciones?
+    en: What are the facts and the options?
+  porque:
+    es: Es el punto de partida, no el juicio.
+    en: That is the starting point, not the judgement.
+- texto:
+    es: ¿Es legal y respeta las normas vigentes?
+    en: Is it legal and compliant with current rules?
+  porque:
+    es: 'El enunciado dice que es legal: no detecta el problema.'
+    en: 'We are told it is legal: this does not detect the problem.'
+- texto:
+    es: ¿Podría explicarlo en público sin avergonzarme?
+    en: Could I explain it in public without embarrassment?
+  correcta: true
+  porque:
+    es: Decir "cobramos más a quien no protesta" sería insostenible.
+    en: Saying "we charge more to those who do not protest" would be untenable.
+- texto:
+    es: ¿Cuánto dinero ganaría la empresa con ello?
+    en: How much money would the business gain?
+  porque:
+    es: No es una de las cinco preguntas.
+    en: It is not one of the five questions.
+pistas:
+- es: Imagina el titular en un periódico.
+  en: Imagine the newspaper headline.
+explicacion:
+  es: Las dos últimas preguntas del método, ponerse en el lugar del perjudicado y explicarlo en público,
+    descubren lo injusto aunque sea legal. Ver [[etica-en-las-organizaciones|ética]].
+  en: The method's last two questions, taking the place of the person harmed and explaining it in public,
+    reveal unfairness even when legal. See [[etica-en-las-organizaciones|ethics]].
