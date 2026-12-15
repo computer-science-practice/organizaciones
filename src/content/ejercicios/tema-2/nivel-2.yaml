@@ -1,0 +1,34 @@
+tipo: test
+dificultad: media
+conceptos:
+- estrategia
+enunciado:
+  es: '"La división de balnearios decide competir con precios bajos". ¿De qué nivel de la estrategia es
+    esta decisión?'
+  en: '"The spa division decides to compete on low prices". At which level of strategy is this decision?'
+opciones:
+- texto:
+    es: Corporativo
+    en: Corporate
+  porque:
+    es: El nivel corporativo decide en qué negocios estar.
+    en: The corporate level decides which businesses to be in.
+- texto:
+    es: De negocio
+    en: Business
+  correcta: true
+  porque:
+    es: Decide cómo compite en ese negocio.
+    en: It decides how to compete in that business.
+- texto:
+    es: Funcional
+    en: Functional
+  porque:
+    es: El nivel funcional decide qué aporta cada área.
+    en: The functional level decides what each area contributes.
+pistas:
+- es: ¿Se decide en qué negocios estar, cómo competir en uno o qué hace un área?
+  en: Is it about which businesses to be in, how to compete in one, or what an area does?
+explicacion:
+  es: 'La [[estrategia|estrategia]] se decide en tres niveles: corporativo, de negocio y funcional.'
+  en: '[[estrategia|Strategy]] is decided at three levels: corporate, business and functional.'

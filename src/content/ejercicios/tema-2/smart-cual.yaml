@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- objetivos-empresariales
+enunciado:
+  es: ¿Cuál de estos objetivos es SMART?
+  en: Which of these objectives is SMART?
+opciones:
+- texto:
+    es: Mejorar mucho la calidad de los envíos en los próximos meses
+    en: Greatly improve delivery quality in the coming months
+  porque:
+    es: '"Mucho" no se puede medir.'
+    en: '"Greatly" cannot be measured.'
+- texto:
+    es: Bajar las devoluciones del 8 % al 5 % antes de diciembre
+    en: Cut returns from 8% to 5% before December
+  correcta: true
+  porque:
+    es: Es específico, se puede medir y tiene fecha.
+    en: It is specific, measurable and has a date.
+- texto:
+    es: Reducir las devoluciones al 5 % cuando sea posible
+    en: Cut returns to 5% whenever possible
+  porque:
+    es: Se puede medir, pero le falta la fecha.
+    en: It is measurable but has no date.
+- texto:
+    es: Que los clientes estén más contentos con nosotros que nunca
+    en: Have customers happier with us than ever
+  porque:
+    es: No dice cómo se mide ni para cuándo.
+    en: It does not say how to measure it or by when.
+pistas:
+- es: Busca una cifra y una fecha.
+  en: Look for a figure and a date.
+explicacion:
+  es: Un [[objetivos-empresariales|objetivo]] SMART es específico, medible, alcanzable, relevante y con
+    fecha.
+  en: A SMART [[objetivos-empresariales|objective]] is specific, measurable, achievable, relevant and
+    time-bound.

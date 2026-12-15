@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- analisis-dafo
+enunciado:
+  es: Tras su DAFO, una panadería decide subir el sueldo a su mejor panadero para que no se marche. ¿Qué
+    línea de acción es?
+  en: After its SWOT analysis, a bakery decides on raising the pay of its best baker so they do not leave.
+    Which line of action is this?
+opciones:
+- texto:
+    es: Corregir una debilidad
+    en: Correcting a weakness
+  porque:
+    es: Corregir actúa sobre un problema propio.
+    en: Correcting acts on a problem of its own.
+- texto:
+    es: Explotar una oportunidad
+    en: Exploiting an opportunity
+  porque:
+    es: Explotar aprovecha algo favorable del entorno.
+    en: Exploiting takes advantage of something favourable outside.
+- texto:
+    es: Afrontar una amenaza
+    en: Facing a threat
+  porque:
+    es: Afrontar responde a un peligro del entorno.
+    en: Facing responds to a danger in the environment.
+- texto:
+    es: Mantener una fortaleza
+    en: Keeping a strength
+  correcta: true
+  porque:
+    es: Cuida un recurso propio que ya es bueno.
+    en: It looks after a resource that is already good.
+pistas:
+- es: Identifica primero de qué casilla del DAFO parte la medida.
+  en: First identify which SWOT box the measure starts from.
+explicacion:
+  es: 'Las líneas CAME salen del [[analisis-dafo|DAFO]]: corregir, afrontar, mantener y explotar.'
+  en: 'The CAME lines come from the [[analisis-dafo|SWOT]] analysis: correct, face, keep and exploit.'

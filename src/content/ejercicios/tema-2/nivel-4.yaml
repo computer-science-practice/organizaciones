@@ -1,0 +1,34 @@
+tipo: test
+dificultad: media
+conceptos:
+- estrategia
+enunciado:
+  es: '"El grupo reparte su inversión entre hoteles y balnearios". ¿De qué nivel de la estrategia es esta
+    decisión?'
+  en: '"The group splits its investment between hotels and spas". At which level of strategy is this decision?'
+opciones:
+- texto:
+    es: Corporativo
+    en: Corporate
+  correcta: true
+  porque:
+    es: Reparte los recursos entre negocios.
+    en: It allocates resources between businesses.
+- texto:
+    es: Funcional
+    en: Functional
+  porque:
+    es: El nivel funcional decide qué aporta cada área.
+    en: The functional level decides what each area contributes.
+- texto:
+    es: De negocio
+    en: Business
+  porque:
+    es: El nivel de negocio decide cómo competir en uno concreto.
+    en: The business level decides how to compete in a given one.
+pistas:
+- es: ¿Se decide en qué negocios estar, cómo competir en uno o qué hace un área?
+  en: Is it about which businesses to be in, how to compete in one, or what an area does?
+explicacion:
+  es: 'La [[estrategia|estrategia]] se decide en tres niveles: corporativo, de negocio y funcional.'
+  en: '[[estrategia|Strategy]] is decided at three levels: corporate, business and functional.'

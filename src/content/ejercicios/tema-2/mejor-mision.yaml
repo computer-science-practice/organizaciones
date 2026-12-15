@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- mision-vision-y-valores
+enunciado:
+  es: ¿Cuál es la mejor misión para una lavandería de barrio?
+  en: Which is the best mission for a neighbourhood laundry?
+opciones:
+- texto:
+    es: Ser los mejores del mundo en todo lo que hagamos siempre
+    en: To be the best in the world at everything we ever do
+  porque:
+    es: 'No dice nada: valdría para cualquier empresa.'
+    en: 'It says nothing: it would fit any business.'
+- texto:
+    es: Tener diez locales en la ciudad antes de que acabe la década
+    en: To have ten shops in the city before the decade ends
+  porque:
+    es: Eso es un objetivo a largo plazo.
+    en: That is a long-term objective.
+- texto:
+    es: Lavar y planchar en el día la ropa de quien no tiene tiempo
+    en: To wash and iron clothes the same day for people short of time
+  correcta: true
+  porque:
+    es: 'Es concreta: qué hace, cómo y para quién.'
+    en: 'It is concrete: what it does, how and for whom.'
+- texto:
+    es: Honradez, limpieza y respeto por la ropa de cada cliente
+    en: Honesty, cleanliness and respect for each customer's clothes
+  porque:
+    es: Son valores.
+    en: Those are values.
+pistas:
+- es: Una buena misión descarta cosas. ¿Cuál lo hace?
+  en: A good mission rules things out. Which one does?
+explicacion:
+  es: 'Una buena [[mision-vision-y-valores|misión]] es concreta: dice qué hace, para quién y de qué forma.'
+  en: 'A good [[mision-vision-y-valores|mission]] is concrete: it says what it does, for whom and how.'

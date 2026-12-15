@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estrategias-de-crecimiento
+enunciado:
+  es: Una empresa de yogures lanza un queso fresco para sus clientes de siempre. ¿Qué dirección de crecimiento
+    es?
+  en: A yoghurt company launches a fresh cheese for its existing customers. Which growth direction is
+    this?
+opciones:
+- texto:
+    es: Diversificación
+    en: Diversification
+  porque:
+    es: La diversificación ofrece algo nuevo a clientes nuevos.
+    en: Diversification offers something new to new customers.
+- texto:
+    es: Desarrollo de productos
+    en: Product development
+  correcta: true
+  porque:
+    es: Producto nuevo, mismos clientes.
+    en: New product, same customers.
+- texto:
+    es: Penetración de mercado
+    en: Market penetration
+  porque:
+    es: La penetración vende más de lo mismo a los mismos clientes.
+    en: Penetration sells more of the same to the same customers.
+- texto:
+    es: Desarrollo de mercados
+    en: Market development
+  porque:
+    es: El desarrollo de mercados lleva lo mismo a clientes nuevos.
+    en: Market development takes the same product to new customers.
+pistas:
+- es: 'Haz dos preguntas: ¿es nuevo el producto?, ¿son nuevos los clientes?'
+  en: 'Ask two questions: is the product new? are the customers new?'
+explicacion:
+  es: La matriz de Ansoff ordena las [[estrategias-de-crecimiento|estrategias de crecimiento]] según si
+    el producto y el mercado son actuales o nuevos.
+  en: Ansoff's matrix arranges [[estrategias-de-crecimiento|growth strategies]] by whether the product
+    and the market are existing or new.

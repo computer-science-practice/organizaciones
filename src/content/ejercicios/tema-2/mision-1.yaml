@@ -1,0 +1,44 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mision-vision-y-valores
+- objetivos-empresariales
+enunciado:
+  es: 'Una organización que reparte comida declara: "Llevamos comida casera a personas mayores que viven
+    solas". ¿Qué es?'
+  en: 'A food delivery organisation states: "We bring home-cooked food to older people who live alone".
+    What is this?'
+opciones:
+- texto:
+    es: Valores
+    en: Values
+  porque:
+    es: Los valores son principios de comportamiento.
+    en: Values are principles of behaviour.
+- texto:
+    es: Misión
+    en: Mission
+  correcta: true
+  porque:
+    es: Dice qué hace hoy y para quién.
+    en: It says what it does today and for whom.
+- texto:
+    es: Objetivo operativo
+    en: Operational objective
+  porque:
+    es: Un objetivo operativo es un resultado concreto a corto plazo.
+    en: An operational objective is a concrete short-term result.
+- texto:
+    es: Visión
+    en: Vision
+  porque:
+    es: La visión describe el futuro al que quiere llegar.
+    en: The vision describes the future it wants to reach.
+pistas:
+- es: ¿Habla de lo que hace, de lo que sueña, de cómo se comporta o de una tarea próxima?
+  en: Is it about what it does, what it dreams of, how it behaves or an upcoming task?
+explicacion:
+  es: La [[mision-vision-y-valores|misión]] es el presente; la visión, el futuro deseado; los valores,
+    los principios.
+  en: The [[mision-vision-y-valores|mission]] is the present; the vision, the desired future; the values,
+    the principles.

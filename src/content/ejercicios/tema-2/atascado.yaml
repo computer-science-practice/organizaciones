@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- estrategias-competitivas
+enunciado:
+  es: Una cadena de cafeterías no es ni la más barata ni destaca por su calidad, su servicio o su público.
+    ¿Qué diagnóstico encaja?
+  en: A chain of cafés is neither the cheapest nor stands out for quality, service or audience. Which
+    diagnosis fits?
+opciones:
+- texto:
+    es: Está atascada en el medio
+    en: It is stuck in the middle
+  correcta: true
+  porque:
+    es: No da ningún motivo claro para elegirla.
+    en: It gives no clear reason to be chosen.
+- texto:
+    es: Sigue una estrategia de enfoque
+    en: It follows a focus strategy
+  porque:
+    es: No se concentra en ningún segmento.
+    en: It does not concentrate on any segment.
+- texto:
+    es: Sigue una estrategia de diferenciación
+    en: It follows a differentiation strategy
+  porque:
+    es: No destaca en nada que el cliente valore.
+    en: It does not stand out in anything customers value.
+- texto:
+    es: Es líder en costes
+    en: It is the cost leader
+  porque:
+    es: Hay otras más baratas.
+    en: Others are cheaper.
+pistas:
+- es: ¿Por qué la elegiría alguien?
+  en: Why would anyone choose it?
+explicacion:
+  es: Quien no elige ninguna de las [[estrategias-competitivas|estrategias competitivas]] suele quedarse
+    atascado en el medio.
+  en: Those who choose none of the [[estrategias-competitivas|competitive strategies]] tend to get stuck
+    in the middle.

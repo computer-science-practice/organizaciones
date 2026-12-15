@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estrategias-de-crecimiento
+enunciado:
+  es: Una cadena de gimnasios compra una cadena de gimnasios de otro país para ofrecer allí el mismo servicio.
+    ¿Cómo crece?
+  en: A gym chain buys a gym chain in another country to offer the same service there. How does it grow?
+opciones:
+- texto:
+    es: Desarrollo de mercados, con crecimiento interno
+    en: Market development, through internal growth
+  porque:
+    es: Lo hace comprando otra empresa, no con medios propios.
+    en: It does so by buying another business, not with its own means.
+- texto:
+    es: Desarrollo de mercados, con crecimiento externo
+    en: Market development, through external growth
+  correcta: true
+  porque:
+    es: Mismo servicio, clientes nuevos y comprando otra empresa.
+    en: Same service, new customers, by buying another business.
+- texto:
+    es: Penetración de mercado, con crecimiento externo
+    en: Market penetration, through external growth
+  porque:
+    es: Los clientes sí son nuevos.
+    en: The customers are new.
+- texto:
+    es: Diversificación, con crecimiento externo
+    en: Diversification, through external growth
+  porque:
+    es: El servicio no es nuevo para ella.
+    en: The service is not new to it.
+pistas:
+- es: 'Son dos preguntas distintas: hacia dónde crece y con qué medios.'
+  en: 'There are two separate questions: where it grows and by what means.'
+explicacion:
+  es: La dirección la da la matriz de Ansoff; la manera, el crecimiento interno o externo. Ver [[estrategias-de-crecimiento|estrategias
+    de crecimiento]].
+  en: Ansoff's matrix gives the direction; internal or external growth, the means. See [[estrategias-de-crecimiento|growth
+    strategies]].

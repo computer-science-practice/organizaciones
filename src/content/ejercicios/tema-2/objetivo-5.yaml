@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- objetivos-empresariales
+enunciado:
+  es: '¿De qué nivel es este objetivo: que el área de personas forme a toda la plantilla este año?'
+  en: 'What level is this objective: the people area training the whole staff this year?'
+opciones:
+- texto:
+    es: Operativo
+    en: Operational
+  porque:
+    es: Un objetivo operativo es de un equipo o persona y a corto plazo.
+    en: An operational objective concerns a team or person in the short term.
+- texto:
+    es: Estratégico
+    en: Strategic
+  porque:
+    es: Un objetivo estratégico es de toda la organización y a largo plazo.
+    en: A strategic objective concerns the whole organisation in the long term.
+- texto:
+    es: Táctico
+    en: Tactical
+  correcta: true
+  porque:
+    es: Lo lleva un área y tiene un plazo de un año.
+    en: One area is in charge, with a one-year deadline.
+pistas:
+- es: Fíjate en quién tiene que cumplirlo y en el plazo.
+  en: Look at who has to meet it and by when.
+explicacion:
+  es: 'Los [[objetivos-empresariales|objetivos]] van en cascada: estratégicos (toda la organización),
+    tácticos (cada área) y operativos (cada equipo o persona).'
+  en: '[[objetivos-empresariales|Objectives]] cascade: strategic (whole organisation), tactical (each
+    area) and operational (each team or person).'

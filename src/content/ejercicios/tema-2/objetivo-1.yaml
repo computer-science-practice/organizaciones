@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- objetivos-empresariales
+enunciado:
+  es: '¿De qué nivel es este objetivo: estar presente en cinco países dentro de cinco años?'
+  en: 'What level is this objective: being present in five countries within five years?'
+opciones:
+- texto:
+    es: Operativo
+    en: Operational
+  porque:
+    es: Un objetivo operativo es de un equipo o persona y a corto plazo.
+    en: An operational objective concerns a team or person in the short term.
+- texto:
+    es: Táctico
+    en: Tactical
+  porque:
+    es: Un objetivo táctico es de un área y a medio plazo.
+    en: A tactical objective concerns one area in the medium term.
+- texto:
+    es: Estratégico
+    en: Strategic
+  correcta: true
+  porque:
+    es: Afecta a toda la organización y mira a largo plazo.
+    en: It affects the whole organisation and looks to the long term.
+pistas:
+- es: Fíjate en quién tiene que cumplirlo y en el plazo.
+  en: Look at who has to meet it and by when.
+explicacion:
+  es: 'Los [[objetivos-empresariales|objetivos]] van en cascada: estratégicos (toda la organización),
+    tácticos (cada área) y operativos (cada equipo o persona).'
+  en: '[[objetivos-empresariales|Objectives]] cascade: strategic (whole organisation), tactical (each
+    area) and operational (each team or person).'

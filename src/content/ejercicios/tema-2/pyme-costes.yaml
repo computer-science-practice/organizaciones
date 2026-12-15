@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estrategias-competitivas
+- cinco-fuerzas-de-porter
+enunciado:
+  es: Un taller pequeño fabrica camisetas y compite con grandes fábricas que venden a la mitad. ¿Qué estrategia
+    es menos razonable para él?
+  en: A small workshop makes T-shirts and competes with large factories selling at half the price. Which
+    strategy makes least sense for it?
+opciones:
+- texto:
+    es: Liderazgo en costes
+    en: Cost leadership
+  correcta: true
+  porque:
+    es: Exige mucho volumen, justo lo que no tiene.
+    en: It demands high volume, exactly what it lacks.
+- texto:
+    es: Enfoque en tallas especiales
+    en: Focus on special sizes
+  porque:
+    es: Es un segmento que las grandes suelen dejar de lado.
+    en: It is a segment large firms often neglect.
+- texto:
+    es: Diferenciación por el diseño
+    en: Differentiation through design
+  porque:
+    es: Un buen diseño permite cobrar más sin producir mucho.
+    en: Good design allows higher prices without large volumes.
+- texto:
+    es: Enfoque en equipos deportivos locales
+    en: Focus on local sports teams
+  porque:
+    es: Servir bien a un segmento no exige volumen.
+    en: Serving one segment well does not need volume.
+pistas:
+- es: ¿Qué hace falta para producir más barato que nadie?
+  en: What does it take to produce more cheaply than anyone?
+explicacion:
+  es: El liderazgo en costes necesita volumen y economías de escala. Una empresa pequeña suele elegir
+    otra de las [[estrategias-competitivas|estrategias competitivas]].
+  en: Cost leadership needs volume and economies of scale. A small business usually picks another of the
+    [[estrategias-competitivas|competitive strategies]].

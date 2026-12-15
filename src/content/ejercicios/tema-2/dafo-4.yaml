@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- analisis-dafo
+enunciado:
+  es: 'En el DAFO de una panadería de barrio: "Un supermercado vecino vende pan a mitad de precio". ¿Qué
+    es?'
+  en: 'In the SWOT analysis of a neighbourhood bakery: "A nearby supermarket sells bread at half the price".
+    What is it?'
+opciones:
+- texto:
+    es: Amenaza
+    en: Threat
+  correcta: true
+  porque:
+    es: Viene de fuera y le perjudica.
+    en: It comes from outside and harms it.
+- texto:
+    es: Debilidad
+    en: Weakness
+  porque:
+    es: Una debilidad es interna y desfavorable.
+    en: A weakness is internal and unfavourable.
+- texto:
+    es: Fortaleza
+    en: Strength
+  porque:
+    es: Una fortaleza es interna y favorable.
+    en: A strength is internal and favourable.
+- texto:
+    es: Oportunidad
+    en: Opportunity
+  porque:
+    es: Una oportunidad es externa y favorable.
+    en: An opportunity is external and favourable.
+pistas:
+- es: 'Primero: ¿depende de la panadería o viene de fuera? Después: ¿ayuda o perjudica?'
+  en: 'First: does it depend on the bakery or come from outside? Then: does it help or harm?'
+explicacion:
+  es: El [[analisis-dafo|DAFO]] cruza lo interno y lo externo con lo favorable y lo desfavorable.
+  en: A [[analisis-dafo|SWOT]] analysis crosses internal and external with favourable and unfavourable.

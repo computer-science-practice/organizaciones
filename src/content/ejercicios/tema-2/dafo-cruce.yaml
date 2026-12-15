@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- analisis-dafo
+enunciado:
+  es: Una granja escuela tiene monitores con mucha experiencia (fortaleza) y pocas visitas entre semana
+    (debilidad). Además, los colegios buscan actividades al aire libre (oportunidad). ¿Qué acción cruza
+    la fortaleza con la oportunidad?
+  en: A farm school has very experienced instructors (strength) and few weekday visits (weakness). Also,
+    schools are looking for outdoor activities (opportunity). Which action crosses the strength with the
+    opportunity?
+opciones:
+- texto:
+    es: Ofrecer a los colegios talleres diseñados por sus monitores
+    en: Offer schools workshops designed by its instructors
+  correcta: true
+  porque:
+    es: Usa la experiencia propia para aprovechar la demanda.
+    en: It uses its own experience to meet the demand.
+- texto:
+    es: Cerrar entre semana para gastar menos en personal
+    en: Close on weekdays to spend less on staff
+  porque:
+    es: Solo reacciona a la debilidad y deja pasar la oportunidad.
+    en: It only reacts to the weakness and misses the opportunity.
+- texto:
+    es: Formar mejor a los monitores en primeros auxilios
+    en: Give the instructors better first-aid training
+  porque:
+    es: Refuerza la fortaleza, pero no toca la oportunidad.
+    en: It reinforces the strength but ignores the opportunity.
+- texto:
+    es: Anunciar descuentos de fin de semana para familias
+    en: Advertise weekend discounts for families
+  porque:
+    es: No usa ni la experiencia ni el interés de los colegios.
+    en: It uses neither the experience nor the schools' interest.
+pistas:
+- es: La acción tiene que usar las dos cosas a la vez.
+  en: The action must use both things at once.
+explicacion:
+  es: Cruzar una fortaleza con una oportunidad es usar lo que se hace bien para aprovechar el entorno.
+    Es el uso más potente del [[analisis-dafo|DAFO]].
+  en: Crossing a strength with an opportunity means using what you do well to take advantage of the environment.
+    It is the most powerful use of [[analisis-dafo|SWOT]] analysis.

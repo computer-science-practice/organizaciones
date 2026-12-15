@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- analisis-dafo
+enunciado:
+  es: 'En el DAFO de una panadería de barrio: "Su masa madre tiene fama en toda la comarca". ¿Qué es?'
+  en: 'In the SWOT analysis of a neighbourhood bakery: "Its sourdough is famous throughout the area".
+    What is it?'
+opciones:
+- texto:
+    es: Debilidad
+    en: Weakness
+  porque:
+    es: Una debilidad es interna y desfavorable.
+    en: A weakness is internal and unfavourable.
+- texto:
+    es: Amenaza
+    en: Threat
+  porque:
+    es: Una amenaza es externa y desfavorable.
+    en: A threat is external and unfavourable.
+- texto:
+    es: Fortaleza
+    en: Strength
+  correcta: true
+  porque:
+    es: Depende de ella y le favorece.
+    en: It depends on the bakery and helps it.
+- texto:
+    es: Oportunidad
+    en: Opportunity
+  porque:
+    es: Una oportunidad es externa y favorable.
+    en: An opportunity is external and favourable.
+pistas:
+- es: 'Primero: ¿depende de la panadería o viene de fuera? Después: ¿ayuda o perjudica?'
+  en: 'First: does it depend on the bakery or come from outside? Then: does it help or harm?'
+explicacion:
+  es: El [[analisis-dafo|DAFO]] cruza lo interno y lo externo con lo favorable y lo desfavorable.
+  en: A [[analisis-dafo|SWOT]] analysis crosses internal and external with favourable and unfavourable.

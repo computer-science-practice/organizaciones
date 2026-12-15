@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estrategia
+enunciado:
+  es: ¿Qué diferencia un objetivo de una estrategia?
+  en: What is the difference between an objective and a strategy?
+opciones:
+- texto:
+    es: El objetivo es a largo plazo; la estrategia, a corto plazo
+    en: The objective is long-term; the strategy, short-term
+  porque:
+    es: La estrategia también mira a largo plazo.
+    en: Strategy looks to the long term too.
+- texto:
+    es: El objetivo dice qué se quiere conseguir; la estrategia, cómo
+    en: The objective says what is wanted; the strategy, how
+  correcta: true
+  porque:
+    es: La estrategia es el camino hacia el objetivo.
+    en: The strategy is the path to the objective.
+- texto:
+    es: El objetivo lo fija la dirección; la estrategia, la plantilla
+    en: Management sets the objective; staff set the strategy
+  porque:
+    es: La estrategia la decide sobre todo la alta dirección.
+    en: Strategy is decided mainly by top management.
+- texto:
+    es: 'No hay diferencia: son dos nombres de lo mismo'
+    en: 'There is none: they are two names for the same thing'
+  porque:
+    es: Se puede llegar a un mismo objetivo con estrategias distintas.
+    en: The same objective can be reached with different strategies.
+pistas:
+- es: Uno es el destino y otra es el camino.
+  en: One is the destination and the other is the route.
+explicacion:
+  es: 'La [[estrategia|estrategia]] es el plan de fondo: cómo usar los recursos para alcanzar los objetivos.'
+  en: '[[estrategia|Strategy]] is the underlying plan: how to use resources to reach the objectives.'

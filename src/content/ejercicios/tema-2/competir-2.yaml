@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estrategias-competitivas
+enunciado:
+  es: '"Una marca de auriculares con un sonido y un diseño por los que el público paga el doble". ¿Qué
+    estrategia competitiva sigue?'
+  en: '"A headphone brand whose sound and design make the public pay double". Which competitive strategy
+    does it follow?'
+opciones:
+- texto:
+    es: Enfoque
+    en: Focus
+  porque:
+    es: El enfoque se concentra en un segmento concreto.
+    en: Focus concentrates on a particular segment.
+- texto:
+    es: Diferenciación
+    en: Differentiation
+  correcta: true
+  porque:
+    es: El cliente paga más por algo que valora.
+    en: The customer pays more for something they value.
+- texto:
+    es: Liderazgo en costes
+    en: Cost leadership
+  porque:
+    es: El liderazgo en costes busca producir más barato que nadie.
+    en: Cost leadership aims to produce more cheaply than anyone.
+pistas:
+- es: ¿Compite por ser barata, por ser distinta o por especializarse?
+  en: Does it compete by being cheap, being different or specialising?
+explicacion:
+  es: 'Porter distingue tres [[estrategias-competitivas|estrategias competitivas]]: liderazgo en costes,
+    diferenciación y enfoque.'
+  en: 'Porter distinguishes three [[estrategias-competitivas|competitive strategies]]: cost leadership,
+    differentiation and focus.'

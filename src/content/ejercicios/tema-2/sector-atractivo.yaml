@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cinco-fuerzas-de-porter
+enunciado:
+  es: ¿Qué sector es, en principio, más atractivo según las cinco fuerzas?
+  en: Which sector is, in principle, most attractive according to the five forces?
+opciones:
+- texto:
+    es: Barreras de entrada bajas, pocos sustitutos y clientes pequeños y numerosos
+    en: Low entry barriers, few substitutes and many small customers
+  porque:
+    es: Si hay beneficio, entrarán competidores enseguida.
+    en: If there is profit, competitors will soon enter.
+- texto:
+    es: Barreras de entrada altas, pocos sustitutos y un único proveedor
+    en: High entry barriers, few substitutes and a single supplier
+  porque:
+    es: Ese proveedor puede imponer el precio.
+    en: That supplier can impose the price.
+- texto:
+    es: Barreras de entrada altas, muchos sustitutos y dos únicos clientes
+    en: High entry barriers, many substitutes and only two customers
+  porque:
+    es: Los dos clientes y los sustitutos se llevan el margen.
+    en: The two customers and the substitutes eat up the margin.
+- texto:
+    es: Barreras de entrada altas, pocos sustitutos y clientes pequeños y numerosos
+    en: High entry barriers, few substitutes and many small customers
+  correcta: true
+  porque:
+    es: 'Todas las fuerzas son débiles: queda más beneficio dentro.'
+    en: 'All the forces are weak: more profit stays inside.'
+pistas:
+- es: Cuanto más débiles las fuerzas, mejor.
+  en: The weaker the forces, the better.
+explicacion:
+  es: Cuanto más fuertes son las [[cinco-fuerzas-de-porter|cinco fuerzas]], menos beneficio queda para
+    las empresas del sector.
+  en: The stronger the [[cinco-fuerzas-de-porter|five forces]], the less profit is left for the businesses
+    in the sector.

@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estrategias-competitivas
+enunciado:
+  es: '"Una agencia de viajes solo para personas que viajan con perro". ¿Qué estrategia competitiva sigue?'
+  en: '"A travel agency only for people who travel with a dog". Which competitive strategy does it follow?'
+opciones:
+- texto:
+    es: Diferenciación
+    en: Differentiation
+  porque:
+    es: La diferenciación ofrece a todo el mercado algo por lo que se paga más.
+    en: Differentiation offers the whole market something people pay more for.
+- texto:
+    es: Liderazgo en costes
+    en: Cost leadership
+  porque:
+    es: El liderazgo en costes busca producir más barato que nadie.
+    en: Cost leadership aims to produce more cheaply than anyone.
+- texto:
+    es: Enfoque
+    en: Focus
+  correcta: true
+  porque:
+    es: Sirve a un segmento muy concreto.
+    en: It serves a very specific segment.
+pistas:
+- es: ¿Compite por ser barata, por ser distinta o por especializarse?
+  en: Does it compete by being cheap, being different or specialising?
+explicacion:
+  es: 'Porter distingue tres [[estrategias-competitivas|estrategias competitivas]]: liderazgo en costes,
+    diferenciación y enfoque.'
+  en: 'Porter distinguishes three [[estrategias-competitivas|competitive strategies]]: cost leadership,
+    differentiation and focus.'

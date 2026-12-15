@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estrategias-de-crecimiento
+enunciado:
+  es: ¿Cuáles de estas son formas de crecimiento externo?
+  en: Which of these are forms of external growth?
+opciones:
+- texto:
+    es: Abrir una segunda fábrica
+    en: Opening a second factory
+  porque:
+    es: 'Invierte por sí misma: es interno.'
+    en: 'It invests by itself: internal.'
+- texto:
+    es: Contratar a veinte personas más
+    en: Hiring twenty more people
+  porque:
+    es: 'Usa recursos propios: es interno.'
+    en: 'It uses its own resources: internal.'
+- texto:
+    es: Fusionarse con un proveedor
+    en: Merging with a supplier
+  correcta: true
+  porque:
+    es: Dos empresas se unen en una.
+    en: Two businesses become one.
+- texto:
+    es: Comprar una empresa competidora
+    en: Buying a competitor
+  correcta: true
+  porque:
+    es: Crece con otra empresa ya hecha.
+    en: It grows with an existing business.
+pistas:
+- es: ¿Interviene otra empresa?
+  en: Is another business involved?
+explicacion:
+  es: El [[estrategias-de-crecimiento|crecimiento]] externo se hace comprando otras empresas, fusionándose
+    o aliándose con ellas.
+  en: External [[estrategias-de-crecimiento|growth]] means buying, merging with or allying with other
+    businesses.

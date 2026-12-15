@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- objetivos-empresariales
+enunciado:
+  es: '¿De qué nivel es este objetivo: que el área de compras reduzca un 5 % su gasto este año?'
+  en: 'What level is this objective: the purchasing area cutting its spending by 5% this year?'
+opciones:
+- texto:
+    es: Táctico
+    en: Tactical
+  correcta: true
+  porque:
+    es: Es de un área y a un año vista.
+    en: It belongs to one area and looks one year ahead.
+- texto:
+    es: Operativo
+    en: Operational
+  porque:
+    es: Un objetivo operativo es de un equipo o persona y a corto plazo.
+    en: An operational objective concerns a team or person in the short term.
+- texto:
+    es: Estratégico
+    en: Strategic
+  porque:
+    es: Un objetivo estratégico es de toda la organización y a largo plazo.
+    en: A strategic objective concerns the whole organisation in the long term.
+pistas:
+- es: Fíjate en quién tiene que cumplirlo y en el plazo.
+  en: Look at who has to meet it and by when.
+explicacion:
+  es: 'Los [[objetivos-empresariales|objetivos]] van en cascada: estratégicos (toda la organización),
+    tácticos (cada área) y operativos (cada equipo o persona).'
+  en: '[[objetivos-empresariales|Objectives]] cascade: strategic (whole organisation), tactical (each
+    area) and operational (each team or person).'

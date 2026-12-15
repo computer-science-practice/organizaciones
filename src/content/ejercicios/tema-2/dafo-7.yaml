@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- analisis-dafo
+enunciado:
+  es: 'En el DAFO de una panadería de barrio: "El ayuntamiento peatonaliza la calle y pasa más gente".
+    ¿Qué es?'
+  en: 'In the SWOT analysis of a neighbourhood bakery: "The council pedestrianises the street and more
+    people walk by". What is it?'
+opciones:
+- texto:
+    es: Amenaza
+    en: Threat
+  porque:
+    es: Una amenaza es externa y desfavorable.
+    en: A threat is external and unfavourable.
+- texto:
+    es: Fortaleza
+    en: Strength
+  porque:
+    es: Una fortaleza es interna y favorable.
+    en: A strength is internal and favourable.
+- texto:
+    es: Oportunidad
+    en: Opportunity
+  correcta: true
+  porque:
+    es: Lo decide el ayuntamiento y le favorece.
+    en: The council decides it, and it helps the bakery.
+- texto:
+    es: Debilidad
+    en: Weakness
+  porque:
+    es: Una debilidad es interna y desfavorable.
+    en: A weakness is internal and unfavourable.
+pistas:
+- es: 'Primero: ¿depende de la panadería o viene de fuera? Después: ¿ayuda o perjudica?'
+  en: 'First: does it depend on the bakery or come from outside? Then: does it help or harm?'
+explicacion:
+  es: El [[analisis-dafo|DAFO]] cruza lo interno y lo externo con lo favorable y lo desfavorable.
+  en: A [[analisis-dafo|SWOT]] analysis crosses internal and external with favourable and unfavourable.

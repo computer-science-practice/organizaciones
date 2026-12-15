@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estrategia
+enunciado:
+  es: Una empresa compara tres posibles estrategias y se queda con una. ¿En qué fase de la dirección estratégica
+    está?
+  en: A business compares three possible strategies and picks one. Which phase of strategic management
+    is it in?
+opciones:
+- texto:
+    es: Control
+    en: Control
+  porque:
+    es: El control compara los resultados con los objetivos.
+    en: Control compares results with objectives.
+- texto:
+    es: Formulación
+    en: Formulation
+  correcta: true
+  porque:
+    es: Está eligiendo la estrategia.
+    en: It is choosing the strategy.
+- texto:
+    es: Implantación
+    en: Implementation
+  porque:
+    es: La implantación la pone en marcha con medios y personas.
+    en: Implementation puts it into practice with means and people.
+- texto:
+    es: Análisis estratégico
+    en: Strategic analysis
+  porque:
+    es: El análisis estudia el entorno y la propia organización.
+    en: Analysis studies the environment and the organisation itself.
+pistas:
+- es: 'El orden es: estudiar, elegir, poner en marcha y comprobar.'
+  en: 'The order is: study, choose, put into practice and check.'
+explicacion:
+  es: 'El proceso de dirección [[estrategia|estratégica]] tiene cuatro fases: análisis, formulación, implantación
+    y control.'
+  en: 'The [[estrategia|strategic]] management process has four phases: analysis, formulation, implementation
+    and control.'

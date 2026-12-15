@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- objetivos-empresariales
+enunciado:
+  es: 'Objetivo estratégico: "Ser en cuatro años la librería con mejor servicio de la región". ¿Qué par
+    táctico y operativo lo desarrolla bien?'
+  en: 'Strategic objective: "To be the bookshop with the best service in the region in four years". Which
+    tactical and operational pair develops it well?'
+opciones:
+- texto:
+    es: 'Tienda: llamar hoy a quien espera un libro. Atención: subir la nota media a 4,5 este año'
+    en: 'Shop: call those waiting for a book today. Service: raise the average rating to 4,5 this year'
+  porque:
+    es: 'Están al revés: primero va el táctico.'
+    en: 'They are the wrong way round: the tactical one goes first.'
+- texto:
+    es: 'Dirección: abrir en otro país en cinco años. Tienda: ordenar hoy el escaparate'
+    en: 'Management: open abroad in five years. Shop: tidy the window today'
+  porque:
+    es: El primero es otro objetivo estratégico, no un táctico.
+    en: The first is another strategic objective, not a tactical one.
+- texto:
+    es: 'Atención: subir la nota media a 4,5 este año. Tienda: llamar hoy a quien espera un libro'
+    en: 'Service: raise the average rating to 4,5 this year. Shop: call those waiting for a book today'
+  correcta: true
+  porque:
+    es: Los dos empujan hacia el servicio, del área al equipo.
+    en: Both push towards service, from area to team.
+- texto:
+    es: 'Compras: bajar un 10 % el coste este año. Tienda: reducir a la mitad el personal hoy'
+    en: 'Purchasing: cut costs by 10% this year. Shop: halve the staff today'
+  porque:
+    es: Van contra el objetivo de servicio.
+    en: They go against the service objective.
+pistas:
+- es: Cada nivel tiene que servir para cumplir el de encima, en el orden pedido.
+  en: Each level must help meet the one above, in the order asked.
+explicacion:
+  es: En la cascada de [[objetivos-empresariales|objetivos]], el táctico es de un área a medio plazo y
+    el operativo, de un equipo a corto, y los dos sirven al estratégico.
+  en: In the cascade of [[objetivos-empresariales|objectives]], the tactical one belongs to an area in
+    the medium term and the operational one to a team in the short term, both serving the strategic one.

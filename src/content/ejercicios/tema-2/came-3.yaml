@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- analisis-dafo
+enunciado:
+  es: Tras su DAFO, una panadería decide dar talleres de pan ahora que hay interés. ¿Qué línea de acción
+    es?
+  en: After its SWOT analysis, a bakery decides on giving bread workshops now that there is interest.
+    Which line of action is this?
+opciones:
+- texto:
+    es: Afrontar una amenaza
+    en: Facing a threat
+  porque:
+    es: Afrontar responde a un peligro del entorno.
+    en: Facing responds to a danger in the environment.
+- texto:
+    es: Corregir una debilidad
+    en: Correcting a weakness
+  porque:
+    es: Corregir actúa sobre un problema propio.
+    en: Correcting acts on a problem of its own.
+- texto:
+    es: Explotar una oportunidad
+    en: Exploiting an opportunity
+  correcta: true
+  porque:
+    es: Aprovecha una tendencia del entorno.
+    en: It takes advantage of an outside trend.
+- texto:
+    es: Mantener una fortaleza
+    en: Keeping a strength
+  porque:
+    es: Mantener cuida lo que ya hace bien.
+    en: Keeping looks after what it already does well.
+pistas:
+- es: Identifica primero de qué casilla del DAFO parte la medida.
+  en: First identify which SWOT box the measure starts from.
+explicacion:
+  es: 'Las líneas CAME salen del [[analisis-dafo|DAFO]]: corregir, afrontar, mantener y explotar.'
+  en: 'The CAME lines come from the [[analisis-dafo|SWOT]] analysis: correct, face, keep and exploit.'

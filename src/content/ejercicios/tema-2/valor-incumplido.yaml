@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- mision-vision-y-valores
+enunciado:
+  es: Una empresa declara el valor "transparencia". Un error ha expuesto los precios de coste de un cliente
+    y nadie lo ha notado. ¿Qué decisión es coherente con ese valor?
+  en: A business declares the value "transparency". An error has exposed a customer's cost prices and
+    nobody has noticed. Which decision is consistent with that value?
+opciones:
+- texto:
+    es: Corregirlo y no decir nada, porque no hay consecuencias
+    en: Fix it and say nothing, because there are no consequences
+  porque:
+    es: Es lo cómodo, pero lo contrario de ser transparente.
+    en: It is convenient, but the opposite of being transparent.
+- texto:
+    es: Contárselo al cliente aunque pueda perder el contrato
+    en: Tell the customer even if it may lose the contract
+  correcta: true
+  porque:
+    es: Un valor guía también cuando no conviene.
+    en: A value guides even when it is inconvenient.
+- texto:
+    es: Contárselo solo si el cliente pregunta por el asunto
+    en: Tell the customer only if they ask about it
+  porque:
+    es: Esperar a que pregunte es ocultarlo.
+    en: Waiting to be asked is hiding it.
+- texto:
+    es: Quitar la transparencia de la lista de valores
+    en: Remove transparency from the list of values
+  porque:
+    es: Cambiar el valor cuando molesta demuestra que no lo era.
+    en: Changing the value when it is awkward shows it was not one.
+pistas:
+- es: ¿Para qué sirve un valor si solo se aplica cuando conviene?
+  en: What is a value for if it only applies when convenient?
+explicacion:
+  es: Los [[mision-vision-y-valores|valores]] son lo que la organización no deja de hacer aunque le convenga.
+  en: '[[mision-vision-y-valores|Values]] are what the organisation sticks to even when it would pay not
+    to.'

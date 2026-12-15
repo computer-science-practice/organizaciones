@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- cinco-fuerzas-de-porter
+enunciado:
+  es: Aparece un producto que cubre la misma necesidad que el tuyo. ¿Cuándo es mayor la amenaza?
+  en: A product appears that meets the same need as yours. When is the threat greatest?
+opciones:
+- texto:
+    es: Cuando es más barato y cambiar no cuesta nada
+    en: When it is cheaper and switching costs nothing
+  correcta: true
+  porque:
+    es: El cliente no tiene motivos para quedarse.
+    en: The customer has no reason to stay.
+- texto:
+    es: Cuando es más caro y cambiar cuesta mucho
+    en: When it is dearer and switching costs a lot
+  porque:
+    es: Es cuando menos amenaza.
+    en: That is when it threatens least.
+- texto:
+    es: Cuando es más barato pero cambiar cuesta mucho
+    en: When it is cheaper but switching costs a lot
+  porque:
+    es: El coste del cambio protege a tu producto.
+    en: The cost of switching protects your product.
+- texto:
+    es: Cuando es más caro y cambiar no cuesta nada
+    en: When it is dearer and switching costs nothing
+  porque:
+    es: El precio más alto frena el cambio.
+    en: The higher price slows the switch.
+pistas:
+- es: Ponte en el lugar del cliente.
+  en: Put yourself in the customer's shoes.
+explicacion:
+  es: Un sustitutivo, una de las [[cinco-fuerzas-de-porter|cinco fuerzas]], amenaza más cuanto mejor es
+    su precio y más fácil es cambiar.
+  en: A substitute, one of the [[cinco-fuerzas-de-porter|five forces]], threatens more the better its
+    price and the easier it is to switch.

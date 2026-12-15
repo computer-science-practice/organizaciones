@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estrategias-de-crecimiento
+enunciado:
+  es: ¿Por qué la diversificación es la dirección de crecimiento más arriesgada?
+  en: Why is diversification the riskiest growth direction?
+opciones:
+- texto:
+    es: Porque solo pueden hacerla las empresas grandes
+    en: Because only large businesses can do it
+  porque:
+    es: El tamaño no lo impide.
+    en: Size does not prevent it.
+- texto:
+    es: Porque siempre obliga a comprar otra empresa
+    en: Because it always requires buying another business
+  porque:
+    es: También se puede diversificar con medios propios.
+    en: You can also diversify with your own resources.
+- texto:
+    es: Porque deja de vender sus productos actuales
+    en: Because it stops selling its current products
+  porque:
+    es: Se añade algo nuevo; no hace falta dejar lo anterior.
+    en: Something new is added; the old need not go.
+- texto:
+    es: Porque no conoce ni el producto ni el mercado
+    en: Because it knows neither the product nor the market
+  correcta: true
+  porque:
+    es: Todo es nuevo a la vez.
+    en: Everything is new at once.
+pistas:
+- es: Mira las dos palabras de su casilla en la matriz.
+  en: Look at the two labels of its box in the matrix.
+explicacion:
+  es: En las otras [[estrategias-de-crecimiento|estrategias de crecimiento]], la empresa conoce al menos
+    el producto o el mercado.
+  en: In the other [[estrategias-de-crecimiento|growth strategies]], the business knows at least the product
+    or the market.

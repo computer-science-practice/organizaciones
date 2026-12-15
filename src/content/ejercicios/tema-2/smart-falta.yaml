@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- objetivos-empresariales
+enunciado:
+  es: '"Conseguir $500$ suscripciones nuevas a la revista". ¿Qué le falta para ser SMART?'
+  en: '"Get $500$ new magazine subscriptions". What is it missing to be SMART?'
+opciones:
+- texto:
+    es: Una forma de medirlo
+    en: A way to measure it
+  porque:
+    es: 'Se cuentan las suscripciones: 500.'
+    en: 'Subscriptions can be counted: 500.'
+- texto:
+    es: 'Nada: ya es SMART'
+    en: 'Nothing: it is already SMART'
+  porque:
+    es: Repasa la última letra.
+    en: Check the last letter.
+- texto:
+    es: Una fecha límite
+    en: A deadline
+  correcta: true
+  porque:
+    es: No dice para cuándo.
+    en: It does not say by when.
+- texto:
+    es: Ser específico
+    en: Being specific
+  porque:
+    es: Dice exactamente qué se quiere conseguir.
+    en: It says exactly what is wanted.
+pistas:
+- es: Repasa las cinco letras una por una.
+  en: Go through the five letters one by one.
+explicacion:
+  es: 'La T de SMART es el tiempo: sin fecha, el [[objetivos-empresariales|objetivo]] nunca se puede dar
+    por incumplido.'
+  en: 'The T in SMART is time: without a date, the [[objetivos-empresariales|objective]] can never be
+    judged as missed.'

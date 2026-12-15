@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- analisis-dafo
+enunciado:
+  es: Tras su DAFO, una panadería decide cambiar el horno que se avería. ¿Qué línea de acción es?
+  en: After its SWOT analysis, a bakery decides on replacing the oven that breaks down. Which line of
+    action is this?
+opciones:
+- texto:
+    es: Corregir una debilidad
+    en: Correcting a weakness
+  correcta: true
+  porque:
+    es: Arregla un problema propio.
+    en: It fixes a problem of its own.
+- texto:
+    es: Afrontar una amenaza
+    en: Facing a threat
+  porque:
+    es: Afrontar responde a un peligro del entorno.
+    en: Facing responds to a danger in the environment.
+- texto:
+    es: Explotar una oportunidad
+    en: Exploiting an opportunity
+  porque:
+    es: Explotar aprovecha algo favorable del entorno.
+    en: Exploiting takes advantage of something favourable outside.
+- texto:
+    es: Mantener una fortaleza
+    en: Keeping a strength
+  porque:
+    es: Mantener cuida lo que ya hace bien.
+    en: Keeping looks after what it already does well.
+pistas:
+- es: Identifica primero de qué casilla del DAFO parte la medida.
+  en: First identify which SWOT box the measure starts from.
+explicacion:
+  es: 'Las líneas CAME salen del [[analisis-dafo|DAFO]]: corregir, afrontar, mantener y explotar.'
+  en: 'The CAME lines come from the [[analisis-dafo|SWOT]] analysis: correct, face, keep and exploit.'

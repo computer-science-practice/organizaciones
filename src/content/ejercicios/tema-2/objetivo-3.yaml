@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- objetivos-empresariales
+enunciado:
+  es: '¿De qué nivel es este objetivo: que el turno de mañana prepare 200 pedidos al día?'
+  en: 'What level is this objective: the morning shift preparing 200 orders a day?'
+opciones:
+- texto:
+    es: Operativo
+    en: Operational
+  correcta: true
+  porque:
+    es: Es el trabajo diario de un equipo.
+    en: It is a team's daily work.
+- texto:
+    es: Estratégico
+    en: Strategic
+  porque:
+    es: Un objetivo estratégico es de toda la organización y a largo plazo.
+    en: A strategic objective concerns the whole organisation in the long term.
+- texto:
+    es: Táctico
+    en: Tactical
+  porque:
+    es: Un objetivo táctico es de un área y a medio plazo.
+    en: A tactical objective concerns one area in the medium term.
+pistas:
+- es: Fíjate en quién tiene que cumplirlo y en el plazo.
+  en: Look at who has to meet it and by when.
+explicacion:
+  es: 'Los [[objetivos-empresariales|objetivos]] van en cascada: estratégicos (toda la organización),
+    tácticos (cada área) y operativos (cada equipo o persona).'
+  en: '[[objetivos-empresariales|Objectives]] cascade: strategic (whole organisation), tactical (each
+    area) and operational (each team or person).'

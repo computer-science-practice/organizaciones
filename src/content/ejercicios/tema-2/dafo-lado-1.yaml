@@ -1,0 +1,49 @@
+tipo: test
+dificultad: media
+conceptos:
+- analisis-dafo
+enunciado:
+  es: En el análisis DAFO de una panadería, ¿cuáles de estos hechos van en el lado interno?
+  en: In a bakery's SWOT analysis, which of these facts go on the internal side?
+opciones:
+- texto:
+    es: No acepta pedidos por internet
+    en: It does not take orders online
+  correcta: true
+  porque:
+    es: Es una carencia propia que puede corregir.
+    en: It is a shortcoming of its own that it can fix.
+- texto:
+    es: Un supermercado vecino vende pan a mitad de precio
+    en: A nearby supermarket sells bread at half the price
+  porque:
+    es: Viene de fuera y le perjudica.
+    en: It comes from outside and harms it.
+- texto:
+    es: Su masa madre tiene fama en toda la comarca
+    en: Its sourdough is famous throughout the area
+  correcta: true
+  porque:
+    es: Depende de ella y le favorece.
+    en: It depends on the bakery and helps it.
+- texto:
+    es: El ayuntamiento peatonaliza la calle y pasa más gente
+    en: The council pedestrianises the street and more people walk by
+  porque:
+    es: Lo decide el ayuntamiento y le favorece.
+    en: The council decides it, and it helps the bakery.
+- texto:
+    es: El equipo lleva quince años en el oficio
+    en: The team has fifteen years in the trade
+  correcta: true
+  porque:
+    es: La experiencia es un recurso propio.
+    en: Experience is a resource of its own.
+pistas:
+- es: ¿Podría cambiarlo la panadería si quisiera?
+  en: Could the bakery change it if it wanted to?
+explicacion:
+  es: En el [[analisis-dafo|DAFO]], lo interno son fortalezas y debilidades; lo externo, oportunidades
+    y amenazas.
+  en: In a [[analisis-dafo|SWOT]] analysis, strengths and weaknesses are internal; opportunities and threats
+    are external.
