@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- balance
+- instrumentos-de-financiacion
+enunciado:
+  es: El $31$ de diciembre una empresa debe $25\,000$ € de un préstamo. Devolverá $5000$ € cada $30$ de
+    junio durante los próximos cinco años. ¿Dónde aparece la deuda en el balance de ese día?
+  en: On $31$ December a company owes €$25\,000$ on a loan. It will repay €$5000$ every $30$ June for
+    the next five years. Where does the debt appear in that day's balance sheet?
+opciones:
+- texto:
+    es: $5000$ € en el pasivo corriente, y el resto no aparece aún
+    en: €$5000$ in current liabilities, and the rest does not appear yet
+  porque:
+    es: Toda la deuda está en el balance desde que se recibe el dinero.
+    en: The whole debt is in the balance sheet from the moment the money is received.
+- texto:
+    es: $20\,000$ € en el pasivo no corriente y $5000$ € en el corriente
+    en: €$20\,000$ in non-current liabilities and €$5000$ in current ones
+  correcta: true
+  porque:
+    es: La cuota del próximo junio vence en menos de un año.
+    en: Next June's instalment falls due in less than a year.
+- texto:
+    es: $25\,000$ € en el pasivo no corriente, porque es a cinco años
+    en: €$25\,000$ in non-current liabilities, because it lasts five years
+  porque:
+    es: El préstamo es largo, pero una parte se paga ya el año que viene.
+    en: The loan is long, but part of it is paid next year.
+- texto:
+    es: $25\,000$ € en el pasivo corriente, porque ya se paga en junio
+    en: €$25\,000$ in current liabilities, because payment starts in June
+  porque:
+    es: Solo la primera cuota vence antes de un año.
+    en: Only the first instalment falls due within a year.
+pistas:
+- es: Mira cuándo vence cada cuota, no cuándo acaba el préstamo.
+  en: Look at when each instalment falls due, not at when the loan ends.
+explicacion:
+  es: 'Un mismo préstamo se reparte entre las dos masas del [[balance|balance]]: lo que vence en menos
+    de un año es pasivo corriente.'
+  en: 'The same loan is split between two groups in the [[balance|balance sheet]]: whatever falls due
+    in less than a year is a current liability.'

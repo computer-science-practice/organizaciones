@@ -38,4 +38,4 @@ pistas:
   en: Work out the yearly charge and subtract it three times from the price.
 explicacion:
   es: 'Cuota: ($18\,000$ − $2000$) / 8 = $2000$ €. Valor: $18\,000$ − 3 · $2000$ = $12\,000$ €. Ver [[amortizacion|amortización]].'
-  en: 'Charge: €$2000$. Value: $18\,000$ − 3 · $2000$ = €$12\,000$. See [[amortizacion|depreciation]].'
+  en: 'Charge: ($18\,000$ − $2000$) / 8 = €$2000$. Value: $18\,000$ − 3 · $2000$ = €$12\,000$. See [[amortizacion|depreciation]].'

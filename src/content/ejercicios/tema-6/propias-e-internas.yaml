@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- fuentes-de-financiacion
+enunciado:
+  es: ¿Cuáles de estas fuentes de financiación son a la vez **propias** e **internas**?
+  en: Which of these sources of finance are both **own** and **internal**?
+opciones:
+- texto:
+    es: Una ampliación de capital
+    en: A capital increase
+  porque:
+    es: 'Es propia, pero viene de fuera: la ponen los socios.'
+    en: 'It is own finance, but comes from outside: the partners provide it.'
+- texto:
+    es: Las amortizaciones
+    en: Depreciation
+  correcta: true
+  porque:
+    es: Son dinero que la empresa retiene con su propia actividad.
+    en: It is money that the company retains through its own activity.
+- texto:
+    es: El aplazamiento de un proveedor
+    en: Deferred payment to a supplier
+  porque:
+    es: Es una deuda con un tercero.
+    en: It is a debt to a third party.
+- texto:
+    es: Un préstamo de un banco
+    en: A bank loan
+  porque:
+    es: Es ajeno y externo.
+    en: It is external borrowed finance.
+- texto:
+    es: Los beneficios que no se reparten
+    en: Profit that is not distributed
+  correcta: true
+  porque:
+    es: Los genera la empresa y no hay que devolverlos.
+    en: The company generates it and it does not have to be repaid.
+pistas:
+- es: 'Hazte dos preguntas: ¿hay que devolverlo?, ¿lo ha generado la empresa?'
+  en: 'Ask two questions: does it have to be repaid? Has the company generated it?'
+explicacion:
+  es: La autofinanciación reúne las dos condiciones. Son dos criterios distintos de clasificar las [[fuentes-de-financiacion|fuentes
+    de financiación]].
+  en: Self-financing meets both conditions. They are two different ways of classifying [[fuentes-de-financiacion|sources
+    of finance]].

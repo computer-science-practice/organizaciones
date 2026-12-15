@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cuenta-de-perdidas-y-ganancias
+enunciado:
+  es: Una empresa quiere un beneficio neto de $15\,000$ €. Tendrá $90\,000$ € de gastos de explotación
+    y $2000$ € de intereses, y el impuesto es del $25\ \%$. ¿Cuánto tiene que vender?
+  en: A company wants a net profit of €$15\,000$. It will have operating expenses of €$90\,000$ and interest
+    of €$2000$, and tax is $25\ \%$. How much must it sell?
+opciones:
+- texto:
+    es: $105\,000$ euros
+    en: $105\,000$ euros
+  porque:
+    es: Olvida el impuesto y también los intereses.
+    en: It forgets both the tax and the interest.
+- texto:
+    es: $107\,000$ euros
+    en: $107\,000$ euros
+  porque:
+    es: Olvida el impuesto.
+    en: It forgets the tax.
+- texto:
+    es: $110\,000$ euros
+    en: $110\,000$ euros
+  porque:
+    es: Olvida los intereses.
+    en: It forgets the interest.
+- texto:
+    es: $112\,000$ euros
+    en: $112\,000$ euros
+  correcta: true
+  porque:
+    es: 'Se sube por la cuenta: del neto al BAI, al BAII y a las ventas.'
+    en: 'Work back up the account: from net profit to EBT, EBIT and sales.'
+pistas:
+- es: Haz la cuenta de resultados de abajo arriba.
+  en: Work through the income statement from the bottom up.
+explicacion:
+  es: 'BAI: $\frac{15\,000}{0{,}75} = 20\,000$ €. BAII: $20\,000 + 2000 = 22\,000$ €. Ventas: $22\,000
+    + 90\,000 = 112\,000$ €. Es la [[cuenta-de-perdidas-y-ganancias|cuenta de pérdidas y ganancias]] leída
+    al revés.'
+  en: 'EBT: $\frac{15\,000}{0{,}75} =$ €$20\,000$. EBIT: $20\,000 + 2000 =$ €$22\,000$. Sales: $22\,000
+    + 90\,000 =$ €$112\,000$. It is the [[cuenta-de-perdidas-y-ganancias|income statement]] read backwards.'

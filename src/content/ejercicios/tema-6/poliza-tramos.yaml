@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- instrumentos-de-financiacion
+enunciado:
+  es: Una empresa tiene una póliza de crédito con un límite de $50\,000$ € al $6\ \%$ anual. Usa $10\,000$
+    € durante dos meses y después $25\,000$ € durante cuatro. Sin comisiones, ¿cuántos intereses paga
+    en total?
+  en: A company has a credit line with a limit of €$50\,000$ at $6\ \%$ a year. It uses €$10\,000$ for
+    two months and then €$25\,000$ for four. With no fees, how much interest does it pay in total?
+opciones:
+- texto:
+    es: $600$ euros
+    en: $600$ euros
+  correcta: true
+  porque:
+    es: Paga 100 € por el primer tramo y 500 € por el segundo.
+    en: It pays €100 for the first stretch and €500 for the second.
+- texto:
+    es: $750$ euros
+    en: $750$ euros
+  porque:
+    es: Cuenta 25 000 € durante los seis meses.
+    en: That counts €25 000 for all six months.
+- texto:
+    es: $1500$ euros
+    en: $1500$ euros
+  porque:
+    es: Son seis meses de intereses por todo el límite, se use o no.
+    en: That is six months of interest on the whole limit, used or not.
+- texto:
+    es: $2100$ euros
+    en: $2100$ euros
+  porque:
+    es: Son los intereses de un año entero por las dos cantidades.
+    en: That is a full year of interest on both amounts.
+pistas:
+- es: 'Calcula cada tramo por separado: cantidad usada y meses de uso.'
+  en: 'Work out each stretch separately: amount used and months of use.'
+explicacion:
+  es: '$10\,000 \cdot 0{,}06 \cdot \frac{2}{12} = 100$ € y $25\,000 \cdot 0{,}06 \cdot \frac{4}{12} =
+    500$ €. En un crédito solo se paga por lo usado y mientras se usa: es lo que lo distingue de otros
+    [[instrumentos-de-financiacion|instrumentos]].'
+  en: '$10\,000 \cdot 0{,}06 \cdot \frac{2}{12} =$ €$100$ and $25\,000 \cdot 0{,}06 \cdot \frac{4}{12}
+    =$ €$500$. With a credit line, interest is paid only on what is used and while it is used: that sets
+    it apart from other [[instrumentos-de-financiacion|instruments]].'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- balance
+enunciado:
+  es: Una empresa pide un préstamo de $20\,000$ € a cinco años y ese mismo día compra una furgoneta con
+    todo el dinero. ¿Qué ha cambiado en su balance?
+  en: A company takes out a five-year loan of €$20\,000$ and that same day uses all of it to buy a van.
+    What has changed in its balance sheet?
+opciones:
+- texto:
+    es: Sube $20\,000$ € el pasivo y baja lo mismo el patrimonio neto
+    en: Liabilities rise by €$20\,000$ and equity falls by the same
+  porque:
+    es: 'Comprar una furgoneta no es una pérdida: el dinero pasa a ser otro bien.'
+    en: 'Buying a van is not a loss: the money becomes another asset.'
+- texto:
+    es: No cambia nada, porque el dinero entra y sale el mismo día
+    en: Nothing changes, because the money comes in and goes out the same day
+  porque:
+    es: Al acabar el día quedan la furgoneta y la deuda.
+    en: At the end of the day, the van and the debt remain.
+- texto:
+    es: Suben $20\,000$ € el activo y el patrimonio neto; el pasivo, igual
+    en: Assets and equity rise by €$20\,000$; liabilities stay the same
+  porque:
+    es: Sería así si la hubieran pagado los socios.
+    en: That would be so if the partners had paid for it.
+- texto:
+    es: Suben $20\,000$ € el activo y el pasivo; el patrimonio neto, igual
+    en: Assets and liabilities rise by €$20\,000$; equity stays the same
+  correcta: true
+  porque:
+    es: 'Tiene una furgoneta más y una deuda igual: no es ni más rica ni más pobre.'
+    en: 'It has one more van and an equal debt: it is neither richer nor poorer.'
+pistas:
+- es: Haz el balance de antes y el de después.
+  en: Draw up the balance sheet before and after.
+explicacion:
+  es: 'El [[balance|balance]] siempre cuadra: $20\,000$ € más en el activo no corriente y $20\,000$ €
+    más de deuda.'
+  en: 'The [[balance|balance sheet]] always matches: €$20\,000$ more in non-current assets and €$20\,000$
+    more of debt.'

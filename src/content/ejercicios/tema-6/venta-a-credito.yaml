@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- balance
+enunciado:
+  es: Una tienda vende por $5000$ €, a cobrar en dos meses, mercancía que le costó $3000$ €. Sin contar
+    impuestos, ¿cómo cambia su balance ese día?
+  en: A shop sells goods that cost it €$3000$ for €$5000$, to be collected in two months. Ignoring taxes,
+    how does its balance sheet change that day?
+opciones:
+- texto:
+    es: No cambia nada hasta que el cliente pague
+    en: Nothing changes until the customer pays
+  porque:
+    es: La venta es un ingreso el día que se hace, no el que se cobra.
+    en: The sale is income on the day it is made, not on the day it is collected.
+- texto:
+    es: El activo sube $2000$ € y el pasivo también
+    en: Assets rise by €$2000$ and so do liabilities
+  porque:
+    es: 'Nadie ha prestado nada: lo que crece es lo de los dueños.'
+    en: 'Nobody has lent anything: what grows belongs to the owners.'
+- texto:
+    es: El activo y el patrimonio neto suben $5000$ €
+    en: Assets and equity both rise by €$5000$
+  porque:
+    es: Olvida la mercancía que ya no está en el almacén.
+    en: It forgets the goods that are no longer in the warehouse.
+- texto:
+    es: El activo y el patrimonio neto suben $2000$ €
+    en: Assets and equity both rise by €$2000$
+  correcta: true
+  porque:
+    es: Salen 3000 € de existencias, entran 5000 € de clientes, y la diferencia es beneficio.
+    en: €3000 of inventory goes out, €5000 of receivables comes in, and the difference is profit.
+pistas:
+- es: ¿Qué sale del activo y qué entra en él?
+  en: What leaves the assets and what enters them?
+explicacion:
+  es: En el [[balance|balance]] las existencias bajan $3000$ € y el realizable sube $5000$ €. El beneficio
+    de $2000$ € pasa al patrimonio neto, y los dos lados siguen cuadrando.
+  en: In the [[balance|balance sheet]], inventory falls by €$3000$ and receivables rise by €$5000$. The
+    profit of €$2000$ goes to equity, and both sides still match.

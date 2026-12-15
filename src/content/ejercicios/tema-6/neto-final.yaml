@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- patrimonio
+- balance
+enunciado:
+  es: Una sociedad empieza el año con un patrimonio neto de $40\,000$ €. Durante el año los socios aportan
+    $10\,000$ € más de capital, se reparten $4000$ € de beneficios de otros años y la empresa gana $9000$
+    €, que no reparte. ¿Cuál es su patrimonio neto al final?
+  en: A company starts the year with equity of €$40\,000$. During the year the partners contribute another
+    €$10\,000$ of capital, €$4000$ of profit from previous years is distributed to them, and the company
+    earns €$9000$, which it does not distribute. What is its equity at the end?
+opciones:
+- texto:
+    es: $45\,000$ euros
+    en: $45\,000$ euros
+  porque:
+    es: Olvida la aportación de los socios.
+    en: It forgets the partners' contribution.
+- texto:
+    es: $46\,000$ euros
+    en: $46\,000$ euros
+  porque:
+    es: Olvida el resultado del ejercicio, que también es de los dueños.
+    en: It forgets the profit for the year, which also belongs to the owners.
+- texto:
+    es: $55\,000$ euros
+    en: $55\,000$ euros
+  correcta: true
+  porque:
+    es: Suma lo que entra de los socios y lo que se gana, y resta lo que se reparte.
+    en: Add what comes in from the partners and what is earned, and subtract what is distributed.
+- texto:
+    es: $59\,000$ euros
+    en: $59\,000$ euros
+  porque:
+    es: Olvida restar los beneficios repartidos.
+    en: It forgets to subtract the distributed profit.
+pistas:
+- es: El patrimonio neto son capital, reservas y resultado. ¿Cuál cambia con cada hecho?
+  en: Equity is capital, reserves and profit for the year. Which one changes with each event?
+explicacion:
+  es: '$40\,000 + 10\,000 - 4000 + 9000 = 55\,000$ €. Sube el capital, bajan las reservas y se añade el
+    resultado: los tres forman parte del [[balance|patrimonio neto]].'
+  en: '$40\,000 + 10\,000 - 4000 + 9000 =$ €$55\,000$. Capital rises, reserves fall and the profit for
+    the year is added: all three are part of [[balance|equity]].'

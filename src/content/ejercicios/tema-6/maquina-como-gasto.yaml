@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- amortizacion
+- cuenta-de-perdidas-y-ganancias
+enunciado:
+  es: El $1$ de enero una empresa compra una máquina de $12\,000$ € que durará $4$ años, sin valor residual.
+    Por error, la anota entera como gasto del año. ¿Cuánto más bajo sale el BAII de ese año?
+  en: On $1$ January a company buys a machine for €$12\,000$ that will last $4$ years, with no residual
+    value. By mistake, it records the whole amount as an expense for the year. How much too low is that
+    year's EBIT?
+opciones:
+- texto:
+    es: $3000$ euros
+    en: $3000$ euros
+  porque:
+    es: Es la cuota que tocaba anotar, no el error.
+    en: That is the charge that should have been recorded, not the error.
+- texto:
+    es: $6000$ euros
+    en: $6000$ euros
+  porque:
+    es: Es el valor de la máquina a mitad de su vida.
+    en: That is the value of the machine halfway through its life.
+- texto:
+    es: $9000$ euros
+    en: $9000$ euros
+  correcta: true
+  porque:
+    es: Ha restado 12 000 € cuando solo tocaba restar 3000 €.
+    en: It has subtracted €12 000 when only €3000 was due.
+- texto:
+    es: $12\,000$ euros
+    en: $12\,000$ euros
+  porque:
+    es: 'Algo de gasto sí había que anotar: la cuota de amortización.'
+    en: 'Some expense did have to be recorded: the depreciation charge.'
+pistas:
+- es: Compara el gasto anotado con el que tocaba este año.
+  en: Compare the expense recorded with the one due this year.
+explicacion:
+  es: La cuota es $\frac{12\,000}{4} = 3000$ €. Se han restado $9000$ € de más. La [[amortizacion|amortización]]
+    reparte el coste entre los años en que se usa la máquina.
+  en: The annual charge is $\frac{12\,000}{4} =$ €$3000$. An extra €$9000$ has been subtracted. [[amortizacion|Depreciation]]
+    spreads the cost over the years in which the machine is used.

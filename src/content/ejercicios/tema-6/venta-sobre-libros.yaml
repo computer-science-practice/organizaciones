@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- amortizacion
+enunciado:
+  es: Un equipo costó $10\,000$ €, se amortiza en $5$ años sin valor residual y se vende por $5000$ €
+    justo al cumplir $3$ años. ¿Cuánto se cobra por encima de su valor en el balance?
+  en: A piece of equipment cost €$10\,000$, is depreciated over $5$ years with no residual value and is
+    sold for €$5000$ exactly when it is $3$ years old. How much above its value in the balance sheet is
+    received?
+opciones:
+- texto:
+    es: $1000$ euros
+    en: $1000$ euros
+  correcta: true
+  porque:
+    es: En el balance vale 4000 €.
+    en: Its value in the balance sheet is €4000.
+- texto:
+    es: $3000$ euros
+    en: $3000$ euros
+  porque:
+    es: Resta la cuota de un año, no el valor del equipo.
+    en: That subtracts one year's charge, not the value of the equipment.
+- texto:
+    es: $4000$ euros
+    en: $4000$ euros
+  porque:
+    es: Es su valor en el balance, no la diferencia.
+    en: That is its value in the balance sheet, not the difference.
+- texto:
+    es: $5000$ euros
+    en: $5000$ euros
+  porque:
+    es: Supone que ya no valía nada, pero faltan dos años por amortizar.
+    en: That assumes it was worth nothing, but two years are still to be depreciated.
+pistas:
+- es: Calcula primero cuánto vale en el balance a los tres años.
+  en: First work out its balance sheet value after three years.
+explicacion:
+  es: 'Cuota: $2000$ € al año. Valor a los $3$ años: $10\,000 - 3 \cdot 2000 = 4000$ €. Se cobran $1000$
+    € más. La [[amortizacion|amortización]] reparte un coste: no dice por cuánto se podrá vender el bien.'
+  en: 'Charge: €$2000$ a year. Value after $3$ years: $10\,000 - 3 \cdot 2000 =$ €$4000$. €$1000$ more
+    is received. [[amortizacion|Depreciation]] spreads a cost: it does not say how much the asset can
+    be sold for.'
