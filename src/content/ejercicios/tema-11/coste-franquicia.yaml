@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- franquicia
+enunciado:
+  es: Una franquicia pide un canon de entrada de $25\,000$ € y un royalty del $5\ \%$ de las ventas. Si
+    se venden $180\,000$ € al año, ¿cuánto recibe el franquiciador en los tres primeros años?
+  en: A franchise charges an entry fee of €$25\,000$ and a royalty of $5\ \%$ of sales. If sales are €$180\,000$
+    a year, how much does the franchisor receive in the first three years?
+opciones:
+- texto:
+    es: $27\,000$ euros
+    en: $27\,000$ euros
+  porque:
+    es: Falta el canon de entrada.
+    en: The entry fee is missing.
+- texto:
+    es: $34\,000$ euros
+    en: $34\,000$ euros
+  porque:
+    es: Solo se ha contado un año de royalty.
+    en: Only one year of royalty was counted.
+- texto:
+    es: $52\,000$ euros
+    en: $52\,000$ euros
+  correcta: true
+  porque:
+    es: 25 000 + 3 · 9000.
+    en: 25 000 + 3 · 9000.
+- texto:
+    es: $102\,000$ euros
+    en: $102\,000$ euros
+  porque:
+    es: El canon se paga una sola vez.
+    en: The entry fee is paid only once.
+pistas:
+- es: Uno de los dos pagos se repite y el otro no.
+  en: One of the two payments repeats and the other does not.
+explicacion:
+  es: El canon se paga una vez y el royalty, cada año. Ver [[franquicia|franquicia]].
+  en: The fee is paid once and the royalty every year. See [[franquicia|franchise]].

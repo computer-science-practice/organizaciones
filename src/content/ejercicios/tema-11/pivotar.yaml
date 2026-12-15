@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- validacion-de-la-idea
+enunciado:
+  es: Una app para organizar bodas apenas tiene usuarios, pero casi todos son empresas que la usan para
+    sus congresos. El equipo la rediseña para congresos. ¿Qué ha hecho?
+  en: A wedding planning app has hardly any users, but almost all are businesses using it for conferences.
+    The team redesigns it for conferences. What has it done?
+opciones:
+- texto:
+    es: Pivotar
+    en: Pivoting
+  correcta: true
+  porque:
+    es: Cambia algo importante a partir de los datos.
+    en: It changes something important based on data.
+- texto:
+    es: Franquiciar
+    en: Franchising
+  porque:
+    es: No usa la marca de nadie.
+    en: It uses nobody's brand.
+- texto:
+    es: Patentar
+    en: Patenting
+  porque:
+    es: No registra ningún invento.
+    en: It registers no invention.
+- texto:
+    es: Abandonar
+    en: Giving up
+  porque:
+    es: Sigue adelante con otro cliente.
+    en: It goes on with another customer.
+pistas:
+- es: Los datos le han enseñado un cliente mejor.
+  en: The data revealed a better customer.
+explicacion:
+  es: Tras [[validacion-de-la-idea|validar]] se decide seguir, pivotar o dejarlo.
+  en: After [[validacion-de-la-idea|validating]], you decide to go on, pivot or stop.

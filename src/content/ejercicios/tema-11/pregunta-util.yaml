@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- validacion-de-la-idea
+enunciado:
+  es: Quieres validar un servicio que cuida plantas en vacaciones. ¿Qué pregunta enseña más?
+  en: You want to validate a service that looks after plants during holidays. Which question teaches you
+    most?
+opciones:
+- texto:
+    es: ¿Contratarías un servicio que cuidara tus plantas?
+    en: Would you hire a service to look after your plants?
+  porque:
+    es: Es fácil decir que sí por quedar bien.
+    en: It is easy to say yes to be polite.
+- texto:
+    es: ¿Cuánto crees que pagaría la gente por este servicio?
+    en: How much do you think people would pay for this service?
+  porque:
+    es: Pide adivinar lo que harán otros.
+    en: It asks to guess what others will do.
+- texto:
+    es: ¿Te parece buena idea un servicio para cuidar plantas?
+    en: Do you think a plant care service is a good idea?
+  porque:
+    es: Pide una opinión, no un hecho.
+    en: It asks for an opinion, not a fact.
+- texto:
+    es: ¿Qué hiciste con tus plantas las últimas vacaciones?
+    en: What did you do with your plants last holiday?
+  correcta: true
+  porque:
+    es: Pregunta por lo que ya hace, no por lo que haría.
+    en: It asks about what people do, not what they would do.
+pistas:
+- es: Los hechos pasados valen más que las opiniones.
+  en: Past facts are worth more than opinions.
+explicacion:
+  es: Al [[validacion-de-la-idea|validar]] interesa lo que la gente hace hoy.
+  en: When [[validacion-de-la-idea|validating]], what matters is what people do today.

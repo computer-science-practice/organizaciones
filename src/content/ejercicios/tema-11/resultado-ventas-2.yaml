@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- punto-muerto
+enunciado:
+  es: Una app de clases tiene unos costes fijos de $42\,000$ € al año, cobra $60$ € por clase y cada una
+    le cuesta $18$ €. ¿Qué resultado de explotación obtiene si da $1300$ clases?
+  en: A tutoring app has fixed costs of €$42\,000$ a year, charges €$60$ per class, and each one costs
+    it €$18$. What operating profit does it make if it gives $1300$ classes?
+opciones:
+- texto:
+    es: $12\,600$ euros
+    en: $12\,600$ euros
+  correcta: true
+  porque:
+    es: 42 · $1300$ − $42\,000$.
+    en: 42 · $1300$ − $42\,000$.
+- texto:
+    es: $36\,000$ euros
+    en: $36\,000$ euros
+  porque:
+    es: Faltan los costes variables.
+    en: Variable costs are missing.
+- texto:
+    es: $54\,600$ euros
+    en: $54\,600$ euros
+  porque:
+    es: Faltan los costes fijos.
+    en: Fixed costs are missing.
+- texto:
+    es: $78\,000$ euros
+    en: $78\,000$ euros
+  porque:
+    es: Son las ventas.
+    en: Those are sales.
+pistas:
+- es: Suma los márgenes y resta los costes fijos.
+  en: Add up the margins and subtract fixed costs.
+explicacion:
+  es: 'Cada clase deja 42 €. Resultado: $12\,600$ €. Ver [[punto-muerto|punto muerto]].'
+  en: 'Each class leaves €42. Result: €$12\,600$. See [[punto-muerto|break-even point]].'

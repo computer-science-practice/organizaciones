@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- plan-de-negocio
+enunciado:
+  es: ¿Para qué sirve un plan de negocio?
+  en: What is a business plan for?
+opciones:
+- texto:
+    es: Para proteger la idea ante copias
+    en: To protect the idea from copies
+  porque:
+    es: Las ideas sueltas no se protegen.
+    en: Ideas alone cannot be protected.
+- texto:
+    es: Para convencer a bancos, inversores o socios
+    en: To convince banks, investors or partners
+  correcta: true
+  porque:
+    es: Es su uso hacia fuera.
+    en: That is its external use.
+- texto:
+    es: Para comprobar si el negocio es viable
+    en: To check whether the business is viable
+  correcta: true
+  porque:
+    es: Es su uso hacia dentro.
+    en: That is its internal use.
+- texto:
+    es: Para sustituir a las cuentas anuales
+    en: To replace the annual accounts
+  porque:
+    es: Las cuentas recogen lo que pasó y son obligatorias.
+    en: Accounts record what happened and are compulsory.
+pistas:
+- es: Mira hacia dentro y hacia fuera.
+  en: Look inwards and outwards.
+explicacion:
+  es: El [[plan-de-negocio|plan de negocio]] sirve para decidir y para convencer.
+  en: A [[plan-de-negocio|business plan]] serves to decide and to convince.

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- idea-de-negocio
+enunciado:
+  es: Una app avisa a personas con alergias de qué platos pueden pedir en cada restaurante. ¿Cuál es su
+    propuesta de valor?
+  en: An app tells people with allergies which dishes they can order in each restaurant. What is its value
+    proposition?
+opciones:
+- texto:
+    es: Comer fuera con tranquilidad, sin preguntar plato a plato
+    en: Eating out with peace of mind, without asking dish by dish
+  correcta: true
+  porque:
+    es: Dice por qué elegirían esa solución.
+    en: It says why people would choose it.
+- texto:
+    es: Las personas con alergias que suelen salir a comer fuera
+    en: People with allergies who often eat out in restaurants
+  porque:
+    es: Es a quién se dirige.
+    en: That is whom it targets.
+- texto:
+    es: Es difícil saber qué ingredientes lleva cada plato
+    en: It is hard to know the ingredients of each dish
+  porque:
+    es: Es el problema.
+    en: That is the problem.
+- texto:
+    es: Una suscripción de dos euros al mes sin publicidad
+    en: A two-euro monthly subscription without adverts
+  porque:
+    es: Es el precio.
+    en: That is the price.
+pistas:
+- es: Responde a "¿por qué la elegirían?".
+  en: It answers "why would they choose it?".
+explicacion:
+  es: Una [[idea-de-negocio|idea de negocio]] responde a qué problema, a quién y por qué elegirían esta
+    solución.
+  en: A [[idea-de-negocio|business idea]] answers which problem, for whom and why they would choose this
+    solution.

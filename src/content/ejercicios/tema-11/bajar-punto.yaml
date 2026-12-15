@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- punto-muerto
+enunciado:
+  es: ¿Qué decisiones bajan el punto muerto?
+  en: Which decisions lower the break-even point?
+opciones:
+- texto:
+    es: Bajar el precio sin cambiar nada más
+    en: Lowering the price and nothing else
+  porque:
+    es: 'Baja el margen: hay que vender más.'
+    en: 'It lowers the margin: more must be sold.'
+- texto:
+    es: Contratar a una persona con sueldo fijo
+    en: Hiring someone on a fixed salary
+  porque:
+    es: Sube los costes fijos.
+    en: It raises fixed costs.
+- texto:
+    es: Alquilar una máquina por horas en vez de mantener una propia
+    en: Renting a machine by the hour instead of running its own
+  correcta: true
+  porque:
+    es: Baja los costes fijos.
+    en: It lowers fixed costs.
+- texto:
+    es: Comprar el material más barato
+    en: Buying cheaper materials
+  correcta: true
+  porque:
+    es: Baja el coste variable y sube el margen.
+    en: It lowers variable cost and raises the margin.
+pistas:
+- es: Mira qué hace cada una con los costes fijos y el margen.
+  en: Look at what each does to fixed costs and margin.
+explicacion:
+  es: El [[punto-muerto|punto muerto]] baja con menos costes fijos, más precio o menos coste por unidad.
+  en: '[[punto-muerto|Break-even]] falls with lower fixed costs, a higher price or a lower unit cost.'

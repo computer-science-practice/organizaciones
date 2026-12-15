@@ -1,0 +1,44 @@
+tipo: test
+dificultad: baja
+conceptos:
+- persona-emprendedora
+- franquicia
+enunciado:
+  es: '"Una empresa nace para dar trabajo a personas sin hogar arreglando muebles, y vive de venderlos".
+    ¿De qué forma de emprender se trata?'
+  en: '"A business is created to employ homeless people repairing furniture, and lives from selling it".
+    Which form of enterprise is this?'
+opciones:
+- texto:
+    es: Intraemprendimiento
+    en: Intrapreneurship
+  porque:
+    es: El intraemprendimiento se hace dentro de una empresa.
+    en: Intrapreneurship happens inside a business.
+- texto:
+    es: Franquicia
+    en: Franchise
+  porque:
+    es: Una franquicia usa la marca y el método de otro.
+    en: A franchise uses someone else's brand and method.
+- texto:
+    es: Startup
+    en: Start-up
+  porque:
+    es: Una startup nace para crecer muy deprisa.
+    en: A start-up is born to grow very fast.
+- texto:
+    es: Emprendimiento social
+    en: Social entrepreneurship
+  correcta: true
+  porque:
+    es: El problema social es su razón de ser.
+    en: The social problem is its reason for being.
+pistas:
+- es: ¿Dónde nace, para qué y con la marca de quién?
+  en: Where is it born, what for and under whose brand?
+explicacion:
+  es: Se puede [[persona-emprendedora|emprender]] desde cero, dentro de una empresa, con un fin social
+    o con la idea de otro.
+  en: You can be an [[persona-emprendedora|entrepreneur]] from scratch, within a business, with a social
+    purpose or using someone else's idea.

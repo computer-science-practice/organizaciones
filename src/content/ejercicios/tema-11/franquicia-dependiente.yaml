@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- franquicia
+enunciado:
+  es: ¿Verdadero o falso? El franquiciado es una empresa independiente, aunque use la marca de otra.
+  en: True or false? A franchisee is an independent business, even though it uses another's brand.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: ¿Quién pierde el dinero si el local va mal?
+  en: Who loses the money if the shop does badly?
+explicacion:
+  es: Verdadero. Pone su dinero, contrata a su gente y asume sus pérdidas. Ver [[franquicia|franquicia]].
+  en: True. It puts in its own money, hires its own people and bears its losses. See [[franquicia|franchise]].

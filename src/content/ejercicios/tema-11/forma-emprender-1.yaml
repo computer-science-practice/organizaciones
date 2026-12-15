@@ -1,0 +1,44 @@
+tipo: test
+dificultad: baja
+conceptos:
+- persona-emprendedora
+- franquicia
+enunciado:
+  es: '"Una empleada de una aseguradora propone y dirige una app nueva dentro de la empresa". ¿De qué
+    forma de emprender se trata?'
+  en: '"An insurer''s employee proposes and leads a new app within the business". Which form of enterprise
+    is this?'
+opciones:
+- texto:
+    es: Franquicia
+    en: Franchise
+  porque:
+    es: Una franquicia usa la marca y el método de otro.
+    en: A franchise uses someone else's brand and method.
+- texto:
+    es: Startup
+    en: Start-up
+  porque:
+    es: Una startup nace para crecer muy deprisa.
+    en: A start-up is born to grow very fast.
+- texto:
+    es: Intraemprendimiento
+    en: Intrapreneurship
+  correcta: true
+  porque:
+    es: Emprende sin salir de la empresa.
+    en: It is enterprise without leaving the business.
+- texto:
+    es: Emprendimiento social
+    en: Social entrepreneurship
+  porque:
+    es: El emprendimiento social nace para resolver un problema social o ambiental.
+    en: Social entrepreneurship exists to solve a social or environmental problem.
+pistas:
+- es: ¿Dónde nace, para qué y con la marca de quién?
+  en: Where is it born, what for and under whose brand?
+explicacion:
+  es: Se puede [[persona-emprendedora|emprender]] desde cero, dentro de una empresa, con un fin social
+    o con la idea de otro.
+  en: You can be an [[persona-emprendedora|entrepreneur]] from scratch, within a business, with a social
+    purpose or using someone else's idea.

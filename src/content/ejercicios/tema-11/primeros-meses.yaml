@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- plan-economico-financiero
+enunciado:
+  es: ¿Por qué hay que reservar dinero para los primeros meses de un negocio?
+  en: Why must money be set aside for a business's first months?
+opciones:
+- texto:
+    es: Porque así se reduce el punto muerto
+    en: Because it lowers the break-even point
+  porque:
+    es: El punto muerto depende de costes y precio.
+    en: Break-even depends on costs and price.
+- texto:
+    es: Porque los primeros meses no hay impuestos
+    en: Because there are no taxes in the first months
+  porque:
+    es: Hay obligaciones desde el primer día.
+    en: There are obligations from day one.
+- texto:
+    es: Porque la ley obliga a tener reservas de caja
+    en: Because the law requires cash reserves
+  porque:
+    es: No es una obligación legal, sino prudencia.
+    en: It is prudence, not a legal duty.
+- texto:
+    es: Porque al principio se paga todo y se cobra poco
+    en: Because at first everything is paid and little comes in
+  correcta: true
+  porque:
+    es: Muchos negocios buenos cierran por esto.
+    en: Many good businesses close because of this.
+pistas:
+- es: '¿Qué llega antes: las facturas o los clientes?'
+  en: 'What arrives first: bills or customers?'
+explicacion:
+  es: Es la partida que más se olvida del [[plan-economico-financiero|plan económico-financiero]].
+  en: It is the most forgotten item in the [[plan-economico-financiero|economic and financial plan]].

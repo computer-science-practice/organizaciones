@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- punto-muerto
+enunciado:
+  es: Un taller de cerámica tiene unos costes fijos de $18\,000$ € al año, cobra $35$ € por clase y cada
+    una le cuesta $11$ €. ¿Qué resultado de explotación obtiene si da $1000$ clases?
+  en: A pottery workshop has fixed costs of €$18\,000$ a year, charges €$35$ per class, and each one costs
+    it €$11$. What operating profit does it make if it gives $1000$ classes?
+opciones:
+- texto:
+    es: $6000$ euros
+    en: $6000$ euros
+  correcta: true
+  porque:
+    es: 24 · $1000$ − $18\,000$.
+    en: 24 · $1000$ − $18\,000$.
+- texto:
+    es: $17\,000$ euros
+    en: $17\,000$ euros
+  porque:
+    es: Faltan los costes variables.
+    en: Variable costs are missing.
+- texto:
+    es: $24\,000$ euros
+    en: $24\,000$ euros
+  porque:
+    es: Faltan los costes fijos.
+    en: Fixed costs are missing.
+- texto:
+    es: $35\,000$ euros
+    en: $35\,000$ euros
+  porque:
+    es: Son las ventas.
+    en: Those are sales.
+pistas:
+- es: Suma los márgenes y resta los costes fijos.
+  en: Add up the margins and subtract fixed costs.
+explicacion:
+  es: 'Cada clase deja 24 €. Resultado: $6000$ €. Ver [[punto-muerto|punto muerto]].'
+  en: 'Each class leaves €24. Result: €$6000$. See [[punto-muerto|break-even point]].'

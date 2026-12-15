@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- punto-muerto
+enunciado:
+  es: Una tienda tiene $30\,000$ € de costes fijos y cada unidad le cuesta $25$ €. Puede vender como mucho
+    $2000$ unidades al año. ¿Qué precio mínimo tiene que poner para no perder?
+  en: A shop has fixed costs of €$30\,000$ and each unit costs it €$25$. It can sell at most $2000$ units
+    a year. What is the minimum price to avoid losses?
+opciones:
+- texto:
+    es: $10$ euros
+    en: $10$ euros
+  porque:
+    es: El coste variable se suma, no se resta.
+    en: The variable cost is added, not subtracted.
+- texto:
+    es: $15$ euros
+    en: $15$ euros
+  porque:
+    es: 'Es el margen que necesita: falta sumar el coste de la unidad.'
+    en: 'That is the margin needed: the unit cost must be added.'
+- texto:
+    es: $25$ euros
+    en: $25$ euros
+  porque:
+    es: Solo cubriría el coste variable.
+    en: It would only cover the variable cost.
+- texto:
+    es: $40$ euros
+    en: $40$ euros
+  correcta: true
+  porque:
+    es: 25 + 30 000 / 2000.
+    en: 25 + 30 000 / 2000.
+pistas:
+- es: ¿Qué margen tiene que dejar cada unidad?
+  en: What margin must each unit leave?
+explicacion:
+  es: 'Margen necesario: 30 000 / 2000 = 15 €. Precio: 25 + 15 = 40 €. Ver [[punto-muerto|punto muerto]].'
+  en: 'Margin needed: 30 000 / 2000 = €15. Price: 25 + 15 = €40. See [[punto-muerto|break-even point]].'

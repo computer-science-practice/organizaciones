@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- persona-emprendedora
+- responsabilidad-social
+enunciado:
+  es: La panadería A reduce sus residuos y trata bien a su plantilla. La panadería B se creó para dar
+    el primer empleo a jóvenes tutelados y vende pan para sostenerse. ¿Qué es cada una?
+  en: Bakery A cuts its waste and treats its staff well. Bakery B was created to give a first job to young
+    people leaving care and sells bread to support itself. What is each one?
+opciones:
+- texto:
+    es: Las dos son acción social, porque benefician a otros
+    en: Both are social action, because they benefit others
+  porque:
+    es: Acción social es donar dinero o tiempo.
+    en: Social action is donating money or time.
+- texto:
+    es: A, emprendimiento social; B, responsabilidad social
+    en: A, social entrepreneurship; B, social responsibility
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: Las dos son emprendimiento social, porque ayudan
+    en: Both are social entrepreneurship, because they help
+  porque:
+    es: A nació para vender pan.
+    en: A was created to sell bread.
+- texto:
+    es: A, responsabilidad social; B, emprendimiento social
+    en: A, social responsibility; B, social entrepreneurship
+  correcta: true
+  porque:
+    es: A gestiona bien sus efectos; B nace del problema social.
+    en: A manages its effects well; B was born from the social problem.
+pistas:
+- es: ¿Para qué nació cada una?
+  en: What was each created for?
+explicacion:
+  es: En el emprendimiento social, el problema es la razón de ser del negocio; la [[responsabilidad-social|responsabilidad
+    social]] es cómo gestiona sus efectos cualquier empresa.
+  en: In social entrepreneurship the problem is the business's reason for being; [[responsabilidad-social|social
+    responsibility]] is how any business manages its effects.

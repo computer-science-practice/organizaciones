@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- plan-economico-financiero
+enunciado:
+  es: Abrir un taller exige $22\,000$ € en maquinaria, $9000$ € en reformas y $4000$ € en materiales,
+    más $6000$ € para los primeros meses. Los socios aportan $25\,000$ €. ¿Cuánto tienen que pedir prestado?
+  en: Opening a workshop requires €$22\,000$ for machinery, €$9000$ for refurbishment and €$4000$ for
+    materials, plus €$6000$ for the first months. The partners contribute €$25\,000$. How much must they
+    borrow?
+opciones:
+- texto:
+    es: $10\,000$ euros
+    en: $10\,000$ euros
+  porque:
+    es: Falta el dinero para los primeros meses.
+    en: The money for the first months is missing.
+- texto:
+    es: $12\,000$ euros
+    en: $12\,000$ euros
+  porque:
+    es: Faltan los materiales.
+    en: Materials are missing.
+- texto:
+    es: $16\,000$ euros
+    en: $16\,000$ euros
+  correcta: true
+  porque:
+    es: 41 000 − 25 000.
+    en: 41 000 − 25 000.
+- texto:
+    es: $41\,000$ euros
+    en: $41\,000$ euros
+  porque:
+    es: Es todo lo que hace falta.
+    en: That is everything needed.
+pistas:
+- es: Lo que hace falta y lo que se aporta tienen que sumar igual.
+  en: What is needed and what is put in must match.
+explicacion:
+  es: Inversión total, 41 000 €; aportación, 25 000 €; préstamo, 16 000 €. Ver [[plan-economico-financiero|plan
+    económico-financiero]].
+  en: Total investment, €41 000; contribution, €25 000; loan, €16 000. See [[plan-economico-financiero|economic
+    and financial plan]].

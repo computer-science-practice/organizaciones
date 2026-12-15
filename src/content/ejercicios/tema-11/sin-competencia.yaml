@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- plan-de-negocio
+enunciado:
+  es: 'Un plan de negocio para una academia de baile afirma: "No tenemos competencia". ¿Qué debería pensar
+    quien lo lee?'
+  en: 'A business plan for a dance school claims: "We have no competition". What should the reader think?'
+opciones:
+- texto:
+    es: Que el negocio no tiene ningún riesgo
+    en: That the business has no risk at all
+  porque:
+    es: Un plan que no ve riesgos no convence.
+    en: A plan that sees no risks is unconvincing.
+- texto:
+    es: Que sobra el plan de marketing entero
+    en: That the marketing plan is unnecessary
+  porque:
+    es: Siempre hay que llegar a los clientes.
+    en: Customers must always be reached.
+- texto:
+    es: Que será un monopolio natural rentable
+    en: That it will be a profitable natural monopoly
+  porque:
+    es: Nada impide abrir otra academia.
+    en: Nothing prevents another school from opening.
+- texto:
+    es: Que no se ha estudiado bien el mercado
+    en: That the market has not been studied well
+  correcta: true
+  porque:
+    es: Hay otras academias y otras formas de ocio.
+    en: There are other schools and other leisure options.
+pistas:
+- es: Recuerda los productos sustitutivos.
+  en: Remember substitute products.
+explicacion:
+  es: Un buen [[plan-de-negocio|plan]] se apoya en datos y reconoce competidores y riesgos.
+  en: A good [[plan-de-negocio|plan]] relies on data and acknowledges competitors and risks.

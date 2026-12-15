@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- propiedad-intelectual
+enunciado:
+  es: De estas facultades sobre una obra, ¿cuáles son derechos de explotación?
+  en: Of these powers over a work, which are exploitation rights?
+opciones:
+- texto:
+    es: Que aparezca el nombre de quien la creó
+    en: Having the creator's name appear
+  porque:
+    es: 'Moral: se reconoce la autoría.'
+    en: 'Moral: authorship is recognised.'
+- texto:
+    es: Hacer y vender copias
+    en: Making and selling copies
+  correcta: true
+  porque:
+    es: 'De explotación: se puede ceder.'
+    en: 'Exploitation: it can be transferred.'
+- texto:
+    es: Autorizar una traducción
+    en: Authorising a translation
+  correcta: true
+  porque:
+    es: 'De explotación: es transformar la obra.'
+    en: 'Exploitation: it is transforming the work.'
+- texto:
+    es: Que no se deforme la obra
+    en: Not having the work distorted
+  porque:
+    es: 'Moral: se respeta la obra.'
+    en: 'Moral: the work is respected.'
+pistas:
+- es: ¿Protege a la persona o permite ganar dinero?
+  en: Does it protect the person or allow earning money?
+explicacion:
+  es: Los morales no se pueden vender; los de explotación, sí. Ver [[propiedad-intelectual|propiedad intelectual]].
+  en: Moral rights cannot be sold; exploitation rights can. See [[propiedad-intelectual|intellectual property]].

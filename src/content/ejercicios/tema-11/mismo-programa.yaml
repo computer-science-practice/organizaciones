@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- propiedad-intelectual
+enunciado:
+  es: Alguien ve tu programa de facturas y escribe desde cero otro con las mismas funciones y código propio.
+    ¿Puede hacerlo?
+  en: Someone sees your invoicing program and writes another from scratch with the same functions and
+    their own code. Are they allowed to?
+opciones:
+- texto:
+    es: 'Sí: se protege el código, no lo que hace'
+    en: 'Yes: the code is protected, not what it does'
+  correcta: true
+  porque:
+    es: No ha copiado tu código.
+    en: They did not copy your code.
+- texto:
+    es: 'No: las funciones del programa son tuyas'
+    en: 'No: the program''s functions are yours'
+  porque:
+    es: Las ideas y funciones no se protegen.
+    en: Ideas and functions are not protected.
+- texto:
+    es: No, si registraste antes tu programa
+    en: No, if you registered your program first
+  porque:
+    es: El registro prueba la autoría del código, no protege las funciones.
+    en: Registration proves authorship of the code; it does not protect functions.
+- texto:
+    es: Sí, pero solo si lo distribuye gratis
+    en: Yes, but only if it is distributed for free
+  porque:
+    es: Que cobre o no da igual.
+    en: Whether they charge makes no difference.
+pistas:
+- es: ¿Qué parte ha copiado exactamente?
+  en: Which part exactly was copied?
+explicacion:
+  es: La [[propiedad-intelectual|propiedad intelectual]] protege la expresión, el código, y no la idea.
+  en: '[[propiedad-intelectual|Intellectual property]] protects the expression, the code, not the idea.'

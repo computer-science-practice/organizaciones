@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- punto-muerto
+enunciado:
+  es: Un taller de cerámica tiene unos costes fijos de $18\,000$ € al año, cobra $35$ € por clase y cada
+    una le cuesta $11$ €. ¿Cuántas clases tiene que dar para no perder dinero?
+  en: A pottery workshop has fixed costs of €$18\,000$ a year, charges €$35$ per class, and each one costs
+    it €$11$. How many classes must it give to avoid losing money?
+opciones:
+- texto:
+    es: $391$ unidades
+    en: $391$ units
+  porque:
+    es: El coste variable se resta, no se suma.
+    en: The variable cost is subtracted, not added.
+- texto:
+    es: $514$ unidades
+    en: $514$ units
+  porque:
+    es: Falta restar el coste variable.
+    en: The variable cost must be subtracted.
+- texto:
+    es: $750$ unidades
+    en: $750$ units
+  correcta: true
+  porque:
+    es: $18\,000$ / (35 − 11).
+    en: $18\,000$ / (35 − 11).
+- texto:
+    es: $1636$ unidades
+    en: $1636$ units
+  porque:
+    es: Se ha dividido entre el coste, no entre el margen.
+    en: It was divided by the cost, not the margin.
+pistas:
+- es: ¿Cuánto deja cada clase para pagar los costes fijos?
+  en: How much does each class leave towards fixed costs?
+explicacion:
+  es: '[[punto-muerto|Punto muerto]] = costes fijos / (precio − coste variable) = 750 clases.'
+  en: '[[punto-muerto|Break-even]] = fixed costs / (price − variable cost) = 750 classes.'

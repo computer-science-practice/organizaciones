@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- tramites-de-constitucion
+enunciado:
+  es: ¿Desde qué momento tiene personalidad jurídica propia una sociedad limitada?
+  en: From when does a limited company have its own legal personality?
+opciones:
+- texto:
+    es: Desde la reserva del nombre que va a usar
+    en: From reserving the name it will use
+  porque:
+    es: El nombre solo evita coincidencias.
+    en: The name only avoids clashes.
+- texto:
+    es: Desde que consigue a su primer cliente
+    en: From getting its first customer
+  porque:
+    es: Vender no crea la sociedad.
+    en: Selling does not create the company.
+- texto:
+    es: Desde su inscripción en el Registro Mercantil
+    en: From its entry in the Companies Register
+  correcta: true
+  porque:
+    es: Entonces ya es una "persona" distinta de sus socios.
+    en: It is then a "person" distinct from its partners.
+- texto:
+    es: Desde que sus socios acuerdan crearla
+    en: From the partners agreeing to create it
+  porque:
+    es: 'El acuerdo no basta: hace falta escritura e inscripción.'
+    en: 'Agreement is not enough: a deed and registration are needed.'
+pistas:
+- es: Es el paso que la hace pública ante todos.
+  en: It is the step that makes it public to everyone.
+explicacion:
+  es: La inscripción da a la sociedad su personalidad jurídica. Ver [[tramites-de-constitucion|trámites]].
+  en: Registration gives the company its legal personality. See [[tramites-de-constitucion|formation steps]].

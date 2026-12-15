@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- plan-de-negocio
+enunciado:
+  es: ¿Cuándo se escribe el resumen ejecutivo y dónde va?
+  en: When is the executive summary written and where does it go?
+opciones:
+- texto:
+    es: Se escribe el último y va el primero
+    en: Written last, placed first
+  correcta: true
+  porque:
+    es: Resume lo que ya está decidido.
+    en: It sums up what is already decided.
+- texto:
+    es: Se escribe el primero y va el último
+    en: Written first, placed last
+  porque:
+    es: Las dos cosas están al revés.
+    en: Both are the wrong way round.
+- texto:
+    es: Se escribe el último y va el último
+    en: Written last, placed last
+  porque:
+    es: Muchos lectores solo leen el principio.
+    en: Many readers only read the beginning.
+- texto:
+    es: Se escribe el primero y va el primero
+    en: Written first, placed first
+  porque:
+    es: Todavía no habría nada que resumir.
+    en: There would be nothing to sum up yet.
+pistas:
+- es: Para resumir hace falta tener qué.
+  en: To sum up, you need something to sum up.
+explicacion:
+  es: El resumen es lo único que leerán muchos, y se escribe al final. Ver [[plan-de-negocio|plan de negocio]].
+  en: The summary is all many will read, and it is written at the end. See [[plan-de-negocio|business
+    plan]].

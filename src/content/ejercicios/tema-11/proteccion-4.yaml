@@ -1,0 +1,48 @@
+tipo: test
+dificultad: baja
+conceptos:
+- propiedad-industrial
+- propiedad-intelectual
+enunciado:
+  es: ¿Qué derecho protege sobre todo el código de un programa de contabilidad?
+  en: Which right mainly protects the code of an accounting program?
+opciones:
+- texto:
+    es: Marca
+    en: Trademark
+  porque:
+    es: La marca protege el nombre o signo.
+    en: A trademark protects the name or sign.
+- texto:
+    es: Modelo de utilidad
+    en: Utility model
+  porque:
+    es: El modelo de utilidad protege una mejora práctica en la forma de un objeto.
+    en: A utility model protects a practical improvement in an object's shape.
+- texto:
+    es: Patente
+    en: Patent
+  porque:
+    es: La patente protege inventos nuevos durante 20 años.
+    en: A patent protects new inventions for 20 years.
+- texto:
+    es: Diseño industrial
+    en: Industrial design
+  porque:
+    es: El diseño industrial protege el aspecto.
+    en: An industrial design protects appearance.
+- texto:
+    es: Derechos de autor
+    en: Copyright
+  correcta: true
+  porque:
+    es: En la Unión Europea, un programa como tal no se patenta.
+    en: In the European Union a program as such is not patented.
+pistas:
+- es: ¿Es un invento, una forma útil, un aspecto, un signo o una obra?
+  en: Is it an invention, a useful shape, an appearance, a sign or a work?
+explicacion:
+  es: La [[propiedad-industrial|propiedad industrial]] protege inventos, diseños y signos; la [[propiedad-intelectual|intelectual]],
+    obras y programas.
+  en: '[[propiedad-industrial|Industrial property]] protects inventions, designs and signs; [[propiedad-intelectual|intellectual
+    property]], works and programs.'

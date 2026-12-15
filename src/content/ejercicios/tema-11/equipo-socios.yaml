@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- persona-emprendedora
+enunciado:
+  es: Dos ingenieras han creado un sensor muy bueno, pero ninguna sabe vender ni llevar cuentas. ¿Qué
+    conviene más?
+  en: Two engineers have created a very good sensor, but neither can sell or keep accounts. What is the
+    best option?
+opciones:
+- texto:
+    es: Sumar a alguien que sepa de ventas y de cuentas
+    en: Adding someone who knows about sales and accounts
+  correcta: true
+  porque:
+    es: Un equipo que se complementa cubre lo que falta.
+    en: A complementary team covers what is missing.
+- texto:
+    es: Sumar a otra ingeniera que mejore el sensor
+    en: Adding another engineer to improve the sensor
+  porque:
+    es: Refuerza lo que ya tienen.
+    en: It reinforces what they already have.
+- texto:
+    es: Esperar a que el sensor se venda por sí solo
+    en: Waiting for the sensor to sell itself
+  porque:
+    es: Un buen producto que nadie conoce no se vende.
+    en: A good product nobody knows about does not sell.
+- texto:
+    es: Dejarlo, porque les falta perfil emprendedor
+    en: Giving up, as they lack an entrepreneurial profile
+  porque:
+    es: 'Nadie lo tiene todo: por eso hay equipos.'
+    en: 'Nobody has it all: that is why teams exist.'
+pistas:
+- es: ¿Qué les falta?
+  en: What are they missing?
+explicacion:
+  es: 'Pocas personas reúnen todas las capacidades: muchas empresas nacen de un equipo. Ver [[persona-emprendedora|persona
+    emprendedora]].'
+  en: 'Few people have every skill: many businesses are born from a team. See [[persona-emprendedora|entrepreneur]].'

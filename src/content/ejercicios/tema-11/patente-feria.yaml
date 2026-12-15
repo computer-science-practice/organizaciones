@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- propiedad-industrial
+enunciado:
+  es: Una inventora enseña su nuevo mecanismo en una feria y en la web. Dos años después quiere patentarlo
+    en España. ¿Qué ocurre?
+  en: An inventor shows a new mechanism at a trade fair and online. Two years later they want to patent
+    it in Spain. What happens?
+opciones:
+- texto:
+    es: Puede, porque el invento sigue siendo suyo
+    en: They can, since the invention is still theirs
+  porque:
+    es: 'Ser la autora no basta: tiene que ser nuevo.'
+    en: 'Being the author is not enough: it must be new.'
+- texto:
+    es: 'No puede: al enseñarlo dejó de ser nuevo'
+    en: 'They cannot: showing it made it no longer new'
+  correcta: true
+  porque:
+    es: La novedad es un requisito de la patente.
+    en: Novelty is a requirement for a patent.
+- texto:
+    es: 'No hace falta: quedó protegido al enseñarlo'
+    en: 'No need: it was protected when shown'
+  porque:
+    es: Eso ocurre con las obras, no con los inventos.
+    en: That happens with works, not inventions.
+- texto:
+    es: Puede, si demuestra que nadie lo ha copiado
+    en: They can, if they prove nobody copied it
+  porque:
+    es: 'La copia no cuenta: lo que falta es la novedad.'
+    en: 'Copying is irrelevant: what is missing is novelty.'
+pistas:
+- es: ¿Qué tiene que cumplir un invento para patentarse?
+  en: What must an invention meet to be patented?
+explicacion:
+  es: Primero se pide la patente y después se enseña. Ver [[propiedad-industrial|propiedad industrial]].
+  en: First apply for the patent, then show it. See [[propiedad-industrial|industrial property]].

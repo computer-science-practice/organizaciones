@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- propiedad-intelectual
+enunciado:
+  es: Encuentras en internet un código muy útil sin ninguna licencia. ¿Qué puedes hacer con él en tu producto?
+  en: You find very useful code online with no licence at all. What can you do with it in your product?
+opciones:
+- texto:
+    es: Nada, si no te dan permiso
+    en: Nothing, unless you get permission
+  correcta: true
+  porque:
+    es: Sin licencia no hay autorización.
+    en: With no licence there is no authorisation.
+- texto:
+    es: Usarlo si cambias algunas líneas
+    en: Use it if you change a few lines
+  porque:
+    es: Transformarlo también necesita permiso.
+    en: Modifying it also needs permission.
+- texto:
+    es: Usarlo si citas a quien lo escribió
+    en: Use it if you credit the author
+  porque:
+    es: Citar no sustituye al permiso.
+    en: Credit does not replace permission.
+- texto:
+    es: Lo que quieras, porque está publicado
+    en: Anything you like, since it is published
+  porque:
+    es: Publicar no es regalar.
+    en: Publishing is not giving away.
+pistas:
+- es: La falta de licencia, ¿da permiso o lo quita?
+  en: Does having no licence give permission or withhold it?
+explicacion:
+  es: Sin licencia, todos los derechos están reservados. Ver [[propiedad-intelectual|propiedad intelectual]].
+  en: Without a licence, all rights are reserved. See [[propiedad-intelectual|intellectual property]].

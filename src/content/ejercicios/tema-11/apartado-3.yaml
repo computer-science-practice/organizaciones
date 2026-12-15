@@ -1,0 +1,47 @@
+tipo: test
+dificultad: baja
+conceptos:
+- plan-de-negocio
+enunciado:
+  es: En el plan de negocio de un restaurante, ¿en qué apartado se explica si conviene una sociedad limitada
+    y qué licencias pedir?
+  en: In a restaurant's business plan, which section explains whether a limited company is suitable and
+    which licences to request?
+opciones:
+- texto:
+    es: Plan económico-financiero
+    en: Economic and financial plan
+  porque:
+    es: El económico dice cuánto dinero hace falta y cuándo se ganará.
+    en: The financial plan says how much money is needed and when it will be earned.
+- texto:
+    es: Plan de marketing
+    en: Marketing plan
+  porque:
+    es: El de marketing trata del segmento y las 4 P.
+    en: The marketing plan covers the segment and the 4 Ps.
+- texto:
+    es: Plan de operaciones
+    en: Operations plan
+  porque:
+    es: El de operaciones explica cómo se produce.
+    en: The operations plan explains how things are produced.
+- texto:
+    es: Plan jurídico
+    en: Legal plan
+  correcta: true
+  porque:
+    es: Son forma legal y permisos.
+    en: Those are legal form and permits.
+- texto:
+    es: Plan de personas
+    en: People plan
+  porque:
+    es: El de personas define puestos, funciones y sueldos.
+    en: The people plan defines jobs, duties and pay.
+pistas:
+- es: ¿Es sobre clientes, cocina, plantilla, papeles o dinero?
+  en: Is it about customers, kitchen, staff, paperwork or money?
+explicacion:
+  es: El [[plan-de-negocio|plan de negocio]] reúne en un documento lo visto en todos los temas.
+  en: A [[plan-de-negocio|business plan]] brings every topic together in one document.

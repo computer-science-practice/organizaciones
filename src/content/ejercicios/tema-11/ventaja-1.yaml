@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- franquicia
+enunciado:
+  es: En una franquicia, ¿qué ventajas tiene el franquiciado?
+  en: In a franchise, which advantages does the franchisee have?
+opciones:
+- texto:
+    es: Cobrar un porcentaje periódico de las ventas
+    en: Collecting a regular percentage of sales
+  porque:
+    es: 'Es ventaja del franquiciador: es el royalty.'
+    en: 'It benefits the franchisor: it is the royalty.'
+- texto:
+    es: Empezar con una marca ya conocida
+    en: Starting with a well-known brand
+  correcta: true
+  porque:
+    es: 'Es ventaja del franquiciado: no parte de cero.'
+    en: 'It benefits the franchisee: no starting from scratch.'
+- texto:
+    es: Crecer sin poner el dinero de cada local
+    en: Growing without funding each outlet
+  porque:
+    es: 'Es ventaja del franquiciador: lo pone el otro.'
+    en: 'It benefits the franchisor: the other pays.'
+- texto:
+    es: Recibir formación y un método probado
+    en: Getting training and a proven method
+  correcta: true
+  porque:
+    es: Es ventaja del franquiciado.
+    en: It benefits the franchisee.
+pistas:
+- es: Uno cede la marca y el otro la usa.
+  en: One lends the brand and the other uses it.
+explicacion:
+  es: En la [[franquicia|franquicia]], uno cede marca y método y el otro pone el dinero del local.
+  en: In a [[franquicia|franchise]], one lends brand and method and the other funds the outlet.

@@ -1,0 +1,46 @@
+tipo: test
+dificultad: baja
+conceptos:
+- punto-muerto
+enunciado:
+  es: En una pizzería, ¿cuáles son costes variables?
+  en: In a pizzeria, which are variable costs?
+opciones:
+- texto:
+    es: El sueldo mensual de la encargada
+    en: The manager's monthly salary
+  porque:
+    es: 'Fijo: se paga cada mes.'
+    en: 'Fixed: it is paid every month.'
+- texto:
+    es: El alquiler del local
+    en: The rent of the premises
+  porque:
+    es: 'Fijo: se paga aunque no se venda.'
+    en: 'Fixed: it is paid even with no sales.'
+- texto:
+    es: Las cajas para llevar
+    en: Takeaway boxes
+  correcta: true
+  porque:
+    es: 'Variable: se gasta una por pizza.'
+    en: 'Variable: one is used per pizza.'
+- texto:
+    es: La masa de cada pizza
+    en: The dough for each pizza
+  correcta: true
+  porque:
+    es: 'Variable: crece con cada venta.'
+    en: 'Variable: it grows with each sale.'
+- texto:
+    es: El seguro
+    en: Insurance
+  porque:
+    es: 'Fijo: no depende de las ventas.'
+    en: 'Fixed: it does not depend on sales.'
+pistas:
+- es: Si un día no se vende nada, ¿se paga igual?
+  en: If nothing is sold one day, is it still paid?
+explicacion:
+  es: Separar costes fijos y variables es el primer paso para hallar el [[punto-muerto|punto muerto]].
+  en: Separating fixed and variable costs is the first step to finding the [[punto-muerto|break-even point]].

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- validacion-de-la-idea
+enunciado:
+  es: Se quiere probar un servicio de menús semanales a domicilio. ¿Cuál es el mejor producto mínimo viable?
+  en: You want to test a weekly meal delivery service. Which is the best minimum viable product?
+opciones:
+- texto:
+    es: Montar una cocina industrial para mil menús diarios
+    en: Setting up an industrial kitchen for a thousand daily meals
+  porque:
+    es: Gasta mucho antes de saber si alguien lo quiere.
+    en: It spends a lot before knowing if anyone wants it.
+- texto:
+    es: Cocinar y repartir a diez familias durante un mes
+    en: Cooking for and delivering to ten families for a month
+  correcta: true
+  porque:
+    es: Enseña si repiten y qué falla, con poco dinero.
+    en: It shows whether they reorder and what fails, at little cost.
+- texto:
+    es: Redactar un plan de negocio de cien páginas
+    en: Writing a hundred-page business plan
+  porque:
+    es: No pone nada en manos de un cliente.
+    en: It puts nothing in a customer's hands.
+- texto:
+    es: Programar una app completa con pagos y valoraciones
+    en: Programming a full app with payments and ratings
+  porque:
+    es: Tarda meses y no prueba lo importante.
+    en: It takes months and does not test what matters.
+pistas:
+- es: ¿Cuál permite aprender antes y gastando menos?
+  en: Which lets you learn sooner and spend less?
+explicacion:
+  es: El producto mínimo viable es la versión más sencilla que permite aprender. Ver [[validacion-de-la-idea|validación]].
+  en: A minimum viable product is the simplest version that lets you learn. See [[validacion-de-la-idea|validation]].

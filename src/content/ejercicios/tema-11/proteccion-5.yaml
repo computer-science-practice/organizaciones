@@ -1,0 +1,48 @@
+tipo: test
+dificultad: baja
+conceptos:
+- propiedad-industrial
+- propiedad-intelectual
+enunciado:
+  es: ¿Qué derecho protege sobre todo un mango de sartén con una forma que evita que resbale?
+  en: Which right mainly protects a frying pan handle shaped so it does not slip?
+opciones:
+- texto:
+    es: Patente
+    en: Patent
+  porque:
+    es: La patente protege inventos nuevos durante 20 años.
+    en: A patent protects new inventions for 20 years.
+- texto:
+    es: Modelo de utilidad
+    en: Utility model
+  correcta: true
+  porque:
+    es: Es una mejora práctica en la forma.
+    en: It is a practical improvement in shape.
+- texto:
+    es: Marca
+    en: Trademark
+  porque:
+    es: La marca protege el nombre o signo.
+    en: A trademark protects the name or sign.
+- texto:
+    es: Derechos de autor
+    en: Copyright
+  porque:
+    es: Los derechos de autor protegen obras y programas.
+    en: Copyright protects works and programs.
+- texto:
+    es: Diseño industrial
+    en: Industrial design
+  porque:
+    es: El diseño industrial protege el aspecto.
+    en: An industrial design protects appearance.
+pistas:
+- es: ¿Es un invento, una forma útil, un aspecto, un signo o una obra?
+  en: Is it an invention, a useful shape, an appearance, a sign or a work?
+explicacion:
+  es: La [[propiedad-industrial|propiedad industrial]] protege inventos, diseños y signos; la [[propiedad-intelectual|intelectual]],
+    obras y programas.
+  en: '[[propiedad-industrial|Industrial property]] protects inventions, designs and signs; [[propiedad-intelectual|intellectual
+    property]], works and programs.'

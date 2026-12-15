@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- punto-muerto
+enunciado:
+  es: Una app de clases tiene unos costes fijos de $42\,000$ € al año, cobra $60$ € por clase y cada una
+    le cuesta $18$ €. ¿Cuántas clases tiene que dar para no perder dinero?
+  en: A tutoring app has fixed costs of €$42\,000$ a year, charges €$60$ per class, and each one costs
+    it €$18$. How many classes must it give to avoid losing money?
+opciones:
+- texto:
+    es: $538$ unidades
+    en: $538$ units
+  porque:
+    es: El coste variable se resta, no se suma.
+    en: The variable cost is subtracted, not added.
+- texto:
+    es: $700$ unidades
+    en: $700$ units
+  porque:
+    es: Falta restar el coste variable.
+    en: The variable cost must be subtracted.
+- texto:
+    es: $1000$ unidades
+    en: $1000$ units
+  correcta: true
+  porque:
+    es: $42\,000$ / (60 − 18).
+    en: $42\,000$ / (60 − 18).
+- texto:
+    es: $2333$ unidades
+    en: $2333$ units
+  porque:
+    es: Se ha dividido entre el coste, no entre el margen.
+    en: It was divided by the cost, not the margin.
+pistas:
+- es: ¿Cuánto deja cada clase para pagar los costes fijos?
+  en: How much does each class leave towards fixed costs?
+explicacion:
+  es: '[[punto-muerto|Punto muerto]] = costes fijos / (precio − coste variable) = 1000 clases.'
+  en: '[[punto-muerto|Break-even]] = fixed costs / (price − variable cost) = 1000 classes.'

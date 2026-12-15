@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tramites-de-constitucion
+enunciado:
+  es: ¿Cuál es el primer trámite para constituir una sociedad limitada en España?
+  en: What is the first step in setting up a limited company in Spain?
+opciones:
+- texto:
+    es: Pedir la licencia de apertura del local
+    en: Requesting the opening licence for the premises
+  porque:
+    es: Es de los últimos pasos.
+    en: It is one of the last steps.
+- texto:
+    es: Inscribir la sociedad en el Registro Mercantil
+    en: Entering the company in the Companies Register
+  porque:
+    es: Se inscribe después de la escritura.
+    en: That comes after the deed.
+- texto:
+    es: Reservar el nombre en el Registro Mercantil Central
+    en: Reserving the name at the Central Companies Register
+  correcta: true
+  porque:
+    es: Hay que saber que no lo usa nadie.
+    en: You must know nobody uses it.
+- texto:
+    es: Firmar la escritura pública ante un notario
+    en: Signing the deed before a notary
+  porque:
+    es: En la escritura ya figura el nombre.
+    en: The deed already includes the name.
+pistas:
+- es: ¿Qué tiene que aparecer en todos los demás papeles?
+  en: What must appear on all the other papers?
+explicacion:
+  es: El orden es nombre, estatutos, escritura, inscripción, altas y licencias. Ver [[tramites-de-constitucion|trámites
+    de constitución]].
+  en: The order is name, articles, deed, registration, tax and social security, and licences. See [[tramites-de-constitucion|formation
+    steps]].
