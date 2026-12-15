@@ -1,0 +1,318 @@
+---
+title: 'Topic 13. Risk and continuity'
+description: Risk and how it is measured, assets, threats and vulnerabilities, risk treatment, information security, backups, impact analysis, the continuity plan, crisis management and resilience.
+sidebar:
+  label: '13. Risk and continuity'
+  order: 13
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+One Monday nobody can get into the system: a program has encrypted all the files and demands money to return them.
+For a business that is prepared, it means a bad day; for another, the end of the business. This topic explains what
+sets them apart: knowing **what can happen**, deciding **what to do about it** and having thought out **how to carry
+on** if it does.
+
+## Risk
+
+<Explica concepto="riesgo">
+
+A **risk** is the possibility of something happening that harms the organisation. By where they come from, risks are
+grouped like this:
+
+| Origin | Examples |
+|---|---|
+| **Economic** | A recession, a major customer who does not pay |
+| **Environmental** | A flood, a heat wave |
+| **Geopolitical** | A war that cuts off supplies |
+| **Social** | A pandemic, a strike |
+| **Technological** | A cyberattack, the failure of a cloud services provider |
+
+To measure it, two questions are combined: how **likely** it is and what **impact** it would have.
+
+$$
+\text{Risk} = \text{probability} \cdot \text{impact}
+$$
+
+**With numbers.** Nube Clara estimates that an attack encrypting its data would cost it $30\,000$ €, between days
+down, recovery and lost customers, and that it has a $10\ \%$ probability a year. The risk is
+$0{,}10 \cdot 30\,000 = 3000$ € a year. This does not mean that it will pay that every year: it is a figure for
+**comparing** risks and deciding how much it is worth spending to avoid them.
+
+**Without numbers.** There are often no reliable data, and a **risk matrix** is used:
+
+| | Low impact | High impact |
+|---|---|---|
+| **High probability** | Frequent nuisances: reduced with simple improvements | **First of all**: act now |
+| **Low probability** | They can be accepted | There must be a plan, even if they seem remote |
+
+The most treacherous box is low probability and high impact: as it hardly ever happens, nobody prepares.
+
+</Explica>
+
+## Risk analysis
+
+<Explica concepto="activo-amenaza-y-vulnerabilidad">
+
+To find the risks, three parts are looked for:
+
+- **Asset**: what is to be protected. Data, equipment, premises, people, reputation. It is a broader idea than the
+  assets on the balance sheet.
+- **Threat**: what can damage it. A fire, a human error, a thief.
+- **Vulnerability**: the weakness that allows it.
+
+When a threat exploits an asset's vulnerability, there is an **impact**.
+
+| Asset | Threat | Vulnerability | Impact |
+|---|---|---|---|
+| Customers' data | Password theft | Access without a second verification step | Leak, fine, mistrust |
+| The office server | Power cut | No backup battery | Service down |
+| A technician's knowledge | Leaving the business | Nothing is documented | Unsolved faults |
+
+Threats can hardly ever be controlled; **vulnerabilities can**, and that is where the work is done.
+
+The whole process has five steps, repeated from time to time:
+
+1. **Set the context**: what is protected and how much risk the business is willing to run (the **threshold**).
+2. **Identify** assets, threats and vulnerabilities.
+3. **Assess** each risk.
+4. **Treat** those above the threshold.
+5. **Review**, and communicate throughout the process.
+
+There are guides that organise it, such as the ISO 31000 standard, for any risk, or MAGERIT, from the Spanish
+administration, for information systems.
+
+</Explica>
+
+<Explica concepto="tratamiento-del-riesgo">
+
+### What to do with a risk
+
+There are four possible responses:
+
+| Option | What it involves | When it suits | Example |
+|---|---|---|---|
+| **Avoid** | Giving up what causes it | It is very high and not worthwhile | Not storing card numbers |
+| **Reduce** | Lowering the probability or the impact | It is the most common | Two-step verification, backups |
+| **Transfer** | Someone else bears the cost | Unlikely, but very expensive | Insurance, a specialised provider |
+| **Accept** | Taking it on, knowingly | It is small, or treating it costs more | A mouse breaking |
+
+What remains after treating it is the **residual risk**: it is never zero.
+
+**How much to spend?** A measure is worthwhile if it saves more risk than it costs.
+
+**Example.** For the attack above, Nube Clara can pay $1200$ € a year for a protection service that lowers the
+probability from $10\ \%$ to $2\ \%$. The risk goes from $3000$ € to $0{,}02 \cdot 30\,000 = 600$ €:
+
+$$
+\text{Saving} = (3000 - 600) - 1200 = 1200 \text{ € a year}
+$$
+
+It is worthwhile. Protection costing $5000$ € a year that brought it down to zero would not be: it saves $3000$ €
+and costs more.
+
+Transferring does not free the business from everything: the insurance pays the money, but the lost trust and the
+responsibility before the law stay with the business.
+
+</Explica>
+
+## Information security
+
+<Explica concepto="seguridad-de-la-informacion">
+
+Protecting information, on paper or in digital form, means looking after three properties:
+
+| Property | It means | It is broken when… |
+|---|---|---|
+| **Confidentiality** | Only those who should see it do | Someone reads another person's file |
+| **Integrity** | Nobody alters it without permission | The account number on an invoice is changed |
+| **Availability** | It is there when needed | The website goes down on enrolment day |
+
+Sometimes they clash: the more controls to get in, the more secrecy, but the harder it is to work. A balance has to be
+found depending on the asset.
+
+The most common incidents in a business:
+
+- **Phishing**: a message that seems to come from the bank or the boss and asks for a password or a payment.
+- **Ransomware**: a program encrypts the data and demands a ransom.
+- **Human error**: an email with data sent to the wrong person.
+- **Lost or stolen equipment** that is not encrypted.
+
+Most of them start with a **person**, not a technical fault. That is why protection combines three types of measures:
+
+| Measures | Examples |
+|---|---|
+| **Technical** | Updates, two-step verification, encryption, backups |
+| **Organisational** | Giving each person only the permissions they need, removing access from those who leave, confirming payments by another channel |
+| **Human** | Training, drills and nobody being afraid to report a mistake |
+
+If the incident affects [[datos-personales|personal data]], the rules of topic 12 must also be followed, with their
+$72$-hour limit.
+
+</Explica>
+
+<Explica concepto="copia-de-seguridad">
+
+### Backups
+
+They are the last line of defence: if everything fails, you start again from them. The **3-2-1** rule sums up how to
+make them well:
+
+- **3** copies of the data, counting the original;
+- on **2** different media;
+- and **1** away from the workplace.
+
+Two tips are added: at least one should be **disconnected** or impossible to modify, so that an attack cannot reach it,
+and restoring them should be **tested** from time to time.
+
+</Explica>
+
+## Business continuity
+
+Risks are reduced, but they do not disappear. **Business continuity** prepares the organisation for the day something
+fails.
+
+<Explica concepto="analisis-de-impacto">
+
+### Impact analysis
+
+Not everything is equally urgent. The **business impact analysis** (BIA) studies what happens if each process stops and
+sets some times:
+
+| Acronym | What it measures | Question |
+|---|---|---|
+| **MTD** | Maximum tolerable downtime | How long can the business hold out without this process? |
+| **RTO** | Recovery time objective | How soon must it be working? |
+| **RPO** | Recovery point objective | How much data may be lost, measured in time? |
+| **ROL** | Recovery operating level | What share must be working to consider it recovered? |
+
+```
+     last backup          failure             recovered         limit
+─────────┼───────────────────┼───────────────────┼──────────────┼────→ time
+         └───── ≤ RPO ───────┘                   │              │
+                             └────── ≤ RTO ──────┘              │
+                             └──────────────── MTD ─────────────┘
+```
+
+The **RTO must be lower than the MTD**: otherwise, recovery comes too late. The **RPO** says how often backups must be
+made: with an RPO of one hour, a daily backup is not enough.
+
+**Example.** Nube Clara's analysis:
+
+| Process | MTD | RTO | RPO | Order |
+|---|---:|---:|---:|:---:|
+| Customers' app | 8 h | 4 h | 1 h | 1 |
+| Phone and email support | 24 h | 8 h | 24 h | 2 |
+| Invoicing | 5 days | 3 days | 24 h | 3 |
+| Advertising website | 15 days | 7 days | 7 days | 4 |
+
+**Dependencies** must also be looked at. If the app needs a provider that takes $12$ hours to recover, its $4$-hour RTO
+is impossible, and the provider must be changed or another kept in reserve.
+
+Each time is negotiated between those who know the business and those who know the technology, because **the lower, the
+more expensive**.
+
+</Explica>
+
+<Explica concepto="plan-de-continuidad">
+
+### The continuity plan
+
+With those times, the **business continuity plan** is written. It is done in phases:
+
+1. **Scope**: which parts of the organisation it covers, with management's support.
+2. **Analysis**: the impact analysis and the risk analysis.
+3. **Strategy**: how each element is recovered. People (who stands in for whom), premises (where work is done),
+   technology, information and suppliers.
+4. **Response**: the documents that will be used on the day.
+5. **Testing and maintenance**: drills and updating.
+6. **Awareness**: everyone knowing what they have to do.
+
+The document used at the time has to be short and answer this:
+
+| Question | Example |
+|---|---|
+| When is it activated? | If the app is going to be down for more than $2$ hours |
+| Who decides? | The manager; if absent, the technical lead |
+| Who is told, and how? | A list of phone numbers, also on paper |
+| What is recovered first? | The order in the impact analysis |
+| How is it recovered? | Step-by-step instructions |
+| When does it end? | When everything works again and the data have been checked |
+
+When the plan is limited to computer systems it is called a **disaster recovery plan**. The continuity plan is broader:
+recovering the servers is no use if nobody can attend to the customers.
+
+A plan that is not tested is not a plan. Each drill teaches something: a phone number that no longer exists, a backup
+that will not open, a step only one person knew how to do.
+
+</Explica>
+
+## Crisis management
+
+<Explica concepto="gestion-de-crisis">
+
+A **crisis** is a serious situation that calls for acting urgently and with little information. Managing it has four
+phases, which form a cycle:
+
+| Phase | When | What is done |
+|---|---|---|
+| **Prevention** | Before | Reducing the probability and the damage |
+| **Preparedness** | Before | Plans, alerts, trained teams |
+| **Response** | During | Protecting people and limiting the damage |
+| **Recovery** | Afterwards | Getting back to work, rebuilding and learning |
+
+What is done **before** is the cheapest and the most neglected. Nor does recovery mean leaving everything as it was: if
+it is rebuilt the same, it will fail the same.
+
+**Communication** is half the response. Speak early, with a single voice, say what is known and what is not, and say what
+is being done. First of all, to those affected.
+
+**Example.** "Since 9:10 it has not been possible to log in to the app. Your data are safe. We are working to have it back
+before 13:00 and will report again at 11:00." This is better than silence and better than claiming that nothing has
+happened.
+
+When it is over, what happened, why and what will change is written down, **without looking for culprits**: if people fear
+punishment, next time nobody will speak up.
+
+</Explica>
+
+## Resilience
+
+<Explica concepto="resiliencia">
+
+**Resilience** is an organisation's ability to anticipate, withstand, adapt and come out stronger. It brings together all of
+the above and adds two ideas:
+
+- It is not only for sudden blows. **Slow changes** sink businesses too: customers who grow old, a technology that falls
+  behind.
+- It is not about going back to the starting point, but about being **better prepared** than before.
+
+What makes an organisation more resilient:
+
+| Factor | Why it helps | Topic |
+|---|---|---|
+| **Good financial health** | It makes it possible to hold out through bad months | 7 |
+| **Shared information** | Problems are seen sooner | 12 |
+| **Decisions close to the problem** | The response is faster | 5 |
+| **Trained people with autonomy** | They know how to adapt | 4 |
+| **Good relations** with suppliers, customers and neighbours | Someone helps when needed | 10 |
+| **Tested plans** | Nobody improvises the basics | This one |
+
+Resilience has a cost. Having two suppliers, reserve stock or money put aside seems hardly **efficient** in a normal year.
+An organisation that trims everything to the limit is very profitable… until something fails. Finding the middle ground is
+a decision of [[estrategia|strategy]], and with it the circle that began in topic 2 is closed.
+
+</Explica>
+
+## Practice
+
+- Identify the asset, the threat and the vulnerability: a laptop with patients' data, not encrypted, is left in a taxi.
+- A risk has a $5\ \%$ probability a year and an impact of $80\,000$ €. A measure costing $1500$ € a year lowers it to
+  $1\ \%$. Is it worthwhile?
+- Choose and justify a treatment for each risk: a flood in premises beside the river, running out of printer paper, the
+  website's certificate expiring.
+- Which property of information is lost in a ransomware attack? And if the data are also published?
+- A business makes a backup every night and sets an RPO of $4$ hours. What is wrong?
+- A process has an MTD of $24$ hours and depends on a program with an RTO of $48$ hours. What is the problem and how would
+  you solve it?
+- Write the first message you would send to customers if their email addresses were leaked.

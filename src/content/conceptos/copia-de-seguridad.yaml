@@ -1,0 +1,15 @@
+nombre: { es: "Copia de seguridad", en: "Backup" }
+tipo: metodo
+definicion:
+  es: 'Un duplicado de los datos guardado aparte para recuperarlos si se pierden o se dañan. La regla 3-2-1 recomienda tener tres copias de los datos, en dos soportes distintos y una de ellas fuera del lugar de trabajo.'
+  en: 'A duplicate of the data stored separately so that they can be recovered if lost or damaged. The 3-2-1 rule recommends having three copies of the data, on two different media and one of them away from the workplace.'
+ejemplo:
+  es: 'Los datos del servidor, una copia diaria en un disco de la oficina y otra en la nube, protegida para que nadie pueda borrarla.'
+  en: 'The data on the server, a daily copy on a disk in the office and another in the cloud, protected so that nobody can delete it.'
+alias: { es: ["backup", "copias de seguridad", "regla 3-2-1", "restaurar"], en: ["backups", "3-2-1 rule", "restore"] }
+relacionados: [seguridad-de-la-informacion, analisis-de-impacto]
+errores:
+  - es: 'No probar nunca a recuperarla: muchas copias fallan justo el día que se necesitan.'
+    en: 'Never testing a restore: many backups fail on the very day they are needed.'
+  - es: 'Tenerla siempre conectada al mismo ordenador: un programa malicioso cifra las dos a la vez.'
+    en: 'Keeping it always connected to the same computer: a malicious program encrypts both at once.'

@@ -1,0 +1,16 @@
+nombre: { es: "Análisis de impacto en el negocio", en: "Business impact analysis" }
+tipo: metodo
+definicion:
+  es: 'El estudio de qué le pasa a la organización si se para cada uno de sus procesos, para saber cuáles hay que recuperar primero. Fija para cada uno el tiempo máximo que puede estar parado (MTD), el tiempo en que debe recuperarse (RTO) y cuántos datos se pueden perder, medidos en tiempo (RPO).'
+  en: 'The study of what happens to the organisation if each of its processes stops, to know which must be recovered first. For each one it sets the maximum time it can be down (MTD), the time in which it must be recovered (RTO) and how much data may be lost, measured in time (RPO).'
+formula: '$\text{RTO} < \text{MTD}$'
+ejemplo:
+  es: 'La venta en línea de una tienda puede estar parada $8$ horas como mucho (MTD); se planea recuperarla en $4$ (RTO) y perder como mucho la última hora de pedidos (RPO).'
+  en: 'A shop''s online sales can be down for $8$ hours at most (MTD); the plan is to recover them in $4$ (RTO) and lose at most the last hour of orders (RPO).'
+alias: { es: ["BIA", "MTD", "RTO", "RPO", "ROL", "tiempo objetivo de recuperación", "punto objetivo de recuperación", "tiempo máximo tolerable de caída", "proceso crítico"], en: ["BIA", "MTD", "RTO", "RPO", "ROL", "recovery time objective", "recovery point objective", "maximum tolerable downtime", "critical process"] }
+relacionados: [plan-de-continuidad, copia-de-seguridad, riesgo]
+errores:
+  - es: 'Confundir RTO y RPO: el RTO mira adelante (cuánto se tarda en volver); el RPO, atrás (desde cuándo se han perdido datos).'
+    en: 'Confusing RTO and RPO: RTO looks ahead (how long it takes to be back); RPO, back (since when data have been lost).'
+  - es: 'Pedir que todo se recupere al momento: cuanto más bajos son los tiempos, más cara es la solución.'
+    en: 'Asking for everything to be recovered at once: the lower the times, the more expensive the solution.'

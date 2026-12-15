@@ -31,4 +31,4 @@ Versión condensada de cada tema, pensada para repasar.
 ## Datos y riesgos
 
 12. [Los datos en la organización](tema-12/)
-13. Riesgos y continuidad
+13. [Riesgos y continuidad](tema-13/)

@@ -1,0 +1,13 @@
+nombre: { es: "Seguridad de la información", en: "Information security" }
+tipo: definicion
+definicion:
+  es: 'La protección de tres propiedades de la información, en cualquier soporte: confidencialidad (solo la ve quien debe), integridad (nadie la altera sin permiso) y disponibilidad (está cuando hace falta). La ciberseguridad se ocupa de ella en los sistemas digitales.'
+  en: 'The protection of three properties of information, on any medium: confidentiality (only those who should see it do), integrity (nobody alters it without permission) and availability (it is there when needed). Cybersecurity deals with it in digital systems.'
+ejemplo:
+  es: 'Leer el correo de otra persona rompe la confidencialidad; cambiar una nota en un expediente, la integridad; tumbar la web de matrículas, la disponibilidad.'
+  en: 'Reading someone else''s mail breaks confidentiality; changing a mark in a record, integrity; bringing down the enrolment website, availability.'
+alias: { es: ["ciberseguridad", "confidencialidad", "integridad", "disponibilidad", "ransomware", "phishing", "ISO 27001", "incidente de seguridad"], en: ["cybersecurity", "confidentiality", "integrity", "availability", "CIA triad", "ransomware", "phishing", "ISO 27001", "security incident"] }
+relacionados: [activo-amenaza-y-vulnerabilidad, proteccion-de-datos, copia-de-seguridad]
+errores:
+  - es: 'Pensar solo en el secreto: una información que nadie puede robar, pero tampoco consultar, no está segura.'
+    en: 'Thinking only of secrecy: information that nobody can steal, but nobody can consult either, is not secure.'

@@ -1,0 +1,15 @@
+nombre: { es: "Tratamiento del riesgo", en: "Risk treatment" }
+tipo: metodo
+definicion:
+  es: 'Lo que se decide hacer con un riesgo: evitarlo (dejar la actividad que lo causa), reducirlo (bajar su probabilidad o su impacto), transferirlo (que otro asuma el coste, como un seguro) o aceptarlo (porque es pequeño o tratarlo cuesta más).'
+  en: 'What is decided about a risk: avoiding it (giving up the activity that causes it), reducing it (lowering its probability or its impact), transferring it (someone else bears the cost, such as an insurer) or accepting it (because it is small or treating it costs more).'
+ejemplo:
+  es: 'Una tienda en línea no guarda los números de tarjeta (evitar), hace copias de seguridad (reducir), contrata un seguro (transferir) y asume que algún paquete se perderá (aceptar).'
+  en: 'An online shop does not store card numbers (avoid), makes backups (reduce), takes out insurance (transfer) and assumes that the odd parcel will get lost (accept).'
+alias: { es: ["evitar el riesgo", "mitigar", "reducir el riesgo", "transferir el riesgo", "aceptar el riesgo", "riesgo residual", "coste de protección"], en: ["avoid risk", "mitigate", "reduce risk", "transfer risk", "accept risk", "residual risk", "cost of protection"] }
+relacionados: [riesgo, plan-de-continuidad]
+errores:
+  - es: 'Creer que al contratar a otro se transfiere todo: el seguro paga el dinero, pero la pérdida de confianza se queda en la empresa.'
+    en: 'Believing that hiring someone else transfers everything: the insurance pays the money, but the loss of trust stays with the business.'
+  - es: 'Confundir aceptar con ignorar: aceptar es una decisión tomada sabiendo cuánto puede costar.'
+    en: 'Confusing accepting with ignoring: accepting is a decision made knowing how much it may cost.'

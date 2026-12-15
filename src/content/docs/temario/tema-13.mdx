@@ -1,0 +1,323 @@
+---
+title: 'Tema 13. Riesgos y continuidad'
+description: El riesgo y cómo se mide, activos, amenazas y vulnerabilidades, el tratamiento de los riesgos, la seguridad de la información, las copias de seguridad, el análisis de impacto, el plan de continuidad, la gestión de crisis y la resiliencia.
+sidebar:
+  label: '13. Riesgos y continuidad'
+  order: 13
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Un lunes nadie puede entrar en el sistema: un programa ha cifrado todos los archivos y pide dinero por
+devolverlos. A una empresa preparada le cuesta un mal día; a otra, el negocio. Este tema explica qué las
+distingue: saber **qué puede pasar**, decidir **qué hacer con ello** y tener pensado **cómo seguir** si
+ocurre.
+
+## El riesgo
+
+<Explica concepto="riesgo">
+
+Un **riesgo** es la posibilidad de que ocurra algo que perjudique a la organización. Según de dónde vienen,
+se agrupan así:
+
+| Origen | Ejemplos |
+|---|---|
+| **Económico** | Una recesión, un cliente importante que no paga |
+| **Ambiental** | Una inundación, una ola de calor |
+| **Geopolítico** | Una guerra que corta los suministros |
+| **Social** | Una pandemia, una huelga |
+| **Tecnológico** | Un ciberataque, la caída de un proveedor de servicios en la nube |
+
+Para medirlo se combinan dos preguntas: qué **probabilidad** tiene y qué **impacto** tendría.
+
+$$
+\text{Riesgo} = \text{probabilidad} \cdot \text{impacto}
+$$
+
+**Con números.** Nube Clara calcula que un ataque que cifrara sus datos le costaría $30\,000$ €, entre días
+parados, recuperación y clientes perdidos, y que tiene un $10\ \%$ de probabilidad al año. El riesgo es
+$0{,}10 \cdot 30\,000 = 3000$ € al año. No quiere decir que vaya a pagar eso cada año: es una cifra para
+**comparar** riesgos y decidir cuánto merece la pena gastar en evitarlos.
+
+**Sin números.** A menudo no hay datos fiables y se usa una **matriz de riesgos**:
+
+| | Impacto bajo | Impacto alto |
+|---|---|---|
+| **Probabilidad alta** | Molestias frecuentes: se reducen con mejoras sencillas | **Lo primero**: actuar ya |
+| **Probabilidad baja** | Se pueden aceptar | Hay que tener un plan, aunque parezcan lejanos |
+
+La casilla más traicionera es la de poca probabilidad y mucho impacto: como casi nunca pasa, nadie se
+prepara.
+
+</Explica>
+
+## El análisis de riesgos
+
+<Explica concepto="activo-amenaza-y-vulnerabilidad">
+
+Para encontrar los riesgos se buscan tres piezas:
+
+- **Activo**: lo que se quiere proteger. Datos, equipos, locales, personas, la reputación. Es una idea más
+  amplia que el activo del balance.
+- **Amenaza**: lo que puede dañarlo. Un incendio, un error humano, un ladrón.
+- **Vulnerabilidad**: la debilidad que se lo permite.
+
+Cuando una amenaza aprovecha una vulnerabilidad de un activo, hay un **impacto**.
+
+| Activo | Amenaza | Vulnerabilidad | Impacto |
+|---|---|---|---|
+| Datos de clientes | Robo de contraseñas | Se entra sin segundo paso de verificación | Filtración, multa, desconfianza |
+| Servidor de la oficina | Corte de luz | No hay batería de reserva | Servicio parado |
+| Conocimiento de una técnica | Que se vaya de la empresa | Nada está documentado | Averías sin resolver |
+
+Las amenazas casi nunca se controlan; las **vulnerabilidades sí**, y es ahí donde se trabaja.
+
+El proceso completo tiene cinco pasos, que se repiten cada cierto tiempo:
+
+1. **Fijar el contexto**: qué se protege y cuánto riesgo se está dispuesto a correr (el **umbral**).
+2. **Identificar** activos, amenazas y vulnerabilidades.
+3. **Valorar** cada riesgo.
+4. **Tratar** los que superan el umbral.
+5. **Revisar**, y comunicar durante todo el proceso.
+
+Hay guías que lo ordenan, como la norma ISO 31000, para cualquier riesgo, o MAGERIT, de la administración
+española, para los sistemas de información.
+
+</Explica>
+
+<Explica concepto="tratamiento-del-riesgo">
+
+### Qué hacer con un riesgo
+
+Hay cuatro respuestas posibles:
+
+| Opción | En qué consiste | Cuándo conviene | Ejemplo |
+|---|---|---|---|
+| **Evitar** | Dejar lo que lo causa | Es muy alto y no compensa | No guardar los números de tarjeta |
+| **Reducir** | Bajar la probabilidad o el impacto | Es lo más habitual | Verificación en dos pasos, copias de seguridad |
+| **Transferir** | Que otro asuma el coste | Poco probable, pero muy caro | Un seguro, un proveedor especializado |
+| **Aceptar** | Asumirlo, sabiéndolo | Es pequeño, o tratarlo cuesta más | Que se rompa un ratón |
+
+Lo que queda después de tratarlo es el **riesgo residual**: nunca es cero.
+
+**¿Cuánto gastar?** Una medida compensa si ahorra más riesgo del que cuesta.
+
+**Ejemplo.** Para el ataque anterior, Nube Clara puede pagar $1200$ € al año por un servicio de protección que
+baja la probabilidad del $10\ \%$ al $2\ \%$. El riesgo pasa de $3000$ € a $0{,}02 \cdot 30\,000 = 600$ €:
+
+$$
+\text{Ahorro} = (3000 - 600) - 1200 = 1200 \text{ € al año}
+$$
+
+Compensa. Una protección de $5000$ € al año que lo dejara en cero no compensaría: ahorra $3000$ € y cuesta
+más.
+
+Transferir no libera de todo: el seguro paga el dinero, pero la confianza perdida y la responsabilidad ante
+la ley se quedan en la empresa.
+
+</Explica>
+
+## La seguridad de la información
+
+<Explica concepto="seguridad-de-la-informacion">
+
+Proteger la información, en papel o en digital, es cuidar tres propiedades:
+
+| Propiedad | Significa | Se rompe cuando… |
+|---|---|---|
+| **Confidencialidad** | Solo la ve quien debe | Alguien lee un expediente ajeno |
+| **Integridad** | Nadie la altera sin permiso | Cambian el número de cuenta de una factura |
+| **Disponibilidad** | Está cuando hace falta | La web se cae el día de las matrículas |
+
+A veces chocan: cuantos más controles para entrar, más secreto, pero más difícil trabajar. Hay que buscar el
+equilibrio según el activo.
+
+Los incidentes más comunes en una empresa:
+
+- **Suplantación** (*phishing*): un mensaje que parece del banco o de la jefa y pide una contraseña o un
+  pago.
+- **Secuestro de datos** (*ransomware*): un programa los cifra y pide un rescate.
+- **Error humano**: un correo con datos enviado a quien no era.
+- **Equipo perdido o robado** sin cifrar.
+
+La mayoría empieza por una **persona**, no por un fallo técnico. Por eso la protección combina tres tipos de
+medidas:
+
+| Medidas | Ejemplos |
+|---|---|
+| **Técnicas** | Actualizaciones, verificación en dos pasos, cifrado, copias de seguridad |
+| **Organizativas** | Que cada uno tenga solo los permisos que necesita, quitar el acceso a quien se va, confirmar los pagos por otra vía |
+| **Humanas** | Formación, simulacros y que nadie tema avisar de un error |
+
+Si el incidente afecta a [[datos-personales|datos personales]], hay que cumplir además las normas del
+tema 12, con su plazo de $72$ horas.
+
+</Explica>
+
+<Explica concepto="copia-de-seguridad">
+
+### Las copias de seguridad
+
+Son la última defensa: si todo falla, se vuelve a empezar desde ellas. La regla **3-2-1** resume cómo hacerlas
+bien:
+
+- **3** copias de los datos, contando la original;
+- en **2** soportes distintos;
+- y **1** fuera del lugar de trabajo.
+
+Se añaden dos consejos: que al menos una esté **desconectada** o no se pueda modificar, para que un ataque no
+la alcance, y **probar** de vez en cuando que se pueden recuperar.
+
+</Explica>
+
+## La continuidad de negocio
+
+Los riesgos se reducen, pero no desaparecen. La **continuidad de negocio** prepara a la organización para el
+día en que algo falle.
+
+<Explica concepto="analisis-de-impacto">
+
+### El análisis de impacto
+
+No todo es igual de urgente. El **análisis de impacto en el negocio** (BIA, en inglés) estudia qué ocurre si se
+para cada proceso y fija unos tiempos:
+
+| Sigla | Qué mide | Pregunta |
+|---|---|---|
+| **MTD** | Tiempo máximo tolerable de caída | ¿Cuánto aguanta la empresa sin este proceso? |
+| **RTO** | Tiempo objetivo de recuperación | ¿En cuánto tiempo hay que tenerlo funcionando? |
+| **RPO** | Punto objetivo de recuperación | ¿Cuántos datos se pueden perder, medidos en tiempo? |
+| **ROL** | Nivel mínimo de recuperación | ¿Qué parte tiene que funcionar para darlo por recuperado? |
+
+```
+    última copia           fallo             recuperado       límite
+─────────┼───────────────────┼───────────────────┼──────────────┼────→ tiempo
+         └───── ≤ RPO ───────┘                   │              │
+                             └────── ≤ RTO ──────┘              │
+                             └──────────────── MTD ─────────────┘
+```
+
+El **RTO tiene que ser menor que el MTD**: si no, la recuperación llega tarde. El **RPO** dice cada cuánto hay
+que hacer copias: con un RPO de una hora, no basta una copia diaria.
+
+**Ejemplo.** El análisis de Nube Clara:
+
+| Proceso | MTD | RTO | RPO | Orden |
+|---|---:|---:|---:|:---:|
+| Aplicación de los clientes | 8 h | 4 h | 1 h | 1 |
+| Atención por teléfono y correo | 24 h | 8 h | 24 h | 2 |
+| Facturación | 5 días | 3 días | 24 h | 3 |
+| Web de publicidad | 15 días | 7 días | 7 días | 4 |
+
+También hay que mirar las **dependencias**. Si la aplicación necesita un proveedor que tarda $12$ horas en
+recuperarse, su RTO de $4$ horas es imposible, y hay que cambiar de proveedor o tener otro de reserva.
+
+Cada tiempo se negocia entre quien conoce el negocio y quien conoce la técnica, porque **cuanto más bajo, más
+caro**.
+
+</Explica>
+
+<Explica concepto="plan-de-continuidad">
+
+### El plan de continuidad
+
+Con esos tiempos se escribe el **plan de continuidad de negocio**. Se hace por fases:
+
+1. **Alcance**: qué partes de la organización cubre, con el apoyo de la dirección.
+2. **Análisis**: el análisis de impacto y el de riesgos.
+3. **Estrategia**: cómo se recupera cada elemento. Personas (quién sustituye a quién), locales (dónde se
+   trabaja), tecnología, información y proveedores.
+4. **Respuesta**: los documentos que se usarán ese día.
+5. **Pruebas y mantenimiento**: simulacros y actualización.
+6. **Concienciación**: que todos sepan qué tienen que hacer.
+
+El documento que se usa en el momento tiene que ser corto y responder a esto:
+
+| Pregunta | Ejemplo |
+|---|---|
+| ¿Cuándo se activa? | Si la aplicación va a estar parada más de $2$ horas |
+| ¿Quién decide? | La gerente; si no está, el responsable técnico |
+| ¿A quién se avisa, y cómo? | Lista de teléfonos, también en papel |
+| ¿Qué se recupera primero? | El orden del análisis de impacto |
+| ¿Cómo se recupera? | Instrucciones paso a paso |
+| ¿Cuándo termina? | Cuando todo vuelve a funcionar y se han comprobado los datos |
+
+Cuando el plan se limita a los sistemas informáticos se llama **plan de recuperación ante desastres**. El de
+continuidad es más amplio: de nada sirve recuperar los servidores si nadie puede atender a los clientes.
+
+Un plan que no se prueba no es un plan. Cada simulacro enseña algo: un teléfono que ya no existe, una copia que
+no se abre, un paso que solo sabía hacer una persona.
+
+</Explica>
+
+## La gestión de crisis
+
+<Explica concepto="gestion-de-crisis">
+
+Una **crisis** es una situación grave que exige actuar con urgencia y con poca información. Su gestión tiene
+cuatro fases, que forman un ciclo:
+
+| Fase | Cuándo | Qué se hace |
+|---|---|---|
+| **Prevención** | Antes | Reducir la probabilidad y el daño |
+| **Preparación** | Antes | Planes, alertas, equipos entrenados |
+| **Respuesta** | Durante | Proteger a las personas y limitar el daño |
+| **Recuperación** | Después | Volver a funcionar, reconstruir y aprender |
+
+Lo que se hace **antes** es lo más barato y lo que más se descuida. La recuperación tampoco consiste en dejarlo
+todo como estaba: si se reconstruye igual, volverá a fallar igual.
+
+**La comunicación** es media respuesta. Hay que hablar pronto, con una sola voz, contar lo que se sabe y lo que
+no, y decir qué se está haciendo. Primero, a los afectados.
+
+**Ejemplo.** "Desde las 9:10 no se puede entrar en la aplicación. Los datos están a salvo. Trabajamos para
+recuperarla antes de las 13:00 y volveremos a informar a las 11:00." Es mejor que el silencio y que prometer
+que no ha pasado nada.
+
+Cuando termina, se escribe qué pasó, por qué y qué se va a cambiar, **sin buscar culpables**: si la gente teme
+el castigo, la próxima vez nadie avisará.
+
+</Explica>
+
+## La resiliencia
+
+<Explica concepto="resiliencia">
+
+La **resiliencia** es la capacidad de una organización de anticiparse, resistir, adaptarse y salir reforzada.
+Reúne todo lo anterior y añade dos ideas:
+
+- No es solo para golpes repentinos. También los **cambios lentos** hunden empresas: clientes que envejecen, una
+  tecnología que se queda atrás.
+- No se trata de volver al punto de partida, sino de estar **mejor preparado** que antes.
+
+Qué hace más resiliente a una organización:
+
+| Factor | Por qué ayuda | Tema |
+|---|---|---|
+| **Buena salud financiera** | Permite aguantar meses malos | 7 |
+| **Información compartida** | Los problemas se ven antes | 12 |
+| **Decisiones cerca del problema** | Se responde más deprisa | 5 |
+| **Personas formadas y con autonomía** | Saben adaptarse | 4 |
+| **Buenas relaciones** con proveedores, clientes y vecinos | Alguien ayuda cuando hace falta | 10 |
+| **Planes probados** | Nadie improvisa lo básico | Este |
+
+La resiliencia tiene un coste. Tener dos proveedores, existencias de reserva o dinero guardado parece poco
+**eficiente** en un año normal. Una organización que lo ajusta todo al máximo es muy rentable… hasta que algo
+falla. Encontrar el punto medio es una decisión de [[estrategia|estrategia]], y con ella se cierra el círculo que
+empezó en el tema 2.
+
+</Explica>
+
+## Para practicar
+
+- Identifica el activo, la amenaza y la vulnerabilidad: un portátil con datos de pacientes, sin cifrar, se queda
+  en un taxi.
+- Un riesgo tiene un $5\ \%$ de probabilidad al año y un impacto de $80\,000$ €. Una medida de $1500$ € al año lo
+  baja al $1\ \%$. ¿Compensa?
+- Elige y justifica un tratamiento para cada riesgo: una inundación en un local junto al río, que se acabe el
+  papel de la impresora, que caduque el certificado de la web.
+- ¿Qué propiedad de la información se pierde en un secuestro de datos? ¿Y si además los publican?
+- Una empresa hace una copia cada noche y fija un RPO de $4$ horas. ¿Qué falla?
+- Un proceso tiene un MTD de $24$ horas y depende de un programa con un RTO de $48$ horas. ¿Qué problema hay y cómo
+  lo resolverías?
+- Escribe el primer mensaje que enviarías a los clientes si se filtraran sus correos electrónicos.

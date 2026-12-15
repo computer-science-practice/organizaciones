@@ -1,0 +1,15 @@
+nombre: { es: "Plan de continuidad de negocio", en: "Business continuity plan" }
+tipo: metodo
+definicion:
+  es: 'El documento que dice cómo seguirá funcionando la organización, al menos en lo esencial, si ocurre algo grave, y cómo volverá a la normalidad. Indica quién decide, a quién se avisa, qué se recupera primero y con qué medios. Se prueba y se actualiza.'
+  en: 'The document that says how the organisation will keep working, at least in what is essential, if something serious happens, and how it will return to normal. It states who decides, who is told, what is recovered first and with what means. It is tested and updated.'
+ejemplo:
+  es: 'Si se inunda la oficina, una gestoría atiende el teléfono desde los móviles en una hora, todos trabajan desde casa esa misma tarde y los servidores funcionan desde la nube.'
+  en: 'If the office floods, an accountancy firm answers the phone from mobiles within an hour, everyone works from home that same afternoon and the servers run from the cloud.'
+alias: { es: ["continuidad de negocio", "business continuity", "plan de contingencia", "plan de recuperación ante desastres", "ISO 22301"], en: ["BCP", "business continuity", "contingency plan", "disaster recovery plan", "ISO 22301"] }
+relacionados: [analisis-de-impacto, gestion-de-crisis, resiliencia]
+errores:
+  - es: 'Guardarlo solo en el servidor que puede fallar: tiene que haber una copia a la que se llegue cuando nada funciona.'
+    en: 'Keeping it only on the server that may fail: there must be a copy that can be reached when nothing works.'
+  - es: 'No probarlo: los teléfonos cambian, la gente se va y el plan deja de servir sin que nadie lo note.'
+    en: 'Not testing it: phone numbers change, people leave and the plan stops being useful without anyone noticing.'

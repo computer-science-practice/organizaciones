@@ -1,0 +1,13 @@
+nombre: { es: "Gestión de crisis", en: "Crisis management" }
+tipo: metodo
+definicion:
+  es: 'La forma de afrontar una situación grave que exige actuar con urgencia. Tiene cuatro fases que forman un ciclo: prevención (que no ocurra), preparación (estar listos), respuesta (limitar el daño) y recuperación (reconstruir y aprender).'
+  en: 'The way of dealing with a serious situation that calls for urgent action. It has four phases that form a cycle: prevention (that it does not happen), preparedness (being ready), response (limiting the damage) and recovery (rebuilding and learning).'
+ejemplo:
+  es: 'Ante una fuga de datos: cerrar el acceso (respuesta), avisar a los afectados y restaurar el servicio (recuperación), corregir el fallo (prevención) y hacer un simulacro (preparación).'
+  en: 'Faced with a data leak: closing the access (response), telling those affected and restoring the service (recovery), fixing the flaw (prevention) and running a drill (preparedness).'
+alias: { es: ["crisis", "comité de crisis", "prevención", "preparación", "respuesta", "recuperación", "comunicación de crisis"], en: ["crisis", "crisis committee", "prevention", "preparedness", "response", "recovery", "crisis communication"] }
+relacionados: [plan-de-continuidad, resiliencia]
+errores:
+  - es: 'Callar o quitar importancia al problema: cuando se descubre, la mentira hace más daño que la crisis.'
+    en: 'Keeping quiet or playing down the problem: when it comes to light, the lie does more harm than the crisis.'

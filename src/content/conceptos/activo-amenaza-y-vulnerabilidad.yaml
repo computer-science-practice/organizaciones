@@ -1,0 +1,13 @@
+nombre: { es: "Activo, amenaza y vulnerabilidad", en: "Asset, threat and vulnerability" }
+tipo: definicion
+definicion:
+  es: 'Las tres piezas de un riesgo. El activo es lo que se quiere proteger; la amenaza, lo que puede dañarlo; la vulnerabilidad, la debilidad que se lo permite. La amenaza suele venir de fuera y no se controla; la vulnerabilidad es propia y se puede corregir.'
+  en: 'The three parts of a risk. The asset is what is to be protected; the threat, what can damage it; the vulnerability, the weakness that allows it. The threat usually comes from outside and cannot be controlled; the vulnerability is one''s own and can be corrected.'
+ejemplo:
+  es: 'Activo: los datos de los clientes. Amenaza: un ladrón de contraseñas. Vulnerabilidad: se entra solo con una contraseña, sin segundo paso.'
+  en: 'Asset: the customers'' data. Threat: a password thief. Vulnerability: access needs only a password, with no second step.'
+alias: { es: ["activo de información", "amenaza", "vulnerabilidad", "análisis de riesgos", "gestión de riesgos", "ISO 31000", "MAGERIT"], en: ["information asset", "threat", "vulnerability", "risk analysis", "risk management", "ISO 31000", "MAGERIT"] }
+relacionados: [riesgo, seguridad-de-la-informacion]
+errores:
+  - es: 'Confundir amenaza y vulnerabilidad: la tormenta es la amenaza; no tener una batería de reserva, la vulnerabilidad.'
+    en: 'Confusing threat and vulnerability: the storm is the threat; having no backup battery is the vulnerability.'

@@ -1,0 +1,13 @@
+nombre: { es: "Resiliencia", en: "Resilience" }
+tipo: definicion
+definicion:
+  es: 'La capacidad de una organización de anticiparse a los cambios y a los golpes, resistirlos, adaptarse y salir reforzada. No consiste solo en volver a estar como antes, ni sirve solo para las grandes crisis: también cuenta adaptarse a los cambios lentos.'
+  en: 'An organisation''s ability to anticipate changes and blows, withstand them, adapt and come out stronger. It is not just about going back to how things were, nor is it only for major crises: adapting to slow changes counts too.'
+ejemplo:
+  es: 'Una librería que en un confinamiento empezó a repartir a domicilio y después mantuvo el servicio, con más clientes que antes.'
+  en: 'A bookshop that started home deliveries during a lockdown and then kept the service, with more customers than before.'
+alias: { es: ["resiliencia organizativa", "organización resiliente", "adaptación", "redundancia"], en: ["organisational resilience", "resilient organisation", "adaptation", "redundancy"] }
+relacionados: [gestion-de-crisis, plan-de-continuidad, organizacion]
+errores:
+  - es: 'Confundirla con la resistencia: un muro resiste hasta que se rompe; lo resiliente cambia para seguir funcionando.'
+    en: 'Confusing it with resistance: a wall resists until it breaks; what is resilient changes in order to keep working.'

@@ -31,4 +31,4 @@ A full explanation of each topic of the course. Topics are published block by bl
 ## Data and risk
 
 12. [Data in the organisation](tema-12/)
-13. Risk and continuity
+13. [Risk and continuity](tema-13/)
