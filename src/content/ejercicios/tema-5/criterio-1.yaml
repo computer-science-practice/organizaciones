@@ -1,0 +1,47 @@
+tipo: test
+dificultad: baja
+conceptos:
+- departamentalizacion
+enunciado:
+  es: 'Una empresa se divide en: banca para particulares, banca para empresas y banca para el sector público.
+    ¿Qué criterio usa?'
+  en: 'A business is divided into: Personal banking, business banking and public sector banking. Which
+    criterion does it use?'
+opciones:
+- texto:
+    es: Procesos
+    en: Processes
+  porque:
+    es: 'Por procesos: una unidad para cada fase.'
+    en: 'By process: a unit for each stage.'
+- texto:
+    es: Clientes
+    en: Customers
+  correcta: true
+  porque:
+    es: Cada unidad atiende a un tipo de cliente.
+    en: Each unit serves a type of customer.
+- texto:
+    es: Zonas geográficas
+    en: Geographical areas
+  porque:
+    es: 'Por zonas: una unidad para cada territorio.'
+    en: 'By area: a unit for each territory.'
+- texto:
+    es: Funciones
+    en: Functions
+  porque:
+    es: 'Por funciones: producción, marketing, finanzas…'
+    en: 'By function: production, marketing, finance…'
+- texto:
+    es: Productos
+    en: Products
+  porque:
+    es: 'Por productos: una unidad para cada línea.'
+    en: 'By product: a unit for each line.'
+pistas:
+- es: ¿Qué tienen en común los nombres de las unidades?
+  en: What do the names of the units have in common?
+explicacion:
+  es: La [[departamentalizacion|departamentalización]] es el criterio con que se agrupan los puestos.
+  en: '[[departamentalizacion|Departmentalisation]] is the criterion by which posts are grouped.'

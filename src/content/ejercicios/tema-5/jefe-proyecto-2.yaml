@@ -1,0 +1,35 @@
+tipo: test
+dificultad: media
+conceptos:
+- organizacion-por-proyectos
+enunciado:
+  es: El jefe de proyecto coordina, pero las decisiones son de los jefes de área. ¿Qué organización es?
+  en: The project manager coordinates, but area managers make the decisions. Which organisation is this?
+opciones:
+- texto:
+    es: Basada en proyectos
+    en: Project-based
+  porque:
+    es: En la basada en proyectos manda el jefe de proyecto.
+    en: In a project-based organisation the project manager is in charge.
+- texto:
+    es: Funcional
+    en: Functional
+  correcta: true
+  porque:
+    es: Su autoridad es escasa.
+    en: They have little authority.
+- texto:
+    es: Matricial
+    en: Matrix
+  porque:
+    es: En la matricial se reparte la autoridad.
+    en: In a matrix authority is shared.
+pistas:
+- es: ¿Cuánta autoridad tiene?
+  en: How much authority do they have?
+explicacion:
+  es: La [[organizacion-por-proyectos|organización por proyectos]] va de la funcional a la basada en proyectos
+    según quién manda.
+  en: '[[organizacion-por-proyectos|Project organisation]] ranges from functional to project-based depending
+    on who is in charge.'

@@ -1,0 +1,48 @@
+tipo: test
+dificultad: media
+conceptos:
+- estructura-organizativa
+enunciado:
+  es: '"Una cadena de hamburguesas tiene un manual con los segundos de cada paso". ¿Qué mecanismo coordina
+    el trabajo?'
+  en: '"A burger chain has a manual with the seconds for each step". Which mechanism coordinates the work?'
+opciones:
+- texto:
+    es: Ajuste mutuo
+    en: Mutual adjustment
+  porque:
+    es: En el ajuste mutuo las personas hablan entre ellas.
+    en: In mutual adjustment people talk to each other.
+- texto:
+    es: Normalizar los resultados
+    en: Standardising outputs
+  porque:
+    es: Normalizar los resultados es fijar qué conseguir, no cómo.
+    en: Standardising outputs means setting what to achieve, not how.
+- texto:
+    es: Supervisión directa
+    en: Direct supervision
+  porque:
+    es: En la supervisión directa una persona da órdenes.
+    en: In direct supervision one person gives orders.
+- texto:
+    es: Normalizar los procesos
+    en: Standardising processes
+  correcta: true
+  porque:
+    es: Una norma dice cómo hacer la tarea.
+    en: A rule says how to do the task.
+- texto:
+    es: Normalizar las habilidades
+    en: Standardising skills
+  porque:
+    es: Normalizar las habilidades es contratar a gente ya formada.
+    en: Standardising skills means hiring people already trained.
+pistas:
+- es: ¿Coordina una conversación, una orden, una norma, un objetivo o la formación?
+  en: Is it coordinated by a conversation, an order, a rule, a target or training?
+explicacion:
+  es: Toda [[estructura-organizativa|estructura]] necesita coordinar lo que ha repartido, con mecanismos
+    más o menos elaborados.
+  en: Every [[estructura-organizativa|structure]] must coordinate what it has divided, with more or less
+    elaborate mechanisms.

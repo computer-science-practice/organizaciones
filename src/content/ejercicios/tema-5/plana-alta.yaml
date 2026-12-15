@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- centralizacion
+enunciado:
+  es: Dos empresas tienen $200$ personas. En A cada mando dirige a $14$; en B, a $4$. ¿Qué se puede afirmar?
+  en: Two businesses have $200$ people. In A each manager leads $14$; in B, $4$. What can be said?
+opciones:
+- texto:
+    es: Las dos tienen los mismos niveles
+    en: Both have the same number of levels
+  porque:
+    es: El tramo de control lo cambia.
+    en: The span of control changes it.
+- texto:
+    es: A tiene más niveles y B es más plana
+    en: A has more levels and B is flatter
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: A necesita más mandos que B
+    en: A needs more managers than B
+  porque:
+    es: Con 14 por mando hacen falta menos.
+    en: With 14 per manager fewer are needed.
+- texto:
+    es: A es más plana y B tiene más niveles
+    en: A is flatter and B has more levels
+  correcta: true
+  porque:
+    es: Con tramos amplios hacen falta menos niveles.
+    en: Wide spans need fewer levels.
+pistas:
+- es: Imagina los dos organigramas.
+  en: Picture the two charts.
+explicacion:
+  es: Tramos amplios dan estructuras planas; tramos estrechos, altas. Ver [[centralizacion|centralización]].
+  en: Wide spans give flat structures; narrow spans, tall ones. See [[centralizacion|centralisation]].

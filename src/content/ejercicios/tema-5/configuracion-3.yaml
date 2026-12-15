@@ -1,0 +1,47 @@
+tipo: test
+dificultad: baja
+conceptos:
+- configuraciones-de-mintzberg
+enunciado:
+  es: ¿Qué configuración de Mintzberg encaja mejor con un bufete donde cada abogada lleva sus casos con
+    autonomía?
+  en: Which of Mintzberg's configurations best fits a law firm where each lawyer runs their cases independently?
+opciones:
+- texto:
+    es: Estructura simple
+    en: Simple structure
+  porque:
+    es: En la simple todo pasa por quien dirige.
+    en: In a simple structure everything goes through the person in charge.
+- texto:
+    es: Burocracia profesional
+    en: Professional bureaucracy
+  correcta: true
+  porque:
+    es: Coordina la formación de cada experta.
+    en: Each expert's training does the coordinating.
+- texto:
+    es: Forma divisional
+    en: Divisional form
+  porque:
+    es: La divisional tiene divisiones casi independientes con objetivos.
+    en: The divisional form has nearly independent divisions with targets.
+- texto:
+    es: Adhocracia
+    en: Adhocracy
+  porque:
+    es: La adhocracia trabaja en equipos flexibles de expertos.
+    en: An adhocracy works in flexible teams of experts.
+- texto:
+    es: Burocracia maquinal
+    en: Machine bureaucracy
+  porque:
+    es: La maquinal usa normas para tareas rutinarias.
+    en: A machine bureaucracy uses rules for routine tasks.
+pistas:
+- es: 'Busca qué coordina el trabajo: una persona, normas, formación, objetivos o el propio equipo.'
+  en: 'Look for what coordinates the work: a person, rules, training, targets or the team itself.'
+explicacion:
+  es: Las [[configuraciones-de-mintzberg|configuraciones de Mintzberg]] se distinguen sobre todo por cómo
+    se coordinan.
+  en: '[[configuraciones-de-mintzberg|Mintzberg''s configurations]] differ mainly in how they coordinate.'

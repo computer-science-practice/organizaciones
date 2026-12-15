@@ -1,0 +1,47 @@
+tipo: test
+dificultad: baja
+conceptos:
+- organizacion-por-proyectos
+enunciado:
+  es: En un museo, ¿cuáles de estas tareas son operaciones?
+  en: In a museum, which of these tasks are operations?
+opciones:
+- texto:
+    es: Crear una exposición para el centenario
+    en: Creating an exhibition for the centenary
+  porque:
+    es: 'Tiene un final y un resultado único: proyecto.'
+    en: 'It has an end and a unique result: a project.'
+- texto:
+    es: Limpiar las salas cada noche
+    en: Cleaning the rooms every night
+  correcta: true
+  porque:
+    es: 'Es continuo: operación.'
+    en: 'It is continuous: an operation.'
+- texto:
+    es: Vigilar las salas durante la visita
+    en: Guarding the rooms during visits
+  correcta: true
+  porque:
+    es: 'Se repite mientras el museo abre: operación.'
+    en: 'It repeats while the museum is open: an operation.'
+- texto:
+    es: Vender entradas en la taquilla
+    en: Selling tickets at the box office
+  correcta: true
+  porque:
+    es: 'Se repite cada día: operación.'
+    en: 'It repeats every day: an operation.'
+- texto:
+    es: Trasladar el museo a un edificio nuevo
+    en: Moving the museum to a new building
+  porque:
+    es: 'Es temporal y único: proyecto.'
+    en: 'It is temporary and unique: a project.'
+pistas:
+- es: ¿Tiene un final o se repite?
+  en: Does it have an end or does it repeat?
+explicacion:
+  es: Un [[organizacion-por-proyectos|proyecto]] es temporal y único; las operaciones se repiten.
+  en: A [[organizacion-por-proyectos|project]] is temporary and unique; operations repeat.

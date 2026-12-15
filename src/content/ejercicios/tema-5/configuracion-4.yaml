@@ -1,0 +1,47 @@
+tipo: test
+dificultad: baja
+conceptos:
+- configuraciones-de-mintzberg
+enunciado:
+  es: ¿Qué configuración de Mintzberg encaja mejor con un grupo con una empresa de seguros, otra de hoteles
+    y otra de vinos?
+  en: Which of Mintzberg's configurations best fits a group with an insurance, a hotel and a wine business?
+opciones:
+- texto:
+    es: Adhocracia
+    en: Adhocracy
+  porque:
+    es: La adhocracia trabaja en equipos flexibles de expertos.
+    en: An adhocracy works in flexible teams of experts.
+- texto:
+    es: Forma divisional
+    en: Divisional form
+  correcta: true
+  porque:
+    es: Varios negocios casi independientes.
+    en: Several nearly independent businesses.
+- texto:
+    es: Burocracia profesional
+    en: Professional bureaucracy
+  porque:
+    es: La profesional se apoya en expertos con autonomía.
+    en: A professional bureaucracy relies on autonomous experts.
+- texto:
+    es: Estructura simple
+    en: Simple structure
+  porque:
+    es: En la simple todo pasa por quien dirige.
+    en: In a simple structure everything goes through the person in charge.
+- texto:
+    es: Burocracia maquinal
+    en: Machine bureaucracy
+  porque:
+    es: La maquinal usa normas para tareas rutinarias.
+    en: A machine bureaucracy uses rules for routine tasks.
+pistas:
+- es: 'Busca qué coordina el trabajo: una persona, normas, formación, objetivos o el propio equipo.'
+  en: 'Look for what coordinates the work: a person, rules, training, targets or the team itself.'
+explicacion:
+  es: Las [[configuraciones-de-mintzberg|configuraciones de Mintzberg]] se distinguen sobre todo por cómo
+    se coordinan.
+  en: '[[configuraciones-de-mintzberg|Mintzberg''s configurations]] differ mainly in how they coordinate.'

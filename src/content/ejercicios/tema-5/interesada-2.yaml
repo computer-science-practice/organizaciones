@@ -1,0 +1,37 @@
+tipo: test
+dificultad: media
+conceptos:
+- organizacion-por-proyectos
+- grupos-de-interes
+enunciado:
+  es: Una empresa construye un aparcamiento. ¿En qué grupo de partes interesadas está el proveedor de
+    cemento, con quien se negocian los plazos?
+  en: A business is building a car park. Which group of stakeholders includes the cement supplier, with
+    whom deadlines are negotiated?
+opciones:
+- texto:
+    es: Se controla
+    en: Controlled
+  porque:
+    es: Se controla a quien trabaja dentro del proyecto.
+    en: Those working within the project are controlled.
+- texto:
+    es: Solo se puede tener en cuenta
+    en: Can only be taken into account
+  porque:
+    es: Solo se tiene en cuenta a quien decide sin contar con el proyecto.
+    en: Those who decide regardless of the project can only be taken into account.
+- texto:
+    es: Se puede influir en ella
+    en: Can be influenced
+  correcta: true
+  porque:
+    es: No se le manda, pero se negocia.
+    en: It cannot be ordered, but you can negotiate.
+pistas:
+- es: ¿Le puedes dar órdenes, negociar o solo adaptarte?
+  en: Can you give orders, negotiate or only adapt?
+explicacion:
+  es: Las partes interesadas de un [[organizacion-por-proyectos|proyecto]] se separan según lo que se
+    puede hacer con ellas.
+  en: A [[organizacion-por-proyectos|project's]] stakeholders are grouped by what can be done about them.

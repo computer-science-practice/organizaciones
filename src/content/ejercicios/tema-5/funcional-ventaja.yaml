@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- departamentalizacion
+enunciado:
+  es: Una empresa organizada por funciones pasa a organizarse por países, cada uno con su marketing y
+    sus finanzas. ¿Qué gana y qué pierde?
+  en: A business organised by function switches to organising by country, each with its own marketing
+    and finance. What does it gain and lose?
+opciones:
+- texto:
+    es: Se adapta mejor a cada mercado, pero duplica funciones
+    en: It adapts better to each market but duplicates functions
+  correcta: true
+  porque:
+    es: Habrá un marketing y unas finanzas por país.
+    en: There will be one marketing and one finance unit per country.
+- texto:
+    es: Se adapta mejor a cada mercado y evita duplicar funciones
+    en: It adapts better to each market and avoids duplication
+  porque:
+    es: La duplicidad es justo su coste.
+    en: Duplication is precisely its cost.
+- texto:
+    es: Reúne a los especialistas, pero se adapta peor al mercado
+    en: It brings specialists together but adapts worse to the market
+  porque:
+    es: Eso es lo que tenía antes, por funciones.
+    en: That is what it had before, by function.
+- texto:
+    es: Sigue el flujo de trabajo, pero hay que coordinar las fases
+    en: It follows the workflow, but stages must be coordinated
+  porque:
+    es: Eso es organizar por procesos.
+    en: That is organising by process.
+pistas:
+- es: ¿Cuántos equipos de marketing habrá ahora?
+  en: How many marketing teams will there be now?
+explicacion:
+  es: 'Cada criterio de [[departamentalizacion|departamentalización]] tiene su precio: por zonas se gana
+    adaptación y se duplican funciones.'
+  en: 'Each [[departamentalizacion|departmentalisation]] criterion has its price: by area you gain adaptation
+    and duplicate functions.'

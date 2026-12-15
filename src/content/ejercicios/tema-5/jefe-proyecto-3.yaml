@@ -1,0 +1,37 @@
+tipo: test
+dificultad: media
+conceptos:
+- organizacion-por-proyectos
+enunciado:
+  es: El jefe de proyecto negocia con los jefes de área, con quienes comparte el mando. ¿Qué organización
+    es?
+  en: The project manager negotiates with area managers, with whom they share command. Which organisation
+    is this?
+opciones:
+- texto:
+    es: Funcional
+    en: Functional
+  porque:
+    es: En la funcional mandan los jefes de área.
+    en: In a functional organisation area managers are in charge.
+- texto:
+    es: Matricial
+    en: Matrix
+  correcta: true
+  porque:
+    es: La autoridad está repartida.
+    en: Authority is shared.
+- texto:
+    es: Basada en proyectos
+    en: Project-based
+  porque:
+    es: En la basada en proyectos manda el jefe de proyecto.
+    en: In a project-based organisation the project manager is in charge.
+pistas:
+- es: ¿Cuánta autoridad tiene?
+  en: How much authority do they have?
+explicacion:
+  es: La [[organizacion-por-proyectos|organización por proyectos]] va de la funcional a la basada en proyectos
+    según quién manda.
+  en: '[[organizacion-por-proyectos|Project organisation]] ranges from functional to project-based depending
+    on who is in charge.'

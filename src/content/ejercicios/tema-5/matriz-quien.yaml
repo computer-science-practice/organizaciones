@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- estructura-matricial
+enunciado:
+  es: Inés es diseñadora en una empresa matricial y trabaja en el proyecto de una app. ¿Quién decide qué?
+  en: Inés is a designer in a matrix business and works on an app project. Who decides what?
+opciones:
+- texto:
+    es: Todo lo decide la jefa del proyecto
+    en: The project manager decides everything
+  porque:
+    es: Eso sería una organización basada en proyectos.
+    en: That would be a project-based organisation.
+- texto:
+    es: Diseño, sus plazos; el proyecto, su formación
+    en: Design, the deadlines; the project, the training
+  porque:
+    es: Está al revés.
+    en: It is the wrong way round.
+- texto:
+    es: Diseño, sus métodos; el proyecto, sus plazos
+    en: Design, the methods; the project, the deadlines
+  correcta: true
+  porque:
+    es: Cada jefe decide una parte.
+    en: Each boss decides one part.
+- texto:
+    es: Todo lo decide el jefe del área de diseño
+    en: The head of design decides everything
+  porque:
+    es: Eso sería una organización funcional.
+    en: That would be a functional organisation.
+pistas:
+- es: Uno mira la especialidad; el otro, la entrega.
+  en: One looks at the specialism; the other, the delivery.
+explicacion:
+  es: En la [[estructura-matricial|estructura matricial]], el área decide formación y métodos; el proyecto,
+    tareas y plazos.
+  en: In a [[estructura-matricial|matrix structure]], the area decides training and methods; the project,
+    tasks and deadlines.

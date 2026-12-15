@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- centralizacion
+enunciado:
+  es: Hay $72$ operarios y un tramo de control de $8$. Los mandos dependen a su vez de otros con el mismo
+    tramo, hasta llegar a una sola persona. ¿Cuántos mandos hay en total, contando a la de arriba?
+  en: There are $72$ operatives and a span of control of $8$. Managers in turn report to others with the
+    same span, up to a single person. How many managers are there in total, including the top one?
+opciones:
+- texto:
+    es: $8$ mandos
+    en: $8$ managers
+  porque:
+    es: Ocho es el tramo, no el número de mandos.
+    en: Eight is the span, not the number of managers.
+- texto:
+    es: $9$ mandos
+    en: $9$ managers
+  porque:
+    es: Solo es el primer nivel de mandos.
+    en: That is only the first level of managers.
+- texto:
+    es: $10$ mandos
+    en: $10$ managers
+  porque:
+    es: Una sola persona tendría 9 a su cargo, y el tramo es 8.
+    en: One person would have 9 reports, and the span is 8.
+- texto:
+    es: $12$ mandos
+    en: $12$ managers
+  correcta: true
+  porque:
+    es: '72 / 8 = 9; 9 entre 8 pide 2; y 1 arriba: 9 + 2 + 1.'
+    en: '72 / 8 = 9; 9 over 8 needs 2; and 1 at the top: 9 + 2 + 1.'
+pistas:
+- es: Ve nivel a nivel y redondea hacia arriba.
+  en: Go level by level and round up.
+explicacion:
+  es: 'Primer nivel: 72 / 8 = 9. Esos 9 no caben bajo una persona, así que hacen falta 2. Encima, 1. Total:
+    12. Ver [[centralizacion|centralización]].'
+  en: 'First level: 72 / 8 = 9. Those 9 do not fit under one person, so 2 are needed. Above them, 1. Total:
+    12. See [[centralizacion|centralisation]].'

@@ -1,0 +1,35 @@
+tipo: test
+dificultad: media
+conceptos:
+- organizacion-por-proyectos
+enunciado:
+  es: El jefe de proyecto tiene un equipo propio y toda la autoridad sobre él. ¿Qué organización es?
+  en: The project manager has their own team and full authority over it. Which organisation is this?
+opciones:
+- texto:
+    es: Funcional
+    en: Functional
+  porque:
+    es: En la funcional mandan los jefes de área.
+    en: In a functional organisation area managers are in charge.
+- texto:
+    es: Basada en proyectos
+    en: Project-based
+  correcta: true
+  porque:
+    es: Es quien manda.
+    en: They are in charge.
+- texto:
+    es: Matricial
+    en: Matrix
+  porque:
+    es: En la matricial se reparte la autoridad.
+    en: In a matrix authority is shared.
+pistas:
+- es: ¿Cuánta autoridad tiene?
+  en: How much authority do they have?
+explicacion:
+  es: La [[organizacion-por-proyectos|organización por proyectos]] va de la funcional a la basada en proyectos
+    según quién manda.
+  en: '[[organizacion-por-proyectos|Project organisation]] ranges from functional to project-based depending
+    on who is in charge.'

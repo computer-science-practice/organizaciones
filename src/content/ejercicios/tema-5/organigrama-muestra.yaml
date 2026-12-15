@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- organigrama
+enunciado:
+  es: ¿Qué se puede saber mirando un organigrama?
+  en: What can you learn from an organisation chart?
+opciones:
+- texto:
+    es: Cuántos niveles de mando hay
+    en: How many levels of command there are
+  correcta: true
+  porque:
+    es: Se cuentan de arriba abajo.
+    en: You count them from top to bottom.
+- texto:
+    es: Quién se lleva mal con quién
+    en: Who does not get on with whom
+  porque:
+    es: Las relaciones personales no aparecen.
+    en: Personal relations do not appear.
+- texto:
+    es: Quién tiene influencia sin tener cargo
+    en: Who has influence without a position
+  porque:
+    es: 'Es organización informal: no se dibuja.'
+    en: 'That is the informal organisation: it is not drawn.'
+- texto:
+    es: De quién recibe órdenes cada puesto
+    en: Who each post takes orders from
+  correcta: true
+  porque:
+    es: Las líneas son relaciones de autoridad.
+    en: The lines are relations of authority.
+pistas:
+- es: Solo dibuja la estructura formal.
+  en: It only draws the formal structure.
+explicacion:
+  es: 'El [[organigrama|organigrama]] muestra la estructura formal: puestos, autoridad y niveles; no la
+    informal.'
+  en: 'An [[organigrama|organisation chart]] shows the formal structure: posts, authority and levels;
+    not the informal one.'

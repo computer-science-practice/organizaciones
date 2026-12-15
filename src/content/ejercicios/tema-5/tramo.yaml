@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- centralizacion
+enunciado:
+  es: De una encargada dependen directamente $9$ personas y, de una de ellas, otras $4$. ¿Cuál es el tramo
+    de control de la encargada?
+  en: $9$ people report directly to a manager and, to one of them, another $4$. What is the manager's
+    span of control?
+opciones:
+- texto:
+    es: $2$ personas
+    en: $2$ people
+  porque:
+    es: Dos es el número de niveles por debajo.
+    en: Two is the number of levels below.
+- texto:
+    es: $4$ personas
+    en: $4$ people
+  porque:
+    es: Ese es el tramo de la persona de en medio.
+    en: That is the span of the person in between.
+- texto:
+    es: $9$ personas
+    en: $9$ people
+  correcta: true
+  porque:
+    es: Solo cuentan quienes dependen directamente de ella.
+    en: Only those who report directly count.
+- texto:
+    es: $13$ personas
+    en: $13$ people
+  porque:
+    es: Las otras 4 dependen de otra persona.
+    en: The other 4 report to someone else.
+pistas:
+- es: La palabra clave es "directamente".
+  en: The key word is "directly".
+explicacion:
+  es: El tramo de control es el número de personas que dependen directamente de un mando. Ver [[centralizacion|centralización]].
+  en: The span of control is the number of people reporting directly to a manager. See [[centralizacion|centralisation]].

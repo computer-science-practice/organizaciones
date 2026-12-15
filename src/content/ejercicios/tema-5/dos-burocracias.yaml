@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- configuraciones-de-mintzberg
+enunciado:
+  es: ¿Qué distingue la burocracia maquinal de la profesional?
+  en: What distinguishes a machine bureaucracy from a professional one?
+opciones:
+- texto:
+    es: 'El tamaño: una es grande y la otra es pequeña'
+    en: 'Size: one is large and the other small'
+  porque:
+    es: Una universidad también puede ser enorme.
+    en: A university can be huge too.
+- texto:
+    es: 'La propiedad: una es privada y la otra es pública'
+    en: 'Ownership: one is private and the other public'
+  porque:
+    es: Hay hospitales privados y públicos.
+    en: There are private and public hospitals.
+- texto:
+    es: 'El sector: una es industrial y la otra comercial'
+    en: 'Sector: one is industrial and the other commercial'
+  porque:
+    es: Una aseguradora puede ser maquinal.
+    en: An insurer can be a machine bureaucracy.
+- texto:
+    es: 'Dónde está el saber: en las normas o en los expertos'
+    en: 'Where knowledge lies: in rules or in experts'
+  correcta: true
+  porque:
+    es: 'Maquinal: manuales. Profesional: formación.'
+    en: 'Machine: manuals. Professional: training.'
+pistas:
+- es: Compara una fábrica con un hospital.
+  en: Compare a factory with a hospital.
+explicacion:
+  es: En las [[configuraciones-de-mintzberg|configuraciones de Mintzberg]], la maquinal se apoya en normas
+    escritas y la profesional, en la formación.
+  en: In [[configuraciones-de-mintzberg|Mintzberg's configurations]], the machine one relies on written
+    rules and the professional one on training.

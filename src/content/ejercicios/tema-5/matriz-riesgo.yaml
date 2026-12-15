@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estructura-matricial
+enunciado:
+  es: ¿Cuál es el principal riesgo de una estructura matricial?
+  en: What is the main risk of a matrix structure?
+opciones:
+- texto:
+    es: Que solo pueda haber un proyecto a la vez
+    en: Only one project being possible at a time
+  porque:
+    es: Está pensada para varios a la vez.
+    en: It is designed for several at once.
+- texto:
+    es: Que lleguen órdenes contradictorias de dos jefes
+    en: Contradictory orders from two bosses
+  correcta: true
+  porque:
+    es: Se rompe la unidad de mando.
+    en: Unity of command is broken.
+- texto:
+    es: Que los especialistas no se aprovechen bien
+    en: Specialists being poorly used
+  porque:
+    es: 'Al contrario: se reparten entre proyectos.'
+    en: 'On the contrary: they are shared among projects.'
+- texto:
+    es: Que nadie tenga un jefe que le oriente
+    en: Nobody having a boss to guide them
+  porque:
+    es: Cada persona tiene dos.
+    en: Each person has two.
+pistas:
+- es: ¿A quién obedece cada persona?
+  en: Whom does each person obey?
+explicacion:
+  es: La [[estructura-matricial|estructura matricial]] aprovecha a los especialistas a cambio de romper
+    la unidad de mando.
+  en: A [[estructura-matricial|matrix structure]] makes good use of specialists at the cost of breaking
+    unity of command.

@@ -1,0 +1,47 @@
+tipo: test
+dificultad: baja
+conceptos:
+- configuraciones-de-mintzberg
+enunciado:
+  es: ¿Qué configuración de Mintzberg encaja mejor con una floristería de cuatro personas donde la dueña
+    lo decide todo?
+  en: Which of Mintzberg's configurations best fits a four-person florist where the owner decides everything?
+opciones:
+- texto:
+    es: Forma divisional
+    en: Divisional form
+  porque:
+    es: La divisional tiene divisiones casi independientes con objetivos.
+    en: The divisional form has nearly independent divisions with targets.
+- texto:
+    es: Burocracia maquinal
+    en: Machine bureaucracy
+  porque:
+    es: La maquinal usa normas para tareas rutinarias.
+    en: A machine bureaucracy uses rules for routine tasks.
+- texto:
+    es: Estructura simple
+    en: Simple structure
+  correcta: true
+  porque:
+    es: Pequeña y con supervisión directa.
+    en: Small, with direct supervision.
+- texto:
+    es: Burocracia profesional
+    en: Professional bureaucracy
+  porque:
+    es: La profesional se apoya en expertos con autonomía.
+    en: A professional bureaucracy relies on autonomous experts.
+- texto:
+    es: Adhocracia
+    en: Adhocracy
+  porque:
+    es: La adhocracia trabaja en equipos flexibles de expertos.
+    en: An adhocracy works in flexible teams of experts.
+pistas:
+- es: 'Busca qué coordina el trabajo: una persona, normas, formación, objetivos o el propio equipo.'
+  en: 'Look for what coordinates the work: a person, rules, training, targets or the team itself.'
+explicacion:
+  es: Las [[configuraciones-de-mintzberg|configuraciones de Mintzberg]] se distinguen sobre todo por cómo
+    se coordinan.
+  en: '[[configuraciones-de-mintzberg|Mintzberg''s configurations]] differ mainly in how they coordinate.'

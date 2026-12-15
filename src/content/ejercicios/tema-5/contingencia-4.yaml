@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- factores-de-contingencia
+enunciado:
+  es: Una organización se organiza como exige el Estado, que es su dueño. ¿Qué factor de contingencia
+    explica el cambio en su estructura?
+  en: An organisation is organised as required by the state, its owner. Which contingency factor explains
+    the change in its structure?
+opciones:
+- texto:
+    es: Edad y tamaño
+    en: Age and size
+  porque:
+    es: La edad y el tamaño traen más normas y niveles.
+    en: Age and size bring more rules and levels.
+- texto:
+    es: Poder
+    en: Power
+  correcta: true
+  porque:
+    es: Influye quien la controla.
+    en: Whoever controls it has influence.
+- texto:
+    es: Tecnología
+    en: Technology
+  porque:
+    es: La tecnología es cómo se produce.
+    en: Technology is how things are produced.
+- texto:
+    es: Entorno
+    en: Environment
+  porque:
+    es: El entorno es lo que pasa fuera.
+    en: The environment is what happens outside.
+pistas:
+- es: ¿La causa es su tamaño, cómo produce, lo que pasa fuera o quién manda?
+  en: Is the cause its size, how it produces, what happens outside or who is in charge?
+explicacion:
+  es: Los [[factores-de-contingencia|factores de contingencia]] explican por qué no hay una estructura
+    mejor en general.
+  en: '[[factores-de-contingencia|Contingency factors]] explain why no structure is best in general.'

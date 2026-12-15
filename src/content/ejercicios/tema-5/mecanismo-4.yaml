@@ -1,0 +1,49 @@
+tipo: test
+dificultad: media
+conceptos:
+- estructura-organizativa
+enunciado:
+  es: '"La central pide a cada tienda vender 20 000 € al mes, como quiera". ¿Qué mecanismo coordina el
+    trabajo?'
+  en: '"Head office asks each shop to sell €20 000 a month, however it likes". Which mechanism coordinates
+    the work?'
+opciones:
+- texto:
+    es: Ajuste mutuo
+    en: Mutual adjustment
+  porque:
+    es: En el ajuste mutuo las personas hablan entre ellas.
+    en: In mutual adjustment people talk to each other.
+- texto:
+    es: Normalizar las habilidades
+    en: Standardising skills
+  porque:
+    es: Normalizar las habilidades es contratar a gente ya formada.
+    en: Standardising skills means hiring people already trained.
+- texto:
+    es: Normalizar los procesos
+    en: Standardising processes
+  porque:
+    es: Normalizar los procesos es escribir cómo se hace cada tarea.
+    en: Standardising processes means writing down how each task is done.
+- texto:
+    es: Supervisión directa
+    en: Direct supervision
+  porque:
+    es: En la supervisión directa una persona da órdenes.
+    en: In direct supervision one person gives orders.
+- texto:
+    es: Normalizar los resultados
+    en: Standardising outputs
+  correcta: true
+  porque:
+    es: Fija el qué, no el cómo.
+    en: It sets the what, not the how.
+pistas:
+- es: ¿Coordina una conversación, una orden, una norma, un objetivo o la formación?
+  en: Is it coordinated by a conversation, an order, a rule, a target or training?
+explicacion:
+  es: Toda [[estructura-organizativa|estructura]] necesita coordinar lo que ha repartido, con mecanismos
+    más o menos elaborados.
+  en: Every [[estructura-organizativa|structure]] must coordinate what it has divided, with more or less
+    elaborate mechanisms.

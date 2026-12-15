@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- departamentalizacion
+enunciado:
+  es: En el primer nivel hay Europa y América; dentro de cada una, ventas, fábrica y administración. ¿Cómo
+    está organizada?
+  en: At the first level there are Europe and America; within each, sales, factory and administration.
+    How is it organised?
+opciones:
+- texto:
+    es: Por procesos y, dentro, por clientes
+    en: By process and, within that, by customer
+  porque:
+    es: No hay fases ni tipos de cliente.
+    en: There are no stages or customer types.
+- texto:
+    es: Por zonas y, dentro, por funciones
+    en: By area and, within that, by function
+  correcta: true
+  porque:
+    es: Cada nivel usa un criterio.
+    en: Each level uses one criterion.
+- texto:
+    es: En forma matricial, con dos jefes por persona
+    en: As a matrix, with two bosses per person
+  porque:
+    es: Cada persona depende de una sola línea.
+    en: Each person reports through a single line.
+- texto:
+    es: Por funciones y, dentro, por zonas
+    en: By function and, within that, by area
+  porque:
+    es: El orden es el contrario.
+    en: The order is the opposite.
+pistas:
+- es: Nombra el criterio de cada nivel, de arriba abajo.
+  en: Name the criterion at each level, from the top.
+explicacion:
+  es: Las empresas combinan criterios de [[departamentalizacion|departamentalización]] en niveles distintos;
+    en la matriz se aplican a la vez sobre la misma persona.
+  en: Businesses combine [[departamentalizacion|departmentalisation]] criteria at different levels; in
+    a matrix they apply to the same person at once.

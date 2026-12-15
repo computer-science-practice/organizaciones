@@ -1,0 +1,45 @@
+tipo: test
+dificultad: baja
+conceptos:
+- departamentalizacion
+enunciado:
+  es: 'Una empresa se divide en: Península, Baleares y Canarias. ¿Qué criterio usa?'
+  en: 'A business is divided into: Mainland Spain, Balearics and Canaries. Which criterion does it use?'
+opciones:
+- texto:
+    es: Procesos
+    en: Processes
+  porque:
+    es: 'Por procesos: una unidad para cada fase.'
+    en: 'By process: a unit for each stage.'
+- texto:
+    es: Productos
+    en: Products
+  porque:
+    es: 'Por productos: una unidad para cada línea.'
+    en: 'By product: a unit for each line.'
+- texto:
+    es: Clientes
+    en: Customers
+  porque:
+    es: 'Por clientes: una unidad para cada tipo.'
+    en: 'By customer: a unit for each type.'
+- texto:
+    es: Funciones
+    en: Functions
+  porque:
+    es: 'Por funciones: producción, marketing, finanzas…'
+    en: 'By function: production, marketing, finance…'
+- texto:
+    es: Zonas geográficas
+    en: Geographical areas
+  correcta: true
+  porque:
+    es: Cada unidad lleva un territorio.
+    en: Each unit covers a territory.
+pistas:
+- es: ¿Qué tienen en común los nombres de las unidades?
+  en: What do the names of the units have in common?
+explicacion:
+  es: La [[departamentalizacion|departamentalización]] es el criterio con que se agrupan los puestos.
+  en: '[[departamentalizacion|Departmentalisation]] is the criterion by which posts are grouped.'

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- organizacion-por-proyectos
+- estructura-matricial
+enunciado:
+  es: Una consultora tiene pocas especialistas, muy caras, y diez proyectos cortos a la vez. ¿Qué organización
+    las aprovecha mejor?
+  en: A consultancy has a few very expensive specialists and ten short projects at once. Which organisation
+    makes best use of them?
+opciones:
+- texto:
+    es: Funcional
+    en: Functional
+  porque:
+    es: Los proyectos tendrían poco peso frente a las áreas.
+    en: Projects would carry little weight against areas.
+- texto:
+    es: Matricial
+    en: Matrix
+  correcta: true
+  porque:
+    es: Reparte a cada especialista entre varios proyectos.
+    en: It shares each specialist among several projects.
+- texto:
+    es: Estructura simple
+    en: Simple structure
+  porque:
+    es: Todo pasaría por una sola persona.
+    en: Everything would go through one person.
+- texto:
+    es: Basada en proyectos
+    en: Project-based
+  porque:
+    es: Cada proyecto tendría su equipo, y no hay para todos.
+    en: Each project would have its own team, and there are not enough people.
+pistas:
+- es: Con un equipo propio por proyecto, ¿habría bastantes especialistas?
+  en: With a dedicated team per project, would there be enough specialists?
+explicacion:
+  es: La [[estructura-matricial|matriz]] reparte a los especialistas entre proyectos, a cambio de tener
+    dos jefes.
+  en: The [[estructura-matricial|matrix]] shares specialists among projects, at the cost of having two
+    bosses.

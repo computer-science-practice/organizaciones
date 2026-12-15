@@ -1,0 +1,49 @@
+tipo: test
+dificultad: media
+conceptos:
+- estructura-organizativa
+enunciado:
+  es: '"En un quirófano cada especialista sabe qué hacer por su formación". ¿Qué mecanismo coordina el
+    trabajo?'
+  en: '"In an operating theatre each specialist knows what to do from their training". Which mechanism
+    coordinates the work?'
+opciones:
+- texto:
+    es: Normalizar los resultados
+    en: Standardising outputs
+  porque:
+    es: Normalizar los resultados es fijar qué conseguir, no cómo.
+    en: Standardising outputs means setting what to achieve, not how.
+- texto:
+    es: Ajuste mutuo
+    en: Mutual adjustment
+  porque:
+    es: En el ajuste mutuo las personas hablan entre ellas.
+    en: In mutual adjustment people talk to each other.
+- texto:
+    es: Normalizar las habilidades
+    en: Standardising skills
+  correcta: true
+  porque:
+    es: Coordina la formación previa.
+    en: Prior training does the coordinating.
+- texto:
+    es: Normalizar los procesos
+    en: Standardising processes
+  porque:
+    es: Normalizar los procesos es escribir cómo se hace cada tarea.
+    en: Standardising processes means writing down how each task is done.
+- texto:
+    es: Supervisión directa
+    en: Direct supervision
+  porque:
+    es: En la supervisión directa una persona da órdenes.
+    en: In direct supervision one person gives orders.
+pistas:
+- es: ¿Coordina una conversación, una orden, una norma, un objetivo o la formación?
+  en: Is it coordinated by a conversation, an order, a rule, a target or training?
+explicacion:
+  es: Toda [[estructura-organizativa|estructura]] necesita coordinar lo que ha repartido, con mecanismos
+    más o menos elaborados.
+  en: Every [[estructura-organizativa|structure]] must coordinate what it has divided, with more or less
+    elaborate mechanisms.

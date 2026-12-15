@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estructura-organizativa
+enunciado:
+  es: ¿Verdadero o falso? Cuanto más se reparte el trabajo entre unidades especializadas, menos falta
+    hace coordinarlas.
+  en: True or false? The more work is divided among specialised units, the less they need coordinating.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Piensa en un puzle con cada vez más piezas.
+  en: Think of a jigsaw with more and more pieces.
+explicacion:
+  es: Falso. A más diferenciación, más integración hace falta para que las piezas encajen. Ver [[estructura-organizativa|estructura
+    organizativa]].
+  en: False. The more differentiation, the more integration is needed for the pieces to fit. See [[estructura-organizativa|organisational
+    structure]].

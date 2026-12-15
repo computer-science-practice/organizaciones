@@ -1,0 +1,47 @@
+tipo: test
+dificultad: media
+conceptos:
+- estructura-organizativa
+enunciado:
+  es: '"El capataz dice a cada peón qué hacer esta mañana". ¿Qué mecanismo coordina el trabajo?'
+  en: '"The foreman tells each labourer what to do this morning". Which mechanism coordinates the work?'
+opciones:
+- texto:
+    es: Normalizar los resultados
+    en: Standardising outputs
+  porque:
+    es: Normalizar los resultados es fijar qué conseguir, no cómo.
+    en: Standardising outputs means setting what to achieve, not how.
+- texto:
+    es: Normalizar los procesos
+    en: Standardising processes
+  porque:
+    es: Normalizar los procesos es escribir cómo se hace cada tarea.
+    en: Standardising processes means writing down how each task is done.
+- texto:
+    es: Normalizar las habilidades
+    en: Standardising skills
+  porque:
+    es: Normalizar las habilidades es contratar a gente ya formada.
+    en: Standardising skills means hiring people already trained.
+- texto:
+    es: Supervisión directa
+    en: Direct supervision
+  correcta: true
+  porque:
+    es: Una persona da las órdenes.
+    en: One person gives the orders.
+- texto:
+    es: Ajuste mutuo
+    en: Mutual adjustment
+  porque:
+    es: En el ajuste mutuo las personas hablan entre ellas.
+    en: In mutual adjustment people talk to each other.
+pistas:
+- es: ¿Coordina una conversación, una orden, una norma, un objetivo o la formación?
+  en: Is it coordinated by a conversation, an order, a rule, a target or training?
+explicacion:
+  es: Toda [[estructura-organizativa|estructura]] necesita coordinar lo que ha repartido, con mecanismos
+    más o menos elaborados.
+  en: Every [[estructura-organizativa|structure]] must coordinate what it has divided, with more or less
+    elaborate mechanisms.

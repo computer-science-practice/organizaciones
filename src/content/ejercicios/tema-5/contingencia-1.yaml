@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- factores-de-contingencia
+enunciado:
+  es: Una organización pasa de 12 a 400 personas y escribe sus primeros manuales. ¿Qué factor de contingencia
+    explica el cambio en su estructura?
+  en: An organisation goes from 12 to 400 people and writes its first manuals. Which contingency factor
+    explains the change in its structure?
+opciones:
+- texto:
+    es: Poder
+    en: Power
+  porque:
+    es: El poder es quién controla la organización.
+    en: Power is who controls the organisation.
+- texto:
+    es: Tecnología
+    en: Technology
+  porque:
+    es: La tecnología es cómo se produce.
+    en: Technology is how things are produced.
+- texto:
+    es: Entorno
+    en: Environment
+  porque:
+    es: El entorno es lo que pasa fuera.
+    en: The environment is what happens outside.
+- texto:
+    es: Edad y tamaño
+    en: Age and size
+  correcta: true
+  porque:
+    es: Crecer lleva a más normas.
+    en: Growth leads to more rules.
+pistas:
+- es: ¿La causa es su tamaño, cómo produce, lo que pasa fuera o quién manda?
+  en: Is the cause its size, how it produces, what happens outside or who is in charge?
+explicacion:
+  es: Los [[factores-de-contingencia|factores de contingencia]] explican por qué no hay una estructura
+    mejor en general.
+  en: '[[factores-de-contingencia|Contingency factors]] explain why no structure is best in general.'

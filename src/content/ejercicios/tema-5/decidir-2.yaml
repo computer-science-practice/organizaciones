@@ -1,0 +1,47 @@
+tipo: test
+dificultad: media
+conceptos:
+- centralizacion
+enunciado:
+  es: En una cadena de tiendas, ¿qué ventajas tiene descentralizar las decisiones?
+  en: In a chain of shops, what are the advantages of decentralising decisions?
+opciones:
+- texto:
+    es: Los encargados se implican más
+    en: Store managers get more involved
+  correcta: true
+  porque:
+    es: Poder decidir motiva.
+    en: Being able to decide is motivating.
+- texto:
+    es: La dirección mantiene el control
+    en: Management keeps control
+  porque:
+    es: Las decisiones se quedan arriba.
+    en: Decisions stay at the top.
+- texto:
+    es: Todas las tiendas siguen el mismo criterio
+    en: Every shop follows the same criterion
+  porque:
+    es: Centralizar da coherencia.
+    en: Centralising gives consistency.
+- texto:
+    es: Decide quien conoce el problema de cerca
+    en: Whoever knows the problem best decides
+  correcta: true
+  porque:
+    es: Descentralizar acerca la decisión al problema.
+    en: Decentralising brings the decision closer to the problem.
+- texto:
+    es: Se responde antes a un imprevisto local
+    en: Local surprises are handled sooner
+  correcta: true
+  porque:
+    es: No hay que esperar a la central.
+    en: There is no need to wait for head office.
+pistas:
+- es: ¿La ventaja viene de decidir arriba o de decidir abajo?
+  en: Does the advantage come from deciding at the top or lower down?
+explicacion:
+  es: La [[centralizacion|centralización]] da coherencia y control; la descentralización, rapidez y motivación.
+  en: '[[centralizacion|Centralisation]] gives consistency and control; decentralisation, speed and motivation.'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- configuraciones-de-mintzberg
+enunciado:
+  es: Una marca de zapatillas solo diseña y hace el marketing. Otras empresas fabrican, almacenan y reparten.
+    ¿Qué forma organizativa es?
+  en: A trainer brand only designs and does the marketing. Other businesses manufacture, store and deliver.
+    What form of organisation is it?
+opciones:
+- texto:
+    es: Burocracia maquinal
+    en: Machine bureaucracy
+  porque:
+    es: No hace dentro el trabajo rutinario.
+    en: It does not do the routine work in-house.
+- texto:
+    es: Estructura matricial
+    en: Matrix structure
+  porque:
+    es: No hay personas con dos jefes.
+    en: Nobody has two bosses.
+- texto:
+    es: Organización en red
+    en: Network organisation
+  correcta: true
+  porque:
+    es: Empresas independientes conectadas.
+    en: Connected independent businesses.
+- texto:
+    es: Forma divisional
+    en: Divisional form
+  porque:
+    es: Las otras empresas no son divisiones suyas.
+    en: The other businesses are not its divisions.
+pistas:
+- es: ¿Las otras empresas son suyas?
+  en: Do the other businesses belong to it?
+explicacion:
+  es: En la organización en red, cada empresa hace lo que mejor sabe y encarga el resto. Se suma a las
+    [[configuraciones-de-mintzberg|configuraciones]] clásicas.
+  en: In a network organisation, each business does what it does best and entrusts the rest to others.
+    It adds to the classic [[configuraciones-de-mintzberg|configurations]].

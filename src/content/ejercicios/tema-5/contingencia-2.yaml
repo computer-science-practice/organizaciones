@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- factores-de-contingencia
+enunciado:
+  es: Una organización da más autonomía a sus equipos porque el mercado cambia cada mes. ¿Qué factor de
+    contingencia explica el cambio en su estructura?
+  en: An organisation gives its teams more autonomy because the market changes monthly. Which contingency
+    factor explains the change in its structure?
+opciones:
+- texto:
+    es: Entorno
+    en: Environment
+  correcta: true
+  porque:
+    es: Un entorno dinámico pide flexibilidad.
+    en: A dynamic environment calls for flexibility.
+- texto:
+    es: Tecnología
+    en: Technology
+  porque:
+    es: La tecnología es cómo se produce.
+    en: Technology is how things are produced.
+- texto:
+    es: Poder
+    en: Power
+  porque:
+    es: El poder es quién controla la organización.
+    en: Power is who controls the organisation.
+- texto:
+    es: Edad y tamaño
+    en: Age and size
+  porque:
+    es: La edad y el tamaño traen más normas y niveles.
+    en: Age and size bring more rules and levels.
+pistas:
+- es: ¿La causa es su tamaño, cómo produce, lo que pasa fuera o quién manda?
+  en: Is the cause its size, how it produces, what happens outside or who is in charge?
+explicacion:
+  es: Los [[factores-de-contingencia|factores de contingencia]] explican por qué no hay una estructura
+    mejor en general.
+  en: '[[factores-de-contingencia|Contingency factors]] explain why no structure is best in general.'
