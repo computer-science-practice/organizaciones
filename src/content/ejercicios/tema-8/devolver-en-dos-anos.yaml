@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- plazo-de-recuperacion
+- valor-actual-neto
+enunciado:
+  es: Una empresa tiene que devolver dentro de dos años todo el dinero que va a invertir y no podrá conseguir
+    más. A recupera lo invertido en $1{,}8$ años y tiene un VAN de $3000$ €; B, en $3{,}5$ años y un VAN
+    de $6000$ €. ¿Cuál puede elegir?
+  en: In two years' time a company must repay all the money it is about to invest, and it will not be
+    able to raise more. A recovers the investment in $1{,}8$ years and has an NPV of €$3000$; B, in $3{,}5$
+    years with an NPV of €$6000$. Which can it choose?
+opciones:
+- texto:
+    es: 'B: entre dos proyectos manda siempre el de mayor VAN'
+    en: 'B: between two projects, the one with the higher NPV always wins'
+  porque:
+    es: Vale cuando hay dinero para esperar, y aquí no lo hay.
+    en: That holds when there is money to wait, and here there is not.
+- texto:
+    es: 'Ninguno: los dos tardan más de un año en recuperar'
+    en: 'Neither: both take more than a year to recover'
+  porque:
+    es: 'A llega a tiempo: 1,8 es menos que 2.'
+    en: 'A is in time: 1.8 is less than 2.'
+- texto:
+    es: 'A: con B no tendría el dinero cuando hay que devolverlo'
+    en: 'A: with B it would not have the money when repayment is due'
+  correcta: true
+  porque:
+    es: Un VAN mayor no sirve si la empresa se queda antes sin dinero.
+    en: A higher NPV is no use if the company runs out of money first.
+- texto:
+    es: 'B: en dos años ya habrá recuperado más de la mitad'
+    en: 'B: in two years it will have recovered more than half'
+  porque:
+    es: Hay que devolverlo todo, no la mitad, y los datos tampoco dicen eso.
+    en: All of it must be repaid, not half, and the data do not say that either.
+pistas:
+- es: ¿Qué pasa el día en que vence la deuda?
+  en: What happens on the day the debt falls due?
+explicacion:
+  es: El [[plazo-de-recuperacion|plazo de recuperación]] es un mal criterio para medir la rentabilidad,
+    pero útil cuando la liquidez aprieta.
+  en: The [[plazo-de-recuperacion|payback period]] is a poor measure of profitability, but useful when
+    liquidity is tight.

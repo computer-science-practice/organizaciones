@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- valor-actual-neto
+enunciado:
+  es: Una empresa pequeña, con $10\,000$ € de reservas, elige entre dos proyectos. El VAN de X en los
+    casos malo, normal y bueno es de $-500$ €, $3000$ € y $5000$ €; el de Y, de $-30\,000$ €, $4000$ €
+    y $45\,000$ €. ¿Qué es más prudente?
+  en: A small company with €$10\,000$ of reserves is choosing between two projects. The NPV of X in the
+    bad, normal and good cases is −€$500$, €$3000$ and €$5000$; that of Y, −€$30\,000$, €$4000$ and €$45\,000$.
+    What is more prudent?
+opciones:
+- texto:
+    es: 'Ninguno: los dos tienen un VAN negativo en alguno de sus casos'
+    en: 'Neither: both have a negative NPV in one of their cases'
+  porque:
+    es: Con ese criterio no se invertiría nunca.
+    en: By that criterion nothing would ever be invested in.
+- texto:
+    es: 'Y: en el caso normal su VAN es mayor, y eso es lo único que cuenta'
+    en: 'Y: in the normal case its NPV is higher, and that is all that matters'
+  porque:
+    es: 'Los flujos son previsiones: hay que mirar también qué pasa si fallan.'
+    en: 'Cash flows are forecasts: what happens if they fail must also be considered.'
+- texto:
+    es: 'Y: el caso bueno compensa siempre lo que se pierda en el caso malo'
+    en: 'Y: the good case always makes up for what is lost in the bad one'
+  porque:
+    es: Solo ocurre uno de los casos, y la empresa puede no sobrevivir al malo.
+    en: Only one of the cases happens, and the company may not survive the bad one.
+- texto:
+    es: 'X: gana algo menos en el caso normal, pero puede aguantar el malo'
+    en: 'X: it earns slightly less in the normal case, but can survive the bad one'
+  correcta: true
+  porque:
+    es: El caso malo de Y se llevaría el triple de sus reservas.
+    en: Y's bad case would cost three times its reserves.
+pistas:
+- es: Compara la pérdida posible con lo que la empresa puede perder.
+  en: Compare the possible loss with what the company can afford to lose.
+explicacion:
+  es: El [[valor-actual-neto|VAN]] se apoya en previsiones. Repetir el cálculo con un caso malo enseña
+    un riesgo que el caso normal esconde.
+  en: '[[valor-actual-neto|NPV]] relies on forecasts. Repeating the calculation with a bad case reveals
+    a risk that the normal case hides.'

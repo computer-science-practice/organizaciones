@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tasa-interna-de-rentabilidad
+- valor-actual-neto
+enunciado:
+  es: El VAN de una inversión normal es de $2000$ € al $10\ \%$, de $300$ € al $14\ \%$ y de $-400$ €
+    al $16\ \%$. ¿Qué se puede asegurar sin hacer más cuentas?
+  en: The NPV of a normal investment is €$2000$ at $10\ \%$, €$300$ at $14\ \%$ and −€$400$ at $16\ \%$.
+    What can be stated without further calculation?
+opciones:
+- texto:
+    es: Al $12\ \%$ se acepta; al $15\ \%$ aún no se sabe
+    en: At $12\ \%$ it is accepted; at $15\ \%$ it is not yet known
+  correcta: true
+  porque:
+    es: La TIR está entre el 14 % y el 16 %, y el 15 % puede quedar a un lado o al otro.
+    en: The IRR is between 14% and 16%, and 15% may lie on either side.
+- texto:
+    es: Al $12\ \%$ se rechaza; al $15\ \%$ también, seguro
+    en: At $12\ \%$ it is rejected; at $15\ \%$ too, for certain
+  porque:
+    es: Al 14 % el VAN aún es positivo, y con una tasa menor lo es más.
+    en: At 14% the NPV is still positive, and at a lower rate it is higher.
+- texto:
+    es: Al $12\ \%$ no se sabe; al $15\ \%$ se rechaza, seguro
+    en: At $12\ \%$ it is not known; at $15\ \%$ it is rejected, for certain
+  porque:
+    es: 'Al 12 % el VAN está entre 300 y 2000 €: es positivo.'
+    en: 'At 12% the NPV is between €300 and €2000: it is positive.'
+- texto:
+    es: Al $12\ \%$ se acepta; al $15\ \%$ también, seguro
+    en: At $12\ \%$ it is accepted; at $15\ \%$ too, for certain
+  porque:
+    es: Entre el 14 % y el 16 % el VAN cambia de signo, y no se sabe dónde.
+    en: Between 14% and 16% the NPV changes sign, and it is not known where.
+pistas:
+- es: Sitúa la TIR entre dos de las tasas.
+  en: Place the IRR between two of the rates.
+explicacion:
+  es: El VAN baja al subir la tasa y vale cero en la [[tasa-interna-de-rentabilidad|TIR]], que aquí está
+    entre el $14\ \%$ y el $16\ \%$. Con tasas menores del $14\ \%$ se acepta siempre.
+  en: NPV falls as the rate rises and is zero at the [[tasa-interna-de-rentabilidad|IRR]], which here
+    lies between $14\ \%$ and $16\ \%$. At rates below $14\ \%$ it is always accepted.

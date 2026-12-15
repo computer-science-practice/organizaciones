@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tasas-contables-de-inversion
+enunciado:
+  es: Cambiar un horno ahorraría $3000$ € al año. El viejo se vende por $2000$ € y la empresa exige una
+    tasa de ahorro de costes del $15\ \%$ como mínimo. ¿Cuánto puede costar como máximo el horno nuevo?
+  en: Replacing an oven would save €$3000$ a year. The old one can be sold for €$2000$, and the company
+    requires a cost-saving rate of at least $15\ \%$. What is the maximum the new oven can cost?
+opciones:
+- texto:
+    es: $2450$ euros
+    en: $2450$ euros
+  porque:
+    es: Multiplica el ahorro por la tasa en lugar de dividirlo.
+    en: It multiplies the saving by the rate instead of dividing.
+- texto:
+    es: $18\,000$ euros
+    en: $18\,000$ euros
+  porque:
+    es: Resta lo que se cobra por el viejo en lugar de sumarlo.
+    en: It subtracts what is received for the old one instead of adding it.
+- texto:
+    es: $20\,000$ euros
+    en: $20\,000$ euros
+  porque:
+    es: 'Es la inversión neta máxima: falta añadir lo que se cobra por el viejo.'
+    en: 'That is the maximum net investment: what is received for the old one has to be added.'
+- texto:
+    es: $22\,000$ euros
+    en: $22\,000$ euros
+  correcta: true
+  porque:
+    es: La inversión neta puede llegar a 20 000 €, más lo que se cobra por el viejo.
+    en: The net investment can reach €20 000, plus what is received for the old one.
+pistas:
+- es: Despeja la inversión neta y recuerda qué se le ha restado.
+  en: Solve for the net investment and remember what has been subtracted from it.
+explicacion:
+  es: $\frac{3000}{\text{inversión neta}} = 0{,}15$, así que la inversión neta máxima es $20\,000$ €.
+    Como es el precio menos los $2000$ € del viejo, el horno puede costar $22\,000$ €. Es la [[tasas-contables-de-inversion|TAC]]
+    usada al revés.
+  en: $\frac{3000}{\text{net investment}} = 0{,}15$, so the maximum net investment is €$20\,000$. As this
+    is the price minus the €$2000$ for the old one, the oven can cost €$22\,000$. It is the [[tasas-contables-de-inversion|cost-saving
+    rate]] used backwards.

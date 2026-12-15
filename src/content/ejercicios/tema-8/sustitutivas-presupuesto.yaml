@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- inversion
+- valor-actual-neto
+enunciado:
+  es: Hay $50\,000$ €. P cuesta $30\,000$ € y tiene un VAN de $8000$ €; Q, $20\,000$ € y $6000$ €; R,
+    $20\,000$ € y $3000$ €. P y Q son sustitutivas; R es independiente. ¿Qué conviene hacer?
+  en: There is €$50\,000$. P costs €$30\,000$ and has an NPV of €$8000$; Q, €$20\,000$ and €$6000$; R,
+    €$20\,000$ and €$3000$. P and Q are substitutes; R is independent. What is best?
+opciones:
+- texto:
+    es: Q y R, con un VAN de $9000$ €
+    en: Q and R, with an NPV of €$9000$
+  porque:
+    es: Es posible, pero deja menos que P y R.
+    en: It is possible, but leaves less than P and R.
+- texto:
+    es: P sola, con un VAN de $8000$ €
+    en: P alone, with an NPV of €$8000$
+  porque:
+    es: Sobran 20 000 € con los que se puede hacer R.
+    en: €20 000 is left over, with which R can be done.
+- texto:
+    es: P y Q, con un VAN de $14\,000$ €
+    en: P and Q, with an NPV of €$14\,000$
+  porque:
+    es: 'Son sustitutivas: o una o la otra.'
+    en: 'They are substitutes: one or the other.'
+- texto:
+    es: P y R, con un VAN de $11\,000$ €
+    en: P and R, with an NPV of €$11\,000$
+  correcta: true
+  porque:
+    es: Caben en el presupuesto y son compatibles.
+    en: They fit the budget and are compatible.
+pistas:
+- es: Descarta primero las combinaciones que no se pueden hacer.
+  en: First rule out the combinations that are not possible.
+explicacion:
+  es: Entre las combinaciones posibles se elige la de mayor [[valor-actual-neto|VAN]] total. La relación
+    entre las [[inversion|inversiones]] importa tanto como el presupuesto.
+  en: Among the possible combinations, the one with the highest total [[valor-actual-neto|NPV]] is chosen.
+    The relationship between the [[inversion|investments]] matters as much as the budget.

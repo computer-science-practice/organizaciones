@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- inversion
+- valor-actual-neto
+enunciado:
+  es: Unos servidores tienen, por sí solos, un VAN de $-2000$ €. Una aplicación tiene un VAN de $9000$
+    €, pero no funciona sin ellos y ese valor no incluye su coste. No se puede usar otra cosa. ¿Qué conviene?
+  en: Some servers have, on their own, an NPV of −€$2000$. An application has an NPV of €$9000$, but it
+    does not work without them and that figure does not include their cost. No alternative can be used.
+    What is best?
+opciones:
+- texto:
+    es: Hacer solo la aplicación, que tiene un VAN de $9000$ €
+    en: Doing only the application, which has an NPV of €$9000$
+  porque:
+    es: 'Sin los servidores no funciona: esa opción no existe.'
+    en: 'Without the servers it does not work: that option does not exist.'
+- texto:
+    es: 'Hacer las dos: juntas tienen un VAN de $7000$ €'
+    en: 'Doing both: together they have an NPV of €$7000$'
+  correcta: true
+  porque:
+    es: Son complementarias y se valoran como un solo proyecto.
+    en: They are complementary and are valued as a single project.
+- texto:
+    es: No hacer ninguna, porque una tiene el VAN negativo
+    en: Doing neither, because one has a negative NPV
+  porque:
+    es: Se perderían 7000 € de valor.
+    en: €7000 of value would be lost.
+- texto:
+    es: Hacer solo los servidores, porque van primero
+    en: Doing only the servers, because they come first
+  porque:
+    es: Solos pierden 2000 €.
+    en: On their own they lose €2000.
+pistas:
+- es: ¿Qué relación hay entre las dos inversiones?
+  en: What is the relationship between the two investments?
+explicacion:
+  es: 'Cuando dos [[inversion|inversiones]] son complementarias, la decisión es sobre el conjunto: $9000
+    - 2000 = 7000$ €.'
+  en: 'When two [[inversion|investments]] are complementary, the decision is about the whole: $9000 -
+    2000 =$ €$7000$.'

@@ -4,7 +4,7 @@ conceptos:
 - tasa-interna-de-rentabilidad
 enunciado:
   es: El VAN de un proyecto es de $320$ € al $7\ \%$ y de $-150$ € al $8\ \%$. ¿Qué se sabe de su TIR?
-  en: A project's NPV is €$320$ at $7\ \%$ and €$-150$ at $8\ \%$. What is known about its IRR?
+  en: A project's NPV is €$320$ at $7\ \%$ and −€$150$ at $8\ \%$. What is known about its IRR?
 opciones:
 - texto:
     es: Está entre el 7 % y el 8 %

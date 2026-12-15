@@ -5,8 +5,8 @@ conceptos:
 enunciado:
   es: Se invierten $10\,000$ € y se cobran $6000$ € y $7000$ € en los años siguientes. ¿Cuál es el VAN
     con una tasa del $10\ \%$?
-  en: €$10\,000$ is invested and €$6000$ and €$7000$ is received in the following years. What is the NPV
-    at a rate of $10\ \%$?
+  en: €$10\,000$ is invested and €$6000$ and €$7000$ are received in the following years. What is the
+    NPV at a rate of $10\ \%$?
 opciones:
 - texto:
     es: $1240$ euros

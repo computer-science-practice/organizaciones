@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- flujo-de-caja
+enunciado:
+  es: Un proyecto cobrará $50\,000$ € al año por sus ventas y pagará $30\,000$ € de gastos. La amortización
+    es de $8000$ € y el impuesto, del $25\ \%$ del beneficio. Todo se cobra y se paga en el año. ¿Cuál
+    es el flujo de caja anual, después de impuestos?
+  en: A project will receive €$50\,000$ a year from sales and pay €$30\,000$ in expenses. Depreciation
+    is €$8000$ and tax is $25\ \%$ of profit. Everything is received and paid within the year. What is
+    the annual cash flow after tax?
+opciones:
+- texto:
+    es: $9000$ euros
+    en: $9000$ euros
+  porque:
+    es: 'Es el beneficio neto: falta sumar la amortización.'
+    en: 'That is net profit: depreciation still has to be added.'
+- texto:
+    es: $15\,000$ euros
+    en: $15\,000$ euros
+  porque:
+    es: Aplica el impuesto a los 20 000 €, sin restar antes la amortización.
+    en: It applies tax to the €20 000, without first subtracting depreciation.
+- texto:
+    es: $17\,000$ euros
+    en: $17\,000$ euros
+  correcta: true
+  porque:
+    es: El beneficio neto es 9000 € y se le suma la amortización, que no es un pago.
+    en: Net profit is €9000, and depreciation, which is not a payment, is added.
+- texto:
+    es: $20\,000$ euros
+    en: $20\,000$ euros
+  porque:
+    es: Olvida el impuesto, que sí se paga.
+    en: It forgets the tax, which is paid.
+pistas:
+- es: La amortización no se paga, pero cambia el impuesto que se paga.
+  en: Depreciation is not paid, but it changes the tax that is paid.
+explicacion:
+  es: 'Beneficio antes de impuestos: $50\,000 - 30\,000 - 8000 = 12\,000$ €. Impuesto: $3000$ €. [[flujo-de-caja|Flujo
+    de caja]]: $50\,000 - 30\,000 - 3000 = 17\,000$ €, lo mismo que $9000 + 8000$.'
+  en: 'Profit before tax: $50\,000 - 30\,000 - 8000 =$ €$12\,000$. Tax: €$3000$. [[flujo-de-caja|Cash
+    flow]]: $50\,000 - 30\,000 - 3000 =$ €$17\,000$, the same as $9000 + 8000$.'

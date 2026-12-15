@@ -5,7 +5,7 @@ conceptos:
 enunciado:
   es: Se invierten $45\,000$ € y se cobran $20\,000$ €, $15\,000$ € y $14\,000$ € en los años siguientes.
     ¿Cuál es el VAN con una tasa del $8\ \%$?
-  en: €$45\,000$ is invested and €$20\,000$, €$15\,000$ and €$14\,000$ is received in the following years.
+  en: €$45\,000$ is invested and €$20\,000$, €$15\,000$ and €$14\,000$ are received in the following years.
     What is the NPV at a rate of $8\ \%$?
 opciones:
 - texto:
@@ -40,4 +40,4 @@ explicacion:
   es: La suma de los flujos actualizados es $42\,492$ €; menos $45\,000$ €, el [[valor-actual-neto|VAN]]
     es de unos $-2508$ €.
   en: The discounted flows add up to €$42\,492$; minus €$45\,000$, the [[valor-actual-neto|NPV]] is about
-    €$-2508$.
+    −€$2508$.

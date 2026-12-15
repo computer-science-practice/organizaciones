@@ -24,13 +24,13 @@ opciones:
     en: A recovers sooner; B's NPV (€$3935$) exceeds A's (€$2272$).
 - texto:
     es: Los dos métodos prefieren B, que cobra más
-    en: Both methods prefer B, which is paid more
+    en: Both methods prefer B, which brings in more
   porque:
     es: El plazo no mira lo que se cobra después.
     en: Payback ignores what is received afterwards.
 - texto:
     es: Los dos métodos prefieren A, que cobra antes
-    en: Both methods prefer A, which is paid sooner
+    en: Both methods prefer A, which pays back sooner
   porque:
     es: 'El VAN de A es menor: $2272$ €.'
     en: 'A''s NPV is lower: €$2272$.'

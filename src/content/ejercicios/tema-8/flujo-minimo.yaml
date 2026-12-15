@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- valor-actual-neto
+enunciado:
+  es: Se invierten $10\,000$ € y el primer año se cobran $4000$ €. ¿Cuánto hay que cobrar como mínimo
+    el segundo año, y último, para que el VAN no sea negativo con una tasa del $10\ \%$?
+  en: €$10\,000$ is invested and €$4000$ is received in the first year. What is the minimum that must
+    be received in the second and last year for the NPV not to be negative at a rate of $10\ \%$?
+opciones:
+- texto:
+    es: $6000$ euros
+    en: $6000$ euros
+  porque:
+    es: No tiene en cuenta el valor del dinero en el tiempo.
+    en: It ignores the time value of money.
+- texto:
+    es: $6600$ euros
+    en: $6600$ euros
+  porque:
+    es: Añade el interés de un solo año sobre 6000 €.
+    en: It adds one year of interest on €6000.
+- texto:
+    es: $7700$ euros
+    en: $7700$ euros
+  correcta: true
+  porque:
+    es: Es lo que falta hoy por recuperar, llevado dos años adelante.
+    en: It is what remains to be recovered today, carried forward two years.
+- texto:
+    es: $8100$ euros
+    en: $8100$ euros
+  porque:
+    es: Lleva los 10 000 € al año 2, pero resta los 4000 € sin llevarlos también.
+    en: It carries the €10 000 to year 2, but subtracts the €4000 without carrying it too.
+pistas:
+- es: Iguala el VAN a cero y despeja el segundo flujo.
+  en: Set the NPV equal to zero and solve for the second cash flow.
+explicacion:
+  es: '$-10\,000 + \frac{4000}{1{,}1} + \frac{F_2}{1{,}1^2} = 0$. Multiplicando por $1{,}21$: $F_2 = 12\,100
+    - 4400 = 7700$ €. Con menos, el [[valor-actual-neto|VAN]] es negativo.'
+  en: '$-10\,000 + \frac{4000}{1{,}1} + \frac{F_2}{1{,}1^2} = 0$. Multiplying by $1{,}21$: $F_2 = 12\,100
+    - 4400 =$ €$7700$. With less, the [[valor-actual-neto|NPV]] is negative.'

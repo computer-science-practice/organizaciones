@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- valor-del-dinero-en-el-tiempo
+enunciado:
+  es: Una máquina se puede pagar hoy, por $10\,000$ €, o en dos pagos de $5500$ €, al cabo de uno y de
+    dos años. La empresa usa una tasa del $10\ \%$. ¿Qué le conviene?
+  en: A machine can be paid for today, for €$10\,000$, or in two payments of €$5500$, after one and two
+    years. The company uses a rate of $10\ \%$. Which is better?
+opciones:
+- texto:
+    es: 'Los dos pagos: valen hoy unos $9091$ €'
+    en: 'The two payments: today they are worth about €$9091$'
+  porque:
+    es: Descuenta los 11 000 € dos años, como si todo se pagara al final.
+    en: It discounts the €11 000 by two years, as if it were all paid at the end.
+- texto:
+    es: 'Da igual: los intereses compensan la diferencia'
+    en: 'It makes no difference: interest makes up for the gap'
+  porque:
+    es: Daría igual si los 11 000 € se pagaran juntos al cabo de un año.
+    en: It would make no difference if the €11 000 were paid together after one year.
+- texto:
+    es: 'Pagar hoy: los dos pagos suman $11\,000$ €'
+    en: 'Paying today: the two payments add up to €$11\,000$'
+  porque:
+    es: Suma euros de años distintos como si valieran lo mismo.
+    en: It adds euros from different years as if they were worth the same.
+- texto:
+    es: 'Los dos pagos: valen hoy unos $9545$ €'
+    en: 'The two payments: today they are worth about €$9545$'
+  correcta: true
+  porque:
+    es: Son 5000 € del primero y 4545 € del segundo.
+    en: That is €5000 for the first and €4545 for the second.
+pistas:
+- es: Lleva cada pago al día de hoy con su propio número de años.
+  en: Bring each payment to today using its own number of years.
+explicacion:
+  es: $\frac{5500}{1{,}1} + \frac{5500}{1{,}1^2} = 5000 + 4545{,}45 = 9545{,}45$ €. Para comparar pagos
+    de fechas distintas hay que [[valor-del-dinero-en-el-tiempo|actualizarlos]].
+  en: $\frac{5500}{1{,}1} + \frac{5500}{1{,}1^2} = 5000 + 4545{,}45 =$ €$9545{,}45$. To compare payments
+    on different dates they must be [[valor-del-dinero-en-el-tiempo|discounted]].
