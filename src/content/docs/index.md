@@ -20,6 +20,7 @@ responsabilidades tiene con la sociedad y cómo gestiona sus datos y sus riesgos
   cada opción. En los temas de finanzas, muchas piden calcular. Cada tema tiene además un examen.
 - **[Examen final](examen-final/)**: diez preguntas de nivel medio y difícil de los temas que
   elijas, sin saber de cuál es cada una.
+- **[Recursos](recursos/)**: libros abiertos, guías, herramientas y datos oficiales.
 - **[Referencias](referencias/)**: de dónde sale el material, con la bibliografía de la asignatura.
 
 ## Los temas

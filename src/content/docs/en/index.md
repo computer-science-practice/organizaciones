@@ -22,6 +22,7 @@ its data and its risks.
   has an exam.
 - **[Final exam](examen-final/)**: ten intermediate and hard questions from the topics you
   choose, without knowing which topic each one comes from.
+- **[Resources](recursos/)**: open books, guides, tools and official data.
 - **[References](referencias/)**: where the material comes from, with the subject's bibliography.
 
 ## The topics
