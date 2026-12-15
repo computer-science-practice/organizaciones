@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- objetivos-empresariales
+enunciado:
+  es: En noviembre, una librería con $200$ clientes se propone "llegar a $50\,000$ clientes antes del
+    $31$ de diciembre". ¿Qué condición de un objetivo SMART falla?
+  en: In November, a bookshop with $200$ customers sets itself the goal of "reaching $50\,000$ customers
+    before $31$ December". Which condition of a SMART goal fails?
+opciones:
+- texto:
+    es: Que tenga una fecha
+    en: That it has a deadline
+  porque:
+    es: 'La tiene: el 31 de diciembre.'
+    en: 'It has one: 31 December.'
+- texto:
+    es: Que sea específico
+    en: That it is specific
+  porque:
+    es: Dice con claridad qué se quiere conseguir.
+    en: It says clearly what is to be achieved.
+- texto:
+    es: Que se pueda medir
+    en: That it is measurable
+  porque:
+    es: 'Se cuentan clientes: se mide bien.'
+    en: 'Customers can be counted: it is measurable.'
+- texto:
+    es: Que sea alcanzable
+    en: That it is achievable
+  correcta: true
+  porque:
+    es: Multiplicar por 250 los clientes en unas semanas no es realista.
+    en: Multiplying its customers by 250 in a few weeks is not realistic.
+pistas:
+- es: Repasa las cinco letras con los datos delante, también el punto de partida.
+  en: Go through the five letters with the data in front of you, including the starting point.
+explicacion:
+  es: Un [[objetivos-empresariales|objetivo]] puede ser concreto, medible y tener fecha y aun así no servir,
+    porque nadie se lo cree.
+  en: A [[objetivos-empresariales|goal]] can be specific, measurable and time-bound and still be useless,
+    because nobody believes in it.

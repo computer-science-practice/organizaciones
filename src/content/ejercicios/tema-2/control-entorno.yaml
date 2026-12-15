@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estrategia
+enunciado:
+  es: Una editorial ha puesto en marcha su estrategia tal como la planeó. En el control ve que no llega
+    a sus objetivos, porque un competidor nuevo regala los mismos contenidos. ¿Qué toca ahora?
+  en: A publisher has implemented its strategy exactly as planned. During control it sees that it is missing
+    its goals, because a new competitor gives away the same content. What comes next?
+opciones:
+- texto:
+    es: Repetir la implantación con más cuidado
+    en: Repeating the implementation more carefully
+  porque:
+    es: 'Se implantó como estaba previsto: el fallo no está ahí.'
+    en: 'It was implemented as planned: that is not where the problem lies.'
+- texto:
+    es: Quitar el control, porque ya ha terminado
+    en: Dropping control, because it is finished
+  porque:
+    es: 'El proceso es un ciclo: el control lleva a corregir.'
+    en: 'The process is a cycle: control leads to correction.'
+- texto:
+    es: 'Volver al análisis: el entorno ha cambiado'
+    en: 'Going back to analysis: the environment has changed'
+  correcta: true
+  porque:
+    es: La estrategia se pensó para un mercado que ya no existe.
+    en: The strategy was designed for a market that no longer exists.
+- texto:
+    es: Bajar los objetivos y seguir como hasta ahora
+    en: Lowering the goals and carrying on as before
+  porque:
+    es: 'Esconde el problema: el competidor sigue ahí.'
+    en: 'It hides the problem: the competitor is still there.'
+pistas:
+- es: '¿Qué ha cambiado: la empresa, la forma de aplicar el plan o lo de fuera?'
+  en: 'What has changed: the company, how the plan was applied or the outside world?'
+explicacion:
+  es: La dirección [[estrategia|estratégica]] es un ciclo. Si lo que ha cambiado es el entorno, hay que
+    volver a estudiarlo antes de elegir otra vez.
+  en: '[[estrategia|Strategic]] management is a cycle. If it is the environment that has changed, it has
+    to be studied again before choosing anew.'

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estrategia
+- estrategias-competitivas
+enunciado:
+  es: Un grupo turístico entra en el negocio de los campings y decide que los suyos serán los más cuidados,
+    aunque cuesten más. ¿Qué decisión **funcional** encaja con esa estrategia?
+  en: A tourism group enters the campsite business and decides that its campsites will be the best kept,
+    even if they cost more. Which **functional** decision fits that strategy?
+opciones:
+- texto:
+    es: Que los campings pasen a ser los más baratos del país
+    en: The campsites become the cheapest in the country
+  porque:
+    es: Es de nivel de negocio, y contradice lo decidido.
+    en: It is at business level, and contradicts what was decided.
+- texto:
+    es: Que el grupo compre además una cadena de albergues
+    en: The group also buys a chain of hostels
+  porque:
+    es: 'Decide en qué negocios estar: es de nivel corporativo.'
+    en: 'It decides which businesses to be in: that is the corporate level.'
+- texto:
+    es: Que mantenimiento recorte a la mitad las limpiezas
+    en: Maintenance cuts cleaning by half
+  porque:
+    es: Es funcional, pero va en contra de ser los más cuidados.
+    en: It is functional, but goes against being the best kept.
+- texto:
+    es: Que personas contrate a jardineros y monitores expertos
+    en: Human resources hires expert gardeners and activity leaders
+  correcta: true
+  porque:
+    es: Es de un área y sirve a la diferenciación elegida.
+    en: It belongs to one area and serves the chosen differentiation.
+pistas:
+- es: 'Tiene que cumplir dos condiciones: ser de un área y empujar en la misma dirección.'
+  en: 'It has to meet two conditions: belong to one area and push in the same direction.'
+explicacion:
+  es: 'Los tres niveles de la [[estrategia|estrategia]] tienen que encajar: el corporativo elige el negocio;
+    el de negocio, cómo competir, y el funcional lo hace realidad.'
+  en: 'The three levels of [[estrategia|strategy]] have to fit together: corporate chooses the business;
+    business level, how to compete; and functional level makes it happen.'

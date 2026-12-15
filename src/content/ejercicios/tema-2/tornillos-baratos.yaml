@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estrategias-competitivas
+enunciado:
+  es: Una empresa fabrica tornillos corrientes con el coste más bajo del sector, pero los vende al mismo
+    precio que los demás. ¿Qué estrategia competitiva sigue?
+  en: A company makes ordinary screws at the lowest cost in the sector but sells them at the same price
+    as everyone else. Which competitive strategy is it following?
+opciones:
+- texto:
+    es: 'Ninguna: está atascada en el medio, porque no vende más barato que nadie'
+    en: 'None: it is stuck in the middle, because it does not sell more cheaply than anyone'
+  porque:
+    es: 'Tiene una ventaja clara: produce más barato que nadie.'
+    en: 'It has a clear advantage: it produces more cheaply than anyone.'
+- texto:
+    es: 'Liderazgo en costes: aprovecha su ventaja para ganar más en cada tornillo'
+    en: 'Cost leadership: it uses its advantage to earn more on each screw'
+  correcta: true
+  porque:
+    es: Ser el de menor coste permite bajar el precio o ganar más con el mismo.
+    en: Having the lowest cost allows a lower price or a higher profit at the same price.
+- texto:
+    es: 'Diferenciación: sus tornillos tienen algo que los demás no ofrecen'
+    en: 'Differentiation: its screws have something the others do not offer'
+  porque:
+    es: Son tornillos corrientes y se pagan igual que los demás.
+    en: They are ordinary screws and cost the same as the rest.
+- texto:
+    es: 'Enfoque: se concentra en un grupo muy concreto de clientes'
+    en: 'Focus: it concentrates on a very specific group of customers'
+  porque:
+    es: Nada indica que se dirija a un segmento.
+    en: Nothing suggests that it targets a segment.
+pistas:
+- es: Distingue el coste, que es lo que le cuesta a la empresa, del precio, que es lo que paga el cliente.
+  en: Tell cost, which is what the company spends, from price, which is what the customer pays.
+explicacion:
+  es: El liderazgo en costes es una [[estrategias-competitivas|estrategia]] sobre el coste, no sobre el
+    precio.
+  en: Cost leadership is a [[estrategias-competitivas|strategy]] about cost, not about price.

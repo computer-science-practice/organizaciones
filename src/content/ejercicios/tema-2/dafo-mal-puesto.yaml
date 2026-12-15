@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- analisis-dafo
+enunciado:
+  es: En el DAFO de un gimnasio hay un elemento mal colocado. ¿Cuál?
+  en: One item in the SWOT analysis of a gym is in the wrong place. Which one?
+opciones:
+- texto:
+    es: 'Amenaza: "Abre al lado una cadena muy barata"'
+    en: 'Threat: "A very cheap chain is opening next door"'
+  porque:
+    es: 'Es externo y desfavorable: está bien.'
+    en: 'It is external and unfavourable: it is right.'
+- texto:
+    es: 'Fortaleza: "Todas las entrenadoras tienen titulación"'
+    en: 'Strength: "All the trainers are qualified"'
+  porque:
+    es: 'Es interno y favorable: está bien.'
+    en: 'It is internal and favourable: it is right.'
+- texto:
+    es: 'Debilidad: "Los vestuarios se quedan pequeños"'
+    en: 'Weakness: "The changing rooms are too small"'
+  porque:
+    es: 'Es interno y desfavorable: está bien.'
+    en: 'It is internal and unfavourable: it is right.'
+- texto:
+    es: 'Oportunidad: "Podríamos abrir también los domingos"'
+    en: 'Opportunity: "We could open on Sundays too"'
+  correcta: true
+  porque:
+    es: 'Es algo que decide el propio gimnasio: es una línea de acción, no un hecho del entorno.'
+    en: 'It is something the gym itself decides: a line of action, not a fact about the environment.'
+pistas:
+- es: ¿Cuál no ocurre fuera, aunque esté puesto como externo?
+  en: Which one does not happen outside, although it is listed as external?
+explicacion:
+  es: 'En el [[analisis-dafo|DAFO]] las oportunidades vienen del entorno: "cada vez más gente hace deporte
+    en domingo" sí lo sería.'
+  en: 'In a [[analisis-dafo|SWOT analysis]], opportunities come from the environment: "more and more people
+    exercise on Sundays" would be one.'

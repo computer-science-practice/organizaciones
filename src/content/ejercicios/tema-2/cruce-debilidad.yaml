@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- analisis-dafo
+enunciado:
+  es: Un museo pequeño solo vende entradas en taquilla y en castellano (debilidad), y cada año llegan
+    más turistas extranjeros a la zona (oportunidad). ¿Qué acción corrige la debilidad para aprovechar
+    la oportunidad?
+  en: A small museum only sells tickets at the box office and in Spanish (weakness), and more foreign
+    tourists visit the area every year (opportunity). Which action corrects the weakness to take advantage
+    of the opportunity?
+opciones:
+- texto:
+    es: Alargar el horario de la taquilla por las tardes
+    en: Extending box office hours in the afternoon
+  porque:
+    es: Sigue vendiendo solo allí y en un idioma.
+    en: It still sells only there and in one language.
+- texto:
+    es: Hacer un descuento a los vecinos del barrio
+    en: Offering a discount to local residents
+  porque:
+    es: Puede ser útil, pero no toca ni la debilidad ni la oportunidad.
+    en: It may be useful, but it addresses neither the weakness nor the opportunity.
+- texto:
+    es: Vender entradas por internet en varios idiomas
+    en: Selling tickets online in several languages
+  correcta: true
+  porque:
+    es: Arregla lo que falla y llega justo a quien está creciendo.
+    en: It fixes what is failing and reaches exactly the group that is growing.
+- texto:
+    es: Esperar a que los turistas aprendan a encontrarlo
+    en: Waiting for tourists to find out how to get there
+  porque:
+    es: No corrige nada.
+    en: It corrects nothing.
+pistas:
+- es: La acción tiene que tocar las dos cosas a la vez.
+  en: The action has to address both things at once.
+explicacion:
+  es: Las mejores líneas de acción de un [[analisis-dafo|DAFO]] cruzan lo interno con lo externo.
+  en: The best lines of action from a [[analisis-dafo|SWOT analysis]] combine the internal with the external.

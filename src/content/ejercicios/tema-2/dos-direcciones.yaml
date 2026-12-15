@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- estrategias-de-crecimiento
+enunciado:
+  es: Una empresa vende pintura a pintores profesionales. Este año saca la misma pintura en botes pequeños
+    para particulares y lanza un rodillo nuevo para los profesionales. ¿Qué dos direcciones de crecimiento
+    sigue, en ese orden?
+  en: A company sells paint to professional painters. This year it offers the same paint in small tins
+    for households and launches a new roller for professionals. Which two directions of growth is it following,
+    in that order?
+opciones:
+- texto:
+    es: Desarrollo de mercados y desarrollo de productos
+    en: Market development and product development
+  correcta: true
+  porque:
+    es: Lo mismo para clientes nuevos y algo nuevo para los de siempre.
+    en: The same thing for new customers, and something new for existing ones.
+- texto:
+    es: Diversificación y penetración de mercado
+    en: Diversification and market penetration
+  porque:
+    es: En ningún caso son nuevos a la vez el producto y el cliente.
+    en: In neither case are product and customer both new.
+- texto:
+    es: Desarrollo de productos y desarrollo de mercados
+    en: Product development and market development
+  porque:
+    es: 'Están al revés: la pintura es la misma y cambia el cliente.'
+    en: 'They are the wrong way round: the paint is the same and the customer changes.'
+- texto:
+    es: Penetración de mercado y diversificación
+    en: Market penetration and diversification
+  porque:
+    es: Los particulares son un mercado nuevo, y el rodillo va a clientes conocidos.
+    en: Households are a new market, and the roller is for known customers.
+pistas:
+- es: 'Para cada movimiento, pregunta por separado: ¿es nuevo el producto?, ¿es nuevo el cliente?'
+  en: 'For each move, ask separately: is the product new? Is the customer new?'
+explicacion:
+  es: La matriz de las [[estrategias-de-crecimiento|estrategias de crecimiento]] se aplica a cada movimiento,
+    y una empresa puede hacer varios a la vez.
+  en: The matrix of [[estrategias-de-crecimiento|growth strategies]] is applied to each move, and a company
+    can make several at once.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cinco-fuerzas-de-porter
+enunciado:
+  es: ¿Qué fabricante sufre más el poder de negociación de sus clientes?
+  en: Which manufacturer suffers most from the bargaining power of its customers?
+opciones:
+- texto:
+    es: Uno de ascensores que hace también todas sus revisiones
+    en: One of lifts that also carries out all their inspections
+  porque:
+    es: Cambiar de fabricante le sale caro a quien ya tiene el ascensor.
+    en: Changing manufacturer is expensive for anyone who already has the lift.
+- texto:
+    es: Uno de pan que vende a miles de vecinos en su barrio
+    en: One of bread that sells to thousands of local residents
+  porque:
+    es: 'Cada cliente compra muy poco: ninguno puede imponer condiciones.'
+    en: 'Each customer buys very little: none can impose conditions.'
+- texto:
+    es: Uno de guitarras a mano con lista de espera de un año
+    en: One of handmade guitars with a one-year waiting list
+  porque:
+    es: Son muchos, pequeños y no encuentran fácilmente otro igual.
+    en: They are many and small, and cannot easily find another like it.
+- texto:
+    es: Uno de leche corriente que vende solo a dos supermercados
+    en: One of ordinary milk that sells only to two supermarkets
+  correcta: true
+  porque:
+    es: Son pocos, grandes y pueden cambiar de proveedor sin coste.
+    en: They are few and large, and can switch supplier at no cost.
+pistas:
+- es: Busca clientes pocos, grandes y a los que no les cueste irse.
+  en: Look for customers that are few, large and can leave easily.
+explicacion:
+  es: En las [[cinco-fuerzas-de-porter|cinco fuerzas]], los clientes mandan más cuanto más concentrados
+    están y más fácil les es cambiar.
+  en: In the [[cinco-fuerzas-de-porter|five forces]], customers have more power the more concentrated
+    they are and the easier it is for them to switch.

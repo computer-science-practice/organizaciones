@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cinco-fuerzas-de-porter
+enunciado:
+  es: En un país solo se podía abrir una autoescuela con una licencia muy difícil de conseguir. El gobierno
+    elimina ese requisito. ¿Qué dirá el análisis de las cinco fuerzas?
+  en: In a country, a driving school could only be opened with a licence that was very hard to get. The
+    government removes that requirement. What will the five forces analysis say?
+opciones:
+- texto:
+    es: Crece la amenaza de sustitutivos y el sector es más atractivo
+    en: The threat of substitutes grows and the sector is more attractive
+  porque:
+    es: Una autoescuela nueva es un competidor, no un sustitutivo, y más amenaza no atrae.
+    en: A new driving school is a competitor, not a substitute, and a greater threat is not attractive.
+- texto:
+    es: Crece el poder de los proveedores y el sector no cambia de atractivo
+    en: Supplier power grows and the sector is just as attractive
+  porque:
+    es: La licencia no afecta a quienes venden coches o material.
+    en: The licence does not affect those who sell cars or materials.
+- texto:
+    es: Crece la amenaza de nuevos competidores y el sector es menos atractivo
+    en: The threat of new competitors grows and the sector is less attractive
+  correcta: true
+  porque:
+    es: Cae una barrera de entrada, y las fuerzas más intensas dejan menos beneficio.
+    en: An entry barrier falls, and stronger forces leave less profit.
+- texto:
+    es: Baja la amenaza de nuevos competidores y el sector es más atractivo
+    en: The threat of new competitors falls and the sector is more attractive
+  porque:
+    es: 'Al revés: ahora es más fácil entrar.'
+    en: 'The other way round: it is now easier to enter.'
+pistas:
+- es: La licencia frenaba a quienes querían entrar.
+  en: The licence held back those who wanted to enter.
+explicacion:
+  es: Las licencias son barreras de entrada. Sin ellas sube una de las [[cinco-fuerzas-de-porter|cinco
+    fuerzas]] y, para quien ya está dentro, el sector pierde atractivo.
+  en: Licences are entry barriers. Without them, one of the [[cinco-fuerzas-de-porter|five forces]] rises
+    and, for those already inside, the sector becomes less attractive.
