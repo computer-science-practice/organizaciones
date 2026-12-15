@@ -3,8 +3,8 @@ dificultad: baja
 conceptos:
 - estructuras-de-mercado
 enunciado:
-  es: ¿Qué estructura de mercado forman las peluquerías de una ciudad grande?
-  en: Which market structure is formed by hairdressers in a large city?
+  es: '¿A qué estructura de mercado corresponde este caso: las peluquerías de una ciudad grande?'
+  en: 'Which market structure does this case match: hairdressers in a large city?'
 opciones:
 - texto:
     es: Competencia monopolística

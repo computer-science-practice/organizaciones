@@ -3,8 +3,8 @@ dificultad: baja
 conceptos:
 - estructuras-de-mercado
 enunciado:
-  es: ¿Qué estructura de mercado forman la red de alta tensión de un país?
-  en: Which market structure is formed by a country's high-voltage grid?
+  es: '¿A qué estructura de mercado corresponde este caso: la red de alta tensión de un país?'
+  en: 'Which market structure does this case match: a country''s high-voltage grid?'
 opciones:
 - texto:
     es: Competencia monopolística

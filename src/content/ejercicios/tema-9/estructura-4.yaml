@@ -3,8 +3,8 @@ dificultad: baja
 conceptos:
 - estructuras-de-mercado
 enunciado:
-  es: ¿Qué estructura de mercado forman miles de agricultores que venden la misma cebada?
-  en: Which market structure is formed by thousands of farmers selling the same barley?
+  es: '¿A qué estructura de mercado corresponde este caso: miles de agricultores que venden la misma cebada?'
+  en: 'Which market structure does this case match: thousands of farmers selling the same barley?'
 opciones:
 - texto:
     es: Competencia perfecta

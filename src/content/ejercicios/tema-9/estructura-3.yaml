@@ -3,8 +3,8 @@ dificultad: baja
 conceptos:
 - estructuras-de-mercado
 enunciado:
-  es: ¿Qué estructura de mercado forman los fabricantes de aviones comerciales grandes?
-  en: Which market structure is formed by makers of large commercial aircraft?
+  es: '¿A qué estructura de mercado corresponde este caso: los fabricantes de aviones comerciales grandes?'
+  en: 'Which market structure does this case match: makers of large commercial aircraft?'
 opciones:
 - texto:
     es: Competencia perfecta
