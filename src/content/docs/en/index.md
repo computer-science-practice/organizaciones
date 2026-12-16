@@ -20,6 +20,8 @@ its data and its risks.
 - **Exercises**: multiple-choice questions, easy, intermediate and hard, with hints and the
   reason behind every option. In the finance topics, many ask for a calculation. Each topic also
   has an exam.
+- **[Quick practice](practica-rapida/)**: random exercises one at a time, for when you have a
+  moment. You choose the topics and the level, and stop whenever you want.
 - **[Final exam](examen-final/)**: ten intermediate and hard questions from the topics you
   choose, without knowing which topic each one comes from.
 - **[Resources](recursos/)**: open books, guides, tools and official data.

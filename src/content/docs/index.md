@@ -18,6 +18,8 @@ responsabilidades tiene con la sociedad y cómo gestiona sus datos y sus riesgos
 - **Resumen**: cada tema en una página, para repasar.
 - **Ejercicios**: preguntas tipo test de nivel fácil, medio y difícil, con pistas y la razón de
   cada opción. En los temas de finanzas, muchas piden calcular. Cada tema tiene además un examen.
+- **[Práctica rápida](practica-rapida/)**: ejercicios al azar de uno en uno, para un rato suelto.
+  Eliges los temas y el nivel, y lo dejas cuando quieras.
 - **[Examen final](examen-final/)**: diez preguntas de nivel medio y difícil de los temas que
   elijas, sin saber de cuál es cada una.
 - **[Recursos](recursos/)**: libros abiertos, guías, herramientas y datos oficiales.
