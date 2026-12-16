@@ -15,6 +15,7 @@ Website: https://computer-science-practice.github.io/organizaciones/en/
 | Concepts | One card per concept: definitions, models, methods… |
 | Summary | A condensed version of each topic, for revision. |
 | Exercises | Over 750 multiple-choice questions at three levels, with hints and the reason behind each option, and an exam per topic. In the finance topics, many involve calculation. |
+| Quick practice | Random exercises one at a time, from the topics and levels you choose. |
 | Final exam | Ten random questions from the topics you choose. |
 | Resources | Open books, guides, tools and official data. |
 | References | Where the material comes from, with the course bibliography. |
