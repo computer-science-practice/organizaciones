@@ -15,6 +15,7 @@ Web: https://computer-science-practice.github.io/organizaciones/
 | Conceptos | Una ficha por concepto: definiciones, modelos, métodos… |
 | Resumen | Versión condensada de cada tema, para repasar. |
 | Ejercicios | Más de 750 preguntas tipo test de tres niveles, con pistas y la razón de cada opción, y un examen por tema. En los temas de finanzas, muchas son de cálculo. |
+| Práctica rápida | Ejercicios al azar de uno en uno, de los temas y niveles que elijas. |
 | Examen final | Diez preguntas al azar de los temas que elijas. |
 | Recursos | Libros abiertos, guías, herramientas y datos oficiales. |
 | Referencias | De dónde sale el material, con la bibliografía de la asignatura. |
