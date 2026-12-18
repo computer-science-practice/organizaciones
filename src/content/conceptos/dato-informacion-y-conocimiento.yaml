@@ -6,7 +6,7 @@ definicion:
 ejemplo:
   es: '"38,9" es un dato; "la paciente tiene $38{,}9$ °C de fiebre", información; saber qué hacer con esa fiebre, conocimiento.'
   en: '"38,9" is data; "the patient has a temperature of $38{,}9$ °C", information; knowing what to do about that fever, knowledge.'
-alias: { es: ["dato", "datos", "información", "conocimiento", "documento", "activos intangibles", "activo intangible"], en: ["datum", "data", "information", "knowledge", "document", "intangible assets"] }
+alias: { es: ["dato", "datos", "información", "conocimiento", "documento", "trazabilidad", "activos intangibles", "activo intangible"], en: ["datum", "data", "information", "knowledge", "document", "traceability", "intangible assets"] }
 relacionados: [sistemas-de-informacion-para-la-direccion]
 errores:
   - es: 'Pensar que tener más datos es saber más: sin tratarlos ni entender su contexto, solo ocupan espacio.'

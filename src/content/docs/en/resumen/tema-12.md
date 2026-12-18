@@ -9,9 +9,10 @@ sidebar:
 ## Knowing
 
 - [[dato-informacion-y-conocimiento|Data, information and knowledge]]: isolated fact → processed data with
-  meaning → knowing what to do. They are intangible assets.
-- [[conocimiento-tacito-y-explicito|Knowledge]]: explicit (it can be written) and tacit (it lies in people and
-  leaves with them).
+  meaning → knowing what to do. They are intangible assets. Documents, organised: they can be found, serve as
+  proof and leave a trace of the changes.
+- [[conocimiento-tacito-y-explicito|Knowledge]]: explicit (it can be written), tacit (it lies in people and
+  leaves with them) and encapsulated (it is inside a program).
 - [[calidad-de-los-datos|Data quality]]: accurate, complete, up to date, consistent, relevant and accessible.
 
 ## Deciding with data
@@ -30,6 +31,8 @@ sidebar:
 Correlation is not causation.
 
 - [[big-data|Big data]]: volume, velocity, variety, veracity and value. Risk: bias.
+- Which approach it is: recording and coordinating → classic systems; showing what has happened → BI; looking for
+  patterns to explain or predict → BA; data the usual tools cannot handle → big data.
 - [[datos-abiertos|Open data]]: free to use, free of charge, reusable and readable by a program. Transparency,
   business and better policies.
 

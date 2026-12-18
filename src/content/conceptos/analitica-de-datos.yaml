@@ -6,7 +6,7 @@ definicion:
 ejemplo:
   es: 'Una empresa de suscripciones detecta que quien no entra en dos semanas suele darse de baja y le escribe antes de que ocurra.'
   en: 'A subscription business finds that people who do not log in for two weeks tend to cancel and writes to them before it happens.'
-alias: { es: ["business analytics", "analítica descriptiva", "analítica diagnóstica", "analítica predictiva", "analítica prescriptiva", "minería de datos", "ciencia de datos"], en: ["business analytics", "descriptive analytics", "diagnostic analytics", "predictive analytics", "prescriptive analytics", "data mining", "data science"] }
+alias: { es: ["business analytics", "BA", "analítica descriptiva", "analítica diagnóstica", "analítica predictiva", "analítica prescriptiva", "minería de datos", "ciencia de datos"], en: ["business analytics", "BA", "descriptive analytics", "diagnostic analytics", "predictive analytics", "prescriptive analytics", "data mining", "data science"] }
 relacionados: [inteligencia-de-negocio, big-data]
 errores:
   - es: 'Tomar una coincidencia por una causa: que dos cosas suban a la vez no significa que una provoque la otra.'
