@@ -9,7 +9,8 @@ sidebar:
 ## Riesgos
 
 - [[riesgo|Riesgo]]: $\text{probabilidad} \cdot \text{impacto}$. Origen: económico, ambiental, geopolítico,
-  social o tecnológico.
+  social o tecnológico. Sin datos fiables: matriz, o puntos del $1$ al $5$. Los puntos ordenan, pero un daño que
+  no se puede deshacer puede ir antes.
 - [[activo-amenaza-y-vulnerabilidad|Activo, amenaza y vulnerabilidad]]: lo que se protege, lo que puede dañarlo y
   la debilidad que se lo permite. Se trabaja sobre las vulnerabilidades.
 - Proceso: contexto → identificar → valorar → tratar → revisar.
@@ -21,7 +22,8 @@ sidebar:
 | Transferir | Seguro |
 | Aceptar | Es pequeño, o tratarlo cuesta más |
 
-Una medida compensa si baja el riesgo más de lo que cuesta. Siempre queda un riesgo residual.
+Una medida compensa si baja el riesgo más de lo que cuesta. Casi siempre queda un riesgo
+residual: si está por debajo del umbral, se acepta y se revisa cada cierto tiempo.
 
 ## Seguridad
 

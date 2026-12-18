@@ -9,7 +9,8 @@ sidebar:
 ## Risk
 
 - [[riesgo|Risk]]: $\text{probability} \cdot \text{impact}$. Origin: economic, environmental, geopolitical, social or
-  technological.
+  technological. Without reliable data: a matrix, or points from $1$ to $5$. Points rank, but damage that cannot be
+  undone may go first.
 - [[activo-amenaza-y-vulnerabilidad|Asset, threat and vulnerability]]: what is protected, what can damage it and the
   weakness that allows it. The work is done on the vulnerabilities.
 - Process: context → identify → assess → treat → review.
@@ -21,7 +22,8 @@ sidebar:
 | Transfer | Insurance |
 | Accept | It is small, or treating it costs more |
 
-A measure is worthwhile if it lowers the risk by more than it costs. There is always a residual risk.
+A measure is worthwhile if it lowers the risk by more than it costs. There is almost always a
+residual risk: if it is below the threshold, it is accepted and reviewed from time to time.
 
 ## Security
 

@@ -7,7 +7,7 @@ formula: '$\text{Riesgo} = \text{probabilidad} \cdot \text{impacto}$'
 ejemplo:
   es: 'Un fallo con una probabilidad del $10\ \%$ al año que costaría $30\,000$ € supone un riesgo de $3000$ € al año.'
   en: 'A failure with a $10\ \%$ probability a year that would cost $30\,000$ € represents a risk of $3000$ € a year.'
-alias: { es: ["riesgos", "nivel de riesgo", "matriz de riesgos", "probabilidad", "impacto", "umbral de riesgo", "apetito de riesgo"], en: ["risks", "risk level", "risk matrix", "probability", "impact", "risk threshold", "risk appetite"] }
+alias: { es: ["riesgos", "nivel de riesgo", "matriz de riesgos", "escala de riesgo", "probabilidad", "impacto", "umbral de riesgo", "apetito de riesgo"], en: ["risks", "risk level", "risk matrix", "risk scale", "probability", "impact", "risk threshold", "risk appetite"] }
 relacionados: [activo-amenaza-y-vulnerabilidad, tratamiento-del-riesgo]
 errores:
   - es: 'Atender solo a lo probable: un incendio es muy poco probable, pero puede acabar con la empresa.'
