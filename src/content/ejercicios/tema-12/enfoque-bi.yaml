@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- inteligencia-de-negocio
+enunciado:
+  es: Una empresa de autobuses compara en una pantalla los viajeros del mes pasado con el objetivo de
+    cada línea. ¿Qué enfoque es, sobre todo?
+  en: A bus company compares last month's passengers with each route's target on a screen. Which approach
+    is it, above all?
+opciones:
+- texto:
+    es: Analítica (BA)
+    en: Analytics (BA)
+  porque:
+    es: La BA busca patrones para explicar o para anticiparse.
+    en: BA looks for patterns to explain or to get ahead.
+- texto:
+    es: Inteligencia de negocio (BI)
+    en: Business intelligence (BI)
+  correcta: true
+  porque:
+    es: Muestra cómo ha ido, con un indicador y su objetivo.
+    en: It shows how things have gone, with an indicator and its target.
+- texto:
+    es: Un sistema clásico
+    en: A classic system
+  porque:
+    es: Los sistemas clásicos registran y coordinan el día a día.
+    en: Classic systems record and coordinate day-to-day work.
+- texto:
+    es: Datos masivos (big data)
+    en: Big data
+  porque:
+    es: Los datos masivos son los que las herramientas habituales no pueden manejar.
+    en: Big data are those the usual tools cannot handle.
+pistas:
+- es: ¿Registra, muestra lo que ha pasado, busca patrones o maneja datos fuera de lo normal?
+  en: Does it record, show what has happened, look for patterns or handle data out of the ordinary?
+explicacion:
+  es: Los [[sistemas-de-informacion-para-la-direccion|sistemas clásicos]] registran, la [[inteligencia-de-negocio|BI]]
+    muestra, la [[analitica-de-datos|BA]] busca patrones y los [[big-data|datos masivos]] se distinguen
+    por cómo son los datos.
+  en: '[[sistemas-de-informacion-para-la-direccion|Classic systems]] record, [[inteligencia-de-negocio|BI]]
+    shows, [[analitica-de-datos|BA]] looks for patterns and [[big-data|big data]] is told apart by what
+    the data are like.'

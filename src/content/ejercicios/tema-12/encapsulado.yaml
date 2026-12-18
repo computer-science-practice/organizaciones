@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conocimiento-tacito-y-explicito
+enunciado:
+  es: Una tienda usa una aplicación que calcula los impuestos de cada venta. Quien atiende la caja no
+    conoce las normas, pero las aplica bien. ¿Cómo se llama el conocimiento que lleva dentro la aplicación?
+  en: A shop uses an app that works out the tax on each sale. The cashier does not know the rules, but
+    applies them correctly. What is the knowledge inside the app called?
+opciones:
+- texto:
+    es: Encapsulado
+    en: Encapsulated
+  correcta: true
+  porque:
+    es: Va dentro del programa y se usa sin tenerlo.
+    en: It is inside the program and is used without having it.
+- texto:
+    es: Explícito
+    en: Explicit
+  porque:
+    es: Ese se lee en un documento; aquí nadie lee las normas.
+    en: That is read in a document; here nobody reads the rules.
+- texto:
+    es: Personal
+    en: Personal
+  porque:
+    es: No está en ninguna persona de la tienda.
+    en: It is not in anyone at the shop.
+- texto:
+    es: Tácito
+    en: Tacit
+  porque:
+    es: Ese está en la experiencia de una persona.
+    en: That lies in a person's experience.
+pistas:
+- es: '¿Dónde están las normas: en una persona, en un papel o en otro sitio?'
+  en: 'Where are the rules: in a person, on paper or somewhere else?'
+explicacion:
+  es: El software lleva dentro el conocimiento de quien lo hizo y deja usarlo sin aprenderlo. Ver [[conocimiento-tacito-y-explicito|conocimiento
+    tácito y explícito]].
+  en: Software carries its makers' knowledge inside and lets you use it without learning it. See [[conocimiento-tacito-y-explicito|tacit
+    and explicit knowledge]].

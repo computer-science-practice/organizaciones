@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- sistemas-de-informacion-para-la-direccion
+- inteligencia-de-negocio
+enunciado:
+  es: Una empresa de autobuses anota cada billete vendido y lo pasa a contabilidad. ¿Qué enfoque es, sobre
+    todo?
+  en: A bus company records each ticket sold and passes it to accounting. Which approach is it, above
+    all?
+opciones:
+- texto:
+    es: Un sistema clásico
+    en: A classic system
+  correcta: true
+  porque:
+    es: Registra la operación y la comparte con otra área.
+    en: It records the operation and shares it with another area.
+- texto:
+    es: Datos masivos (big data)
+    en: Big data
+  porque:
+    es: Los datos masivos son los que las herramientas habituales no pueden manejar.
+    en: Big data are those the usual tools cannot handle.
+- texto:
+    es: Inteligencia de negocio (BI)
+    en: Business intelligence (BI)
+  porque:
+    es: La BI muestra qué ha pasado y cómo vamos, con datos ya reunidos.
+    en: BI shows what has happened and how we are doing, with data already gathered.
+- texto:
+    es: Analítica (BA)
+    en: Analytics (BA)
+  porque:
+    es: La BA busca patrones para explicar o para anticiparse.
+    en: BA looks for patterns to explain or to get ahead.
+pistas:
+- es: ¿Registra, muestra lo que ha pasado, busca patrones o maneja datos fuera de lo normal?
+  en: Does it record, show what has happened, look for patterns or handle data out of the ordinary?
+explicacion:
+  es: Los [[sistemas-de-informacion-para-la-direccion|sistemas clásicos]] registran, la [[inteligencia-de-negocio|BI]]
+    muestra, la [[analitica-de-datos|BA]] busca patrones y los [[big-data|datos masivos]] se distinguen
+    por cómo son los datos.
+  en: '[[sistemas-de-informacion-para-la-direccion|Classic systems]] record, [[inteligencia-de-negocio|BI]]
+    shows, [[analitica-de-datos|BA]] looks for patterns and [[big-data|big data]] is told apart by what
+    the data are like.'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- big-data
+enunciado:
+  es: ¿Cuáles de estas fuentes de datos son externas para una cadena de supermercados?
+  en: Which of these data sources are external for a supermarket chain?
+opciones:
+- texto:
+    es: Los comentarios sobre sus tiendas en una red social
+    en: Comments about its shops on a social network
+  correcta: true
+  porque:
+    es: Los escribe la gente en un sitio que no es de la cadena.
+    en: People write them on a site that does not belong to the chain.
+- texto:
+    es: Las ventas que registran sus cajas
+    en: The sales recorded by its tills
+  porque:
+    es: Las produce la propia cadena.
+    en: The chain produces them itself.
+- texto:
+    es: La temperatura que miden los sensores de sus neveras
+    en: The temperature measured by the sensors in its fridges
+  porque:
+    es: 'Los sensores son suyos: es una fuente interna.'
+    en: 'The sensors are its own: it is an internal source.'
+- texto:
+    es: La previsión del tiempo que publica una agencia estatal
+    en: The weather forecast published by a state agency
+  correcta: true
+  porque:
+    es: Son datos abiertos que produce otra organización.
+    en: It is open data produced by another organisation.
+pistas:
+- es: ¿Quién produce cada dato?
+  en: Who produces each piece of data?
+explicacion:
+  es: Los [[big-data|datos masivos]] mezclan fuentes internas, como las ventas o los sensores propios,
+    con externas, como las redes sociales o los datos abiertos.
+  en: '[[big-data|Big data]] mixes internal sources, such as sales or the business''s own sensors, with
+    external ones, such as social media or open data.'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- big-data
+enunciado:
+  es: ¿Cuáles de estos datos de una aseguradora son no estructurados?
+  en: Which of these data held by an insurance company are unstructured?
+opciones:
+- texto:
+    es: Las fotos de los coches accidentados
+    en: The photos of crashed cars
+  correcta: true
+  porque:
+    es: Una imagen no tiene columnas fijas.
+    en: An image has no fixed columns.
+- texto:
+    es: La lista de oficinas, con su código postal y su teléfono
+    en: The list of offices, with their postcode and phone number
+  porque:
+    es: Cada campo está siempre en su columna.
+    en: Each field is always in its column.
+- texto:
+    es: La tabla de pólizas, con número, fecha e importe
+    en: The table of policies, with number, date and amount
+  porque:
+    es: 'Tiene columnas fijas: es estructurada.'
+    en: 'It has fixed columns: it is structured.'
+- texto:
+    es: Las grabaciones de las llamadas
+    en: The recordings of the calls
+  correcta: true
+  porque:
+    es: Un audio no cabe en una tabla con campos.
+    en: Audio does not fit in a table with fields.
+pistas:
+- es: ¿Cuáles se podrían guardar en una tabla con las mismas columnas para todos?
+  en: Which could be kept in a table with the same columns for all?
+explicacion:
+  es: Los datos estructurados van en tablas con columnas fijas; las imágenes, los audios y los mensajes,
+    no. Los [[big-data|datos masivos]] trabajan con los dos.
+  en: Structured data go in tables with fixed columns; images, audio and messages do not. [[big-data|Big
+    data]] works with both.
