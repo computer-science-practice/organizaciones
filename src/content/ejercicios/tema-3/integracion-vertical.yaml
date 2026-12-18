@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- sistemas-de-informacion-para-la-direccion
+enunciado:
+  es: Una cadena de clínicas dentales quiere mejorar la integración vertical de su información. ¿Qué medida
+    lo consigue?
+  en: A chain of dental clinics wants to improve the vertical integration of its information. Which measure
+    achieves it?
+opciones:
+- texto:
+    es: Que facturación vea las citas sin volver a teclearlas
+    en: Having invoicing see the appointments without retyping them
+  porque:
+    es: 'Une dos áreas: es horizontal.'
+    en: 'It joins two areas: it is horizontal.'
+- texto:
+    es: Que cada clínica guarde sus datos en su propio ordenador
+    en: Having each clinic keep its data on its own computer
+  porque:
+    es: Separa la información en vez de unirla.
+    en: It separates information instead of joining it.
+- texto:
+    es: Que las visitas de cada día lleguen resumidas a la dirección
+    en: Having each day's visits reach top management in summary form
+  correcta: true
+  porque:
+    es: La información sube de las operaciones a quien dirige.
+    en: Information goes up from operations to those in charge.
+- texto:
+    es: Que recepción y compras compartan la lista de materiales
+    en: Having reception and purchasing share the list of materials
+  porque:
+    es: 'Une dos áreas del mismo nivel: es horizontal.'
+    en: 'It joins two areas at the same level: it is horizontal.'
+pistas:
+- es: ¿Entre quiénes tiene que viajar la información?
+  en: Between whom does information have to travel?
+explicacion:
+  es: 'Vertical es entre niveles: de las operaciones a los mandos y a la alta dirección. Ver [[sistemas-de-informacion-para-la-direccion|sistemas
+    de información]].'
+  en: 'Vertical means between levels: from operations to managers and top management. See [[sistemas-de-informacion-para-la-direccion|information
+    systems]].'

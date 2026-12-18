@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- sistemas-de-informacion-para-la-direccion
+enunciado:
+  es: En una empresa de ascensores, cada comercial apunta en su libreta lo que habla con sus clientes.
+    Cuando uno está de vacaciones, nadie sabe qué les prometió. ¿Qué lo resolvería mejor?
+  en: At a lift company, each salesperson writes down in a notebook what they discuss with their customers.
+    When one is on holiday, nobody knows what they promised. What would solve it best?
+opciones:
+- texto:
+    es: Un programa que conecte almacén y contabilidad
+    en: A program joining warehouse and accounting
+  porque:
+    es: 'Une otras áreas: lo que falta es el trato con los clientes.'
+    en: 'It joins other areas: what is missing is the dealings with customers.'
+- texto:
+    es: Un CRM con el historial de cada cliente
+    en: A CRM with each customer's history
+  correcta: true
+  porque:
+    es: Cualquiera puede ver lo hablado y seguir desde ahí.
+    en: Anyone can see what was discussed and carry on from there.
+- texto:
+    es: Un simulador para probar precios nuevos
+    en: A simulator for trying out new prices
+  porque:
+    es: Sirve para decidir, no para guardar lo hablado.
+    en: It is for deciding, not for keeping what was discussed.
+- texto:
+    es: Un cuadro de mando con las ventas del mes
+    en: A dashboard with the month's sales
+  porque:
+    es: Resume cifras, pero no dice qué se habló con cada cliente.
+    en: It summarises figures, but does not say what was discussed with each customer.
+pistas:
+- es: ¿Qué información se pierde cuando falta el comercial?
+  en: What information is lost when the salesperson is away?
+explicacion:
+  es: El CRM reúne los contactos, las compras y las quejas de cada cliente. Es uno de los [[sistemas-de-informacion-para-la-direccion|sistemas
+    de información]] de la empresa y puede formar parte del ERP.
+  en: A CRM gathers each customer's contacts, purchases and complaints. It is one of the company's [[sistemas-de-informacion-para-la-direccion|information
+    systems]] and can be part of the ERP.

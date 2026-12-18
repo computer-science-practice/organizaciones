@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- sistemas-de-informacion-para-la-direccion
+enunciado:
+  es: ¿Cuál de estos cambios en una fábrica de muebles es un ejemplo de integración horizontal?
+  en: Which of these changes at a furniture factory is an example of horizontal integration?
+opciones:
+- texto:
+    es: El pedido que anota ventas llega solo a producción y a facturación
+    en: The order recorded by sales reaches production and invoicing by itself
+  correcta: true
+  porque:
+    es: Une áreas distintas que trabajan en el mismo pedido.
+    en: It joins different areas working on the same order.
+- texto:
+    es: Cada área estrena un programa propio, hecho a la medida de su trabajo
+    en: Each area gets a program of its own, tailored to its work
+  porque:
+    es: Así las áreas quedan más separadas.
+    en: That leaves the areas more separate.
+- texto:
+    es: La directora ve en una pantalla los indicadores de todos los talleres
+    en: The director sees the indicators of all the workshops on one screen
+  porque:
+    es: 'Sube información de un nivel a otro: es vertical.'
+    en: 'It takes information up from one level to another: it is vertical.'
+- texto:
+    es: El jefe de taller recibe cada lunes un resumen de las piezas hechas
+    en: The workshop manager receives a summary of the parts made every Monday
+  porque:
+    es: 'Va de las operaciones a los mandos: es vertical.'
+    en: 'It goes from operations to managers: it is vertical.'
+pistas:
+- es: Busca dónde la información pasa de un área a otra.
+  en: Look for where information goes from one area to another.
+explicacion:
+  es: La integración horizontal une áreas; la vertical, niveles. Las dos se consiguen con [[sistemas-de-informacion-para-la-direccion|sistemas
+    de información]].
+  en: Horizontal integration joins areas; vertical integration, levels. Both are achieved with [[sistemas-de-informacion-para-la-direccion|information
+    systems]].
