@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- big-data
+enunciado:
+  es: Una empresa de autobuses trata al momento vídeos, mensajes y millones de señales por minuto que
+    ya no caben en sus herramientas. ¿Qué enfoque es, sobre todo?
+  en: A bus company processes on the spot videos, messages and millions of signals a minute that its tools
+    can no longer cope with. Which approach is it, above all?
+opciones:
+- texto:
+    es: Inteligencia de negocio (BI)
+    en: Business intelligence (BI)
+  porque:
+    es: La BI muestra qué ha pasado y cómo vamos, con datos ya reunidos.
+    en: BI shows what has happened and how we are doing, with data already gathered.
+- texto:
+    es: Datos masivos (big data)
+    en: Big data
+  correcta: true
+  porque:
+    es: Son muchísimos, muy rápidos y de tipos distintos.
+    en: There are huge amounts, very fast and of different kinds.
+- texto:
+    es: Analítica (BA)
+    en: Analytics (BA)
+  porque:
+    es: La BA busca patrones para explicar o para anticiparse.
+    en: BA looks for patterns to explain or to get ahead.
+- texto:
+    es: Un sistema clásico
+    en: A classic system
+  porque:
+    es: Los sistemas clásicos registran y coordinan el día a día.
+    en: Classic systems record and coordinate day-to-day work.
+pistas:
+- es: ¿Registra, muestra lo que ha pasado, busca patrones o maneja datos fuera de lo normal?
+  en: Does it record, show what has happened, look for patterns or handle data out of the ordinary?
+explicacion:
+  es: Los [[sistemas-de-informacion-para-la-direccion|sistemas clásicos]] registran, la [[inteligencia-de-negocio|BI]]
+    muestra, la [[analitica-de-datos|BA]] busca patrones y los [[big-data|datos masivos]] se distinguen
+    por cómo son los datos.
+  en: '[[sistemas-de-informacion-para-la-direccion|Classic systems]] record, [[inteligencia-de-negocio|BI]]
+    shows, [[analitica-de-datos|BA]] looks for patterns and [[big-data|big data]] is told apart by what
+    the data are like.'

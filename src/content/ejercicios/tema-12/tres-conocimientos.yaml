@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- conocimiento-tacito-y-explicito
+enunciado:
+  es: 'En un hotel hay tres tipos de conocimiento: el programa que fija solo el precio de cada noche,
+    la guía escrita para abrir la recepción y la habilidad del conserje para calmar a un cliente enfadado.
+    ¿Cuáles son, en ese orden?'
+  en: 'A hotel has three types of knowledge: the program that sets each night''s price by itself, the
+    written guide to opening reception and the concierge''s skill at calming an angry guest. Which are
+    they, in that order?'
+opciones:
+- texto:
+    es: Encapsulado, tácito y explícito
+    en: Encapsulated, tacit and explicit
+  porque:
+    es: La guía está escrita; la habilidad del conserje, no.
+    en: The guide is written; the concierge's skill is not.
+- texto:
+    es: Encapsulado, explícito y tácito
+    en: Encapsulated, explicit and tacit
+  correcta: true
+  porque:
+    es: Dentro de un programa, en un documento y en una persona.
+    en: Inside a program, in a document and in a person.
+- texto:
+    es: Explícito, encapsulado y tácito
+    en: Explicit, encapsulated and tacit
+  porque:
+    es: La guía se lee, así que es explícita; el programa se usa sin leer cómo calcula.
+    en: The guide is read, so it is explicit; the program is used without reading how it calculates.
+- texto:
+    es: Tácito, explícito y encapsulado
+    en: Tacit, explicit and encapsulated
+  porque:
+    es: El programa no es una persona ni el conserje un programa.
+    en: The program is not a person, nor the concierge a program.
+pistas:
+- es: 'Busca dónde está cada uno: en una persona, en un papel o en un programa.'
+  en: 'Find where each one is: in a person, on paper or in a program.'
+explicacion:
+  es: El [[conocimiento-tacito-y-explicito|conocimiento]] tácito está en las personas, el explícito en
+    los documentos y el encapsulado dentro de los programas.
+  en: Tacit [[conocimiento-tacito-y-explicito|knowledge]] lies in people, explicit knowledge in documents
+    and encapsulated knowledge inside programs.

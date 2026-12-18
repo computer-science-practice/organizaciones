@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- dato-informacion-y-conocimiento
+enunciado:
+  es: Una inspección pide a un taller el informe de seguridad de marzo. En su carpeta hay cinco archivos
+    llamados "informe final", distintos entre sí y sin fecha ni autor. ¿Qué falla sobre todo?
+  en: An inspection asks a workshop for its March safety report. Its folder holds five files called "final
+    report", all different and with no date or author. What is the main fault?
+opciones:
+- texto:
+    es: Lo que se sabe de seguridad es tácito y no se ha escrito
+    en: What is known about safety is tacit and has not been written
+  porque:
+    es: Sí está escrito, y cinco veces.
+    en: It is written, and five times over.
+- texto:
+    es: El taller no ha guardado bastantes copias del informe
+    en: The workshop has not kept enough copies of the report
+  porque:
+    es: 'Tiene cinco: el problema es que no sabe cuál vale.'
+    en: 'It has five: the problem is not knowing which is valid.'
+- texto:
+    es: No se puede probar qué informe vale ni quién lo cambió
+    en: It cannot prove which report is valid or who changed it
+  correcta: true
+  porque:
+    es: Sin orden ni rastro de los cambios, el documento no sirve de prueba.
+    en: With no order or trace of the changes, the document is no use as proof.
+- texto:
+    es: Los informes tendrían que estar publicados para todos
+    en: The reports should be published for everyone
+  porque:
+    es: La inspección solo necesita el correcto.
+    en: The inspection only needs the right one.
+pistas:
+- es: ¿Para qué quiere la inspección ese documento?
+  en: What does the inspection want the document for?
+explicacion:
+  es: 'Un documento sirve para recordar, compartir y probar. Para eso tiene que estar organizado: con
+    su versión, su fecha y quién lo cambió. Ver [[dato-informacion-y-conocimiento|dato, información y
+    conocimiento]].'
+  en: 'A document is for remembering, sharing and proving. For that it must be organised: with its version,
+    its date and who changed it. See [[dato-informacion-y-conocimiento|data, information and knowledge]].'

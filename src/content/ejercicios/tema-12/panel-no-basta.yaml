@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- analitica-de-datos
+- inteligencia-de-negocio
+enunciado:
+  es: Una academia de idiomas tiene un cuadro de mando que muestra bien las bajas de cada mes. Ahora quiere
+    saber qué alumnos es probable que se vayan el mes que viene. Tiene $4000$ alumnos en una tabla, con
+    su asistencia y sus notas. ¿Qué le falta?
+  en: A language school has a dashboard that clearly shows each month's cancellations. Now it wants to
+    know which students are likely to leave next month. It has $4000$ students in a table, with their
+    attendance and marks. What is it missing?
+opciones:
+- texto:
+    es: Buscar en la tabla qué tenían en común los que se fueron
+    en: Looking in the table for what those who left had in common
+  correcta: true
+  porque:
+    es: 'Con ese patrón puede estimar quién se irá: es analítica predictiva.'
+    en: 'With that pattern it can estimate who will leave: it is predictive analytics.'
+- texto:
+    es: Instalar un ERP que comparta las bajas entre todas las áreas
+    en: Installing an ERP that shares cancellations between all areas
+  porque:
+    es: Coordina el trabajo diario, pero no predice.
+    en: It coordinates daily work, but does not predict.
+- texto:
+    es: Añadir al cuadro de mando más indicadores de los meses pasados
+    en: Adding more indicators of past months to the dashboard
+  porque:
+    es: Seguiría mostrando lo que ya ha pasado.
+    en: It would still show what has already happened.
+- texto:
+    es: Pasarse a un sistema de datos masivos que trate toda la tabla
+    en: Moving to a big data system that can process the whole table
+  porque:
+    es: 'Son $4000$ filas con columnas fijas: las herramientas habituales pueden.'
+    en: 'It is $4000$ rows with fixed columns: the usual tools can cope.'
+pistas:
+- es: Fíjate en el tiempo de la pregunta nueva y en el tamaño de los datos.
+  en: Look at the tense of the new question and at the size of the data.
+explicacion:
+  es: 'El cuadro de mando es [[inteligencia-de-negocio|inteligencia de negocio]]: muestra lo que ha pasado.
+    Para anticiparse hacen falta patrones, que es lo que busca la [[analitica-de-datos|analítica]]. Y
+    con pocos datos en una tabla no hacen falta herramientas de [[big-data|datos masivos]].'
+  en: 'The dashboard is [[inteligencia-de-negocio|business intelligence]]: it shows what has happened.
+    Getting ahead takes patterns, which is what [[analitica-de-datos|analytics]] looks for. And with few
+    data in a table, [[big-data|big data]] tools are not needed.'
