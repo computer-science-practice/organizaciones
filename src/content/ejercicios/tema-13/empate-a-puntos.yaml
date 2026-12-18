@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- riesgo
+enunciado:
+  es: 'Un archivo histórico puntúa sus riesgos del $1$ al $5$. Que se atasque la impresora: probabilidad
+    $5$, impacto $1$. Que se quemen los documentos originales: probabilidad $1$, impacto $5$. Solo puede
+    tratar uno este año. ¿Qué conviene?'
+  en: 'A historical archive scores its risks from $1$ to $5$. The printer jamming: probability $5$, impact
+    $1$. The original documents burning: probability $1$, impact $5$. It can treat only one this year.
+    What is best?'
+opciones:
+- texto:
+    es: 'El incendio: lo que se queme no se puede recuperar'
+    en: 'The fire: whatever burns cannot be recovered'
+  correcta: true
+  porque:
+    es: Con los mismos puntos, manda el daño que no se puede deshacer.
+    en: With the same points, damage that cannot be undone comes first.
+- texto:
+    es: 'Cualquiera: con los mismos puntos, son iguales'
+    en: 'Either: with the same points, they are the same'
+  porque:
+    es: Los puntos ayudan a ordenar, pero no lo dicen todo.
+    en: Points help to rank, but they do not say everything.
+- texto:
+    es: 'Ninguno: con $5$ puntos de $25$ no hay peligro'
+    en: 'Neither: with $5$ points out of $25$ there is no danger'
+  porque:
+    es: Perder los originales sería muy grave, aunque sea raro.
+    en: Losing the originals would be very serious, even if it is rare.
+- texto:
+    es: 'La impresora: es casi seguro que se va a atascar'
+    en: 'The printer: it is almost certain to jam'
+  porque:
+    es: Pasará a menudo, pero se arregla en un momento.
+    en: It will happen often, but it is fixed in a moment.
+pistas:
+- es: Los dos tienen los mismos puntos. Piensa en el día después de cada uno.
+  en: Both have the same points. Think about the day after each one.
+explicacion:
+  es: Los dos tienen los mismos puntos, $5 \cdot 1 = 1 \cdot 5 = 5$, pero los puntos son una ayuda, no
+    una decisión. Entre los [[riesgo|riesgos]] parecidos se trata antes el que causa un daño irreparable.
+  en: Both score the same, $5 \cdot 1 = 1 \cdot 5 = 5$, but points are a help, not a decision. Between
+    similar [[riesgo|risks]], the one causing irreparable damage is treated first.

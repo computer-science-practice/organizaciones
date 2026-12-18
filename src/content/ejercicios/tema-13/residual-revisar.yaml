@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- tratamiento-del-riesgo
+enunciado:
+  es: Una joyería instala una alarma y cámaras. El riesgo de robo que queda está por debajo del umbral
+    que se había fijado. ¿Qué hace con él?
+  en: A jeweller's installs an alarm and cameras. The remaining risk of theft is below the threshold it
+    had set. What does it do about it?
+opciones:
+- texto:
+    es: Darlo por eliminado y no volver a pensar en él
+    en: Consider it gone and not think about it again
+  porque:
+    es: Es menor, pero sigue ahí.
+    en: It is smaller, but it is still there.
+- texto:
+    es: Cerrar la tienda, para evitarlo del todo
+    en: Close the shop, to avoid it completely
+  porque:
+    es: Evitar es para riesgos que no compensan, y este ya es asumible.
+    en: Avoiding is for risks that are not worthwhile, and this one is already acceptable.
+- texto:
+    es: Añadir medidas hasta que no quede nada de riesgo
+    en: Add measures until there is no risk left at all
+  porque:
+    es: 'Costaría más de lo que ahorra: ya está bajo el umbral.'
+    en: 'It would cost more than it saves: it is already below the threshold.'
+- texto:
+    es: Aceptarlo y volver a valorarlo cada cierto tiempo
+    en: Accept it and assess it again from time to time
+  correcta: true
+  porque:
+    es: Es asumible hoy, pero las amenazas cambian.
+    en: It is acceptable today, but threats change.
+pistas:
+- es: ¿Es cero? ¿Será siempre igual?
+  en: Is it zero? Will it always be the same?
+explicacion:
+  es: Lo que queda tras las medidas es el riesgo residual. Si está bajo el umbral se acepta, pero se revisa.
+    Ver [[tratamiento-del-riesgo|tratamiento del riesgo]].
+  en: What remains after the measures is the residual risk. If it is below the threshold it is accepted,
+    but reviewed. See [[tratamiento-del-riesgo|risk treatment]].

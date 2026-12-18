@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- riesgo
+enunciado:
+  es: Una empresa puntúa la probabilidad y el impacto de cada riesgo del $1$ al $5$. Que se averíe una
+    furgoneta tiene probabilidad $4$ e impacto $2$. ¿Cuántos puntos tiene ese riesgo?
+  en: A company scores the probability and the impact of each risk from $1$ to $5$. A van breaking down
+    has probability $4$ and impact $2$. How many points does that risk have?
+opciones:
+- texto:
+    es: $3$ puntos
+    en: $3$ points
+  porque:
+    es: 'Has hecho la media: se multiplican.'
+    en: 'You have taken the average: they are multiplied.'
+- texto:
+    es: $6$ puntos
+    en: $6$ points
+  porque:
+    es: 'Has sumado: se multiplican.'
+    en: 'You have added: they are multiplied.'
+- texto:
+    es: $8$ puntos
+    en: $8$ points
+  correcta: true
+  porque:
+    es: Es $4 \cdot 2$.
+    en: It is $4 \cdot 2$.
+- texto:
+    es: $10$ puntos
+    en: $10$ points
+  porque:
+    es: Has usado el máximo de la escala en lugar de la probabilidad.
+    en: You have used the top of the scale instead of the probability.
+pistas:
+- es: ¿Cómo se combinan la probabilidad y el impacto?
+  en: How are probability and impact combined?
+explicacion:
+  es: 'El [[riesgo|riesgo]] es probabilidad por impacto, también con puntos: $4 \cdot 2 = 8$.'
+  en: '[[riesgo|Risk]] is probability times impact, with points too: $4 \cdot 2 = 8$.'
