@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- riesgo
+enunciado:
+  es: 'Un festival puntúa tres riesgos del $1$ al $5$. Colas en la entrada: probabilidad $5$, impacto
+    $3$. Tormenta: probabilidad $2$, impacto $5$. Fallo de sonido: probabilidad $4$, impacto $2$. ¿Cuál
+    es el orden de mayor a menor riesgo?'
+  en: 'A festival scores three risks from $1$ to $5$. Queues at the entrance: probability $5$, impact
+    $3$. Storm: probability $2$, impact $5$. Sound failure: probability $4$, impact $2$. What is the order
+    from highest to lowest risk?'
+opciones:
+- texto:
+    es: Colas, tormenta y sonido
+    en: Queues, storm and sound
+  correcta: true
+  porque:
+    es: Tienen $15$, $10$ y $8$ puntos.
+    en: They have $15$, $10$ and $8$ points.
+- texto:
+    es: Colas, sonido y tormenta
+    en: Queues, sound and storm
+  porque:
+    es: Has ordenado solo por la probabilidad.
+    en: You have ranked by probability only.
+- texto:
+    es: Sonido, tormenta y colas
+    en: Sound, storm and queues
+  porque:
+    es: Es el orden de menor a mayor.
+    en: That is the order from lowest to highest.
+- texto:
+    es: Tormenta, colas y sonido
+    en: Storm, queues and sound
+  porque:
+    es: Has ordenado solo por el impacto.
+    en: You have ranked by impact only.
+pistas:
+- es: No basta con mirar una de las dos cifras.
+  en: Looking at one of the two figures is not enough.
+explicacion:
+  es: 'Se multiplica en cada [[riesgo|riesgo]]: $5 \cdot 3 = 15$, $2 \cdot 5 = 10$ y $4 \cdot 2 = 8$.'
+  en: 'Multiply for each [[riesgo|risk]]: $5 \cdot 3 = 15$, $2 \cdot 5 = 10$ and $4 \cdot 2 = 8$.'
