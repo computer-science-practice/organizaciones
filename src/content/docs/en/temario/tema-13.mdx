@@ -48,6 +48,18 @@ $0{,}10 \cdot 30\,000 = 3000$ € a year. This does not mean that it will pay th
 
 The most treacherous box is low probability and high impact: as it hardly ever happens, nobody prepares.
 
+**With points.** There is an option between the two: scoring probability and impact from $1$ (very low) to $5$
+(very high) and multiplying. Nube Clara scores three risks this way:
+
+| Risk | Probability | Impact | Points |
+|---|:---:|:---:|:---:|
+| Failure of the cloud provider | 3 | 5 | 15 |
+| Faults in the office wifi | 4 | 3 | 12 |
+| Leak of customers' data | 2 | 5 | 10 |
+
+The points are not euros: they are only for **ranking**. And the ranking is a help, not an obligation. Nube Clara
+treats the leak before the wifi, even though it has fewer points, because its damage cannot be undone.
+
 </Explica>
 
 ## Risk analysis
@@ -97,7 +109,9 @@ There are four possible responses:
 | **Transfer** | Someone else bears the cost | Unlikely, but very expensive | Insurance, a specialised provider |
 | **Accept** | Taking it on, knowingly | It is small, or treating it costs more | A mouse breaking |
 
-What remains after treating it is the **residual risk**: it is never zero.
+What remains after treating it is the **residual risk**, which is hardly ever zero. If it is still above the
+threshold, more measures are needed; if it is below, it is accepted. Accepting it does not mean forgetting it: it
+is **reviewed** from time to time, because threats and the business change.
 
 **How much to spend?** A measure is worthwhile if it saves more risk than it costs.
 
@@ -309,6 +323,8 @@ a decision of [[estrategia|strategy]], and with it the circle that began in topi
 - Identify the asset, the threat and the vulnerability: a laptop with patients' data, not encrypted, is left in a taxi.
 - A risk has a $5\ \%$ probability a year and an impact of $80\,000$ €. A measure costing $1500$ € a year lowers it to
   $1\ \%$. Is it worthwhile?
+- Score from $1$ to $5$ the probability and the impact of three risks in your home and rank them. Would you treat any
+  of them earlier than its points say?
 - Choose and justify a treatment for each risk: a flood in premises beside the river, running out of printer paper, the
   website's certificate expiring.
 - Which property of information is lost in a ransomware attack? And if the data are also published?
