@@ -6,7 +6,7 @@ definicion:
 ejemplo:
   es: 'La caja de una tienda registra cada venta (transaccional); cada lunes, el encargado recibe las ventas por sección (informe); la dirección ve en un cuadro de mando la evolución de todas las tiendas.'
   en: 'A shop''s till records each sale (transactional); every Monday the manager receives sales by department (report); top management sees how all the shops are doing on a dashboard.'
-alias: { es: ["sistema de información", "sistemas de información", "SI", "sistema transaccional", "sistema de apoyo a la decisión", "cuadro de mando", "cuadro de mando integral", "ERP", "información para la dirección"], en: ["information system", "information systems", "MIS", "transaction processing system", "decision support system", "DSS", "dashboard", "balanced scorecard", "ERP"] }
+alias: { es: ["sistema de información", "sistemas de información", "SI", "sistema transaccional", "sistema de apoyo a la decisión", "cuadro de mando", "cuadro de mando integral", "ERP", "CRM", "integración horizontal", "integración vertical", "información para la dirección"], en: ["information system", "information systems", "MIS", "transaction processing system", "decision support system", "DSS", "dashboard", "balanced scorecard", "ERP", "CRM", "horizontal integration", "vertical integration"] }
 relacionados: [toma-de-decisiones, niveles-directivos]
 errores:
   - es: 'Creer que más datos son siempre mejor información: cada nivel necesita la información resumida a su medida.'

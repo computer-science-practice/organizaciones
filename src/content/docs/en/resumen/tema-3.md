@@ -28,4 +28,5 @@ sidebar:
 
 - [[sistemas-de-informacion-para-la-direccion|Information systems]]: transaction processing
   (operations) → reports (managers) → decision support (simulate) → dashboard (top management).
-  ERP: everything integrated.
+  ERP: everything integrated. CRM: each customer's history. Horizontal integration (between areas)
+  and vertical integration (between levels).

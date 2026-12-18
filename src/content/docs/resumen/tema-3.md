@@ -29,4 +29,5 @@ sidebar:
 
 - [[sistemas-de-informacion-para-la-direccion|Sistemas de información]]: transaccional
   (operaciones) → informes (mandos) → apoyo a la decisión (simular) → cuadro de mando (alta
-  dirección). ERP: todo integrado.
+  dirección). ERP: todo integrado. CRM: el historial de cada cliente. Integración horizontal (entre
+  áreas) y vertical (entre niveles).
