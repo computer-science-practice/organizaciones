@@ -9,9 +9,10 @@ sidebar:
 ## Saber
 
 - [[dato-informacion-y-conocimiento|Dato, información y conocimiento]]: hecho suelto → datos tratados con
-  significado → saber qué hacer. Son activos intangibles.
-- [[conocimiento-tacito-y-explicito|Conocimiento]] explícito (se escribe) y tácito (está en las personas y
-  se va con ellas).
+  significado → saber qué hacer. Son activos intangibles. Los documentos, organizados: se encuentran, sirven
+  de prueba y dejan rastro de los cambios.
+- [[conocimiento-tacito-y-explicito|Conocimiento]] explícito (se escribe), tácito (está en las personas y
+  se va con ellas) y encapsulado (va dentro de un programa).
 - [[calidad-de-los-datos|Calidad de los datos]]: exactos, completos, actuales, coherentes, pertinentes y
   accesibles.
 
@@ -32,6 +33,8 @@ sidebar:
 Correlación no es causalidad.
 
 - [[big-data|Datos masivos]]: volumen, velocidad, variedad, veracidad y valor. Riesgo: los sesgos.
+- Qué enfoque es: registrar y coordinar → sistemas clásicos; mostrar qué ha pasado → BI; buscar patrones para
+  explicar o predecir → BA; datos que las herramientas habituales no pueden manejar → datos masivos.
 - [[datos-abiertos|Datos abiertos]]: libres, gratis, reutilizables y legibles por un programa.
   Transparencia, negocio y mejores políticas.
 

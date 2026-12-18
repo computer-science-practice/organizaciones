@@ -30,7 +30,9 @@ calcular, corregir errores y resumir. Para pasar de información a conocimiento 
 comparar con otros casos y entender las consecuencias.
 
 Cuando la información se fija en un soporte (un contrato, un manual, un correo) es un **documento**. Sirve
-para recordar, para compartir y para **probar** qué se hizo.
+para recordar, para compartir y para **probar** qué se hizo. Solo cumple si está **organizado**: si se
+encuentra cuando hace falta, se sabe qué versión vale y queda constancia de quién lo cambió y cuándo (la
+**trazabilidad**). Muchas normas obligan además a conservar ciertos documentos durante un plazo.
 
 Datos, información y conocimiento son **activos intangibles**: no se pueden tocar, pero valen mucho. Tienen
 una ventaja sobre una máquina: no se gastan al usarlos. Y un inconveniente: son fáciles de copiar y casi
@@ -48,7 +50,7 @@ nunca aparecen en el [[balance|balance]].
   sabe. Es difícil de copiar, pero **se va con la persona**.
 
 El **software** es un caso curioso: lleva conocimiento dentro y deja usarlo sin tenerlo. Quien usa un
-programa de nóminas aplica las normas laborales sin conocerlas.
+programa de nóminas aplica las normas laborales sin conocerlas. Se llama conocimiento **encapsulado**.
 
 | Para que no se pierda | Qué se hace |
 |---|---|
@@ -96,7 +98,7 @@ cada día. Sobre ellos se han ido añadiendo capas, cada una con preguntas más 
 
 ### La inteligencia de negocio
 
-La **inteligencia de negocio** (en inglés, *business intelligence*) reúne los datos de toda la organización
+La **inteligencia de negocio** (en inglés, *business intelligence* o BI) reúne los datos de toda la organización
 para responder a **qué ha pasado y cómo vamos**. El camino habitual es:
 
 **Ventas, almacén, contabilidad → limpiar y unir → almacén de datos → informes y cuadros de mando**
@@ -127,7 +129,7 @@ meses después.
 
 ### La analítica de datos
 
-La **analítica** usa estadística y algoritmos para encontrar patrones. Sube cuatro escalones:
+La **analítica** (en inglés, *business analytics* o BA) usa estadística y algoritmos para encontrar patrones. Sube cuatro escalones:
 
 | Tipo | Pregunta | Ejemplo |
 |---|---|---|
@@ -165,7 +167,7 @@ estructurados**, y hoy son la mayoría.
 
 | | Sistemas clásicos | Datos masivos |
 |---|---|---|
-| **Fuentes** | Internas | Internas y externas: redes, sensores, datos abiertos |
+| **Fuentes** | Internas | Internas (ventas, sensores propios) y externas (redes sociales, datos abiertos) |
 | **Formato** | Estructurado | De todo tipo |
 | **Forma de trabajar** | Se parte de una pregunta | A veces los datos sugieren la pregunta |
 
@@ -177,6 +179,23 @@ Muchas empresas no los necesitan. Con unos cientos de clientes, una hoja de cál
 todo el valor.
 
 </Explica>
+
+### Los cuatro enfoques, juntos
+
+| Enfoque | Qué resuelve | Con qué datos | Ejemplo en una cadena de cines |
+|---|---|---|---|
+| **Sistemas clásicos** | Registrar y coordinar el día a día | Las operaciones de la empresa | La taquilla anota cada entrada |
+| **Inteligencia de negocio (BI)** | Qué ha pasado y cómo vamos | Los de toda la empresa, limpios y unidos | Un cuadro de mando compara la ocupación de cada sala con el objetivo |
+| **Analítica (BA)** | Por qué ha pasado y qué es probable que pase | Los históricos, para buscar patrones | Se calcula cuánta gente irá al estreno del viernes |
+| **Datos masivos** | Aprovechar datos que las herramientas habituales no pueden manejar | Enormes, muy rápidos o de muchos tipos | Se analizan al momento millones de comentarios, vídeos y búsquedas sobre películas |
+
+No compiten: cada uno se apoya en los demás. Sin un registro fiable de las entradas, ni el cuadro de mando ni
+la predicción valen nada.
+
+La frontera entre BI y BA no es fija, y hay quien incluye una dentro de la otra. Para distinguirlas ayuda
+mirar la pregunta: si basta con **mostrar** lo que ha pasado, es BI; si hay que **buscar patrones** para
+explicarlo o anticiparse, es BA. Y los datos masivos no se definen por la pregunta, sino por cómo son los
+datos: también con ellos se puede hacer analítica.
 
 ## Los datos abiertos
 
@@ -285,6 +304,8 @@ Las reservas se borran a los dos años, plazo que se explica en la página.
 
 - Con los datos de acceso de una web, pon un ejemplo de dato, uno de información y uno de conocimiento.
 - Da un ejemplo de conocimiento tácito y otro explícito en el trabajo de una persona que programa.
+- Una cadena de gimnasios registra las entradas, compara cada mes las altas con el objetivo y quiere saber quién
+  se dará de baja. ¿Qué enfoque corresponde a cada cosa?
 - Elige cuatro indicadores, uno por cada punto de vista del cuadro de mando integral, para una biblioteca.
 - Clasifica como descriptiva, diagnóstica, predictiva o prescriptiva: "el jueves faltarán repartidores",
   "conviene contratar dos más", "el mes pasado hubo $300$ retrasos", "los retrasos se deben a la lluvia".

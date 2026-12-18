@@ -30,7 +30,9 @@ calculate, correct errors and summarise. To go from information to knowledge you
 comparing with other cases and understanding the consequences.
 
 When information is fixed on a medium (a contract, a manual, an email) it is a **document**. It is used to
-remember, to share and to **prove** what was done.
+remember, to share and to **prove** what was done. It only works if it is **organised**: if it can be found
+when needed, it is clear which version is valid and there is a record of who changed it and when
+(**traceability**). Many regulations also require certain documents to be kept for a set period.
 
 Data, information and knowledge are **intangible assets**: they cannot be touched, but they are worth a lot.
 They have one advantage over a machine: they do not wear out when used. And one drawback: they are easy to
@@ -48,7 +50,8 @@ copy and hardly ever appear on the [[balance|balance sheet]].
   is hard to copy, but **it leaves with the person**.
 
 **Software** is a curious case: it carries knowledge inside and lets you use it without having it. Someone
-using a payroll program applies employment rules without knowing them.
+using a payroll program applies employment rules without knowing them. This is called **encapsulated**
+knowledge.
 
 | To avoid losing it | What is done |
 |---|---|
@@ -94,7 +97,7 @@ operations. Layers have been added on top of them, each with more ambitious ques
 
 ### Business intelligence
 
-**Business intelligence** gathers the data of the whole organisation to answer **what has happened and how we
+**Business intelligence** (BI) gathers the data of the whole organisation to answer **what has happened and how we
 are doing**. The usual path is:
 
 **Sales, warehouse, accounts → clean and join → data warehouse → reports and dashboards**
@@ -125,7 +128,7 @@ months later.
 
 ### Data analytics
 
-**Analytics** uses statistics and algorithms to find patterns. It climbs four steps:
+**Analytics** (or business analytics, BA) uses statistics and algorithms to find patterns. It climbs four steps:
 
 | Type | Question | Example |
 |---|---|---|
@@ -161,7 +164,7 @@ these are the majority.
 
 | | Classic systems | Big data |
 |---|---|---|
-| **Sources** | Internal | Internal and external: networks, sensors, open data |
+| **Sources** | Internal | Internal (sales, own sensors) and external (social media, open data) |
 | **Format** | Structured | Of every kind |
 | **Way of working** | It starts from a question | Sometimes the data suggest the question |
 
@@ -173,6 +176,23 @@ Many businesses do not need them. With a few hundred customers, a well-kept spre
 value.
 
 </Explica>
+
+### The four approaches, together
+
+| Approach | What it solves | With what data | Example in a cinema chain |
+|---|---|---|---|
+| **Classic systems** | Recording and coordinating day-to-day work | The business's operations | The box office records each ticket |
+| **Business intelligence (BI)** | What has happened and how we are doing | Those of the whole business, cleaned and joined | A dashboard compares each screen's occupancy with the target |
+| **Analytics (BA)** | Why it has happened and what is likely to happen | Historical data, to look for patterns | The audience for Friday's premiere is estimated |
+| **Big data** | Making use of data the usual tools cannot handle | Huge, very fast or of many kinds | Millions of comments, videos and searches about films are analysed on the spot |
+
+They do not compete: each relies on the others. Without a reliable record of the tickets, neither the dashboard
+nor the prediction is worth anything.
+
+The border between BI and BA is not fixed, and some people include one within the other. To tell them apart, it
+helps to look at the question: if **showing** what has happened is enough, it is BI; if you have to **look for
+patterns** to explain it or get ahead of it, it is BA. And big data is not defined by the question, but by what
+the data are like: analytics can be done with it too.
 
 ## Open data
 
@@ -278,6 +298,8 @@ Bookings are deleted after two years, a period explained on the page.
 
 - With a website's access data, give an example of data, one of information and one of knowledge.
 - Give an example of tacit knowledge and another of explicit knowledge in a programmer's work.
+- A chain of gyms records entries, compares new memberships with the target every month and wants to know who will
+  cancel. Which approach matches each thing?
 - Choose four indicators, one for each point of view of the balanced scorecard, for a library.
 - Classify as descriptive, diagnostic, predictive or prescriptive: "on Thursday there will not be enough delivery
   staff", "two more should be hired", "last month there were $300$ delays", "the delays are due to the rain".

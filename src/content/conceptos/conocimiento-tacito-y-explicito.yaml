@@ -1,8 +1,8 @@
 nombre: { es: "Conocimiento tácito y explícito", en: "Tacit and explicit knowledge" }
 tipo: definicion
 definicion:
-  es: 'El conocimiento explícito se puede escribir y transmitir en un documento; el tácito está en la experiencia de las personas y se aprende practicando con quien sabe. El tácito es más difícil de copiar, pero se pierde si la persona se va.'
-  en: 'Explicit knowledge can be written down and passed on in a document; tacit knowledge lies in people''s experience and is learnt by practising with someone who has it. Tacit knowledge is harder to copy, but it is lost if the person leaves.'
+  es: 'El conocimiento explícito se puede escribir y transmitir en un documento; el tácito está en la experiencia de las personas y se aprende practicando con quien sabe. El tácito es más difícil de copiar, pero se pierde si la persona se va. El que va dentro de un programa, que se puede usar sin tenerlo, se llama encapsulado.'
+  en: 'Explicit knowledge can be written down and passed on in a document; tacit knowledge lies in people''s experience and is learnt by practising with someone who has it. Tacit knowledge is harder to copy, but it is lost if the person leaves. Knowledge inside a program, which can be used without having it, is called encapsulated.'
 ejemplo:
   es: 'El manual de un sistema es conocimiento explícito. Que una técnica intuya dónde está el fallo con solo oír la queja es conocimiento tácito.'
   en: 'A system''s manual is explicit knowledge. A technician sensing where the fault lies just by hearing the complaint is tacit knowledge.'
